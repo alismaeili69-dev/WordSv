@@ -21,6 +21,9 @@ export const BADGES = [
   { id: 'moment-1', icon: '✨', name: 'Dela', desc: 'Share your first moment', test: (c) => c.momentsPosted >= 1 },
   { id: 'moments-10', icon: '📣', name: 'Berättare', desc: 'Share 10 moments', test: (c) => c.momentsPosted >= 10 },
   { id: 'wotd', icon: '☀️', name: 'Dagens ord', desc: 'Add a word of the day', test: (c) => c.wotdAdded >= 1 },
+  { id: 'sentences-5', icon: '🖋️', name: 'Ordsmed', desc: 'Write 5 sentences of your own', test: (c) => c.sentences >= 5 },
+  { id: 'phrasal-10', icon: '🧩', name: 'Partikelproffs', desc: 'Add 10 phrasal verbs', test: (c) => c.phrasal >= 10 },
+  { id: 'slang-10', icon: '😎', name: 'Gatusmart', desc: 'Add 10 slang words', test: (c) => c.slang >= 10 },
 ];
 
 // Returns ids of badges that are earned now but not yet in `unlocked`.

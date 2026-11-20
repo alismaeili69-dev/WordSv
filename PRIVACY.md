@@ -7,7 +7,7 @@ WordSv works without an account. Everything you do is then stored only on your o
 To back up your progress and use it on several devices, you can sign in with your Apple ID or your Google account. WordSv then stores:
 
 - the name and email address that Apple or Google shares with WordSv (with Apple you can choose “Hide My Email”, and WordSv then only sees a private relay address), and a user ID
-- your learning progress: the words you have added, their review schedule, your settings, words you created yourself, and a daily count of reviews
+- your learning progress: the words you have added, their review schedule, your settings, words and sentences you wrote yourself, and a daily count of reviews
 
 This data is stored in Google Firebase (Authentication and Cloud Firestore, EU location). It is used only to sync your progress between your devices. It is not shared, sold or used for advertising, and WordSv uses no analytics or tracking.
 

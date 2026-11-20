@@ -1,0 +1,31 @@
+# Learning design notes
+
+What WordSv does to help words stick, and why. Written November 2026.
+
+## What the research says
+
+- **Retrieval practice** is the strongest single method: recalling a word from memory beats re-reading it, and it works for producing words as well as recognising them. Errors during practice don't hurt as long as **corrective feedback** follows straight away. (Review of laboratory studies of adult L2 vocabulary training, *Studies in Second Language Acquisition*.)
+- **Spacing** beats massed practice; longer gaps give better long-term retention. (Carpenter et al., "The science of effective learning with spacing and retrieval practice", *Nature Reviews Psychology*, 2022.)
+- **Recognition vs. recall**: recall formats build productive knowledge (spelling, form); recognition is easier and suits new words. Mixing receptive (Swedish → meaning) and productive (meaning → Swedish) practice covers both.
+- **Context**: words met in informative sentences are remembered at least as well as with extra retrieval drills, and better when initial knowledge is weak. Learners should build solid first knowledge before harder retrieval. (Van den Broek et al., 2022, PMC9285746.)
+- **Elaboration and self-generated responses** (e.g. writing your own sentence) work well; passive restudy alone does not.
+- **Interleaving** different formats and words helps, and naturally adds spacing. (Weinstein, Madan & Sumeracki, *Cognitive Research*, 2018.)
+- **Habit**: the biggest practical risk is people drifting away; streaks and gentle goals help.
+
+## What the app does with it
+
+| Research finding | In WordSv |
+| --- | --- |
+| Spacing | Fixed schedule 1, 2, 3, 5, 8, 14, 21, 31, 60, 90, 145, 180 days |
+| Retrieval + feedback | Mixed practice: typed answers checked immediately, with the right swipe suggested |
+| Build first knowledge, then harder retrieval | Stage 0: recognise. Stages 1–2: recognise, gap-fill, listen. 3–5: gap-fill, recall, listen. 6+: recall, gap-fill, listen |
+| Context | Gap-fill in a sentence; informal + formal example pair; Swedish definition, usage note, idioms, compounds, particle verbs |
+| Self-generated elaboration | Write your own sentence (shown first on the card, synced); suggested for tricky words |
+| Interleaving | Shuffled daily review order; pack words mixed into Learn |
+| Habit | Streak, daily goal, badges, Moments with friends |
+
+## Content
+
+- Kelly list A1–C1 (6,930 words) with Folkets lexikon translations and context.
+- Hand-written informal/formal example pairs for the first 200 content words of each level (1,000 words). Next step: extend batch by batch (`tools/examples/register_*.tsv`).
+- 191 phrasal verbs and ~120 slang and everyday-speech words, each with a usage note and two labelled examples.

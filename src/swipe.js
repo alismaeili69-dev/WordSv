@@ -22,7 +22,7 @@ export function makeSwipeable(el, { onLeft, onRight, onTap }) {
   }
 
   el.addEventListener('pointerdown', (e) => {
-    if (flying || e.target.closest('button')) return;
+    if (flying || e.target.closest('button, input, textarea, select, a, summary, form, details')) return;
     pointerId = e.pointerId;
     startX = lastX = e.clientX; startY = e.clientY; dx = 0; vx = 0; lastT = performance.now();
     dragging = true; decided = false; horizontal = false;

@@ -7,6 +7,7 @@ import * as sync from './sync.js';
 import * as social from './social.js';
 import { BADGES, newlyEarned, badgeById, wordOfDay } from './badges.js';
 import { pageTransition, closeOverlay, fadeAway, SPEAKER_SVG } from './motion.js';
+import { exerciseFor, gapFor, checkAnswer } from './practice.js';
 import { initMoments, renderMoments, openComposer, refresh as refreshMoments, resetMoments, socialCounts } from './moments-ui.js';
 
 const view = document.getElementById('view');
@@ -17,7 +18,7 @@ let state = store.load();
 let bank = [];            // built-in words
 let index = new Map();    // id -> word (built-in + custom)
 let tab = 'review';
-let session = { reviewedToday: 0, learnIndex: 0, wordsMode: 'mine', wordsQuery: '' };
+let session = { reviewedToday: 0, learnIndex: 0, wordsMode: 'mine', wordsQuery: '', revealId: null };
 let undoTimer = null;
 let syncStatus = { ...sync.status };
 const settingsKey = () => JSON.stringify({ ...state.settings, t: 0 });
@@ -61,6 +62,9 @@ function badgeContext() {
     clearedToday: !!c.cleanSweep,
     levelsTouched: LEVELS.filter((l) => levels.has(l)).length,
     custom: ownWords().length,
+    sentences: state.custom.filter((n) => n.note && !n.deleted && n.sv).length,
+    phrasal: Object.keys(state.progress).filter((id) => wordById(id)?.pack === 'phrasal').length,
+    slang: Object.keys(state.progress).filter((id) => wordById(id)?.pack === 'slang').length,
     hasUsername: !!c.hasUsername,
     friends: c.friends || 0,
     momentsPosted: c.momentsPosted || 0,
@@ -215,11 +219,120 @@ function onSyncStatus(st) {
 function reindex() {
   index = new Map();
   for (const w of bank) index.set(w.id, w);
-  for (const w of state.custom) if (!w.deleted) index.set(w.id, w);
+  for (const w of state.custom) if (!w.deleted && !w.note) index.set(w.id, w);
 }
 function allWords() { return [...index.values()]; }
 const isOwn = (w) => String(w.id).startsWith('custom-');
-function ownWords() { return state.custom.filter((w) => !w.deleted); }
+function ownWords() { return state.custom.filter((w) => !w.deleted && !w.note); }
+
+// ---------- word packs, context and your own sentences ----------
+const PACKS = { phrasal: 'Phrasal verbs', slang: 'Slang' };
+const TAGS = { everyday: 'Everyday speech', slang: 'Slang', youth: 'Youth slang', swear: 'Swearing', greeting: 'Greeting', filler: 'Filler word' };
+const REG = { i: 'Informal', f: 'Formal' };
+function packsOn() { return { phrasal: true, slang: true, swear: false, ...(state.settings.packs || {}) }; }
+const isPackWord = (w) => w.pack && !String(w.id).startsWith('kelly-'); // pack entries of their own (Kelly words can belong to a pack too)
+function packAllowed(w) {
+  const p = packsOn();
+  if (w.tag === 'swear' && !p.swear) return false;
+  return !isPackWord(w) || p[w.pack];
+}
+
+let CTX = null; // word context from Folkets lexikon, loaded after start-up
+function loadContext() {
+  fetch('data/context.json').then((r) => r.json()).then((c) => {
+    CTX = c;
+    document.querySelectorAll('.ctx-slot:empty').forEach(fillContext);
+  }).catch(() => {});
+}
+function fillContext(slot) {
+  const w = wordById(slot.dataset.id);
+  if (w) slot.innerHTML = contextHTML(w, { open: slot.dataset.open === '1' });
+}
+
+function mySentence(wordId) {
+  return state.custom.find((n) => n.note && n.wordId === wordId && !n.deleted && n.sv);
+}
+
+const li = (items) => items.map(([sv, en]) => `<li><span class="sv">${esc(sv)}</span>${en ? ` <span class="muted">${esc(en)}</span>` : ''}</li>`).join('');
+function contextHTML(w, { open = false } = {}) {
+  const c = (CTX && CTX[w.id]) || {};
+  const more = (w.examples || []).slice(shownExamples(w));
+  const parts = [];
+  if (c.s && c.s.length) parts.push(`<div class="ctx-block"><h5>Similar words</h5><p class="ctx-syn">${c.s.map(esc).join(', ')}</p></div>`);
+  if (c.pv && c.pv.length) parts.push(`<div class="ctx-block"><h5>With particles</h5><ul class="ctx-list">${li(c.pv)}</ul></div>`);
+  if (c.i && c.i.length) parts.push(`<div class="ctx-block"><h5>Idioms and set phrases</h5><ul class="ctx-list">${li(c.i)}</ul></div>`);
+  if (c.c && c.c.length) parts.push(`<div class="ctx-block"><h5>Compounds</h5><ul class="ctx-list">${li(c.c)}</ul></div>`);
+  if (more.length) parts.push(`<div class="ctx-block"><h5>More examples</h5><ul class="ctx-list">${li(more.map((e) => [e.sv, e.en]))}</ul></div>`);
+  const head = [
+    w.note ? `<p class="ctx-note">${esc(w.note)}</p>` : '',
+    c.d ? `<p class="ctx-def"><span class="ctx-label">På svenska:</span> ${esc(c.d)}${c.de ? `<span class="ctx-def-en">${esc(c.de)}</span>` : ''}</p>` : '',
+    c.n && !w.note ? `<p class="ctx-use">${esc(c.n)}</p>` : '',
+  ].join('');
+  if (!head && !parts.length) return '';
+  return `${head}${parts.length ? `<details class="ctx-more" ${open ? 'open' : ''}><summary>Synonyms, idioms and related words</summary>${parts.join('')}</details>` : ''}`;
+}
+
+// the card shows the informal + formal pair when there is one; the rest go under "More examples"
+const shownExamples = (w) => ((w.examples || []).some((e) => e.r) ? 2 : 3);
+function exampleItems(w) {
+  const mine = mySentence(w.id);
+  const list = (w.examples || []).slice(0, shownExamples(w)).map((ex) => ({ ...ex }));
+  if (mine) list.unshift({ sv: mine.sv, en: mine.en, mine: true });
+  return list.map((ex) => `
+      <li>
+        ${ex.mine ? '<span class="reg reg-mine">Your sentence</span>' : ex.r && REG[ex.r] ? `<span class="reg reg-${ex.r}">${REG[ex.r]}</span>` : ''}
+        <div class="ex-sv">${esc(ex.sv)} <button class="speak mini" data-say="${esc(ex.sv)}" aria-label="Listen">${SPEAKER_SVG}</button></div>
+        ${ex.en ? `<div class="ex-en">${esc(ex.en)}</div>` : ''}
+      </li>`).join('');
+}
+
+// Write your own sentence with a word: saved with your words and synced, shown first on the card.
+function openSentenceEditor(w, after) {
+  const cur = mySentence(w.id);
+  const dlg = document.createElement('div');
+  dlg.className = 'sheet-backdrop';
+  dlg.innerHTML = `
+    <form class="sheet editor" novalidate aria-label="Your sentence">
+      <h2>Your sentence with “${esc(w.sv)}”</h2>
+      <p class="small muted">Make it about your own life. Sentences you write yourself are among the best ways to remember a word.</p>
+      <label class="field"><span>Swedish</span><textarea name="sv" rows="2" autocapitalize="sentences" placeholder="Write a sentence that uses “${esc(w.sv)}”">${esc(cur?.sv || '')}</textarea></label>
+      <label class="field"><span>English <em>optional</em></span><input name="en" value="${esc(cur?.en || '')}" autocomplete="off"></label>
+      <p class="small hint-word" hidden></p>
+      <div class="actions">
+        ${cur ? '<button type="button" class="btn ghost" data-x="delete">Delete</button>' : '<button type="button" class="btn ghost" data-x="cancel">Cancel</button>'}
+        <button type="submit" class="btn primary">Save sentence</button>
+      </div>
+    </form>`;
+  document.body.appendChild(dlg);
+  const form = dlg.querySelector('form');
+  const close = () => closeOverlay(dlg);
+  dlg.onclick = (e) => { if (e.target === dlg) close(); };
+  dlg.querySelector('[data-x="cancel"]')?.addEventListener('click', close);
+  setTimeout(() => form.sv.focus(), 60);
+  const save = (fields) => {
+    const id = 'note-' + w.id;
+    const i = state.custom.findIndex((n) => n.id === id);
+    const entry = { id, note: true, wordId: w.id, sv: '', en: '', ...(i >= 0 ? state.custom[i] : {}), ...fields, t: Date.now() };
+    if (i >= 0) state.custom[i] = entry; else state.custom.push(entry);
+    persist();
+    close();
+    if (after) after();
+  };
+  dlg.querySelector('[data-x="delete"]')?.addEventListener('click', () => { save({ sv: '', en: '', deleted: true }); toast('Sentence deleted'); });
+  form.sv.oninput = () => {
+    const hint = dlg.querySelector('.hint-word');
+    const has = gapFor({ ...w, examples: [{ sv: form.sv.value + ' x x' }] }, '');
+    hint.hidden = !form.sv.value.trim() || !!has;
+    hint.textContent = `Tip: use “${w.sv}” (in any form) in your sentence.`;
+  };
+  form.onsubmit = (e) => {
+    e.preventDefault();
+    const sv = form.sv.value.trim();
+    if (!sv) { form.sv.focus(); return; }
+    save({ sv, en: form.en.value.trim(), deleted: false });
+    toast('Sentence saved ✍️');
+  };
+}
 function wordById(id) { return index.get(id); }
 
 function logEvent(field, n = 1) {
@@ -243,11 +356,33 @@ function levelRank(l) { const i = LEVELS.indexOf(l); return i < 0 ? 99 : i; }
 function learnList() {
   const enabled = enabledLevels();
   const lvl = enabled.includes(state.settings.level) ? state.settings.level : 'all';
-  const fresh = allWords()
-    .filter((w) => !state.progress[w.id] && (enabled.includes(w.level) || !LEVELS.includes(w.level)) && (lvl === 'all' || w.level === lvl))
-    .map((w, i) => [w, i])
+  const chosen = state.settings.level || 'all';
+  const packView = chosen.startsWith('pack:') ? chosen.slice(5) : null;
+  const byLevel = (list) => list.map((w, i) => [w, i])
     .sort((a, b) => levelRank(a[0].level) - levelRank(b[0].level) || a[1] - b[1]) // easiest enabled level first
     .map(([w]) => w);
+  const fits = (w) => !state.progress[w.id] && packAllowed(w) && (enabled.includes(w.level) || !LEVELS.includes(w.level));
+  let fresh;
+  if (packView) {
+    fresh = byLevel(allWords().filter((w) => fits(w) && w.pack === packView));
+  } else {
+    const base = byLevel(allWords().filter((w) => fits(w) && !isPackWord(w) && (lvl === 'all' || w.level === lvl)));
+    // phrasal verbs and slang are mixed in: one in every five new words, taking turns
+    const streams = Object.keys(PACKS).filter((p) => packsOn()[p])
+      .map((p) => byLevel(allWords().filter((w) => fits(w) && isPackWord(w) && w.pack === p && (lvl === 'all' || w.level === lvl))));
+    fresh = [];
+    let n = 0, turn = 0;
+    while (base.length || streams.some((x) => x.length)) {
+      const fromPack = (n % 5 === 4 || !base.length) && streams.some((x) => x.length);
+      if (fromPack) {
+        let tries = 0;
+        while (!streams[turn % streams.length].length && tries++ < streams.length) turn++;
+        fresh.push(streams[turn % streams.length].shift());
+        turn++;
+      } else fresh.push(base.shift());
+      n++;
+    }
+  }
   // Skipped words are shuffled back in: each one waits a random number of new words, counting down
   // every time you add, know or skip a word, and then comes up again.
   const skipped = new Set(state.skipped);
@@ -370,28 +505,48 @@ function undo(snap = session.undo) {
 }
 
 // ---------- card markup ----------
-function cardHTML(w, { revealed, mode, card, reverse = false }) {
+const EX_LABEL = { gap: 'Fill the gap', recall: 'EN → SV', listen: 'Listening' };
+function cardHTML(w, { revealed, mode, card, reverse = false, exercise = null, gap = null }) {
   const leftLabel = mode === 'learn' ? 'Skip' : 'Again';
   const rightLabel = mode === 'learn' ? 'Add' : 'Knew it';
   const stageInfo = !card ? '' : isLearned(card) ? '<span class="pill learned">✓ Learned</span>'
     : `<span class="pill">Step ${card.stage + 1}/${INTERVALS.length}</span>`;
-  const examples = (w.examples || []).map((ex) => `
-      <li>
-        <div class="ex-sv">${esc(ex.sv)} <button class="speak mini" data-say="${esc(ex.sv)}" aria-label="Listen">${SPEAKER_SVG}</button></div>
-        ${ex.en ? `<div class="ex-en">${esc(ex.en)}</div>` : ''}
-      </li>`).join('');
+  const tricky = card && !isLearned(card) && card.lapses >= 3;
+  const examples = exampleItems(w);
+  const ex = exercise || (reverse ? 'recall' : 'recognise');
+  const typeBox = (ph) => `
+      <form class="type-answer" autocomplete="off">
+        <input name="a" placeholder="${ph}" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" aria-label="${ph}">
+        <button class="btn sm primary" type="submit">Check</button>
+      </form>
+      <p class="type-result" hidden></p>`;
+  const front = ex === 'gap' && gap ? `
+      <div class="gap-prompt">
+        <p class="gap-sv">${esc(gap.before)}<span class="gap-blank">___</span>${esc(gap.after)}</p>
+        ${gap.en ? `<p class="gap-en">${esc(gap.en)}</p>` : ''}
+        ${gap.phrasal ? `<p class="gap-hint">Phrasal verb: <b>${esc(w.sv.split(' ')[0])} + ?</b></p>` : ''}
+        ${typeBox(gap.phrasal ? 'Type the missing particle' : 'Type the missing word')}
+      </div>`
+    : ex === 'listen' ? `
+      <div class="listen-prompt">
+        <button class="speak big" data-say="${esc(w.sv)}" aria-label="Play the word">${SPEAKER_SVG}</button>
+        <p class="muted">Listen, then think of what it means.</p>
+      </div>`
+    : ex === 'recall' ? `${typeBox('Type the Swedish word')}` : '';
   return `
-    <div class="card ${mode === 'learn' ? 'learn' : ''} ${revealed ? 'revealed' : ''} ${reverse ? 'reverse' : ''}">
+    <div class="card ex-${ex} ${mode === 'learn' ? 'learn' : ''} ${revealed ? 'revealed' : ''} ${ex === 'recall' ? 'reverse' : ''}" data-id="${esc(w.id)}">
       <div class="hint hint-left">${leftLabel}</div>
       <div class="hint hint-right">${rightLabel}</div>
       <div class="card-top">
         ${isOwn(w) ? '<span class="pill own">✍️ Your word</span>' : ''}
         ${w.level ? `<span class="pill level">${esc(w.level)}</span>` : ''}
-        ${w.pos ? `<span class="pill">${esc(w.pos)}</span>` : ''}
+        ${w.tag ? `<span class="pill tag tag-${esc(w.tag)}">${TAGS[w.tag] || esc(w.tag)}</span>` : w.pos ? `<span class="pill">${esc(w.pos)}</span>` : ''}
         ${stageInfo}
-        ${reverse ? '<span class="pill dir">EN → SV</span>' : ''}
+        ${tricky ? '<span class="pill tricky" title="You have forgotten this word a few times">Tricky word</span>' : ''}
+        ${EX_LABEL[ex] ? `<span class="pill dir">${EX_LABEL[ex]}</span>` : ''}
       </div>
-      ${reverse ? `<h1 class="word prompt-en">${esc(w.en)}</h1>` : ''}
+      ${ex === 'recall' ? `<h1 class="word prompt-en">${esc(w.en)}</h1>` : ''}
+      ${front}
       <div class="sv-part">
         <div class="word-row">
           <h1 class="word">${esc(w.sv)}</h1>
@@ -400,25 +555,61 @@ function cardHTML(w, { revealed, mode, card, reverse = false }) {
         ${w.forms ? `<div class="forms">${esc(w.forms)}</div>` : ''}
       </div>
       <div class="answer">
-        ${reverse ? '' : `<div class="en">${esc(w.en)}</div>`}
+        ${ex === 'recall' ? '' : `<div class="en">${esc(w.en)}</div>`}
         ${examples ? `<ul class="examples">${examples}</ul>` : ''}
+        <div class="ctx-slot" data-id="${esc(w.id)}" data-open="${tricky ? 1 : 0}">${CTX ? contextHTML(w, { open: tricky }) : ''}</div>
+        <button type="button" class="link-btn write-own">✍️ ${mySentence(w.id) ? 'Edit your sentence' : 'Write your own sentence'}</button>
+        ${tricky && !mySentence(w.id) ? '<p class="small muted tricky-tip">Tricky word: writing your own sentence with it helps it stick.</p>' : ''}
       </div>
-      <div class="tap-hint">${reverse ? 'Say the Swedish word, then tap to check' : 'Tap to show the translation'}</div>
+      <div class="tap-hint">${{ gap: 'Type the answer, or tap to see it', recall: 'Type or say the Swedish word, then tap to check', listen: 'Tap to see the word' }[ex] || 'Tap to show the translation'}</div>
     </div>`;
 }
 
-function wireCard(container, { onLeft, onRight, revealOnTap, onReveal }) {
+function wireCard(container, { onLeft, onRight, revealOnTap, onReveal, answers = [], onRewrite }) {
   const el = container.querySelector('.card');
   el.querySelectorAll('.speak').forEach((b) => b.addEventListener('click', (e) => { e.stopPropagation(); speak(b.dataset.say, b); }));
+  const w = wordById(el.dataset.id);
+  el.querySelector('.write-own')?.addEventListener('click', (e) => {
+    e.stopPropagation();
+    if (w) openSentenceEditor(w, onRewrite);
+  });
+  el.querySelector('.ctx-more')?.addEventListener('click', (e) => e.stopPropagation());
   const reveal = () => {
     if (!revealOnTap || el.classList.contains('revealed')) return;
     el.classList.add('revealed');
+    const slot = el.querySelector('.ctx-slot');
+    if (slot && !slot.innerHTML.trim() && CTX) fillContext(slot);
     if (onReveal) onReveal();
   };
+  // typed answers: check, give feedback straight away, then show the card and suggest a swipe
+  const form = el.querySelector('.type-answer');
+  if (form) {
+    form.addEventListener('click', (e) => e.stopPropagation());
+    form.onsubmit = (e) => {
+      e.preventDefault();
+      const res = checkAnswer(form.a.value, answers);
+      const out = el.querySelector('.type-result');
+      const shown = answers[0] || '';
+      out.hidden = false;
+      out.className = 'type-result ' + res;
+      out.innerHTML = res === 'right' ? '✓ Correct!'
+        : res === 'close' ? `Almost: <b>${esc(shown)}</b>. Check the spelling.`
+          : form.a.value.trim() ? `Not quite. It's <b>${esc(shown)}</b>.` : `It's <b>${esc(shown)}</b>.`;
+      form.a.blur();
+      form.querySelector('button').disabled = true;
+      form.a.disabled = true;
+      const gapBlank = el.querySelector('.gap-blank');
+      if (gapBlank) { gapBlank.textContent = shown; gapBlank.classList.add('filled', res); }
+      container.querySelectorAll('[data-act]').forEach((b) => b.classList.remove('suggest'));
+      container.querySelector(res === 'wrong' ? '[data-act="left"]' : '[data-act="right"]')?.classList.add('suggest');
+      reveal();
+    };
+  }
   const swipe = makeSwipeable(el, { onLeft, onRight, onTap: reveal });
   container.querySelector('[data-act="left"]')?.addEventListener('click', () => swipe.fly('left'));
   container.querySelector('[data-act="right"]')?.addEventListener('click', () => swipe.fly('right'));
   el.reveal = reveal;
+  if (el.classList.contains('ex-listen') && !el.classList.contains('revealed') && w) setTimeout(() => speak(w.sv, el.querySelector('.speak.big')), 350);
   return el;
 }
 
@@ -467,16 +658,25 @@ function renderReview() {
   const id = due[0];
   const w = wordById(id);
   const card = state.progress[id];
-  const reverse = cardDirection(id);
+  const today = todayStr();
+  const smart = (state.settings.practice || 'smart') === 'smart';
+  const gap = smart ? gapFor(w, today) : null;
+  const exercise = smart
+    ? exerciseFor(id, card.stage, today, { gap: !!gap, listen: 'speechSynthesis' in window })
+    : (cardDirection(id) ? 'recall' : 'recognise');
+  const reverse = exercise === 'recall';
+  const answers = exercise === 'gap' ? [gap.answer] : [w.sv, ...String(w.forms || '').split(',').map((f) => f.trim())];
+  const revealNow = session.revealId === id;
+  session.revealId = null;
   view.innerHTML = `
     <div class="progress-line">${Math.min(due.length, remainingToday)} left today</div>
-    <div class="stack">${cardHTML(w, { revealed: false, mode: 'review', card, reverse })}</div>
+    <div class="stack">${cardHTML(w, { revealed: revealNow, mode: 'review', card, exercise, gap })}</div>
     <div class="actions">
       <button class="btn bad" data-act="left">✗ Again</button>
       <button class="btn good" data-act="right">✓ Knew it</button>
     </div>
     <p class="legend">Swipe right if you knew it, left to see it sooner.<span class="kbd-hint"> Keys: ← → space, U to undo.</span></p>`;
-  if (state.settings.autoSpeak && !reverse) speak(w.sv);
+  if (state.settings.autoSpeak && exercise === 'recognise') speak(w.sv);
   const done = (knew) => {
     const snap = snapshot(id);
     state.progress[id] = review(state.progress[id], knew);
@@ -497,8 +697,9 @@ function renderReview() {
     renderReview();
   };
   wireCard(view, {
-    onLeft: () => done(false), onRight: () => done(true), revealOnTap: true,
-    onReveal: () => { if (state.settings.autoSpeak && reverse) speak(w.sv); },
+    onLeft: () => done(false), onRight: () => done(true), revealOnTap: true, answers,
+    onReveal: () => { if (state.settings.autoSpeak && exercise !== 'recognise') speak(w.sv); },
+    onRewrite: () => { session.revealId = id; renderReview(); },
   });
 }
 
@@ -568,16 +769,19 @@ function renderLearn() {
     session.forceNext = null;
   }
   const enabled = enabledLevels();
-  const lvl = enabled.includes(state.settings.level) ? state.settings.level : 'all';
+  const chosen = state.settings.level || 'all';
+  const lvl = enabled.includes(chosen) || chosen.startsWith('pack:') ? chosen : 'all';
   const levelChips = (enabled.length > 1 ? ['all', ...enabled] : enabled).map((l) =>
-    `<button class="chip ${lvl === l || enabled.length === 1 ? 'on' : ''}" data-level="${l}">${l === 'all' ? 'All' : l}</button>`).join('');
+    `<button class="chip ${lvl === l || (enabled.length === 1 && lvl === 'all') ? 'on' : ''}" data-level="${l}">${l === 'all' ? 'All' : l}</button>`).join('')
+    + Object.entries(PACKS).filter(([p]) => packsOn()[p]).map(([p, label]) =>
+      `<button class="chip pack-chip ${lvl === 'pack:' + p ? 'on' : ''}" data-level="pack:${p}">${label}</button>`).join('');
   const addedToday = lastDays(state.log, 1)[0].added;
 
   if (list.length === 0) {
     view.innerHTML = `
       <div class="chips">${levelChips}</div>
       <section class="empty"><div class="big">📚</div><h2>No new words here</h2>
-      <p>You've added every word${lvl === 'all' ? ' in your levels' : ' at ' + lvl}. Turn on more levels in Settings, or add words from your own life.</p>
+      <p>You've added every word${lvl === 'all' ? ' in your levels' : lvl.startsWith('pack:') ? ' in this pack at your levels' : ' at ' + lvl}. Turn on more levels in Settings, or add words from your own life.</p>
       <button class="btn primary" id="addOwnEmpty">✍️ Add your own word</button></section>`;
     wireLevelChips();
     view.querySelector('#addOwnEmpty').onclick = () => openWordEditor();
@@ -591,7 +795,8 @@ function renderLearn() {
   view.innerHTML = `
     ${ownWordButton()}
     ${wotdBanner}
-    <div class="chips">${levelChips}<span class="muted small">${list.length} new · ${addedToday} added today</span></div>
+    <div class="chips scroll-chips">${levelChips}</div>
+    <p class="learn-count muted small">${list.length} new words, ${addedToday} added today</p>
     <div class="stack">${cardHTML(w, { revealed: true, mode: 'learn' })}</div>
     <div class="actions three">
       <button class="btn ghost" data-act="left">Skip</button>
@@ -605,6 +810,7 @@ function renderLearn() {
   const wb = view.querySelector('[data-wotd]');
   if (wb) wb.onclick = () => openWord(wb.dataset.wotd, { wotd: true });
   const el = wireCard(view, {
+    onRewrite: () => renderLearn(),
     onRight: () => {
       const snap = snapshot(w.id);
       addWord(w);
@@ -1143,6 +1349,9 @@ function renderAccount(box) {
 function renderSettings() {
   const s = state.settings;
   const dir = s.direction || 'sv-en';
+  const practice = s.practice || 'smart';
+  const packs = packsOn();
+  const packCount = (p) => allWords().filter((w) => w.pack === p && (p !== 'slang' || packs.swear || w.tag !== 'swear')).length;
   view.innerHTML = `
     <button class="link-btn back-btn" id="backToMe">‹ Me</button>
     <section class="panel" id="account"></section>
@@ -1154,7 +1363,15 @@ function renderSettings() {
       <label class="row">Read words aloud automatically
         <input type="checkbox" id="autospeak" ${s.autoSpeak ? 'checked' : ''}></label>
       <div class="row-block">
-        <span>Review direction</span>
+        <span>Review style</span>
+        <div class="segmented small-seg" id="practice">
+          <button data-practice="smart" class="${practice === 'smart' ? 'on' : ''}">Mixed practice</button>
+          <button data-practice="classic" class="${practice === 'classic' ? 'on' : ''}">Flashcards only</button>
+        </div>
+        <p class="small muted">Mixed practice changes the exercise as a word gets stronger: first you recognise it, then fill it into a sentence, type it from the English and recognise it by ear. Typed answers are checked straight away.</p>
+      </div>
+      <div class="row-block" id="directionBlock" ${practice === 'smart' ? 'hidden' : ''}>
+        <span>Flashcard direction</span>
         <div class="segmented small-seg" id="direction">
           <button data-dir="sv-en" class="${dir === 'sv-en' ? 'on' : ''}">SV → EN</button>
           <button data-dir="en-sv" class="${dir === 'en-sv' ? 'on' : ''}">EN → SV</button>
@@ -1162,7 +1379,18 @@ function renderSettings() {
         </div>
         <p class="small muted">EN → SV shows the English meaning first: say the Swedish word, then tap to check.</p>
       </div>
-      <p class="small muted">Sequence (days): ${INTERVALS.join(', ')}. Swipe left sends a word 2 steps back. “I know it” starts a word at step 6 (14 days).</p>
+      <p class="small muted">Sequence (days): ${INTERVALS.join(', ')}. Swipe left sends a word 2 steps back. “I know it” moves a word straight to Learned words.</p>
+    </section>
+
+    <section class="panel">
+      <h3>Word packs</h3>
+      <p class="small muted">Packs are mixed into Learn (one in every five new words) and have their own chips there.</p>
+      <label class="row">Phrasal verbs <span class="muted small">(ge upp, hålla med …) ${packCount('phrasal')} words</span>
+        <input type="checkbox" data-pack="phrasal" ${packs.phrasal ? 'checked' : ''}></label>
+      <label class="row">Slang and everyday speech <span class="muted small">${packCount('slang')} words</span>
+        <input type="checkbox" data-pack="slang" ${packs.slang ? 'checked' : ''}></label>
+      <label class="row">Include swear words <span class="muted small">fan, skit, jävligt …</span>
+        <input type="checkbox" data-pack="swear" ${packs.swear ? 'checked' : ''}></label>
     </section>
 
     <section class="panel">
@@ -1198,6 +1426,17 @@ function renderSettings() {
   };
   wireLevelToggles(levelBox, chosen, redrawLevels);
 
+  view.querySelectorAll('[data-practice]').forEach((b) => b.onclick = () => {
+    s.practice = b.dataset.practice;
+    persist();
+    view.querySelectorAll('[data-practice]').forEach((x) => x.classList.toggle('on', x === b));
+    view.querySelector('#directionBlock').hidden = s.practice === 'smart';
+  });
+  view.querySelectorAll('[data-pack]').forEach((c) => c.onchange = () => {
+    s.packs = { ...packsOn(), [c.dataset.pack]: c.checked };
+    if (s.level && s.level === 'pack:' + c.dataset.pack && !c.checked) s.level = 'all';
+    persist();
+  });
   view.querySelectorAll('[data-dir]').forEach((b) => b.onclick = () => {
     s.direction = b.dataset.dir;
     persist();
@@ -1271,7 +1510,7 @@ document.addEventListener('keydown', (e) => {
 
 async function init() {
   try {
-    const files = ['data/words.json', 'data/kelly.json'];
+    const files = ['data/words.json', 'data/kelly.json', 'data/phrasal.json', 'data/slang.json'];
     const lists = await Promise.all(files.map((f) => fetch(f).then((r) => r.json()).catch(() => [])));
     const seen = new Set();
     bank = lists.flat().filter((w) => (seen.has(w.id) ? false : seen.add(w.id)));
@@ -1279,6 +1518,7 @@ async function init() {
     bank = [];
   }
   reindex();
+  loadContext();
   // Count reviews already done today (so the daily limit survives reloads)
   const today = todayStr();
   session.reviewedToday = Object.values(state.progress).filter((c) => c.last === today).length;

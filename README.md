@@ -4,21 +4,29 @@ A WordUp-style app for learning Swedish vocabulary at every level (A1–C1) with
 
 ## How it works
 
-- **Learn**: on first launch you pick the CEFR levels you want (A1–C1). New words come from those levels, easiest first. Swipe right (or tap *Add*) to add a word to your vocabulary. Swipe left to skip it.
+- **Learn**: on first launch you pick the CEFR levels you want (A1–C1). New words come from those levels, easiest first, with phrasal verbs and slang mixed in (one in every five). Swipe right (or tap *Add*) to add a word. Swipe left to skip it: it comes back a few words later. *I know it* saves a word to your Learned words without reviews. *Add your own word* sits at the top.
+- **Word packs**: 191 phrasal verbs (partikelverb: ge upp, hålla med, komma på …) and about 120 slang and everyday-speech words (tjena, typ, orka, fett, wallah …, swear words off by default). Each has a usage note, an informal and a formal (or neutral) example. Packs have their own chips in Learn and can be turned off in Settings.
+- **Richer cards**: examples are labelled *Informal* or *Formal* (hand-written pairs for the first 1,000 content words of A1–C1 and for every pack word). Most words also show a definition in simple Swedish, a usage note, and under *Synonyms, idioms and related words*: synonyms, idioms, compounds, particle verbs built on the word and more examples (from Folkets lexikon).
+- **Write your own sentence** with any word; it shows first on the card and syncs. Words you keep forgetting are marked *Tricky* and suggest it.
 - **Review**: words come back on this schedule (days): `1, 2, 3, 5, 8, 14, 21, 31, 60, 90, 145, 180`.
   - Swipe right: the word moves to the next step.
   - Swipe left: the word goes 2 steps back and comes up again tomorrow.
   - After the 180-day step, the word is marked as mastered.
+  - **Mixed practice** (default): the exercise changes as a word gets stronger. New words are recognised (Swedish → meaning); then you fill the word into a sentence, type it from the English meaning, or recognise it by ear. Typed answers are checked straight away (small typos and missing å/ä/ö dots count as “almost”), and the app suggests which way to swipe. *Flashcards only* in Settings brings back the plain cards.
+  - Each day's reviews come in a shuffled order.
 - **My words**: search your words and see each word's progress and next review date. Switch to **All words** to search the whole bank (Swedish or English) and add words directly.
 - **Moments** (sign-in required): pick a public username and avatar, add friends by username, and share the words you learn as styled, Instagram-style text stories that last 24 hours (8 colour themes, 5 fonts, emoji, alignment), or take a **photo with the camera** (or pick one from the library) and put your word on top of it. Tap a friend's ring to watch their stories, react with emoji, and add their word to your own list with one tap. Includes a weekly friends leaderboard.
 - **Dagens ord**: a word of the day from your levels, in Learn and Moments.
 - **Me**: stats plus 20 badges (streaks, word counts, mastered words, friends, moments…) with confetti when you unlock one. Settings are under Me → ⚙︎.
 - **Stats**: daily streak, reviews per day, what's coming up in the next 7 days, how strong your words are, and progress per level.
 - **Undo**: every swipe can be taken back for a few seconds (handy after a mis-swipe).
-- **I know it**: in Learn, marks a word you already know; it starts at step 6 and comes back in 2 weeks.
-- **Review direction**: Swedish → English, English → Swedish, or mixed (Settings).
+- **My words** has three lists: Learning, Learned and All words.
 - **Keyboard** (web on a computer): ← / → to swipe, space to reveal, K = I know it, U = undo.
-- **Settings**: turn levels on/off for Learn, daily review limit, auto-read aloud, add your own words, export/import a backup.
+- **Settings**: review style, word packs, levels for Learn, daily review limit, auto-read aloud, export/import a backup.
+
+### Why it works this way
+
+The learning design follows research on vocabulary learning: retrieving a word beats re-reading it, especially with immediate feedback; spacing reviews out beats cramming; mixing formats (recognise, recall, in context, by ear) builds fuller word knowledge; rich context and sentences you write yourself help words stick. See `docs/learning-design.md`.
 
 Progress is stored in your browser on that device (`localStorage`). Optionally, **sign in with Apple or Google** (Settings → Account & sync, or on the welcome screen) to back up your progress and sync it between devices. See [PRIVACY.md](PRIVACY.md).
 
@@ -47,7 +55,18 @@ Sources and licences:
 - Folkets lexikon (The People's Dictionary), KTH. CC BY-SA 2.5. https://folkets-lexikon.csc.kth.se/folkets/
 - Bricolage Grotesque typeface by Mathieu Triay, SIL Open Font License 1.1 (`fonts/OFL.txt`). Subset in `fonts/bricolage.woff2`.
 
-Because it includes Folkets lexikon content, `data/kelly.json` is shared under **CC BY-SA 2.5**.
+Because they include Folkets lexikon content, `data/kelly.json` and `data/context.json` are shared under **CC BY-SA 2.5**. The phrasal verb and slang packs and the labelled example pairs were written for this app.
+
+### Build pipeline
+
+```
+python tools/build_kelly.py sv.csv folkets_sv_en_public.xml data/kelly.json   # Kelly list + Folkets
+python tools/build_packs.py        # tools/packs/*.tsv  -> data/phrasal.json, data/slang.json
+python tools/enrich_bank.py        # tools/examples/register_*.tsv -> labelled pairs in kelly.json; merge duplicates
+python tools/build_context.py folkets_sv_en_public.xml data/context.json data/kelly.json data/words.json data/phrasal.json data/slang.json
+```
+
+`data/context.json` (definitions, notes, synonyms, idioms, compounds, particle verbs) is loaded in the background after start-up.
 
 ## Adding words
 

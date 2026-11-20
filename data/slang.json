@@ -1,0 +1,2162 @@
+[
+{
+"id": "sl-tjena",
+"sv": "tjena",
+"en": "hi, hey",
+"pos": "expression",
+"forms": "",
+"level": "A1",
+"note": "Friendly hello among friends and colleagues. Shorter: “tja”. Longer: “tjenare”. Too casual for a job interview.",
+"pack": "slang",
+"tag": "greeting",
+"examples": [
+{
+"sv": "Tjena! Läget?",
+"en": "Hey! How's it going?",
+"r": "i"
+},
+{
+"sv": "Tja, allt bra?",
+"en": "Hi, all good?",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-laget",
+"sv": "läget?",
+"en": "how's it going?",
+"pos": "expression",
+"forms": "",
+"level": "A1",
+"note": "Short for “Hur är läget?”. The usual answer is “Lugnt” or “Bra, och du?”.",
+"pack": "slang",
+"tag": "greeting",
+"examples": [
+{
+"sv": "Läget? – Lugnt, du då?",
+"en": "How's it going? – All good, you?",
+"r": "i"
+},
+{
+"sv": "Hur är läget med dig nu för tiden?",
+"en": "How are things with you these days?",
+"r": "n"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-ha-det",
+"sv": "ha det",
+"en": "bye, take care",
+"pos": "expression",
+"forms": "",
+"level": "A1",
+"note": "Short for “Ha det bra”. Other casual goodbyes: “Vi ses!”, “Vi hörs!”, “Hejdå!”.",
+"pack": "slang",
+"tag": "greeting",
+"examples": [
+{
+"sv": "Ha det! Vi ses imorgon.",
+"en": "Bye! See you tomorrow.",
+"r": "i"
+},
+{
+"sv": "Ha det så bra i sommar!",
+"en": "Have a great summer!",
+"r": "n"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-vi-hors",
+"sv": "vi hörs",
+"en": "talk soon",
+"pos": "expression",
+"forms": "",
+"level": "A1",
+"note": "Goodbye when you'll be in touch by phone or text. “Vi ses” = see you.",
+"pack": "slang",
+"tag": "greeting",
+"examples": [
+{
+"sv": "Okej, vi hörs!",
+"en": "Okay, talk soon!",
+"r": "i"
+},
+{
+"sv": "Vi hörs nästa vecka om projektet.",
+"en": "We'll be in touch next week about the project.",
+"r": "n"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-puss-och-kram",
+"sv": "puss och kram",
+"en": "hugs and kisses, love",
+"pos": "expression",
+"forms": "",
+"level": "A2",
+"note": "Common sign-off to family, partners and close friends. Short: “Kram!” in texts, even to friends.",
+"pack": "slang",
+"tag": "greeting",
+"examples": [
+{
+"sv": "Tack för i helgen! Puss och kram.",
+"en": "Thanks for the weekend! Love you.",
+"r": "i"
+},
+{
+"sv": "Kram! Hörs sen.",
+"en": "Hugs! Talk later.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-tack-for-senast",
+"sv": "tack för senast",
+"en": "thanks for last time",
+"pos": "expression",
+"forms": "",
+"level": "A2",
+"note": "Said the next time you meet someone who hosted or met you. Very Swedish politeness ritual.",
+"pack": "slang",
+"tag": "greeting",
+"examples": [
+{
+"sv": "Tack för senast, det var supermysigt!",
+"en": "Thanks for last time, it was really lovely!",
+"r": "i"
+},
+{
+"sv": "Tack för senast och för en givande diskussion.",
+"en": "Thank you for our last meeting and a productive discussion.",
+"r": "n"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-ingen-fara",
+"sv": "ingen fara",
+"en": "no problem, it's okay",
+"pos": "expression",
+"forms": "",
+"level": "A2",
+"note": "Reply to thanks or an apology. Similar: “ingen orsak”, “det är lugnt”.",
+"pack": "slang",
+"tag": "everyday",
+"examples": [
+{
+"sv": "– Tack för hjälpen! – Ingen fara!",
+"en": "– Thanks for the help! – No problem!",
+"r": "i"
+},
+{
+"sv": "Det är ingen fara om du kommer lite senare.",
+"en": "It's no problem if you come a bit later.",
+"r": "n"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-assa",
+"sv": "asså",
+"en": "I mean, like",
+"pos": "expression",
+"forms": "",
+"level": "A2",
+"note": "Spoken form of “alltså”. Starts or pads a sentence; can show frustration.",
+"pack": "slang",
+"tag": "filler",
+"examples": [
+{
+"sv": "Asså, jag vet inte vad jag ska säga.",
+"en": "I mean, I don't know what to say.",
+"r": "i"
+},
+{
+"sv": "Asså seriöst, varför gjorde du så?",
+"en": "Like, seriously, why did you do that?",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-ba",
+"sv": "ba",
+"en": "like (quoting); just",
+"pos": "expression",
+"forms": "",
+"level": "B1",
+"note": "Spoken “bara”, used to quote someone: “Han ba: Va?” = he was like: what?",
+"pack": "slang",
+"tag": "filler",
+"examples": [
+{
+"sv": "Och då ba hon: ”Nej, aldrig!”",
+"en": "And then she was like, “No, never!”",
+"r": "i"
+},
+{
+"sv": "Jag ba stod där och visste inte vad jag skulle göra.",
+"en": "I just stood there and didn't know what to do.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-eller-hur",
+"sv": "eller hur",
+"en": "right?, isn't it?",
+"pos": "expression",
+"forms": "",
+"level": "A2",
+"note": "Tag question asking for agreement: “Det är gott, eller hur?”",
+"pack": "slang",
+"tag": "everyday",
+"examples": [
+{
+"sv": "Det var en grym film, eller hur?",
+"en": "That was an amazing film, wasn't it?",
+"r": "i"
+},
+{
+"sv": "Du kommer på fredag, eller hur?",
+"en": "You're coming on Friday, right?",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-jaha",
+"sv": "jaha",
+"en": "oh, I see; okay then",
+"pos": "expression",
+"forms": "",
+"level": "A1",
+"note": "Shows you've understood, sometimes with surprise or disappointment depending on tone.",
+"pack": "slang",
+"tag": "filler",
+"examples": [
+{
+"sv": "Jaha, då förstår jag.",
+"en": "Oh, I see, now I get it.",
+"r": "i"
+},
+{
+"sv": "Jaha, så du ska inte med?",
+"en": "Oh, so you're not coming?",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-namen",
+"sv": "nämen",
+"en": "oh!, well!",
+"pos": "expression",
+"forms": "",
+"level": "A2",
+"note": "Surprise, often happy: “Nämen hej!” when you bump into someone.",
+"pack": "slang",
+"tag": "filler",
+"examples": [
+{
+"sv": "Nämen hej! Vad kul att se dig!",
+"en": "Oh hi! How nice to see you!",
+"r": "i"
+},
+{
+"sv": "Nämen, vad har du gjort med håret?",
+"en": "Well, what have you done with your hair?",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-palla",
+"sv": "palla",
+"en": "can't handle, can't be bothered",
+"pos": "expression",
+"forms": "",
+"level": "B1",
+"note": "Mostly in the negative: “Jag pallar inte” = I can't deal with it. Youthful and casual.",
+"pack": "slang",
+"tag": "slang",
+"examples": [
+{
+"sv": "Jag pallar inte mer plugg idag.",
+"en": "I can't handle any more studying today.",
+"r": "i"
+},
+{
+"sv": "Pallar du att följa med?",
+"en": "Can you be bothered to come along?",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-grym",
+"sv": "grym",
+"en": "awesome, amazing",
+"pos": "expression",
+"forms": "",
+"level": "A2",
+"note": "Positive slang: “grym” = really good. As an adverb: “grymt bra”. In standard Swedish it means cruel.",
+"pack": "slang",
+"tag": "slang",
+"examples": [
+{
+"sv": "Den nya låten är grym!",
+"en": "The new song is amazing!",
+"r": "i"
+},
+{
+"sv": "Det gick grymt bra på provet.",
+"en": "The test went really well.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-fett",
+"sv": "fett",
+"en": "really, super",
+"pos": "expression",
+"forms": "",
+"level": "B1",
+"note": "Intensifier: “fett bra”, “fett kul”. Very informal and youthful. Literally “fat”.",
+"pack": "slang",
+"tag": "slang",
+"examples": [
+{
+"sv": "Det var fett nice igår.",
+"en": "Yesterday was super nice.",
+"r": "i"
+},
+{
+"sv": "Maten där är fett god.",
+"en": "The food there is really good.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-sjukt",
+"sv": "sjukt",
+"en": "insanely, really",
+"pos": "expression",
+"forms": "",
+"level": "B1",
+"note": "Intensifier: “sjukt gott”, “sjukt dyrt”. Literally “sick”.",
+"pack": "slang",
+"tag": "slang",
+"examples": [
+{
+"sv": "Den här pizzan är sjukt god!",
+"en": "This pizza is insanely good!",
+"r": "i"
+},
+{
+"sv": "Det var sjukt mycket folk där.",
+"en": "There were a crazy number of people there.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-as-prefix",
+"sv": "as-",
+"en": "super-, really",
+"pos": "expression",
+"forms": "",
+"level": "B1",
+"note": "Prefix that intensifies an adjective: “asbra”, “askul”, “asdyrt”. Casual speech only.",
+"pack": "slang",
+"tag": "slang",
+"examples": [
+{
+"sv": "Festen var askul!",
+"en": "The party was super fun!",
+"r": "i"
+},
+{
+"sv": "Biljetterna är asdyra.",
+"en": "The tickets are crazy expensive.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-jatte-prefix",
+"sv": "jätte-",
+"en": "very, really",
+"pos": "expression",
+"forms": "",
+"level": "A1",
+"note": "Prefix used everywhere in everyday speech: “jättebra”, “jättekul”, “jättestor”. Fine in most settings except very formal writing.",
+"pack": "slang",
+"tag": "everyday",
+"examples": [
+{
+"sv": "Det var jättegott, tack!",
+"en": "It was really tasty, thanks!",
+"r": "i"
+},
+{
+"sv": "Vi har haft en jättefin dag.",
+"en": "We've had a really lovely day.",
+"r": "n"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-mega-prefix",
+"sv": "mega-",
+"en": "mega, super",
+"pos": "expression",
+"forms": "",
+"level": "B1",
+"note": "Like “jätte-” but more emphatic and youthful: “megabra”, “megakul”.",
+"pack": "slang",
+"tag": "slang",
+"examples": [
+{
+"sv": "Det var megakul att ses!",
+"en": "It was mega fun to see you!",
+"r": "i"
+},
+{
+"sv": "Den nya mobilen är megasnabb.",
+"en": "The new phone is super fast.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-skit-prefix",
+"sv": "skit-",
+"en": "really (very)",
+"pos": "expression",
+"forms": "",
+"level": "B1",
+"note": "Prefix meaning very: “skitbra”, “skitkallt”. Mild swearing; common among friends but not at work.",
+"pack": "slang",
+"tag": "swear",
+"examples": [
+{
+"sv": "Det är skitkallt ute!",
+"en": "It's bloody cold out!",
+"r": "i"
+},
+{
+"sv": "Filmen var skitbra.",
+"en": "The film was really good.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-nice",
+"sv": "nice",
+"en": "nice, cool",
+"pos": "expression",
+"forms": "",
+"level": "A2",
+"note": "English loan used constantly, also spelt “najs”.",
+"pack": "slang",
+"tag": "slang",
+"examples": [
+{
+"sv": "Nice, då ses vi där!",
+"en": "Nice, see you there then!",
+"r": "i"
+},
+{
+"sv": "Vilken najs lägenhet!",
+"en": "What a nice flat!",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-schysst",
+"sv": "schysst",
+"en": "cool, fair, nice",
+"pos": "expression",
+"forms": "",
+"level": "B1",
+"note": "Fair or kind (“schysst av dig” = nice of you); also cool, good. Also spelt “schyst”.",
+"pack": "slang",
+"tag": "everyday",
+"examples": [
+{
+"sv": "Schysst av dig att hjälpa till!",
+"en": "Nice of you to help out!",
+"r": "i"
+},
+{
+"sv": "Det var en schysst konsert.",
+"en": "It was a great concert.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-gott",
+"sv": "gött",
+"en": "great, nice, lovely",
+"pos": "expression",
+"forms": "",
+"level": "B1",
+"note": "From western Sweden (Gothenburg), now heard everywhere: “Gött!” = great!",
+"pack": "slang",
+"tag": "everyday",
+"examples": [
+{
+"sv": "Gött, då är vi klara!",
+"en": "Great, then we're done!",
+"r": "i"
+},
+{
+"sv": "Det ska bli gött med semester.",
+"en": "It'll be lovely to have some time off.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-kass",
+"sv": "kass",
+"en": "bad, rubbish",
+"pos": "expression",
+"forms": "",
+"level": "B1",
+"note": "Informal for “dålig”. Standard: dålig, usel.",
+"pack": "slang",
+"tag": "slang",
+"examples": [
+{
+"sv": "Wifi:t här är så kass.",
+"en": "The wifi here is so bad.",
+"r": "i"
+},
+{
+"sv": "Han hade en kass dag på jobbet.",
+"en": "He had a rubbish day at work.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-keff",
+"sv": "keff",
+"en": "lame, bad",
+"pos": "expression",
+"forms": "",
+"level": "B2",
+"note": "Youth slang, mainly urban: boring, bad, lame. Standard: tråkig, dålig.",
+"pack": "slang",
+"tag": "youth",
+"examples": [
+{
+"sv": "Det var keff att du inte kom.",
+"en": "It sucked that you didn't come.",
+"r": "i"
+},
+{
+"sv": "Den filmen var så keff.",
+"en": "That film was so lame.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-sunkig",
+"sv": "sunkig",
+"en": "shabby, grotty",
+"pos": "expression",
+"forms": "",
+"level": "B2",
+"note": "Run-down or dirty: “ett sunkigt hak” = a dive bar.",
+"pack": "slang",
+"tag": "everyday",
+"examples": [
+{
+"sv": "Vi hamnade på en sunkig pub.",
+"en": "We ended up at a grotty pub.",
+"r": "i"
+},
+{
+"sv": "Hotellrummet var lite sunkigt.",
+"en": "The hotel room was a bit shabby.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-knapp",
+"sv": "knäpp",
+"en": "weird, crazy",
+"pos": "expression",
+"forms": "",
+"level": "B1",
+"note": "Odd in a mildly negative or funny way. Stronger: “galen”.",
+"pack": "slang",
+"tag": "everyday",
+"examples": [
+{
+"sv": "Han är lite knäpp men snäll.",
+"en": "He's a bit weird but nice.",
+"r": "i"
+},
+{
+"sv": "Vilken knäpp idé!",
+"en": "What a crazy idea!",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-pinsamt",
+"sv": "pinsamt",
+"en": "embarrassing, awkward",
+"pos": "expression",
+"forms": "",
+"level": "A2",
+"note": "Standard word, but often used alone as a reaction: “Pinsamt!”",
+"pack": "slang",
+"tag": "everyday",
+"examples": [
+{
+"sv": "Pinsamt, jag glömde hans namn.",
+"en": "Awkward, I forgot his name.",
+"r": "i"
+},
+{
+"sv": "Det var pinsamt när mobilen ringde mitt i mötet.",
+"en": "It was embarrassing when the phone rang in the middle of the meeting.",
+"r": "n"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-cringe",
+"sv": "cringe",
+"en": "cringe, cringey",
+"pos": "expression",
+"forms": "",
+"level": "B1",
+"note": "English loan: “Det är så cringe” = it's so cringey.",
+"pack": "slang",
+"tag": "youth",
+"examples": [
+{
+"sv": "Hans tal var så cringe.",
+"en": "His speech was so cringey.",
+"r": "i"
+},
+{
+"sv": "Det känns cringe att se gamla bilder.",
+"en": "It feels cringey looking at old photos.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-polare",
+"sv": "polare",
+"en": "pal, buddy",
+"pos": "expression",
+"forms": "",
+"level": "B1",
+"note": "Casual word for a friend, a bit dated but common.",
+"pack": "slang",
+"tag": "everyday",
+"examples": [
+{
+"sv": "Jag och mina polare ska se matchen.",
+"en": "My mates and I are going to watch the game.",
+"r": "i"
+},
+{
+"sv": "Han är en gammal polare från jobbet.",
+"en": "He's an old pal from work.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-brorsan",
+"sv": "brorsan",
+"en": "(my) brother",
+"pos": "expression",
+"forms": "",
+"level": "B1",
+"note": "Casual for “bror”. Also: “syrran” (sister), “morsan” (mum), “farsan” (dad).",
+"pack": "slang",
+"tag": "everyday",
+"examples": [
+{
+"sv": "Brorsan fyller trettio på lördag.",
+"en": "My brother turns thirty on Saturday.",
+"r": "i"
+},
+{
+"sv": "Ska du med till morsan på söndag?",
+"en": "Are you coming to Mum's on Sunday?",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-bror",
+"sv": "bror",
+"en": "bro, mate",
+"pos": "expression",
+"forms": "",
+"level": "B2",
+"note": "Address between friends, especially among young people in cities: “Tack, bror!”",
+"pack": "slang",
+"tag": "youth",
+"examples": [
+{
+"sv": "Lugnt, bror, jag fixar det.",
+"en": "Relax, bro, I'll sort it.",
+"r": "i"
+},
+{
+"sv": "Tack för igår, bror!",
+"en": "Thanks for yesterday, bro!",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-guzz",
+"sv": "guzz",
+"en": "girl",
+"pos": "expression",
+"forms": "",
+"level": "C1",
+"note": "Urban youth slang (“förortsslang”) for girl or girlfriend. Can sound disrespectful in some contexts.",
+"pack": "slang",
+"tag": "youth",
+"examples": [
+{
+"sv": "Han snackar med en guzz från skolan.",
+"en": "He's talking to a girl from school.",
+"r": "i"
+},
+{
+"sv": "Vem är hans nya guzz?",
+"en": "Who's his new girl?",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-shuno",
+"sv": "shuno",
+"en": "guy, dude",
+"pos": "expression",
+"forms": "",
+"level": "C1",
+"note": "Urban youth slang for a guy, any man.",
+"pack": "slang",
+"tag": "youth",
+"examples": [
+{
+"sv": "Någon shuno frågade efter dig.",
+"en": "Some guy was asking for you.",
+"r": "i"
+},
+{
+"sv": "Den där shunon är skitkonstig.",
+"en": "That dude is really weird.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-wallah",
+"sv": "wallah",
+"en": "I swear, honestly",
+"pos": "expression",
+"forms": "",
+"level": "C1",
+"note": "From Arabic “by God”. Used in urban youth speech to stress you're telling the truth.",
+"pack": "slang",
+"tag": "youth",
+"examples": [
+{
+"sv": "Wallah, jag har inte tagit den!",
+"en": "I swear, I didn't take it!",
+"r": "i"
+},
+{
+"sv": "Det är sant, wallah.",
+"en": "It's true, I swear.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-jalla",
+"sv": "jalla",
+"en": "come on, hurry up",
+"pos": "expression",
+"forms": "",
+"level": "B2",
+"note": "From Arabic, widely used by many Swedes now: “Jalla, vi går!”",
+"pack": "slang",
+"tag": "youth",
+"examples": [
+{
+"sv": "Jalla, vi är sena!",
+"en": "Come on, we're late!",
+"r": "i"
+},
+{
+"sv": "Jalla, ät upp nu.",
+"en": "Come on, eat up now.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-aina",
+"sv": "aina",
+"en": "the police, cops",
+"pos": "expression",
+"forms": "",
+"level": "C1",
+"note": "Urban youth slang. Standard: polisen. Older slang: “snuten”, “byling”.",
+"pack": "slang",
+"tag": "youth",
+"examples": [
+{
+"sv": "Aina var där igen.",
+"en": "The cops were there again.",
+"r": "i"
+},
+{
+"sv": "Spring, aina kommer!",
+"en": "Run, the police are coming!",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-snuten",
+"sv": "snuten",
+"en": "the cops",
+"pos": "expression",
+"forms": "",
+"level": "B2",
+"note": "Older, widespread slang for the police. Standard: polisen.",
+"pack": "slang",
+"tag": "slang",
+"examples": [
+{
+"sv": "Grannen ringde snuten.",
+"en": "The neighbour called the cops.",
+"r": "i"
+},
+{
+"sv": "Snuten stoppade oss vid rondellen.",
+"en": "The cops stopped us at the roundabout.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-para",
+"sv": "para",
+"en": "money, cash",
+"pos": "expression",
+"forms": "",
+"level": "C1",
+"note": "Youth slang for money. Other informal words: “stålar”, “deg”, “cash”.",
+"pack": "slang",
+"tag": "youth",
+"examples": [
+{
+"sv": "Jag har ingen para just nu.",
+"en": "I've got no cash right now.",
+"r": "i"
+},
+{
+"sv": "Han tjänar mycket para.",
+"en": "He makes loads of money.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-stalar",
+"sv": "stålar",
+"en": "money, dough",
+"pos": "expression",
+"forms": "",
+"level": "B2",
+"note": "Older informal word for money.",
+"pack": "slang",
+"tag": "slang",
+"examples": [
+{
+"sv": "Har du några stålar på dig?",
+"en": "Have you got any money on you?",
+"r": "i"
+},
+{
+"sv": "Det kostar mycket stålar.",
+"en": "It costs a lot of dough.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-spann",
+"sv": "spänn",
+"en": "kronor, bucks",
+"pos": "expression",
+"forms": "",
+"level": "B1",
+"note": "Informal for kronor: “femtio spänn” = fifty kronor.",
+"pack": "slang",
+"tag": "everyday",
+"examples": [
+{
+"sv": "Den kostade bara hundra spänn.",
+"en": "It only cost a hundred kronor.",
+"r": "i"
+},
+{
+"sv": "Kan du låna mig femtio spänn?",
+"en": "Can you lend me fifty kronor?",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-lax",
+"sv": "lax",
+"en": "a thousand kronor",
+"pos": "expression",
+"forms": "",
+"level": "C1",
+"note": "One thousand kronor, after the old salmon-coloured banknote. “Två lax” = two thousand.",
+"pack": "slang",
+"tag": "slang",
+"examples": [
+{
+"sv": "Den jackan kostade typ tre lax.",
+"en": "That jacket cost like three grand.",
+"r": "i"
+},
+{
+"sv": "Han vann en lax på trisslotten.",
+"en": "He won a thousand kronor on the scratch card.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-pank",
+"sv": "pank",
+"en": "broke",
+"pos": "expression",
+"forms": "",
+"level": "B1",
+"note": "Out of money. More formal: “utan pengar”.",
+"pack": "slang",
+"tag": "everyday",
+"examples": [
+{
+"sv": "Jag är helt pank tills lönen kommer.",
+"en": "I'm completely broke until payday.",
+"r": "i"
+},
+{
+"sv": "Många studenter är panka i slutet av månaden.",
+"en": "Many students are broke at the end of the month.",
+"r": "n"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-softa",
+"sv": "softa",
+"en": "chill, relax",
+"pos": "expression",
+"forms": "",
+"level": "B2",
+"note": "Relax, take it easy. Also “chilla”.",
+"pack": "slang",
+"tag": "slang",
+"examples": [
+{
+"sv": "Jag ska bara softa hemma ikväll.",
+"en": "I'm just going to chill at home tonight.",
+"r": "i"
+},
+{
+"sv": "Softa lite, det löser sig.",
+"en": "Chill out a bit, it'll work out.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-chilla",
+"sv": "chilla",
+"en": "chill, hang out",
+"pos": "expression",
+"forms": "",
+"level": "B1",
+"note": "Relax or hang out. “Chill” as an adjective = relaxed.",
+"pack": "slang",
+"tag": "slang",
+"examples": [
+{
+"sv": "Vi chillade i parken hela dagen.",
+"en": "We chilled in the park all day.",
+"r": "i"
+},
+{
+"sv": "Han är så chill.",
+"en": "He's so laid-back.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-hanga",
+"sv": "hänga",
+"en": "hang out",
+"pos": "expression",
+"forms": "",
+"level": "B1",
+"note": "Spend time together: “Ska vi hänga?”",
+"pack": "slang",
+"tag": "everyday",
+"examples": [
+{
+"sv": "Ska vi hänga efter jobbet?",
+"en": "Shall we hang out after work?",
+"r": "i"
+},
+{
+"sv": "Vi brukar hänga hos Linnea.",
+"en": "We usually hang out at Linnea's.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-taggad",
+"sv": "taggad",
+"en": "psyched, excited",
+"pos": "expression",
+"forms": "",
+"level": "B1",
+"note": "Excited and ready: “Jag är så taggad!” Also “peppad”.",
+"pack": "slang",
+"tag": "slang",
+"examples": [
+{
+"sv": "Är du taggad inför konserten?",
+"en": "Are you psyched for the concert?",
+"r": "i"
+},
+{
+"sv": "Laget var taggat inför finalen.",
+"en": "The team was fired up for the final.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-peppad",
+"sv": "peppad",
+"en": "excited, hyped",
+"pos": "expression",
+"forms": "",
+"level": "B1",
+"note": "From English “pep”. “Peppa någon” = encourage someone.",
+"pack": "slang",
+"tag": "slang",
+"examples": [
+{
+"sv": "Jag är så peppad på semestern!",
+"en": "I'm so excited about the holiday!",
+"r": "i"
+},
+{
+"sv": "Hon peppade mig inför intervjun.",
+"en": "She gave me a pep talk before the interview.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-dissa",
+"sv": "dissa",
+"en": "diss, snub",
+"pos": "expression",
+"forms": "",
+"level": "B2",
+"note": "Reject or insult someone, from English “diss”.",
+"pack": "slang",
+"tag": "slang",
+"examples": [
+{
+"sv": "Han dissade mig helt på festen.",
+"en": "He totally snubbed me at the party.",
+"r": "i"
+},
+{
+"sv": "Recensenten dissade den nya filmen.",
+"en": "The reviewer slammed the new film.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-baxa",
+"sv": "baxa",
+"en": "nick, steal",
+"pos": "expression",
+"forms": "",
+"level": "C1",
+"note": "Youth slang for steal. Standard: stjäla.",
+"pack": "slang",
+"tag": "youth",
+"examples": [
+{
+"sv": "Han baxade en cykel.",
+"en": "He nicked a bike.",
+"r": "i"
+},
+{
+"sv": "Någon baxade min mobil på bussen.",
+"en": "Someone stole my phone on the bus.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-lagg-av",
+"sv": "lägg av",
+"en": "cut it out, stop it",
+"pos": "expression",
+"forms": "",
+"level": "B1",
+"note": "“Lägg av!” = stop it! Also disbelief: “Lägg av, är det sant?” = no way, is that true?",
+"pack": "slang",
+"tag": "everyday",
+"examples": [
+{
+"sv": "Lägg av, du skojar!",
+"en": "Come off it, you're kidding!",
+"r": "i"
+},
+{
+"sv": "Lägg av med det där nu.",
+"en": "Knock it off now.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-seriost",
+"sv": "seriöst",
+"en": "seriously",
+"pos": "expression",
+"forms": "",
+"level": "A2",
+"note": "“Seriöst?” = really? Also: in a serious way.",
+"pack": "slang",
+"tag": "everyday",
+"examples": [
+{
+"sv": "Seriöst? Har du redan ätit upp allt?",
+"en": "Seriously? You've already eaten everything?",
+"r": "i"
+},
+{
+"sv": "Seriöst, det här är viktigt.",
+"en": "Seriously, this is important.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-jag-dor",
+"sv": "jag dör",
+"en": "I'm dying (of laughter)",
+"pos": "expression",
+"forms": "",
+"level": "B1",
+"note": "Reaction to something very funny or cute: “Jag dör!”",
+"pack": "slang",
+"tag": "slang",
+"examples": [
+{
+"sv": "Jag dör, titta på hunden!",
+"en": "I can't, look at the dog!",
+"r": "i"
+},
+{
+"sv": "Jag dog av skratt när han ramlade.",
+"en": "I died laughing when he fell over.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-kor",
+"sv": "kör!",
+"en": "deal!, go for it!",
+"pos": "expression",
+"forms": "",
+"level": "A2",
+"note": "Agreeing to a plan: “Ska vi ses klockan sju? – Kör!”",
+"pack": "slang",
+"tag": "everyday",
+"examples": [
+{
+"sv": "– Pizza ikväll? – Kör!",
+"en": "– Pizza tonight? – Deal!",
+"r": "i"
+},
+{
+"sv": "Kör, vi testar!",
+"en": "Go on, let's try it!",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-japp",
+"sv": "japp",
+"en": "yep",
+"pos": "expression",
+"forms": "",
+"level": "A1",
+"note": "Casual yes. Also “jepp”, “jajamen”. Casual no: “nä”, “nope”.",
+"pack": "slang",
+"tag": "everyday",
+"examples": [
+{
+"sv": "– Är du klar? – Japp!",
+"en": "– Are you done? – Yep!",
+"r": "i"
+},
+{
+"sv": "Japp, det stämmer.",
+"en": "Yep, that's right.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-na",
+"sv": "nä",
+"en": "nah, no",
+"pos": "expression",
+"forms": "",
+"level": "A1",
+"note": "Casual no. “Nä men!” shows surprise.",
+"pack": "slang",
+"tag": "everyday",
+"examples": [
+{
+"sv": "Nä, jag orkar inte.",
+"en": "Nah, I can't be bothered.",
+"r": "i"
+},
+{
+"sv": "Nä men hej, vad gör du här?",
+"en": "Oh hi, what are you doing here?",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-fredagsmys",
+"sv": "fredagsmys",
+"en": "cosy Friday night in",
+"pos": "expression",
+"forms": "",
+"level": "A2",
+"note": "A Swedish tradition: snacks, tacos and TV at home on Friday evening.",
+"pack": "slang",
+"tag": "everyday",
+"examples": [
+{
+"sv": "Ska vi köra fredagsmys med tacos?",
+"en": "Shall we do a cosy Friday night with tacos?",
+"r": "i"
+},
+{
+"sv": "Fredagsmys är en vanlig tradition i svenska familjer.",
+"en": "A cosy Friday night in is a common tradition in Swedish families.",
+"r": "n"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-bars",
+"sv": "bärs",
+"en": "beer",
+"pos": "expression",
+"forms": "",
+"level": "C1",
+"note": "Slang for beer. Also “en bira”, “en öl”.",
+"pack": "slang",
+"tag": "slang",
+"examples": [
+{
+"sv": "Ska vi ta en bärs efter jobbet?",
+"en": "Shall we grab a beer after work?",
+"r": "i"
+},
+{
+"sv": "Han bjöd på bärs.",
+"en": "He bought the beers.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-kak",
+"sv": "käk",
+"en": "food, grub",
+"pos": "expression",
+"forms": "",
+"level": "B2",
+"note": "Informal noun for food. Verb: “käka”.",
+"pack": "slang",
+"tag": "slang",
+"examples": [
+{
+"sv": "Finns det nåt käk hemma?",
+"en": "Is there any food at home?",
+"r": "i"
+},
+{
+"sv": "Det var bra käk på festivalen.",
+"en": "The food at the festival was good.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-paj",
+"sv": "paj",
+"en": "broken",
+"pos": "expression",
+"forms": "",
+"level": "B2",
+"note": "Informal: “Mobilen är paj” = the phone is broken. Standard: trasig, sönder.",
+"pack": "slang",
+"tag": "everyday",
+"examples": [
+{
+"sv": "Min dator har gått paj.",
+"en": "My computer's broken.",
+"r": "i"
+},
+{
+"sv": "Diskmaskinen är paj igen.",
+"en": "The dishwasher's broken again.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-krangla",
+"sv": "krångla",
+"en": "act up, play up",
+"pos": "expression",
+"forms": "",
+"level": "B2",
+"note": "When something won't work properly: “Datorn krånglar”.",
+"pack": "slang",
+"tag": "everyday",
+"examples": [
+{
+"sv": "Bankappen krånglar igen.",
+"en": "The banking app is playing up again.",
+"r": "i"
+},
+{
+"sv": "Det krånglade med biljetterna.",
+"en": "There was some trouble with the tickets.",
+"r": "n"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-strula",
+"sv": "strula",
+"en": "mess up; hook up",
+"pos": "expression",
+"forms": "",
+"level": "B2",
+"note": "Make a mess of things; also (youth) make out with someone.",
+"pack": "slang",
+"tag": "slang",
+"examples": [
+{
+"sv": "Jag strulade till det med tiderna.",
+"en": "I messed up the times.",
+"r": "i"
+},
+{
+"sv": "De strulade på festen.",
+"en": "They made out at the party.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-dejta",
+"sv": "dejta",
+"en": "date, go out with",
+"pos": "expression",
+"forms": "",
+"level": "B1",
+"note": "From English. “Dejt” = a date.",
+"pack": "slang",
+"tag": "everyday",
+"examples": [
+{
+"sv": "Jag dejtar en kille från Malmö.",
+"en": "I'm dating a guy from Malmö.",
+"r": "i"
+},
+{
+"sv": "De har dejtat i ett halvår.",
+"en": "They've been dating for six months.",
+"r": "n"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-ragga",
+"sv": "ragga",
+"en": "chat up, hit on",
+"pos": "expression",
+"forms": "",
+"level": "B2",
+"note": "Try to pick someone up. “Ragga upp” = chat up.",
+"pack": "slang",
+"tag": "slang",
+"examples": [
+{
+"sv": "Han försökte ragga på henne i baren.",
+"en": "He tried to hit on her in the bar.",
+"r": "i"
+},
+{
+"sv": "Sluta ragga, hon är inte intresserad.",
+"en": "Stop hitting on her, she's not interested.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-packad",
+"sv": "packad",
+"en": "wasted, drunk",
+"pos": "expression",
+"forms": "",
+"level": "B2",
+"note": "Very drunk. Also “full”, “på lyset”, “dyngrak”.",
+"pack": "slang",
+"tag": "slang",
+"examples": [
+{
+"sv": "Han var helt packad på festen.",
+"en": "He was completely wasted at the party.",
+"r": "i"
+},
+{
+"sv": "Hon blev packad på två öl.",
+"en": "She got drunk on two beers.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-bakis",
+"sv": "bakis",
+"en": "hungover",
+"pos": "expression",
+"forms": "",
+"level": "B1",
+"note": "Hungover; “bakfull” is the standard word.",
+"pack": "slang",
+"tag": "slang",
+"examples": [
+{
+"sv": "Jag är så bakis idag.",
+"en": "I'm so hungover today.",
+"r": "i"
+},
+{
+"sv": "Han kom bakis till jobbet.",
+"en": "He turned up to work hungover.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-lattjo",
+"sv": "lattjo",
+"en": "fun, a laugh",
+"pos": "expression",
+"forms": "",
+"level": "B2",
+"note": "Slightly old-fashioned, playful word for fun. “Lattjo lajban” = great fun.",
+"pack": "slang",
+"tag": "slang",
+"examples": [
+{
+"sv": "Det var lattjo att spela kubb.",
+"en": "Playing kubb was a laugh.",
+"r": "i"
+},
+{
+"sv": "Vi hade det riktigt lattjo.",
+"en": "We had a really fun time.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-skitsnack",
+"sv": "skitsnack",
+"en": "bullshit, rubbish talk",
+"pos": "expression",
+"forms": "",
+"level": "B2",
+"note": "Rude: nonsense or gossip. Avoid at work.",
+"pack": "slang",
+"tag": "swear",
+"examples": [
+{
+"sv": "Det är bara skitsnack.",
+"en": "That's just bullshit.",
+"r": "i"
+},
+{
+"sv": "Han kommer med en massa skitsnack.",
+"en": "He comes out with loads of rubbish.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-fy",
+"sv": "fy",
+"en": "yuck, shame",
+"pos": "expression",
+"forms": "",
+"level": "A2",
+"note": "Disgust: “Fy, vad äckligt!” With “fan” it becomes swearing: “fy fan”.",
+"pack": "slang",
+"tag": "everyday",
+"examples": [
+{
+"sv": "Fy, vad det luktar!",
+"en": "Yuck, what a smell!",
+"r": "i"
+},
+{
+"sv": "Fy skäms, det var dumt gjort.",
+"en": "Shame on you, that was a stupid thing to do.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-javligt",
+"sv": "jävligt",
+"en": "bloody, damn (very)",
+"pos": "expression",
+"forms": "",
+"level": "C1",
+"note": "Strong intensifier: “jävligt bra” = bloody good. Rude in polite company.",
+"pack": "slang",
+"tag": "swear",
+"examples": [
+{
+"sv": "Det var jävligt bra gjort!",
+"en": "That was bloody well done!",
+"r": "i"
+},
+{
+"sv": "Det är jävligt kallt idag.",
+"en": "It's damn cold today.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-skit-samma",
+"sv": "skit samma",
+"en": "whatever, never mind",
+"pos": "expression",
+"forms": "",
+"level": "B2",
+"note": "Dismissive “it doesn't matter”. Mildly rude.",
+"pack": "slang",
+"tag": "swear",
+"examples": [
+{
+"sv": "Skit samma vad han tycker.",
+"en": "Who cares what he thinks.",
+"r": "i"
+},
+{
+"sv": "– Vill du ha te eller kaffe? – Skit samma.",
+"en": "– Do you want tea or coffee? – Whatever.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-assa-nej",
+"sv": "asså nej",
+"en": "oh no, no way",
+"pos": "expression",
+"forms": "",
+"level": "B1",
+"note": "Reaction to something annoying or disappointing.",
+"pack": "slang",
+"tag": "everyday",
+"examples": [
+{
+"sv": "Asså nej, det regnar igen.",
+"en": "Oh no, it's raining again.",
+"r": "i"
+},
+{
+"sv": "Asså nej, inte en gång till.",
+"en": "Oh no, not again.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-nat",
+"sv": "nåt",
+"en": "something, anything",
+"pos": "expression",
+"forms": "",
+"level": "A1",
+"note": "Spoken form of “något”. Also “nån” (någon) and “nånting”. Fine in texts and speech, not in formal writing.",
+"pack": "slang",
+"tag": "everyday",
+"examples": [
+{
+"sv": "Vill du ha nåt att dricka?",
+"en": "Do you want something to drink?",
+"r": "i"
+},
+{
+"sv": "Har nån sett min mobil?",
+"en": "Has anyone seen my phone?",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-mej",
+"sv": "mej",
+"en": "me",
+"pos": "expression",
+"forms": "",
+"level": "A1",
+"note": "Spoken spelling of “mig”. Also “dej” (dig) and “sej” (sig). Use mig/dig/sig in formal writing.",
+"pack": "slang",
+"tag": "everyday",
+"examples": [
+{
+"sv": "Ring mej sen!",
+"en": "Call me later!",
+"r": "i"
+},
+{
+"sv": "Han såg inte dej.",
+"en": "He didn't see you.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-san",
+"sv": "sån",
+"en": "such, like that",
+"pos": "expression",
+"forms": "",
+"level": "A2",
+"note": "Spoken “sådan”: “en sån”, “sånt”, “såna”.",
+"pack": "slang",
+"tag": "everyday",
+"examples": [
+{
+"sv": "Jag vill ha en sån!",
+"en": "I want one of those!",
+"r": "i"
+},
+{
+"sv": "Sånt händer.",
+"en": "These things happen.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-naja",
+"sv": "nåja",
+"en": "oh well",
+"pos": "expression",
+"forms": "",
+"level": "B1",
+"note": "Mild resignation: “Nåja, det får bli nästa gång.”",
+"pack": "slang",
+"tag": "everyday",
+"examples": [
+{
+"sv": "Nåja, det kunde ha varit värre.",
+"en": "Oh well, it could have been worse.",
+"r": "i"
+},
+{
+"sv": "Nåja, vi försöker igen imorgon.",
+"en": "Oh well, we'll try again tomorrow.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-eller",
+"sv": "eller?",
+"en": "or what?, right?",
+"pos": "expression",
+"forms": "",
+"level": "A2",
+"note": "At the end of a question: “Ska vi gå, eller?” = shall we go then?",
+"pack": "slang",
+"tag": "everyday",
+"examples": [
+{
+"sv": "Ska vi dra, eller?",
+"en": "Shall we head off then?",
+"r": "i"
+},
+{
+"sv": "Du skojar, eller?",
+"en": "You're joking, right?",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-dra",
+"sv": "dra",
+"en": "leave, go",
+"pos": "expression",
+"forms": "",
+"level": "B1",
+"note": "“Jag drar nu” = I'm off now. “Dra!” = get lost (rude).",
+"pack": "slang",
+"tag": "slang",
+"examples": [
+{
+"sv": "Jag drar nu, hej!",
+"en": "I'm off now, bye!",
+"r": "i"
+},
+{
+"sv": "Vi drog till stan efter middagen.",
+"en": "We headed into town after dinner.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-sticka",
+"sv": "sticka",
+"en": "leave, go",
+"pos": "expression",
+"forms": "",
+"level": "B1",
+"note": "“Nu sticker jag” = I'm off. “Stick!” = go away (rude).",
+"pack": "slang",
+"tag": "slang",
+"examples": [
+{
+"sv": "Jag måste sticka, ses imorgon!",
+"en": "I've got to go, see you tomorrow!",
+"r": "i"
+},
+{
+"sv": "Han stack hem tidigt.",
+"en": "He went home early.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-flippa",
+"sv": "flippa",
+"en": "freak out",
+"pos": "expression",
+"forms": "",
+"level": "B2",
+"note": "Lose it, freak out (from English “flip”). Also “flippa ur”.",
+"pack": "slang",
+"tag": "slang",
+"examples": [
+{
+"sv": "Mamma kommer att flippa när hon ser det här.",
+"en": "Mum is going to freak out when she sees this.",
+"r": "i"
+},
+{
+"sv": "Han flippade ur totalt.",
+"en": "He completely lost it.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-tappa-det",
+"sv": "tappa det",
+"en": "lose it",
+"pos": "expression",
+"forms": "",
+"level": "B2",
+"note": "Lose your temper or composure.",
+"pack": "slang",
+"tag": "slang",
+"examples": [
+{
+"sv": "Jag höll på att tappa det på bussen.",
+"en": "I nearly lost it on the bus.",
+"r": "i"
+},
+{
+"sv": "Han tappade det helt när han förlorade.",
+"en": "He completely lost it when he lost.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-halla-kaften",
+"sv": "hålla käften",
+"en": "shut up",
+"pos": "expression",
+"forms": "",
+"level": "B2",
+"note": "Rude: “Håll käften!” = shut up! Softer: “Var tyst!”",
+"pack": "slang",
+"tag": "swear",
+"examples": [
+{
+"sv": "Håll käften, jag försöker titta!",
+"en": "Shut up, I'm trying to watch!",
+"r": "i"
+},
+{
+"sv": "Han borde ha hållit käften.",
+"en": "He should have kept his mouth shut.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-dum-i-huvudet",
+"sv": "dum i huvudet",
+"en": "stupid, out of one's mind",
+"pos": "expression",
+"forms": "",
+"level": "B2",
+"note": "“Är du dum i huvudet?” = are you out of your mind? Quite blunt.",
+"pack": "slang",
+"tag": "everyday",
+"examples": [
+{
+"sv": "Är du dum i huvudet? Det är minus tio ute!",
+"en": "Are you mad? It's minus ten outside!",
+"r": "i"
+},
+{
+"sv": "Han är inte dum i huvudet, han vet vad han gör.",
+"en": "He's no fool, he knows what he's doing.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-ga-pa-bio",
+"sv": "gå på bio",
+"en": "go to the cinema",
+"pos": "expression",
+"forms": "",
+"level": "A1",
+"note": "“Bio” is the everyday word for cinema.",
+"pack": "slang",
+"tag": "everyday",
+"examples": [
+{
+"sv": "Ska vi gå på bio ikväll?",
+"en": "Shall we go to the cinema tonight?",
+"r": "i"
+},
+{
+"sv": "Vi gick på bio och såg den nya Bondfilmen.",
+"en": "We went to the cinema and saw the new Bond film.",
+"r": "n"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-sms-a",
+"sv": "sms:a",
+"en": "text",
+"pos": "expression",
+"forms": "",
+"level": "A2",
+"note": "Send a text. Also “messa” and “skriva”.",
+"pack": "slang",
+"tag": "everyday",
+"examples": [
+{
+"sv": "Sms:a mig när du är framme.",
+"en": "Text me when you get there.",
+"r": "i"
+},
+{
+"sv": "Hon messade att hon var sen.",
+"en": "She texted that she was late.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-mejla",
+"sv": "mejla",
+"en": "email",
+"pos": "expression",
+"forms": "",
+"level": "A2",
+"note": "Send an email. “Ett mejl” = an email. Formal writing sometimes uses “e-post”.",
+"pack": "slang",
+"tag": "everyday",
+"examples": [
+{
+"sv": "Kan du mejla mig filen?",
+"en": "Can you email me the file?",
+"r": "i"
+},
+{
+"sv": "Mejla gärna dina frågor till oss.",
+"en": "Feel free to email us your questions.",
+"r": "n"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-googla",
+"sv": "googla",
+"en": "google",
+"pos": "expression",
+"forms": "",
+"level": "A2",
+"note": "Search online.",
+"pack": "slang",
+"tag": "everyday",
+"examples": [
+{
+"sv": "Googla det, du!",
+"en": "Google it!",
+"r": "i"
+},
+{
+"sv": "Jag googlade restaurangen innan vi gick dit.",
+"en": "I googled the restaurant before we went.",
+"r": "i"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-swisha",
+"sv": "swisha",
+"en": "pay by Swish",
+"pos": "expression",
+"forms": "",
+"level": "A2",
+"note": "Pay with Swish, the Swedish mobile payment app. “Jag swishar dig” = I'll Swish you the money.",
+"pack": "slang",
+"tag": "everyday",
+"examples": [
+{
+"sv": "Jag swishar dig för pizzan.",
+"en": "I'll Swish you for the pizza.",
+"r": "i"
+},
+{
+"sv": "Det går bra att swisha på loppisen.",
+"en": "You can pay by Swish at the flea market.",
+"r": "n"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-loppis",
+"sv": "loppis",
+"en": "flea market, second-hand shop",
+"pos": "expression",
+"forms": "",
+"level": "A2",
+"note": "Short for “loppmarknad”. Very popular in Sweden, especially in summer.",
+"pack": "slang",
+"tag": "everyday",
+"examples": [
+{
+"sv": "Jag hittade lampan på en loppis.",
+"en": "I found the lamp at a flea market.",
+"r": "i"
+},
+{
+"sv": "Det är loppis i skolan på lördag.",
+"en": "There's a flea market at the school on Saturday.",
+"r": "n"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "sl-systemet",
+"sv": "Systemet",
+"en": "the state liquor shop",
+"pos": "expression",
+"forms": "",
+"level": "B1",
+"note": "Short for Systembolaget, the only shop that sells strong alcohol in Sweden.",
+"pack": "slang",
+"tag": "everyday",
+"examples": [
+{
+"sv": "Hinner vi till Systemet innan tre?",
+"en": "Can we make it to the liquor shop before three?",
+"r": "i"
+},
+{
+"sv": "Systemet stänger tidigt på lördagar.",
+"en": "The liquor shop closes early on Saturdays.",
+"r": "n"
+}
+],
+"source": "wordsv"
+}
+]

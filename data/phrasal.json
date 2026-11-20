@@ -1,0 +1,4395 @@
+[
+{
+"id": "pv-ge-upp",
+"sv": "ge upp",
+"en": "give up, surrender",
+"pos": "phrasal verb",
+"forms": "ger upp, gav upp, gett upp",
+"level": "B1",
+"note": "Stress falls on “upp”. “Ge upp något” = stop trying; “ge upp” on its own = surrender.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Ge inte upp nu, du är nästan klar!",
+"en": "Don't give up now, you're almost done!",
+"r": "i"
+},
+{
+"sv": "Parterna gav upp förhandlingarna efter tre månader.",
+"en": "The parties abandoned the negotiations after three months.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-ge-bort",
+"sv": "ge bort",
+"en": "give away",
+"pos": "phrasal verb",
+"forms": "ger bort, gav bort, gett bort",
+"level": "A2",
+"note": "Hand something over for free.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag gav bort min gamla soffa på Blocket.",
+"en": "I gave my old sofa away on Blocket.",
+"r": "i"
+},
+{
+"sv": "Överblivna livsmedel ges bort till hjälporganisationer.",
+"en": "Leftover food is given away to aid organisations.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-ge-tillbaka",
+"sv": "ge tillbaka",
+"en": "give back, return",
+"pos": "phrasal verb",
+"forms": "ger tillbaka, gav tillbaka, gett tillbaka",
+"level": "A2",
+"note": "Return something. Compare “ge igen” = get back at someone.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Kan du ge tillbaka laddaren sen?",
+"en": "Can you give the charger back later?",
+"r": "i"
+},
+{
+"sv": "Hon gav tillbaka priset i protest mot beslutet.",
+"en": "She returned the award in protest against the decision.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-ge-efter",
+"sv": "ge efter",
+"en": "give in, yield",
+"pos": "phrasal verb",
+"forms": "ger efter, gav efter, gett efter",
+"level": "B2",
+"note": "Of people: stop resisting (“ge efter för påtryckningar”). Of things: give way under pressure.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Till slut gav jag efter och köpte glass till barnen.",
+"en": "In the end I gave in and bought the kids ice cream.",
+"r": "i"
+},
+{
+"sv": "Regeringen gav efter för kritiken och drog tillbaka förslaget.",
+"en": "The government gave in to the criticism and withdrew the proposal.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-ge-sig-av",
+"sv": "ge sig av",
+"en": "set off, leave",
+"pos": "phrasal verb",
+"forms": "ger sig av, gav sig av, gett sig av",
+"level": "B1",
+"note": "Reflexive: jag ger mig av, du ger dig av. In casual speech people often say “dra” or “sticka” instead.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Vi ger oss av vid sju, så sov inte för länge!",
+"en": "We're heading off at seven, so don't oversleep!",
+"r": "i"
+},
+{
+"sv": "Expeditionen gav sig av från baslägret i gryningen.",
+"en": "The expedition set off from base camp at dawn.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-ge-ut",
+"sv": "ge ut",
+"en": "publish; spend",
+"pos": "phrasal verb",
+"forms": "ger ut, gav ut, gett ut",
+"level": "B2",
+"note": "Two meanings: publish (a book, a record) and spend money.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Hon har gett ut sin första roman, den är jättebra.",
+"en": "She's published her first novel, it's really good.",
+"r": "i"
+},
+{
+"sv": "Förlaget ger ut ett fyrtiotal titlar per år.",
+"en": "The publisher releases around forty titles a year.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-ta-upp",
+"sv": "ta upp",
+"en": "pick up; bring up; take up",
+"pos": "phrasal verb",
+"forms": "tar upp, tog upp, tagit upp",
+"level": "B1",
+"note": "Lift something, raise a question, or occupy space or time.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Kan du ta upp det med chefen?",
+"en": "Can you bring it up with the boss?",
+"r": "i"
+},
+{
+"sv": "Frågan togs upp vid styrelsemötet i mars.",
+"en": "The issue was raised at the board meeting in March.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-ta-av",
+"sv": "ta av",
+"en": "take off; turn off (the road)",
+"pos": "phrasal verb",
+"forms": "tar av, tog av, tagit av",
+"level": "A2",
+"note": "“Ta av sig skorna” = take your shoes off. When driving: “ta av mot …” = take the exit towards …",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Ta av dig skorna innan du går in.",
+"en": "Take your shoes off before you go in.",
+"r": "i"
+},
+{
+"sv": "Ta av mot Uppsala vid nästa trafikplats.",
+"en": "Take the exit towards Uppsala at the next junction.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-ta-pa-sig",
+"sv": "ta på sig",
+"en": "put on; take on (blame, responsibility)",
+"pos": "phrasal verb",
+"forms": "tar på sig, tog på sig, tagit på sig",
+"level": "B1",
+"note": "Clothes: “ta på sig jackan”. Responsibility: “ta på sig skulden” = take the blame.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Ta på dig en mössa, det är kallt ute.",
+"en": "Put a hat on, it's cold outside.",
+"r": "i"
+},
+{
+"sv": "Ingen organisation har tagit på sig ansvaret för attacken.",
+"en": "No organisation has claimed responsibility for the attack.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-ta-med",
+"sv": "ta med",
+"en": "bring, take along",
+"pos": "phrasal verb",
+"forms": "tar med, tog med, tagit med",
+"level": "A2",
+"note": "Add “sig” when you carry it yourself: “ta med dig paraply”.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Ta med dig paraply, det ska regna.",
+"en": "Take an umbrella, it's going to rain.",
+"r": "i"
+},
+{
+"sv": "Deltagarna ombeds ta med giltig legitimation.",
+"en": "Participants are asked to bring valid ID.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-ta-bort",
+"sv": "ta bort",
+"en": "remove, delete",
+"pos": "phrasal verb",
+"forms": "tar bort, tog bort, tagit bort",
+"level": "A2",
+"note": "The everyday word for remove or delete: files, stains, items.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Hur tar man bort ett foto från Instagram?",
+"en": "How do you delete a photo from Instagram?",
+"r": "i"
+},
+{
+"sv": "Avgiften för pappersfaktura tas bort från och med januari.",
+"en": "The paper invoice fee will be removed from January.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-ta-hand-om",
+"sv": "ta hand om",
+"en": "take care of, look after",
+"pos": "phrasal verb",
+"forms": "tar hand om, tog hand om, tagit hand om",
+"level": "A2",
+"note": "Fixed phrase. The passive splits up: “ärendet tas om hand”.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Kan du ta hand om katten när jag är bortrest?",
+"en": "Can you look after the cat while I'm away?",
+"r": "i"
+},
+{
+"sv": "Ärendet tas om hand av en handläggare inom fem arbetsdagar.",
+"en": "The matter is dealt with by a case officer within five working days.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-ta-over",
+"sv": "ta över",
+"en": "take over",
+"pos": "phrasal verb",
+"forms": "tar över, tog över, tagit över",
+"level": "B1",
+"note": "Take control of something, or take over a task from someone.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Kan du ta över disken? Jag måste ringa ett samtal.",
+"en": "Can you take over the dishes? I have to make a call.",
+"r": "i"
+},
+{
+"sv": "Ett utländskt bolag tog över driften av fabriken förra året.",
+"en": "A foreign company took over the running of the factory last year.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-ta-emot",
+"sv": "ta emot",
+"en": "receive, accept",
+"pos": "phrasal verb",
+"forms": "tar emot, tog emot, tagit emot",
+"level": "B1",
+"note": "Receive guests, a parcel or a prize; also accept help or an offer.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Kan du ta emot paketet om jag inte är hemma?",
+"en": "Can you take the parcel if I'm not home?",
+"r": "i"
+},
+{
+"sv": "Mottagningen tar emot patienter utan tidsbokning på förmiddagarna.",
+"en": "The clinic sees patients without an appointment in the mornings.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-ta-reda-pa",
+"sv": "ta reda på",
+"en": "find out",
+"pos": "phrasal verb",
+"forms": "tar reda på, tog reda på, tagit reda på",
+"level": "B1",
+"note": "Find out by looking into it. Informal alternative: “kolla upp”.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag ska ta reda på när tåget går.",
+"en": "I'll find out when the train leaves.",
+"r": "i"
+},
+{
+"sv": "Utredningen ska ta reda på orsakerna till olyckan.",
+"en": "The inquiry will establish the causes of the accident.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-ta-igen",
+"sv": "ta igen",
+"en": "catch up on; make up for",
+"pos": "phrasal verb",
+"forms": "tar igen, tog igen, tagit igen",
+"level": "B2",
+"note": "“Ta igen sig” = recover, rest. “Ta igen förlorad tid” = make up for lost time.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "I helgen ska jag bara sova och ta igen mig.",
+"en": "This weekend I'm just going to sleep and recover.",
+"r": "i"
+},
+{
+"sv": "Eleverna får möjlighet att ta igen missade prov i juni.",
+"en": "Pupils will have the chance to make up missed tests in June.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-ta-tillbaka",
+"sv": "ta tillbaka",
+"en": "take back, withdraw",
+"pos": "phrasal verb",
+"forms": "tar tillbaka, tog tillbaka, tagit tillbaka",
+"level": "B1",
+"note": "Take back an item or something you said.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag tar tillbaka det jag sa, förlåt.",
+"en": "I take back what I said, sorry.",
+"r": "i"
+},
+{
+"sv": "Butiken tar tillbaka oanvända varor inom 30 dagar.",
+"en": "The shop accepts returns of unused items within 30 days.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-ta-ut",
+"sv": "ta ut",
+"en": "withdraw (money); take (leave)",
+"pos": "phrasal verb",
+"forms": "tar ut, tog ut, tagit ut",
+"level": "B1",
+"note": "“Ta ut pengar” = withdraw cash. “Ta ut semester” = take holiday.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag måste ta ut pengar innan vi går.",
+"en": "I need to get some cash out before we go.",
+"r": "i"
+},
+{
+"sv": "Semestern ska tas ut under perioden juni till augusti.",
+"en": "Holiday leave is to be taken between June and August.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-ta-fram",
+"sv": "ta fram",
+"en": "bring out; develop, draw up",
+"pos": "phrasal verb",
+"forms": "tar fram, tog fram, tagit fram",
+"level": "B2",
+"note": "Literally: take out (of a bag). In formal Swedish: develop a plan, a product or guidelines.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Ta fram telefonen och visa bilden!",
+"en": "Get your phone out and show the picture!",
+"r": "i"
+},
+{
+"sv": "Myndigheten har tagit fram nya riktlinjer för distansarbete.",
+"en": "The agency has drawn up new guidelines for remote work.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-ta-efter",
+"sv": "ta efter",
+"en": "imitate, copy",
+"pos": "phrasal verb",
+"forms": "tar efter, tog efter, tagit efter",
+"level": "B2",
+"note": "Copy someone's behaviour, often children copying adults.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Lillasyster tar efter allt storebror gör.",
+"en": "Little sister copies everything big brother does.",
+"r": "i"
+},
+{
+"sv": "Flera länder har tagit efter den svenska modellen.",
+"en": "Several countries have adopted the Swedish model.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-ta-illa-upp",
+"sv": "ta illa upp",
+"en": "take offence",
+"pos": "phrasal verb",
+"forms": "tar illa upp, tog illa upp, tagit illa upp",
+"level": "B1",
+"note": "Common when softening criticism: “Ta inte illa upp, men …”",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Ta inte illa upp, men jag tycker inte om den.",
+"en": "Don't take it the wrong way, but I don't like it.",
+"r": "i"
+},
+{
+"sv": "Flera läsare tog illa upp av artikelns formuleringar.",
+"en": "Several readers took offence at the article's wording.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-ta-det-lugnt",
+"sv": "ta det lugnt",
+"en": "take it easy",
+"pos": "phrasal verb",
+"forms": "tar det lugnt, tog det lugnt, tagit det lugnt",
+"level": "A2",
+"note": "Also used to calm someone down: “Ta det lugnt!”",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Ta det lugnt, vi hinner.",
+"en": "Relax, we'll make it.",
+"r": "i"
+},
+{
+"sv": "Patienten bör ta det lugnt de första dagarna efter ingreppet.",
+"en": "The patient should take it easy for the first few days after the procedure.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-ta-slut",
+"sv": "ta slut",
+"en": "run out; end",
+"pos": "phrasal verb",
+"forms": "tar slut, tog slut, tagit slut",
+"level": "A2",
+"note": "Supplies run out (“mjölken är slut”); events or contracts end.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Kaffet har tagit slut, kan du köpa mer?",
+"en": "We've run out of coffee, can you buy more?",
+"r": "i"
+},
+{
+"sv": "Avtalet tar slut den 31 december.",
+"en": "The agreement expires on 31 December.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-halla-med",
+"sv": "hålla med",
+"en": "agree",
+"pos": "phrasal verb",
+"forms": "håller med, höll med, hållit med",
+"level": "A2",
+"note": "“Hålla med någon om något”. The most common way to say agree in speech.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag håller med dig helt.",
+"en": "I totally agree with you.",
+"r": "i"
+},
+{
+"sv": "Utskottet höll med om att reglerna behöver ses över.",
+"en": "The committee agreed that the rules need reviewing.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-halla-pa",
+"sv": "hålla på",
+"en": "be doing; be busy with; last",
+"pos": "phrasal verb",
+"forms": "håller på, höll på, hållit på",
+"level": "A2",
+"note": "“Hålla på med något” = be busy with. “Hålla på att + verb” = be in the middle of.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Vad håller du på med?",
+"en": "What are you up to?",
+"r": "i"
+},
+{
+"sv": "Renoveringen beräknas hålla på till mars.",
+"en": "The renovation is expected to last until March.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-halla-ut",
+"sv": "hålla ut",
+"en": "hold out, endure",
+"pos": "phrasal verb",
+"forms": "håller ut, höll ut, hållit ut",
+"level": "B2",
+"note": "Keep going through something hard.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Håll ut, det är bara en vecka kvar!",
+"en": "Hang in there, only one week left!",
+"r": "i"
+},
+{
+"sv": "Organisationen saknar resurser att hålla ut i en långvarig konflikt.",
+"en": "The organisation lacks the resources to hold out in a prolonged conflict.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-halla-ihop",
+"sv": "hålla ihop",
+"en": "stick together; hold together",
+"pos": "phrasal verb",
+"forms": "håller ihop, höll ihop, hållit ihop",
+"level": "B1",
+"note": "People staying united, or things not falling apart.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Vi måste hålla ihop nu.",
+"en": "We have to stick together now.",
+"r": "i"
+},
+{
+"sv": "Partiet har svårt att hålla ihop i frågan.",
+"en": "The party is struggling to stay united on the issue.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-halla-av",
+"sv": "hålla av",
+"en": "be fond of",
+"pos": "phrasal verb",
+"forms": "håller av, höll av, hållit av",
+"level": "C1",
+"note": "A warm, slightly old-fashioned way to say you care about someone.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag håller verkligen av henne.",
+"en": "I'm really fond of her.",
+"r": "i"
+},
+{
+"sv": "Han var en lärare som eleverna höll av.",
+"en": "He was a teacher the pupils were fond of.",
+"r": "n"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-halla-igen",
+"sv": "hålla igen",
+"en": "hold back, cut back",
+"pos": "phrasal verb",
+"forms": "håller igen, höll igen, hållit igen",
+"level": "C1",
+"note": "Hold back spending, feelings or effort.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag försöker hålla igen på godiset.",
+"en": "I'm trying to cut back on sweets.",
+"r": "i"
+},
+{
+"sv": "Hushållen håller igen på konsumtionen inför vintern.",
+"en": "Households are holding back on spending ahead of the winter.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-halla-koll-pa",
+"sv": "hålla koll på",
+"en": "keep track of, keep an eye on",
+"pos": "phrasal verb",
+"forms": "håller koll på, höll koll på, hållit koll på",
+"level": "B1",
+"note": "Informal and very common. Formal alternatives: “övervaka”, “följa”.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Kan du hålla koll på barnen en stund?",
+"en": "Can you keep an eye on the kids for a bit?",
+"r": "i"
+},
+{
+"sv": "Banken uppmanar kunderna att hålla koll på sina transaktioner.",
+"en": "The bank urges customers to keep track of their transactions.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-halla-till",
+"sv": "hålla till",
+"en": "hang out; be based",
+"pos": "phrasal verb",
+"forms": "håller till, höll till, hållit till",
+"level": "B2",
+"note": "Where someone usually is: “Var håller ni till?”",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Var håller ni till på lördagskvällar?",
+"en": "Where do you hang out on Saturday nights?",
+"r": "i"
+},
+{
+"sv": "Föreningen håller till i den gamla skolans lokaler.",
+"en": "The association is based in the old school's premises.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-komma-pa",
+"sv": "komma på",
+"en": "think of; catch (someone)",
+"pos": "phrasal verb",
+"forms": "kommer på, kom på, kommit på",
+"level": "B1",
+"note": "Stress on “på”. “Komma på en idé” = think of. “Komma på någon med något” = catch someone doing something.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag kom precis på en sak!",
+"en": "I just thought of something!",
+"r": "i"
+},
+{
+"sv": "Forskarna kom på en ny metod för att rena vatten.",
+"en": "The researchers came up with a new method for purifying water.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-komma-ihag",
+"sv": "komma ihåg",
+"en": "remember",
+"pos": "phrasal verb",
+"forms": "kommer ihåg, kom ihåg, kommit ihåg",
+"level": "A1",
+"note": "The everyday word for remember.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Kommer du ihåg var vi parkerade?",
+"en": "Do you remember where we parked?",
+"r": "i"
+},
+{
+"sv": "Sökande bör komma ihåg att bifoga betyg.",
+"en": "Applicants should remember to attach their grades.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-komma-fram",
+"sv": "komma fram",
+"en": "arrive; get through",
+"pos": "phrasal verb",
+"forms": "kommer fram, kom fram, kommit fram",
+"level": "A2",
+"note": "Arrive somewhere; reach someone by phone. “Komma fram till” = conclude.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Sms:a när du kommer fram!",
+"en": "Text me when you get there!",
+"r": "i"
+},
+{
+"sv": "Utredningen kom fram till att rutinerna inte hade följts.",
+"en": "The inquiry concluded that procedures had not been followed.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-komma-tillbaka",
+"sv": "komma tillbaka",
+"en": "come back, return",
+"pos": "phrasal verb",
+"forms": "kommer tillbaka, kom tillbaka, kommit tillbaka",
+"level": "A1",
+"note": "",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "När kommer du tillbaka?",
+"en": "When are you coming back?",
+"r": "i"
+},
+{
+"sv": "Ärendet kommer tillbaka till nämnden i höst.",
+"en": "The matter will return to the committee in the autumn.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-komma-bort",
+"sv": "komma bort",
+"en": "go missing",
+"pos": "phrasal verb",
+"forms": "kommer bort, kom bort, kommit bort",
+"level": "B1",
+"note": "Of things: disappear, get lost.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Min plånbok har kommit bort igen.",
+"en": "My wallet's gone missing again.",
+"r": "i"
+},
+{
+"sv": "Värdesaker som kommer bort ersätts inte av arrangören.",
+"en": "Valuables that go missing are not compensated by the organiser.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-komma-in",
+"sv": "komma in",
+"en": "get in; be admitted",
+"pos": "phrasal verb",
+"forms": "kommer in, kom in, kommit in",
+"level": "A2",
+"note": "Enter; get accepted to a school or programme; arrive (applications, money).",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag kom in på utbildningen!",
+"en": "I got into the programme!",
+"r": "i"
+},
+{
+"sv": "Ansökningar som kommer in efter sista ansökningsdag behandlas inte.",
+"en": "Applications received after the deadline will not be considered.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-komma-ut",
+"sv": "komma ut",
+"en": "come out",
+"pos": "phrasal verb",
+"forms": "kommer ut, kom ut, kommit ut",
+"level": "A2",
+"note": "Exit; be released (a book, a film); come out (as gay).",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Den nya säsongen kommer ut i maj.",
+"en": "The new season comes out in May.",
+"r": "i"
+},
+{
+"sv": "Rapporten kommer ut i början av nästa år.",
+"en": "The report will be published early next year.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-komma-over",
+"sv": "komma över",
+"en": "get over; get hold of",
+"pos": "phrasal verb",
+"forms": "kommer över, kom över, kommit över",
+"level": "B2",
+"note": "Get over something emotionally; obtain something.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Hon har inte kommit över honom än.",
+"en": "She hasn't got over him yet.",
+"r": "i"
+},
+{
+"sv": "Tidningen har kommit över interna dokument från departementet.",
+"en": "The newspaper has obtained internal documents from the ministry.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-komma-undan",
+"sv": "komma undan",
+"en": "get away (with)",
+"pos": "phrasal verb",
+"forms": "kommer undan, kom undan, kommit undan",
+"level": "B2",
+"note": "Escape consequences: “komma undan med något”.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Han kommer alltid undan med allt!",
+"en": "He always gets away with everything!",
+"r": "i"
+},
+{
+"sv": "Ingen ska kunna komma undan sitt ansvar.",
+"en": "No one should be able to evade their responsibility.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-komma-overens",
+"sv": "komma överens",
+"en": "agree; get along",
+"pos": "phrasal verb",
+"forms": "kommer överens, kom överens, kommit överens",
+"level": "B1",
+"note": "“Komma överens om något” = reach agreement. “Komma överens med någon” = get along.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag och min syster kommer bra överens.",
+"en": "My sister and I get along well.",
+"r": "i"
+},
+{
+"sv": "Parterna kom överens om ett nytt avtal under natten.",
+"en": "The parties reached a new agreement overnight.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-komma-at",
+"sv": "komma åt",
+"en": "reach, access",
+"pos": "phrasal verb",
+"forms": "kommer åt, kom åt, kommit åt",
+"level": "B2",
+"note": "Physically reach something, or access data or an account.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag kommer inte åt hyllan, den är för hög.",
+"en": "I can't reach the shelf, it's too high.",
+"r": "i"
+},
+{
+"sv": "Obehöriga ska inte kunna komma åt personuppgifterna.",
+"en": "Unauthorised persons must not be able to access the personal data.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-komma-igang",
+"sv": "komma igång",
+"en": "get started",
+"pos": "phrasal verb",
+"forms": "kommer igång, kom igång, kommit igång",
+"level": "B1",
+"note": "",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Det tar ett tag innan jag kommer igång på morgonen.",
+"en": "It takes me a while to get going in the morning.",
+"r": "i"
+},
+{
+"sv": "Bygget beräknas komma igång under våren.",
+"en": "Construction is expected to begin in the spring.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-satta-pa",
+"sv": "sätta på",
+"en": "turn on, switch on",
+"pos": "phrasal verb",
+"forms": "sätter på, satte på, satt på",
+"level": "A2",
+"note": "Turn on a device: “sätta på tv:n”. The opposite is “stänga av”.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Kan du sätta på kaffet?",
+"en": "Can you put the coffee on?",
+"r": "i"
+},
+{
+"sv": "Sätt på utrustningen först när alla kablar är anslutna.",
+"en": "Switch the equipment on only when all cables are connected.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-satta-upp",
+"sv": "sätta upp",
+"en": "put up; stage, set up",
+"pos": "phrasal verb",
+"forms": "sätter upp, satte upp, satt upp",
+"level": "B1",
+"note": "Put up a shelf or a poster; stage a play; set up a meeting.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Vi satte upp en hylla i hallen.",
+"en": "We put up a shelf in the hall.",
+"r": "i"
+},
+{
+"sv": "Teatern sätter upp Strindbergs Fröken Julie i vår.",
+"en": "The theatre is staging Strindberg's Miss Julie this spring.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-satta-igang",
+"sv": "sätta igång",
+"en": "start",
+"pos": "phrasal verb",
+"forms": "sätter igång, satte igång, satt igång",
+"level": "B1",
+"note": "Start an activity or a machine. “Sätt igång!” = get going!",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Nu sätter vi igång!",
+"en": "Let's get started!",
+"r": "i"
+},
+{
+"sv": "Regeringen sätter igång en utredning om skolans finansiering.",
+"en": "The government is launching an inquiry into school funding.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-satta-sig",
+"sv": "sätta sig",
+"en": "sit down",
+"pos": "phrasal verb",
+"forms": "sätter sig, satte sig, satt sig",
+"level": "A1",
+"note": "Reflexive: “Sätt dig!” = sit down.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Sätt dig, maten är klar.",
+"en": "Sit down, dinner's ready.",
+"r": "i"
+},
+{
+"sv": "Mötesdeltagarna ombeds sätta sig fem minuter före start.",
+"en": "Meeting participants are asked to be seated five minutes before the start.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-satta-in",
+"sv": "sätta in",
+"en": "deposit; put in; deploy",
+"pos": "phrasal verb",
+"forms": "sätter in, satte in, satt in",
+"level": "B1",
+"note": "“Sätta in pengar” = deposit. “Sätta in resurser” = deploy resources.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag satte in pengarna på ditt konto.",
+"en": "I put the money into your account.",
+"r": "i"
+},
+{
+"sv": "Polisen satte in extra resurser under helgen.",
+"en": "The police deployed extra resources over the weekend.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-stanga-av",
+"sv": "stänga av",
+"en": "turn off; suspend",
+"pos": "phrasal verb",
+"forms": "stänger av, stängde av, stängt av",
+"level": "A2",
+"note": "Turn off a device; also suspend someone from school or sport.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Stäng av mobilen, filmen börjar!",
+"en": "Turn your phone off, the film's starting!",
+"r": "i"
+},
+{
+"sv": "Spelaren stängdes av i tre matcher.",
+"en": "The player was suspended for three matches.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-sla-pa",
+"sv": "slå på",
+"en": "turn on",
+"pos": "phrasal verb",
+"forms": "slår på, slog på, slagit på",
+"level": "B1",
+"note": "Same as “sätta på” for devices.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Slå på lampan, det är mörkt.",
+"en": "Switch the lamp on, it's dark.",
+"r": "i"
+},
+{
+"sv": "Funktionen slås på automatiskt vid nästa uppdatering.",
+"en": "The function will be enabled automatically at the next update.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-sla-av",
+"sv": "slå av",
+"en": "turn off; cut",
+"pos": "phrasal verb",
+"forms": "slår av, slog av, slagit av",
+"level": "B1",
+"note": "",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Slå av musiken, jag ska sova.",
+"en": "Turn the music off, I'm trying to sleep.",
+"r": "i"
+},
+{
+"sv": "Strömmen slogs av i hela kvarteret under arbetet.",
+"en": "The power was cut in the whole block during the work.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-sla-upp",
+"sv": "slå upp",
+"en": "look up; feature prominently",
+"pos": "phrasal verb",
+"forms": "slår upp, slog upp, slagit upp",
+"level": "B2",
+"note": "Look up a word. In news language, “slås upp stort” = get big headlines.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Slå upp ordet i en ordbok.",
+"en": "Look the word up in a dictionary.",
+"r": "i"
+},
+{
+"sv": "Nyheten slogs upp stort i morgontidningarna.",
+"en": "The news made the front pages of the morning papers.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-sla-sig-ner",
+"sv": "slå sig ner",
+"en": "sit down; settle",
+"pos": "phrasal verb",
+"forms": "slår sig ner, slog sig ner, slagit sig ner",
+"level": "B2",
+"note": "Sit down (casually) or settle in a place.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Vi slår oss ner här, det är skugga.",
+"en": "Let's sit down here, there's some shade.",
+"r": "i"
+},
+{
+"sv": "Familjen slog sig ner i Göteborg på 1990-talet.",
+"en": "The family settled in Gothenburg in the 1990s.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-sla-igenom",
+"sv": "slå igenom",
+"en": "break through, make it big",
+"pos": "phrasal verb",
+"forms": "slår igenom, slog igenom, slagit igenom",
+"level": "B2",
+"note": "An artist becoming famous, or an idea catching on.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Hon slog igenom med en låt på TikTok.",
+"en": "She made it big with a song on TikTok.",
+"r": "i"
+},
+{
+"sv": "Den nya tekniken har ännu inte slagit igenom på bred front.",
+"en": "The new technology has not yet caught on widely.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-sla-till",
+"sv": "slå till",
+"en": "strike; go for it",
+"pos": "phrasal verb",
+"forms": "slår till, slog till, slagit till",
+"level": "B2",
+"note": "Hit; also grab a chance: “Slå till!”",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Biljetterna är billiga, slå till nu!",
+"en": "The tickets are cheap, grab them now!",
+"r": "i"
+},
+{
+"sv": "Polisen slog till mot ligan i en samordnad insats.",
+"en": "The police moved against the gang in a coordinated operation.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-ga-ut",
+"sv": "gå ut",
+"en": "go out; expire",
+"pos": "phrasal verb",
+"forms": "går ut, gick ut, gått ut",
+"level": "A1",
+"note": "Leave a building; go out in the evening; expire (“datumet har gått ut”).",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Ska vi gå ut ikväll?",
+"en": "Shall we go out tonight?",
+"r": "i"
+},
+{
+"sv": "Erbjudandet går ut den sista november.",
+"en": "The offer expires at the end of November.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-ga-upp",
+"sv": "gå upp",
+"en": "get up; go up",
+"pos": "phrasal verb",
+"forms": "går upp, gick upp, gått upp",
+"level": "A1",
+"note": "Get out of bed; increase.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag går upp halv sju varje dag.",
+"en": "I get up at half past six every day.",
+"r": "i"
+},
+{
+"sv": "Räntan väntas gå upp under nästa kvartal.",
+"en": "Interest rates are expected to rise next quarter.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-ga-ner",
+"sv": "gå ner",
+"en": "go down; lose weight",
+"pos": "phrasal verb",
+"forms": "går ner, gick ner, gått ner",
+"level": "A2",
+"note": "Decrease; “gå ner i vikt” = lose weight.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag har gått ner tre kilo!",
+"en": "I've lost three kilos!",
+"r": "i"
+},
+{
+"sv": "Arbetslösheten har gått ner för tredje månaden i rad.",
+"en": "Unemployment has fallen for the third month in a row.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-ga-av",
+"sv": "gå av",
+"en": "get off; snap; go off",
+"pos": "phrasal verb",
+"forms": "går av, gick av, gått av",
+"level": "B1",
+"note": "Get off a bus or train; something snapping; an alarm going off.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Vi går av vid nästa hållplats.",
+"en": "We're getting off at the next stop.",
+"r": "i"
+},
+{
+"sv": "Brandlarmet gick av strax efter klockan tre.",
+"en": "The fire alarm went off shortly after three o'clock.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-ga-pa",
+"sv": "gå på",
+"en": "get on; attend; fall for",
+"pos": "phrasal verb",
+"forms": "går på, gick på, gått på",
+"level": "B1",
+"note": "Board a bus; go to a school (“gå på gymnasiet”); be fooled (“gå på något”).",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Gå inte på det, han skämtar bara.",
+"en": "Don't fall for it, he's only joking.",
+"r": "i"
+},
+{
+"sv": "Resenärer ombeds gå på tåget via de mittersta dörrarna.",
+"en": "Passengers are asked to board the train through the middle doors.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-ga-over",
+"sv": "gå över",
+"en": "pass; cross; switch",
+"pos": "phrasal verb",
+"forms": "går över, gick över, gått över",
+"level": "B1",
+"note": "Pain or a feeling passing; crossing a street; switching to something new.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Huvudvärken gick över efter en stund.",
+"en": "The headache went away after a while.",
+"r": "i"
+},
+{
+"sv": "Företaget går över till förnybar el nästa år.",
+"en": "The company is switching to renewable electricity next year.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-ga-ihop",
+"sv": "gå ihop",
+"en": "merge; add up",
+"pos": "phrasal verb",
+"forms": "går ihop, gick ihop, gått ihop",
+"level": "B2",
+"note": "Companies merging; a story or budget adding up (“det går inte ihop”).",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Hans historia går inte ihop.",
+"en": "His story doesn't add up.",
+"r": "i"
+},
+{
+"sv": "De två kommunerna gick ihop 1971.",
+"en": "The two municipalities merged in 1971.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-ga-bort",
+"sv": "gå bort",
+"en": "pass away",
+"pos": "phrasal verb",
+"forms": "går bort, gick bort, gått bort",
+"level": "B1",
+"note": "The polite way to say someone died.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Hennes morfar gick bort i våras.",
+"en": "Her grandad passed away this spring.",
+"r": "i"
+},
+{
+"sv": "Författaren gick bort i sitt hem i Lund, 87 år gammal.",
+"en": "The author passed away at her home in Lund, aged 87.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-ga-sonder",
+"sv": "gå sönder",
+"en": "break",
+"pos": "phrasal verb",
+"forms": "går sönder, gick sönder, gått sönder",
+"level": "A2",
+"note": "Things breaking or breaking down.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Min laddare gick sönder igen.",
+"en": "My charger broke again.",
+"r": "i"
+},
+{
+"sv": "Om produkten går sönder under garantitiden ersätts den.",
+"en": "If the product breaks during the warranty period, it will be replaced.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-ga-med",
+"sv": "gå med",
+"en": "join",
+"pos": "phrasal verb",
+"forms": "går med, gick med, gått med",
+"level": "B1",
+"note": "Join a club, union or alliance: “gå med i facket”.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag gick med i en löparklubb.",
+"en": "I joined a running club.",
+"r": "i"
+},
+{
+"sv": "Sverige gick med i Nato 2024.",
+"en": "Sweden joined NATO in 2024.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-ga-med-pa",
+"sv": "gå med på",
+"en": "agree to",
+"pos": "phrasal verb",
+"forms": "går med på, gick med på, gått med på",
+"level": "B2",
+"note": "Accept a proposal, often reluctantly.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Mamma gick med på att vi får ha fest.",
+"en": "Mum agreed to let us have a party.",
+"r": "i"
+},
+{
+"sv": "Facket gick inte med på arbetsgivarens bud.",
+"en": "The union did not accept the employer's offer.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-ga-igenom",
+"sv": "gå igenom",
+"en": "go through; be approved",
+"pos": "phrasal verb",
+"forms": "går igenom, gick igenom, gått igenom",
+"level": "B1",
+"note": "Go through papers; live through something hard; a proposal passing.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Kan vi gå igenom läxan tillsammans?",
+"en": "Can we go through the homework together?",
+"r": "i"
+},
+{
+"sv": "Förslaget gick igenom med knapp majoritet.",
+"en": "The proposal passed with a narrow majority.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-ga-at",
+"sv": "gå åt",
+"en": "be used up; be needed",
+"pos": "phrasal verb",
+"forms": "går åt, gick åt, gått åt",
+"level": "B2",
+"note": "“Det går åt mycket tid” = it takes a lot of time.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Det gick åt tre flaskor vin på festen.",
+"en": "We got through three bottles of wine at the party.",
+"r": "i"
+},
+{
+"sv": "Det går åt stora mängder energi för att framställa stål.",
+"en": "Producing steel requires large amounts of energy.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-ga-runt",
+"sv": "gå runt",
+"en": "make ends meet",
+"pos": "phrasal verb",
+"forms": "går runt, gick runt, gått runt",
+"level": "B2",
+"note": "“Få ekonomin att gå runt” = make ends meet.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag får knappt pengarna att gå runt.",
+"en": "I can barely make ends meet.",
+"r": "i"
+},
+{
+"sv": "Många småföretag har svårt att få ekonomin att gå runt.",
+"en": "Many small businesses struggle to make ends meet.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-lagga-ner",
+"sv": "lägga ner",
+"en": "close down; put in (effort)",
+"pos": "phrasal verb",
+"forms": "lägger ner, la(de) ner, lagt ner",
+"level": "B1",
+"note": "Close a business; “lägga ner tid på” = spend time on.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag har lagt ner så mycket tid på det här.",
+"en": "I've put so much time into this.",
+"r": "i"
+},
+{
+"sv": "Fabriken läggs ner vid årsskiftet.",
+"en": "The factory will close at the turn of the year.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-lagga-av",
+"sv": "lägga av",
+"en": "quit; stop it",
+"pos": "phrasal verb",
+"forms": "lägger av, la(de) av, lagt av",
+"level": "B2",
+"note": "Informal. “Lägg av!” = cut it out! Also: quit a habit (“lägga av med något”).",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Lägg av, du är så löjlig!",
+"en": "Cut it out, you're so silly!",
+"r": "i"
+},
+{
+"sv": "Han lade av med rökningen för tio år sedan.",
+"en": "He quit smoking ten years ago.",
+"r": "n"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-lagga-till",
+"sv": "lägga till",
+"en": "add",
+"pos": "phrasal verb",
+"forms": "lägger till, la(de) till, lagt till",
+"level": "A2",
+"note": "Add something; also a boat docking.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Lägg till mig på Snap!",
+"en": "Add me on Snapchat!",
+"r": "i"
+},
+{
+"sv": "Till priset läggs moms om 25 procent.",
+"en": "VAT of 25 per cent is added to the price.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-lagga-pa",
+"sv": "lägga på",
+"en": "hang up; add on",
+"pos": "phrasal verb",
+"forms": "lägger på, la(de) på, lagt på",
+"level": "B1",
+"note": "Hang up the phone; add a charge.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Hon bara la på!",
+"en": "She just hung up!",
+"r": "i"
+},
+{
+"sv": "Ett administrativt tillägg läggs på varje faktura.",
+"en": "An administrative surcharge is added to each invoice.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-lagga-upp",
+"sv": "lägga upp",
+"en": "post (online); plan; serve",
+"pos": "phrasal verb",
+"forms": "lägger upp, la(de) upp, lagt upp",
+"level": "B1",
+"note": "Post something online; structure a plan; serve food.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Har du lagt upp bilderna från festen?",
+"en": "Have you posted the pictures from the party?",
+"r": "i"
+},
+{
+"sv": "Kursen är upplagd i fyra moduler.",
+"en": "The course is structured in four modules.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-lagga-undan",
+"sv": "lägga undan",
+"en": "put aside, save",
+"pos": "phrasal verb",
+"forms": "lägger undan, la(de) undan, lagt undan",
+"level": "B2",
+"note": "Save money, or put something away.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag försöker lägga undan lite varje månad.",
+"en": "I'm trying to put a bit aside every month.",
+"r": "i"
+},
+{
+"sv": "Hushåll rekommenderas att lägga undan en buffert på tre månadslöner.",
+"en": "Households are advised to set aside a buffer of three months' pay.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-lagga-sig",
+"sv": "lägga sig",
+"en": "go to bed; lie down",
+"pos": "phrasal verb",
+"forms": "lägger sig, la(de) sig, lagt sig",
+"level": "A2",
+"note": "“Lägga sig” = go to bed. “Lägga sig i” = interfere.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag lägger mig tidigt ikväll.",
+"en": "I'm going to bed early tonight.",
+"r": "i"
+},
+{
+"sv": "Staten bör inte lägga sig i medias redaktionella beslut.",
+"en": "The state should not interfere in the media's editorial decisions.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-lagga-fram",
+"sv": "lägga fram",
+"en": "present, put forward",
+"pos": "phrasal verb",
+"forms": "lägger fram, la(de) fram, lagt fram",
+"level": "C1",
+"note": "Present a proposal or evidence. Mostly formal.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Lägg fram din idé på mötet, den är bra!",
+"en": "Pitch your idea at the meeting, it's good!",
+"r": "i"
+},
+{
+"sv": "Regeringen lägger fram budgetpropositionen i september.",
+"en": "The government presents the budget bill in September.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-lagga-marke-till",
+"sv": "lägga märke till",
+"en": "notice",
+"pos": "phrasal verb",
+"forms": "lägger märke till, la(de) märke till, lagt märke till",
+"level": "B1",
+"note": "",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Lade du märke till hans nya frisyr?",
+"en": "Did you notice his new haircut?",
+"r": "i"
+},
+{
+"sv": "Vittnet lade märke till en mörk bil utanför huset.",
+"en": "The witness noticed a dark car outside the house.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-sta-ut-med",
+"sv": "stå ut med",
+"en": "put up with",
+"pos": "phrasal verb",
+"forms": "står ut med, stod ut med, stått ut med",
+"level": "B2",
+"note": "Tolerate something annoying.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag står inte ut med det där ljudet!",
+"en": "I can't stand that noise!",
+"r": "i"
+},
+{
+"sv": "Boende har länge fått stå ut med byggbuller.",
+"en": "Residents have long had to put up with construction noise.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-sta-pa-sig",
+"sv": "stå på sig",
+"en": "stand one's ground",
+"pos": "phrasal verb",
+"forms": "står på sig, stod på sig, stått på sig",
+"level": "C1",
+"note": "Insist, not back down.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Stå på dig, du har rätt!",
+"en": "Stand your ground, you're right!",
+"r": "i"
+},
+{
+"sv": "Ministern stod på sig trots kraftig kritik.",
+"en": "The minister stood firm despite strong criticism.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-sta-for",
+"sv": "stå för",
+"en": "stand for; pay for",
+"pos": "phrasal verb",
+"forms": "står för, stod för, stått för",
+"level": "B2",
+"note": "Stand for values; be responsible; pay (“jag står för maten”).",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag står för maten ikväll.",
+"en": "Dinner's on me tonight.",
+"r": "i"
+},
+{
+"sv": "Kommunen står för kostnaderna för skolskjuts.",
+"en": "The municipality covers the cost of school transport.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-se-ut",
+"sv": "se ut",
+"en": "look (appearance)",
+"pos": "phrasal verb",
+"forms": "ser ut, såg ut, sett ut",
+"level": "A2",
+"note": "How something looks: “Hur ser det ut?”",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Du ser trött ut.",
+"en": "You look tired.",
+"r": "i"
+},
+{
+"sv": "Hur framtidens arbetsmarknad kommer att se ut är svårt att förutsäga.",
+"en": "What the future labour market will look like is hard to predict.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-se-upp",
+"sv": "se upp",
+"en": "watch out; look up to",
+"pos": "phrasal verb",
+"forms": "ser upp, såg upp, sett upp",
+"level": "B1",
+"note": "Warning: “Se upp!” “Se upp till någon” = look up to someone.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Se upp, cykeln!",
+"en": "Watch out, bike!",
+"r": "i"
+},
+{
+"sv": "Resenärer uppmanas att se upp för fickstölder.",
+"en": "Travellers are urged to watch out for pickpockets.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-se-fram-emot",
+"sv": "se fram emot",
+"en": "look forward to",
+"pos": "phrasal verb",
+"forms": "ser fram emot, såg fram emot, sett fram emot",
+"level": "B1",
+"note": "Very common at the end of formal emails.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag ser verkligen fram emot sommaren.",
+"en": "I'm really looking forward to summer.",
+"r": "i"
+},
+{
+"sv": "Vi ser fram emot ett fortsatt gott samarbete.",
+"en": "We look forward to continued good cooperation.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-se-till",
+"sv": "se till",
+"en": "make sure; see to",
+"pos": "phrasal verb",
+"forms": "ser till, såg till, sett till",
+"level": "B1",
+"note": "“Se till att …” = make sure that …",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Se till att du har laddat mobilen.",
+"en": "Make sure your phone's charged.",
+"r": "i"
+},
+{
+"sv": "Arbetsgivaren ska se till att arbetsmiljön är säker.",
+"en": "The employer must ensure that the work environment is safe.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-se-over",
+"sv": "se över",
+"en": "review, look over",
+"pos": "phrasal verb",
+"forms": "ser över, såg över, sett över",
+"level": "B2",
+"note": "Review rules, costs or a plan.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag måste se över mina abonnemang.",
+"en": "I need to look over my subscriptions.",
+"r": "i"
+},
+{
+"sv": "Regeringen ser över reglerna för arbetskraftsinvandring.",
+"en": "The government is reviewing the rules on labour immigration.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-se-pa",
+"sv": "se på",
+"en": "watch; view",
+"pos": "phrasal verb",
+"forms": "ser på, såg på, sett på",
+"level": "A1",
+"note": "Watch TV, look at. “Titta på” is more common in speech. “Se allvarligt på” = take a serious view of.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Ska vi se på en film?",
+"en": "Shall we watch a film?",
+"r": "i"
+},
+{
+"sv": "Nämnden ser allvarligt på det inträffade.",
+"en": "The board takes a serious view of what happened.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-se-efter",
+"sv": "se efter",
+"en": "look after; check",
+"pos": "phrasal verb",
+"forms": "ser efter, såg efter, sett efter",
+"level": "B1",
+"note": "Look after a child; check something.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Kan du se efter om dörren är låst?",
+"en": "Can you check whether the door's locked?",
+"r": "i"
+},
+{
+"sv": "Personalen ser efter barnen under rasterna.",
+"en": "Staff supervise the children during breaks.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-se-ner-pa",
+"sv": "se ner på",
+"en": "look down on",
+"pos": "phrasal verb",
+"forms": "ser ner på, såg ner på, sett ner på",
+"level": "B2",
+"note": "",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Hon ser ner på alla som inte har pluggat.",
+"en": "She looks down on everyone who hasn't been to uni.",
+"r": "i"
+},
+{
+"sv": "Yrkesutbildningar har länge setts ner på.",
+"en": "Vocational education has long been looked down upon.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-hanga-med",
+"sv": "hänga med",
+"en": "come along; keep up; follow",
+"pos": "phrasal verb",
+"forms": "hänger med, hängde med, hängt med",
+"level": "B1",
+"note": "“Hänger du med?” = are you coming? / do you follow? Very common in speech.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Hänger du med på bio?",
+"en": "Want to come to the cinema?",
+"r": "i"
+},
+{
+"sv": "Det kan vara svårt för äldre att hänga med i den digitala utvecklingen.",
+"en": "It can be hard for older people to keep up with digital developments.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-hanga-upp-sig",
+"sv": "hänga upp sig",
+"en": "get hung up on; freeze",
+"pos": "phrasal verb",
+"forms": "hänger upp sig, hängde upp sig, hängt upp sig",
+"level": "C1",
+"note": "Get stuck on a detail; a computer freezing.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Häng inte upp dig på småsaker.",
+"en": "Don't get hung up on little things.",
+"r": "i"
+},
+{
+"sv": "Systemet hängde upp sig under uppdateringen.",
+"en": "The system froze during the update.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-hanga-ihop",
+"sv": "hänga ihop",
+"en": "be connected; make sense",
+"pos": "phrasal verb",
+"forms": "hänger ihop, hängde ihop, hängt ihop",
+"level": "B2",
+"note": "“Hur hänger det ihop?” = how does that fit together?",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag fattar inte hur det hänger ihop.",
+"en": "I don't get how it all fits together.",
+"r": "i"
+},
+{
+"sv": "Ohälsa och låg inkomst hänger ofta ihop.",
+"en": "Ill health and low income are often linked.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-hora-av-sig",
+"sv": "höra av sig",
+"en": "get in touch",
+"pos": "phrasal verb",
+"forms": "hör av sig, hörde av sig, hört av sig",
+"level": "B1",
+"note": "“Hör av dig!” = let me know / get in touch.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Hör av dig när du är hemma.",
+"en": "Let me know when you're home.",
+"r": "i"
+},
+{
+"sv": "Vid frågor, hör gärna av er till kundtjänst.",
+"en": "If you have any questions, please contact customer service.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-hora-till",
+"sv": "höra till",
+"en": "belong to; be customary",
+"pos": "phrasal verb",
+"forms": "hör till, hörde till, hört till",
+"level": "B2",
+"note": "“Det hör till” = it's part of it, it's customary.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Tårta hör till när man fyller år.",
+"en": "Cake is part of having a birthday.",
+"r": "i"
+},
+{
+"sv": "Ön hör till Stockholms kommun.",
+"en": "The island belongs to the municipality of Stockholm.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-tycka-om",
+"sv": "tycka om",
+"en": "like",
+"pos": "phrasal verb",
+"forms": "tycker om, tyckte om, tyckt om",
+"level": "A1",
+"note": "Stress on “om”. Unstressed, “tycka något om” means have an opinion about something.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag tycker om dig.",
+"en": "I like you.",
+"r": "i"
+},
+{
+"sv": "De flesta respondenter uppger att de tycker om sitt arbete.",
+"en": "Most respondents say that they like their job.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-kanna-igen",
+"sv": "känna igen",
+"en": "recognise",
+"pos": "phrasal verb",
+"forms": "känner igen, kände igen, känt igen",
+"level": "A2",
+"note": "",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag kände inte igen dig med glasögon!",
+"en": "I didn't recognise you with glasses!",
+"r": "i"
+},
+{
+"sv": "Verktyget kan känna igen ansikten i realtid.",
+"en": "The tool can recognise faces in real time.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-kanna-till",
+"sv": "känna till",
+"en": "know about, be aware of",
+"pos": "phrasal verb",
+"forms": "känner till, kände till, känt till",
+"level": "B1",
+"note": "Know of facts or places. Use plain “känna” for knowing a person.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Känner du till någon bra frisör?",
+"en": "Do you know a good hairdresser?",
+"r": "i"
+},
+{
+"sv": "Ledningen kände till bristerna redan 2019.",
+"en": "Management was aware of the shortcomings as early as 2019.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-tanka-pa",
+"sv": "tänka på",
+"en": "think about; keep in mind",
+"pos": "phrasal verb",
+"forms": "tänker på, tänkte på, tänkt på",
+"level": "A2",
+"note": "“Tänk på att …” = remember that …",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag tänker på dig.",
+"en": "I'm thinking of you.",
+"r": "i"
+},
+{
+"sv": "Tänk på att ansökan måste vara komplett.",
+"en": "Please note that the application must be complete.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-tanka-efter",
+"sv": "tänka efter",
+"en": "think it over",
+"pos": "phrasal verb",
+"forms": "tänker efter, tänkte efter, tänkt efter",
+"level": "B1",
+"note": "Think carefully before you decide or speak.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Tänk efter innan du säger nåt.",
+"en": "Think before you say anything.",
+"r": "i"
+},
+{
+"sv": "Kommittén vill tänka efter innan ett beslut fattas.",
+"en": "The committee wants to consider the matter carefully before a decision is made.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-tanka-sig",
+"sv": "tänka sig",
+"en": "imagine; consider",
+"pos": "phrasal verb",
+"forms": "tänker sig, tänkte sig, tänkt sig",
+"level": "B2",
+"note": "“Kan du tänka dig att …?” = would you consider …?",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Kan du tänka dig att flytta till Norrland?",
+"en": "Could you see yourself moving to Norrland?",
+"r": "i"
+},
+{
+"sv": "Hälften av de tillfrågade kan tänka sig att byta jobb.",
+"en": "Half of those asked would consider changing jobs.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-skriva-upp",
+"sv": "skriva upp",
+"en": "write down; write up (a value)",
+"pos": "phrasal verb",
+"forms": "skriver upp, skrev upp, skrivit upp",
+"level": "B1",
+"note": "Note something down; raise a value in the books.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Skriv upp mitt nummer!",
+"en": "Write my number down!",
+"r": "i"
+},
+{
+"sv": "Fastigheternas värde har skrivits upp kraftigt.",
+"en": "The properties' value has been written up sharply.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-skriva-under",
+"sv": "skriva under",
+"en": "sign",
+"pos": "phrasal verb",
+"forms": "skriver under, skrev under, skrivit under",
+"level": "B1",
+"note": "Sign a document. “Skriva på” means the same.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Kan du skriva under här?",
+"en": "Could you sign here?",
+"r": "i"
+},
+{
+"sv": "Avtalet skrevs under av båda parter i går.",
+"en": "The agreement was signed by both parties yesterday.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-skriva-av",
+"sv": "skriva av",
+"en": "copy; write off",
+"pos": "phrasal verb",
+"forms": "skriver av, skrev av, skrivit av",
+"level": "C1",
+"note": "Copy someone's text; write off a debt.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Han skrev av hela uppsatsen från nätet!",
+"en": "He copied his whole essay off the internet!",
+"r": "i"
+},
+{
+"sv": "Banken tvingades skriva av lånen.",
+"en": "The bank was forced to write off the loans.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-lasa-upp",
+"sv": "läsa upp",
+"en": "read aloud",
+"pos": "phrasal verb",
+"forms": "läser upp, läste upp, läst upp",
+"level": "B1",
+"note": "",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Kan du läsa upp det för mig?",
+"en": "Can you read it out for me?",
+"r": "i"
+},
+{
+"sv": "Domen lästes upp i tingsrätten på fredagen.",
+"en": "The verdict was read out in the district court on Friday.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-lasa-pa",
+"sv": "läsa på",
+"en": "read up, prepare",
+"pos": "phrasal verb",
+"forms": "läser på, läste på, läst på",
+"level": "B2",
+"note": "Read up before an exam or meeting.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag måste läsa på inför provet.",
+"en": "I have to read up before the test.",
+"r": "i"
+},
+{
+"sv": "Ledamöterna förväntas ha läst på inför sammanträdet.",
+"en": "Members are expected to have prepared before the meeting.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-saga-upp",
+"sv": "säga upp",
+"en": "resign; dismiss; cancel",
+"pos": "phrasal verb",
+"forms": "säger upp, sa(de) upp, sagt upp",
+"level": "B1",
+"note": "“Säga upp sig” = resign. “Säga upp någon” = dismiss. “Säga upp ett avtal” = cancel.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag har sagt upp mig!",
+"en": "I've quit my job!",
+"r": "i"
+},
+{
+"sv": "Ett hundratal anställda sägs upp när kontoret stängs.",
+"en": "Around a hundred employees will be laid off when the office closes.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-saga-till",
+"sv": "säga till",
+"en": "tell; let know",
+"pos": "phrasal verb",
+"forms": "säger till, sa(de) till, sagt till",
+"level": "A2",
+"note": "“Säg till om du behöver hjälp” = tell me if you need help.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Säg till om du vill ha mer!",
+"en": "Tell me if you want more!",
+"r": "i"
+},
+{
+"sv": "Personalen ska säga till om de upptäcker brister.",
+"en": "Staff must report any deficiencies they discover.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-saga-ifran",
+"sv": "säga ifrån",
+"en": "speak up, object",
+"pos": "phrasal verb",
+"forms": "säger ifrån, sa(de) ifrån, sagt ifrån",
+"level": "B2",
+"note": "Say no clearly; protest.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Du måste säga ifrån om han är taskig.",
+"en": "You have to speak up if he's mean.",
+"r": "i"
+},
+{
+"sv": "Flera kommuner har sagt ifrån mot förslaget.",
+"en": "Several municipalities have objected to the proposal.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-saga-emot",
+"sv": "säga emot",
+"en": "contradict, argue back",
+"pos": "phrasal verb",
+"forms": "säger emot, sa(de) emot, sagt emot",
+"level": "B2",
+"note": "",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Säg inte emot mig!",
+"en": "Don't argue with me!",
+"r": "i"
+},
+{
+"sv": "Uppgifterna säger emot det som tidigare framkommit.",
+"en": "The information contradicts what had previously emerged.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-bjuda-pa",
+"sv": "bjuda på",
+"en": "treat; offer",
+"pos": "phrasal verb",
+"forms": "bjuder på, bjöd på, bjudit på",
+"level": "A2",
+"note": "“Jag bjuder!” = my treat.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag bjuder på fika!",
+"en": "Coffee's on me!",
+"r": "i"
+},
+{
+"sv": "Programmet bjuder på föreläsningar och workshops.",
+"en": "The programme offers lectures and workshops.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-bjuda-in",
+"sv": "bjuda in",
+"en": "invite",
+"pos": "phrasal verb",
+"forms": "bjuder in, bjöd in, bjudit in",
+"level": "A2",
+"note": "",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Ska vi bjuda in grannarna?",
+"en": "Shall we invite the neighbours?",
+"r": "i"
+},
+{
+"sv": "Allmänheten bjuds in att lämna synpunkter på planen.",
+"en": "The public is invited to comment on the plan.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-betala-tillbaka",
+"sv": "betala tillbaka",
+"en": "pay back, repay",
+"pos": "phrasal verb",
+"forms": "betalar tillbaka, betalade tillbaka, betalat tillbaka",
+"level": "A2",
+"note": "",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag betalar tillbaka imorgon, lovar!",
+"en": "I'll pay you back tomorrow, promise!",
+"r": "i"
+},
+{
+"sv": "Lånet ska betalas tillbaka inom tio år.",
+"en": "The loan is to be repaid within ten years.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-plocka-upp",
+"sv": "plocka upp",
+"en": "pick up",
+"pos": "phrasal verb",
+"forms": "plockar upp, plockade upp, plockat upp",
+"level": "A2",
+"note": "Pick something up; collect someone.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Kan du plocka upp mig vid stationen?",
+"en": "Can you pick me up at the station?",
+"r": "i"
+},
+{
+"sv": "Hundägare är skyldiga att plocka upp efter sina hundar.",
+"en": "Dog owners are obliged to pick up after their dogs.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-fylla-i",
+"sv": "fylla i",
+"en": "fill in",
+"pos": "phrasal verb",
+"forms": "fyller i, fyllde i, fyllt i",
+"level": "A2",
+"note": "Fill in a form.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Har du fyllt i blanketten?",
+"en": "Have you filled in the form?",
+"r": "i"
+},
+{
+"sv": "Ansökan fylls i digitalt via myndighetens webbplats.",
+"en": "The application is completed online via the agency's website.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-fylla-pa",
+"sv": "fylla på",
+"en": "top up, refill",
+"pos": "phrasal verb",
+"forms": "fyller på, fyllde på, fyllt på",
+"level": "B1",
+"note": "",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Kan jag fylla på ditt glas?",
+"en": "Can I top up your glass?",
+"r": "i"
+},
+{
+"sv": "Lagret fylls på varje vecka.",
+"en": "The stock is replenished every week.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-hitta-pa",
+"sv": "hitta på",
+"en": "make up; do (something fun)",
+"pos": "phrasal verb",
+"forms": "hittar på, hittade på, hittat på",
+"level": "B1",
+"note": "Invent a story or excuse. “Vad ska vi hitta på?” = what shall we do?",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Vad ska vi hitta på i helgen?",
+"en": "What shall we do this weekend?",
+"r": "i"
+},
+{
+"sv": "Det visade sig att vittnet hade hittat på uppgifterna.",
+"en": "It turned out that the witness had made up the information.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-kasta-bort",
+"sv": "kasta bort",
+"en": "throw away; waste",
+"pos": "phrasal verb",
+"forms": "kastar bort, kastade bort, kastat bort",
+"level": "A2",
+"note": "",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Kasta inte bort maten!",
+"en": "Don't throw the food away!",
+"r": "i"
+},
+{
+"sv": "Varje år kastas tonvis med livsmedel bort.",
+"en": "Every year, tonnes of food are thrown away.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-kasta-ut",
+"sv": "kasta ut",
+"en": "throw out, expel",
+"pos": "phrasal verb",
+"forms": "kastar ut, kastade ut, kastat ut",
+"level": "B1",
+"note": "",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Hans tjej kastade ut honom.",
+"en": "His girlfriend kicked him out.",
+"r": "i"
+},
+{
+"sv": "Ledamoten kastades ut ur partiet efter skandalen.",
+"en": "The member was expelled from the party after the scandal.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-kora-om",
+"sv": "köra om",
+"en": "overtake; redo",
+"pos": "phrasal verb",
+"forms": "kör om, körde om, kört om",
+"level": "B1",
+"note": "Overtake a car; retake an exam.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Kör inte om på höger sida!",
+"en": "Don't overtake on the right!",
+"r": "i"
+},
+{
+"sv": "Det är förbjudet att köra om vid övergångsställen.",
+"en": "It is prohibited to overtake at pedestrian crossings.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-kora-fast",
+"sv": "köra fast",
+"en": "get stuck",
+"pos": "phrasal verb",
+"forms": "kör fast, körde fast, kört fast",
+"level": "B2",
+"note": "Literally (a car in snow) and figuratively.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag har kört fast i uppsatsen.",
+"en": "I'm stuck on my essay.",
+"r": "i"
+},
+{
+"sv": "Förhandlingarna har kört fast i frågan om löner.",
+"en": "The negotiations have stalled over wages.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-lamna-in",
+"sv": "lämna in",
+"en": "hand in, submit",
+"pos": "phrasal verb",
+"forms": "lämnar in, lämnade in, lämnat in",
+"level": "A2",
+"note": "",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Har du lämnat in uppsatsen?",
+"en": "Have you handed in your essay?",
+"r": "i"
+},
+{
+"sv": "Ansökan ska lämnas in senast den 15 april.",
+"en": "The application must be submitted by 15 April.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-lamna-tillbaka",
+"sv": "lämna tillbaka",
+"en": "return",
+"pos": "phrasal verb",
+"forms": "lämnar tillbaka, lämnade tillbaka, lämnat tillbaka",
+"level": "A2",
+"note": "",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Glöm inte att lämna tillbaka boken.",
+"en": "Don't forget to return the book.",
+"r": "i"
+},
+{
+"sv": "Utrustningen ska lämnas tillbaka i samma skick.",
+"en": "The equipment must be returned in the same condition.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-lamna-over",
+"sv": "lämna över",
+"en": "hand over",
+"pos": "phrasal verb",
+"forms": "lämnar över, lämnade över, lämnat över",
+"level": "B1",
+"note": "",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Kan du lämna över nycklarna till Sara?",
+"en": "Can you hand the keys over to Sara?",
+"r": "i"
+},
+{
+"sv": "Utredningen lämnades över till justitieministern i går.",
+"en": "The report was handed over to the Minister for Justice yesterday.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-logga-in",
+"sv": "logga in",
+"en": "log in",
+"pos": "phrasal verb",
+"forms": "loggar in, loggade in, loggat in",
+"level": "A2",
+"note": "Opposite: “logga ut”.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag kan inte logga in!",
+"en": "I can't log in!",
+"r": "i"
+},
+{
+"sv": "Logga in med BankID för att se dina ärenden.",
+"en": "Log in with BankID to see your cases.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-ringa-upp",
+"sv": "ringa upp",
+"en": "call (back)",
+"pos": "phrasal verb",
+"forms": "ringer upp, ringde upp, ringt upp",
+"level": "A2",
+"note": "Call someone, often back after a missed call.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag ringer upp dig om fem.",
+"en": "I'll call you back in five.",
+"r": "i"
+},
+{
+"sv": "En handläggare ringer upp dig inom två arbetsdagar.",
+"en": "A case officer will call you back within two working days.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-skjuta-upp",
+"sv": "skjuta upp",
+"en": "postpone; launch",
+"pos": "phrasal verb",
+"forms": "skjuter upp, sköt upp, skjutit upp",
+"level": "B1",
+"note": "Postpone something; launch a rocket.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Vi får skjuta upp festen.",
+"en": "We'll have to postpone the party.",
+"r": "i"
+},
+{
+"sv": "Mötet har skjutits upp till nästa vecka.",
+"en": "The meeting has been postponed until next week.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-springa-pa",
+"sv": "springa på",
+"en": "bump into",
+"pos": "phrasal verb",
+"forms": "springer på, sprang på, sprungit på",
+"level": "B2",
+"note": "Meet someone by chance. Mostly spoken.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag sprang på Johan på Ica!",
+"en": "I bumped into Johan at the supermarket!",
+"r": "i"
+},
+{
+"sv": "Hon sprang på en gammal klasskamrat på flygplatsen.",
+"en": "She ran into an old classmate at the airport.",
+"r": "n"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-stota-pa",
+"sv": "stöta på",
+"en": "come across, encounter",
+"pos": "phrasal verb",
+"forms": "stöter på, stötte på, stött på",
+"level": "B2",
+"note": "Encounter problems or people.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Om du stöter på problem, ring mig.",
+"en": "If you run into problems, call me.",
+"r": "i"
+},
+{
+"sv": "Projektet stötte på oväntade tekniska svårigheter.",
+"en": "The project encountered unexpected technical difficulties.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-vanja-sig-vid",
+"sv": "vänja sig vid",
+"en": "get used to",
+"pos": "phrasal verb",
+"forms": "vänjer sig vid, vande sig vid, vant sig vid",
+"level": "B1",
+"note": "Reflexive: jag vänjer mig, du vänjer dig.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag har aldrig vant mig vid mörkret i november.",
+"en": "I've never got used to the darkness in November.",
+"r": "i"
+},
+{
+"sv": "Det tar tid för nyanlända elever att vänja sig vid ett nytt skolsystem.",
+"en": "It takes time for newly arrived pupils to get used to a new school system.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-vaxa-upp",
+"sv": "växa upp",
+"en": "grow up",
+"pos": "phrasal verb",
+"forms": "växer upp, växte upp, vuxit upp",
+"level": "A2",
+"note": "",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Var växte du upp?",
+"en": "Where did you grow up?",
+"r": "i"
+},
+{
+"sv": "Allt fler barn växer upp i storstadsregioner.",
+"en": "More and more children are growing up in metropolitan areas.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-kla-pa-sig",
+"sv": "klä på sig",
+"en": "get dressed",
+"pos": "phrasal verb",
+"forms": "klär på sig, klädde på sig, klätt på sig",
+"level": "A2",
+"note": "Opposite: “klä av sig”. Dress up in a costume: “klä ut sig”.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Klä på dig nu, vi är sena!",
+"en": "Get dressed now, we're late!",
+"r": "i"
+},
+{
+"sv": "Personalen hjälper de boende att klä på sig.",
+"en": "Staff help the residents get dressed.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-kla-ut-sig",
+"sv": "klä ut sig",
+"en": "dress up (in costume)",
+"pos": "phrasal verb",
+"forms": "klär ut sig, klädde ut sig, klätt ut sig",
+"level": "B1",
+"note": "",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Vad ska du klä ut dig till?",
+"en": "What are you dressing up as?",
+"r": "i"
+},
+{
+"sv": "Barnen klär ut sig till påskkärringar på skärtorsdagen.",
+"en": "The children dress up as Easter witches on Maundy Thursday.",
+"r": "n"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-ata-upp",
+"sv": "äta upp",
+"en": "eat up, finish",
+"pos": "phrasal verb",
+"forms": "äter upp, åt upp, ätit upp",
+"level": "A2",
+"note": "Finish the food; figuratively, use up.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Ät upp maten nu!",
+"en": "Finish your food now!",
+"r": "i"
+},
+{
+"sv": "Merparten av vinsten äts upp av ökade kostnader.",
+"en": "Most of the profit is eaten up by higher costs.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-gora-slut",
+"sv": "göra slut",
+"en": "break up; use up",
+"pos": "phrasal verb",
+"forms": "gör slut, gjorde slut, gjort slut",
+"level": "B1",
+"note": "“Göra slut med någon” = break up. “Göra slut på” = use up.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Hon gjorde slut med honom i går.",
+"en": "She broke up with him yesterday.",
+"r": "i"
+},
+{
+"sv": "Hushållet hade gjort slut på sina besparingar.",
+"en": "The household had used up its savings.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-gora-om",
+"sv": "göra om",
+"en": "redo; convert",
+"pos": "phrasal verb",
+"forms": "gör om, gjorde om, gjort om",
+"level": "B1",
+"note": "Do something again; convert a room or building.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Kan jag göra om provet?",
+"en": "Can I retake the test?",
+"r": "i"
+},
+{
+"sv": "Lokalen ska göras om till bostäder.",
+"en": "The premises are to be converted into housing.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-gora-sig-av-med",
+"sv": "göra sig av med",
+"en": "get rid of",
+"pos": "phrasal verb",
+"forms": "gör sig av med, gjorde sig av med, gjort sig av med",
+"level": "B2",
+"note": "",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag måste göra mig av med gamla kläder.",
+"en": "I need to get rid of some old clothes.",
+"r": "i"
+},
+{
+"sv": "Företaget vill göra sig av med olönsamma verksamheter.",
+"en": "The company wants to divest unprofitable operations.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-gora-upp",
+"sv": "göra upp",
+"en": "settle; make (a plan)",
+"pos": "phrasal verb",
+"forms": "gör upp, gjorde upp, gjort upp",
+"level": "B2",
+"note": "Settle a dispute or a bill; “göra upp en plan” = make a plan.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Vi gör upp om notan sen.",
+"en": "We'll sort out the bill later.",
+"r": "i"
+},
+{
+"sv": "Parterna gjorde upp i godo.",
+"en": "The parties settled amicably.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-ha-pa-sig",
+"sv": "ha på sig",
+"en": "wear; have (time)",
+"pos": "phrasal verb",
+"forms": "har på sig, hade på sig, haft på sig",
+"level": "A2",
+"note": "Wear clothes. “Ha tre dagar på sig” = have three days to do something.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Vad ska du ha på dig?",
+"en": "What are you wearing?",
+"r": "i"
+},
+{
+"sv": "Sökande har två veckor på sig att komplettera ansökan.",
+"en": "Applicants have two weeks to complete their application.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-ha-kvar",
+"sv": "ha kvar",
+"en": "still have, keep",
+"pos": "phrasal verb",
+"forms": "har kvar, hade kvar, haft kvar",
+"level": "A2",
+"note": "",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Har du kvar min tröja?",
+"en": "Do you still have my jumper?",
+"r": "i"
+},
+{
+"sv": "Hyresgästen har rätt att ha kvar lägenheten.",
+"en": "The tenant has the right to keep the flat.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-ha-rad-med",
+"sv": "ha råd med",
+"en": "afford",
+"pos": "phrasal verb",
+"forms": "har råd med, hade råd med, haft råd med",
+"level": "B1",
+"note": "",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag har inte råd med en ny mobil.",
+"en": "I can't afford a new phone.",
+"r": "i"
+},
+{
+"sv": "Allt färre hushåll har råd med en bostad i innerstaden.",
+"en": "Fewer and fewer households can afford a home in the city centre.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-hoppa-av",
+"sv": "hoppa av",
+"en": "drop out; withdraw",
+"pos": "phrasal verb",
+"forms": "hoppar av, hoppade av, hoppat av",
+"level": "B1",
+"note": "Quit a course; jump off a vehicle; defect.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Han hoppade av plugget efter ett år.",
+"en": "He dropped out of uni after a year.",
+"r": "i"
+},
+{
+"sv": "Kandidaten hoppade av valrörelsen i sista stund.",
+"en": "The candidate withdrew from the campaign at the last minute.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-hoppa-over",
+"sv": "hoppa över",
+"en": "skip",
+"pos": "phrasal verb",
+"forms": "hoppar över, hoppade över, hoppat över",
+"level": "B1",
+"note": "",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag hoppar över frukosten idag.",
+"en": "I'm skipping breakfast today.",
+"r": "i"
+},
+{
+"sv": "Fråga 4 kan hoppas över om den inte är tillämplig.",
+"en": "Question 4 may be skipped if it does not apply.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-halsa-pa",
+"sv": "hälsa på",
+"en": "visit; greet",
+"pos": "phrasal verb",
+"forms": "hälsar på, hälsade på, hälsat på",
+"level": "A2",
+"note": "Stress on “på” = visit. Unstressed, “hälsa på någon” = say hello to someone.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Kom och hälsa på oss i sommar!",
+"en": "Come and visit us this summer!",
+"r": "i"
+},
+{
+"sv": "Anhöriga får hälsa på mellan klockan 10 och 19.",
+"en": "Relatives may visit between 10 a.m. and 7 p.m.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-kliva-av",
+"sv": "kliva av",
+"en": "get off; step down",
+"pos": "phrasal verb",
+"forms": "kliver av, klev av, klivit av",
+"level": "B1",
+"note": "Get off transport; resign from a post.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Kliv av vid Odenplan.",
+"en": "Get off at Odenplan.",
+"r": "i"
+},
+{
+"sv": "Partiledaren kliver av efter valförlusten.",
+"en": "The party leader is stepping down after the election defeat.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-lana-ut",
+"sv": "låna ut",
+"en": "lend",
+"pos": "phrasal verb",
+"forms": "lånar ut, lånade ut, lånat ut",
+"level": "A2",
+"note": "“Låna” = borrow; “låna ut” = lend.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Kan du låna ut din cykel?",
+"en": "Could you lend me your bike?",
+"r": "i"
+},
+{
+"sv": "Biblioteket lånar ut e-böcker kostnadsfritt.",
+"en": "The library lends e-books free of charge.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-lara-kanna",
+"sv": "lära känna",
+"en": "get to know",
+"pos": "phrasal verb",
+"forms": "lär känna, lärde känna, lärt känna",
+"level": "A2",
+"note": "",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Vi lärde känna varandra på jobbet.",
+"en": "We got to know each other at work.",
+"r": "i"
+},
+{
+"sv": "Mentorsprogrammet hjälper nya medarbetare att lära känna organisationen.",
+"en": "The mentoring programme helps new staff get to know the organisation.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-passa-pa",
+"sv": "passa på",
+"en": "take the opportunity",
+"pos": "phrasal verb",
+"forms": "passar på, passade på, passat på",
+"level": "B1",
+"note": "“Passa på att …” = take the chance to …",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Passa på att sola nu!",
+"en": "Make the most of the sun now!",
+"r": "i"
+},
+{
+"sv": "Vi passar på att tacka alla som har bidragit.",
+"en": "We take this opportunity to thank everyone who has contributed.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-passa-in",
+"sv": "passa in",
+"en": "fit in",
+"pos": "phrasal verb",
+"forms": "passar in, passade in, passat in",
+"level": "B1",
+"note": "",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag kände att jag inte passade in.",
+"en": "I felt like I didn't fit in.",
+"r": "i"
+},
+{
+"sv": "Byggnaden ska passa in i den befintliga miljön.",
+"en": "The building must fit into the existing surroundings.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-rakna-med",
+"sv": "räkna med",
+"en": "count on; expect",
+"pos": "phrasal verb",
+"forms": "räknar med, räknade med, räknat med",
+"level": "B1",
+"note": "",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Du kan räkna med mig!",
+"en": "You can count on me!",
+"r": "i"
+},
+{
+"sv": "Myndigheten räknar med längre handläggningstider i höst.",
+"en": "The agency expects longer processing times this autumn.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-rakna-ut",
+"sv": "räkna ut",
+"en": "work out, calculate",
+"pos": "phrasal verb",
+"forms": "räknar ut, räknade ut, räknat ut",
+"level": "B1",
+"note": "",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag har räknat ut att vi sparar tusen i månaden.",
+"en": "I've worked out that we save a thousand a month.",
+"r": "i"
+},
+{
+"sv": "Pensionen räknas ut utifrån livsinkomsten.",
+"en": "The pension is calculated on the basis of lifetime earnings.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-stalla-upp",
+"sv": "ställa upp",
+"en": "help out; take part; stand (for election)",
+"pos": "phrasal verb",
+"forms": "ställer upp, ställde upp, ställt upp",
+"level": "B1",
+"note": "“Ställa upp för någon” = be there for someone. Also: compete, or run in an election.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Tack för att du ställde upp!",
+"en": "Thanks for helping out!",
+"r": "i"
+},
+{
+"sv": "Hon ställer upp i valet till kommunfullmäktige.",
+"en": "She is standing in the election to the municipal council.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-stalla-in",
+"sv": "ställa in",
+"en": "cancel; adjust",
+"pos": "phrasal verb",
+"forms": "ställer in, ställde in, ställt in",
+"level": "B1",
+"note": "Cancel an event; adjust a setting.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "De ställde in konserten, typ i sista sekund.",
+"en": "They cancelled the concert, like, at the last second.",
+"r": "i"
+},
+{
+"sv": "Avgången ställs in på grund av tekniskt fel.",
+"en": "The departure is cancelled due to a technical fault.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-stalla-till",
+"sv": "ställa till",
+"en": "cause (trouble)",
+"pos": "phrasal verb",
+"forms": "ställer till, ställde till, ställt till",
+"level": "C1",
+"note": "“Ställa till med problem” = cause problems. “Ställa till det för sig” = get yourself into a mess.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Nu har du ställt till det för dig.",
+"en": "Now you've got yourself into a mess.",
+"r": "i"
+},
+{
+"sv": "Stormen ställde till med stora problem i tågtrafiken.",
+"en": "The storm caused major disruption to rail traffic.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-stryka-under",
+"sv": "stryka under",
+"en": "underline; stress",
+"pos": "phrasal verb",
+"forms": "stryker under, strök under, strukit under",
+"level": "C1",
+"note": "Literally underline; in formal language, emphasise a point.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Stryk under de viktigaste orden.",
+"en": "Underline the most important words.",
+"r": "i"
+},
+{
+"sv": "Rapporten stryker under behovet av fler lärare.",
+"en": "The report underlines the need for more teachers.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-sticka-ut",
+"sv": "sticka ut",
+"en": "stand out",
+"pos": "phrasal verb",
+"forms": "sticker ut, stack ut, stuckit ut",
+"level": "B2",
+"note": "“Sticka ut” = stand out. “Sticka” on its own (informal) = leave.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Han vill alltid sticka ut.",
+"en": "He always wants to stand out.",
+"r": "i"
+},
+{
+"sv": "Sverige sticker ut i internationella jämförelser.",
+"en": "Sweden stands out in international comparisons.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-sticka-ivag",
+"sv": "sticka iväg",
+"en": "pop out, take off",
+"pos": "phrasal verb",
+"forms": "sticker iväg, stack iväg, stuckit iväg",
+"level": "B2",
+"note": "Informal: leave, often quickly.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag sticker iväg till affären en sväng.",
+"en": "I'm popping out to the shop.",
+"r": "i"
+},
+{
+"sv": "Han stack iväg utan att säga hej då.",
+"en": "He took off without saying goodbye.",
+"r": "n"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-titta-in",
+"sv": "titta in",
+"en": "drop in",
+"pos": "phrasal verb",
+"forms": "tittar in, tittade in, tittat in",
+"level": "B1",
+"note": "A short visit. “Titta förbi” means the same.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Titta in när du har vägarna förbi!",
+"en": "Drop by when you're in the area!",
+"r": "i"
+},
+{
+"sv": "Ministern tittade in på mässan under förmiddagen.",
+"en": "The minister dropped in at the fair in the morning.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-vara-med",
+"sv": "vara med",
+"en": "take part; be in",
+"pos": "phrasal verb",
+"forms": "är med, var med, varit med",
+"level": "A2",
+"note": "“Är du med?” = are you in? / are you following?",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Är du med?",
+"en": "Are you in?",
+"r": "i"
+},
+{
+"sv": "Över tusen personer var med i studien.",
+"en": "More than a thousand people took part in the study.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-vara-med-om",
+"sv": "vara med om",
+"en": "experience, go through",
+"pos": "phrasal verb",
+"forms": "är med om, var med om, varit med om",
+"level": "B1",
+"note": "Experience something, often something dramatic.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Du anar inte vad jag var med om i går!",
+"en": "You won't believe what happened to me yesterday!",
+"r": "i"
+},
+{
+"sv": "Många av de drabbade har varit med om traumatiska händelser.",
+"en": "Many of those affected have been through traumatic events.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-aka-dit",
+"sv": "åka dit",
+"en": "get caught",
+"pos": "phrasal verb",
+"forms": "åker dit, åkte dit, åkt dit",
+"level": "C1",
+"note": "Informal: get caught doing something wrong.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Han åkte dit för fortkörning.",
+"en": "He got caught speeding.",
+"r": "i"
+},
+{
+"sv": "Den som fuskar på provet riskerar att åka dit.",
+"en": "Anyone who cheats on the test risks getting caught.",
+"r": "n"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-aka-pa",
+"sv": "åka på",
+"en": "catch (an illness), get hit with",
+"pos": "phrasal verb",
+"forms": "åker på, åkte på, åkt på",
+"level": "C1",
+"note": "Informal: “åka på en förkylning”, “åka på böter”.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag har åkt på en förkylning.",
+"en": "I've caught a cold.",
+"r": "i"
+},
+{
+"sv": "Bilägaren åkte på böter för felparkering.",
+"en": "The car owner got a fine for illegal parking.",
+"r": "n"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-byta-om",
+"sv": "byta om",
+"en": "change (clothes)",
+"pos": "phrasal verb",
+"forms": "byter om, bytte om, bytt om",
+"level": "A2",
+"note": "",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag ska bara byta om.",
+"en": "I'm just going to get changed.",
+"r": "i"
+},
+{
+"sv": "Omklädningsrum finns för den som vill byta om.",
+"en": "Changing rooms are available for anyone who wants to change.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-byta-ut",
+"sv": "byta ut",
+"en": "replace",
+"pos": "phrasal verb",
+"forms": "byter ut, bytte ut, bytt ut",
+"level": "B1",
+"note": "",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag måste byta ut batteriet.",
+"en": "I need to replace the battery.",
+"r": "i"
+},
+{
+"sv": "Gamla fönster byts ut mot energieffektiva.",
+"en": "Old windows are being replaced with energy-efficient ones.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-dra-igang",
+"sv": "dra igång",
+"en": "kick off, get going",
+"pos": "phrasal verb",
+"forms": "drar igång, drog igång, dragit igång",
+"level": "B2",
+"note": "Informal for start.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Ska vi dra igång?",
+"en": "Shall we get going?",
+"r": "i"
+},
+{
+"sv": "Festen drog igång vid nio.",
+"en": "The party got going at nine.",
+"r": "n"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-dra-ut-pa-tiden",
+"sv": "dra ut på tiden",
+"en": "drag on",
+"pos": "phrasal verb",
+"forms": "drar ut på tiden, drog ut på tiden, dragit ut på tiden",
+"level": "C1",
+"note": "Fixed expression: take longer than expected.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Mötet drog ut på tiden.",
+"en": "The meeting dragged on.",
+"r": "i"
+},
+{
+"sv": "Processen har dragit ut på tiden på grund av överklaganden.",
+"en": "The process has been delayed by appeals.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-dra-over",
+"sv": "dra över",
+"en": "run over (time or budget)",
+"pos": "phrasal verb",
+"forms": "drar över, drog över, dragit över",
+"level": "B2",
+"note": "",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Förlåt, jag drog över tiden.",
+"en": "Sorry, I ran over time.",
+"r": "i"
+},
+{
+"sv": "Projektet drog över budgeten med 40 procent.",
+"en": "The project went 40 per cent over budget.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-dra-sig-for",
+"sv": "dra sig för",
+"en": "hesitate, be reluctant",
+"pos": "phrasal verb",
+"forms": "drar sig för, drog sig för, dragit sig för",
+"level": "C1",
+"note": "Put off doing something you don't want to do.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag drar mig för att ringa honom.",
+"en": "I'm putting off calling him.",
+"r": "i"
+},
+{
+"sv": "Många drar sig för att söka vård.",
+"en": "Many people are reluctant to seek care.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-fa-syn-pa",
+"sv": "få syn på",
+"en": "catch sight of, spot",
+"pos": "phrasal verb",
+"forms": "får syn på, fick syn på, fått syn på",
+"level": "B1",
+"note": "",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag fick syn på henne i folkmassan.",
+"en": "I spotted her in the crowd.",
+"r": "i"
+},
+{
+"sv": "Vittnet fick syn på en person som sprang från platsen.",
+"en": "The witness saw a person running from the scene.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-fa-tag-pa",
+"sv": "få tag på",
+"en": "get hold of",
+"pos": "phrasal verb",
+"forms": "får tag på, fick tag på, fått tag på",
+"level": "B1",
+"note": "Reach someone, or manage to find something.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag får inte tag på honom!",
+"en": "I can't get hold of him!",
+"r": "i"
+},
+{
+"sv": "Det är svårt att få tag på kvalificerad personal.",
+"en": "It is hard to find qualified staff.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-fa-ihop",
+"sv": "få ihop",
+"en": "put together; make work",
+"pos": "phrasal verb",
+"forms": "får ihop, fick ihop, fått ihop",
+"level": "B2",
+"note": "“Få ihop det” = make it all work.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Hur får du ihop jobb och plugg?",
+"en": "How do you juggle work and studies?",
+"r": "i"
+},
+{
+"sv": "Många ensamstående har svårt att få ihop ekonomin.",
+"en": "Many single parents struggle to make ends meet.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-fa-for-sig",
+"sv": "få för sig",
+"en": "get it into one's head",
+"pos": "phrasal verb",
+"forms": "får för sig, fick för sig, fått för sig",
+"level": "C1",
+"note": "Get an odd idea or belief.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Hon har fått för sig att alla hatar henne.",
+"en": "She's got it into her head that everyone hates her.",
+"r": "i"
+},
+{
+"sv": "Han fick för sig att lära sig japanska på en månad.",
+"en": "He took it into his head to learn Japanese in a month.",
+"r": "n"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-folja-med",
+"sv": "följa med",
+"en": "come along; keep up",
+"pos": "phrasal verb",
+"forms": "följer med, följde med, följt med",
+"level": "A2",
+"note": "",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Får jag följa med?",
+"en": "Can I come with you?",
+"r": "i"
+},
+{
+"sv": "Följ med i utvecklingen via vårt nyhetsbrev.",
+"en": "Keep up with developments via our newsletter.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-folja-upp",
+"sv": "följa upp",
+"en": "follow up",
+"pos": "phrasal verb",
+"forms": "följer upp, följde upp, följt upp",
+"level": "B2",
+"note": "",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag följer upp med ett mejl.",
+"en": "I'll follow up with an email.",
+"r": "i"
+},
+{
+"sv": "Resultaten följs upp årligen.",
+"en": "The results are followed up annually.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-glomma-bort",
+"sv": "glömma bort",
+"en": "forget (completely)",
+"pos": "phrasal verb",
+"forms": "glömmer bort, glömde bort, glömt bort",
+"level": "A2",
+"note": "“Bort” stresses that it slipped your mind completely.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag glömde bort att ringa!",
+"en": "I totally forgot to call!",
+"r": "i"
+},
+{
+"sv": "Den historiska bakgrunden glöms ofta bort i debatten.",
+"en": "The historical background is often forgotten in the debate.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-hinna-med",
+"sv": "hinna med",
+"en": "have time for; keep up",
+"pos": "phrasal verb",
+"forms": "hinner med, hann med, hunnit med",
+"level": "B1",
+"note": "Fit something in; catch a train in time.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag hinner inte med allt!",
+"en": "I don't have time for everything!",
+"r": "i"
+},
+{
+"sv": "Vården hinner inte med de ökade behoven.",
+"en": "Health care cannot keep up with the growing needs.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-hinna-ikapp",
+"sv": "hinna ikapp",
+"en": "catch up with",
+"pos": "phrasal verb",
+"forms": "hinner ikapp, hann ikapp, hunnit ikapp",
+"level": "B2",
+"note": "",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Gå före, jag hinner ikapp!",
+"en": "Go ahead, I'll catch up!",
+"r": "i"
+},
+{
+"sv": "Lönerna har ännu inte hunnit ikapp inflationen.",
+"en": "Wages have not yet caught up with inflation.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-jobba-over",
+"sv": "jobba över",
+"en": "work late, work overtime",
+"pos": "phrasal verb",
+"forms": "jobbar över, jobbade över, jobbat över",
+"level": "B1",
+"note": "Informal for “arbeta övertid”.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag måste jobba över ikväll.",
+"en": "I have to work late tonight.",
+"r": "i"
+},
+{
+"sv": "Hon jobbade över nästan varje dag i december.",
+"en": "She worked late almost every day in December.",
+"r": "n"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-koppla-av",
+"sv": "koppla av",
+"en": "relax, unwind",
+"pos": "phrasal verb",
+"forms": "kopplar av, kopplade av, kopplat av",
+"level": "B1",
+"note": "",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag ska bara koppla av i helgen.",
+"en": "I'm just going to relax this weekend.",
+"r": "i"
+},
+{
+"sv": "Gästerna kan koppla av i hotellets spa.",
+"en": "Guests can unwind in the hotel spa.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-leta-upp",
+"sv": "leta upp",
+"en": "track down, find",
+"pos": "phrasal verb",
+"forms": "letar upp, letade upp, letat upp",
+"level": "B1",
+"note": "",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag letade upp hans gamla adress.",
+"en": "I tracked down his old address.",
+"r": "i"
+},
+{
+"sv": "Forskarna lyckades leta upp samtliga deltagare.",
+"en": "The researchers managed to trace all the participants.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-packa-upp",
+"sv": "packa upp",
+"en": "unpack",
+"pos": "phrasal verb",
+"forms": "packar upp, packade upp, packat upp",
+"level": "A2",
+"note": "",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag har inte packat upp än.",
+"en": "I haven't unpacked yet.",
+"r": "i"
+},
+{
+"sv": "Varorna packas upp och kontrolleras vid ankomst.",
+"en": "The goods are unpacked and checked on arrival.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-rensa-ut",
+"sv": "rensa ut",
+"en": "clear out",
+"pos": "phrasal verb",
+"forms": "rensar ut, rensade ut, rensat ut",
+"level": "B2",
+"note": "",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag rensade ut garderoben i helgen.",
+"en": "I cleared out my wardrobe at the weekend.",
+"r": "i"
+},
+{
+"sv": "Inaktiva konton rensas ut efter två år.",
+"en": "Inactive accounts are deleted after two years.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-rycka-in",
+"sv": "rycka in",
+"en": "step in, help out",
+"pos": "phrasal verb",
+"forms": "rycker in, ryckte in, ryckt in",
+"level": "B2",
+"note": "",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Kan du rycka in och jobba på lördag?",
+"en": "Can you step in and work on Saturday?",
+"r": "i"
+},
+{
+"sv": "Staten fick rycka in med stödpaket.",
+"en": "The state had to step in with support packages.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-smalta-in",
+"sv": "smälta in",
+"en": "blend in",
+"pos": "phrasal verb",
+"forms": "smälter in, smälte in, smält in",
+"level": "C1",
+"note": "",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Han försöker smälta in bland de andra.",
+"en": "He's trying to blend in with the others.",
+"r": "i"
+},
+{
+"sv": "Tillbyggnaden ska smälta in i omgivningen.",
+"en": "The extension must blend in with its surroundings.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-spela-in",
+"sv": "spela in",
+"en": "record",
+"pos": "phrasal verb",
+"forms": "spelar in, spelade in, spelat in",
+"level": "B1",
+"note": "",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Vi spelade in en video.",
+"en": "We recorded a video.",
+"r": "i"
+},
+{
+"sv": "Samtalet kan komma att spelas in i utbildningssyfte.",
+"en": "This call may be recorded for training purposes.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-stiga-pa",
+"sv": "stiga på",
+"en": "get on; come in",
+"pos": "phrasal verb",
+"forms": "stiger på, steg på, stigit på",
+"level": "B1",
+"note": "“Stig på!” = come in (polite, a little old-fashioned).",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Stig på, stig på!",
+"en": "Come in, come in!",
+"r": "i"
+},
+{
+"sv": "Resenärer får stiga på först när bussen har stannat helt.",
+"en": "Passengers may board only when the bus has come to a complete stop.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-tacka-nej",
+"sv": "tacka nej",
+"en": "decline, say no",
+"pos": "phrasal verb",
+"forms": "tackar nej, tackade nej, tackat nej",
+"level": "B1",
+"note": "A polite no. The opposite is “tacka ja”.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag tackade nej till festen.",
+"en": "I said no to the party.",
+"r": "i"
+},
+{
+"sv": "Hon tackade nej till erbjudandet om en ministerpost.",
+"en": "She declined the offer of a ministerial post.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-tappa-bort",
+"sv": "tappa bort",
+"en": "lose, misplace",
+"pos": "phrasal verb",
+"forms": "tappar bort, tappade bort, tappat bort",
+"level": "A2",
+"note": "",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag har tappat bort mina nycklar.",
+"en": "I've lost my keys.",
+"r": "i"
+},
+{
+"sv": "Kunder som har tappat bort sitt kort bör spärra det omedelbart.",
+"en": "Customers who have lost their card should block it immediately.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-andra-sig",
+"sv": "ändra sig",
+"en": "change one's mind",
+"pos": "phrasal verb",
+"forms": "ändrar sig, ändrade sig, ändrat sig",
+"level": "B1",
+"note": "",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag har ändrat mig, jag följer med.",
+"en": "I've changed my mind, I'm coming.",
+"r": "i"
+},
+{
+"sv": "Flera ledamöter ändrade sig efter debatten.",
+"en": "Several members changed their minds after the debate.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-ringa-in",
+"sv": "ringa in",
+"en": "pinpoint; call in",
+"pos": "phrasal verb",
+"forms": "ringer in, ringde in, ringt in",
+"level": "C1",
+"note": "Define something precisely; call in to a radio show.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Ring in till programmet och tyck till!",
+"en": "Call the show and have your say!",
+"r": "i"
+},
+{
+"sv": "Utredningen ska ringa in de största riskerna.",
+"en": "The inquiry is to pinpoint the main risks.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-tycka-till",
+"sv": "tycka till",
+"en": "have your say",
+"pos": "phrasal verb",
+"forms": "tycker till, tyckte till, tyckt till",
+"level": "B2",
+"note": "Give your opinion. Common and fairly informal.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Alla får tycka till!",
+"en": "Everyone gets to have a say!",
+"r": "i"
+},
+{
+"sv": "Medborgarna bjuds in att tycka till om den nya parken.",
+"en": "Residents are invited to give their views on the new park.",
+"r": "f"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "pv-tanda-pa",
+"sv": "tända på",
+"en": "be into, get excited about",
+"pos": "phrasal verb",
+"forms": "tänder på, tände på, tänt på",
+"level": "C1",
+"note": "Informal: get excited by something, be really into it.",
+"pack": "phrasal",
+"examples": [
+{
+"sv": "Jag tänder verkligen på den idén.",
+"en": "I'm really into that idea.",
+"r": "i"
+},
+{
+"sv": "Publiken tände på direkt när bandet började spela.",
+"en": "The audience came alive as soon as the band started playing.",
+"r": "n"
+}
+],
+"source": "wordsv"
+}
+]
