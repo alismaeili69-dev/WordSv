@@ -99,7 +99,8 @@ const SIZES = [17, 19, 21, 23];
 function storyHTML(s) {
   const { esc } = ctx;
   return s.paras.map((para) => {
-    const html = esc(para).replace(/\*\*(.+?)\*\*/g, (_, w) => `<b class="pw" data-w="${w.toLowerCase()}" tabindex="0" role="button">${w}</b>`);
+    const html = esc(para).replace(/\*\*(.+?)\*\*/g, (_, w) => `<b class="pw" data-w="${w.toLowerCase()}" tabindex="0" role="button">${w}</b>`)
+      .replace(/\*([^*]+?)\*/g, '<i>$1</i>'); // notes, letters and signs
     return `<p${para.startsWith('–') ? ' class="line"' : ''}>${html}</p>`;
   }).join('');
 }
@@ -206,7 +207,7 @@ function sentenceWith(s, form) {
     if (!para.toLowerCase().includes(mark)) continue; // the place where the word is bolded
     const parts = para.replace(/^–\s*/, '').split(/(?<=[.!?…])\s+/);
     const hit = parts.find((x) => x.toLowerCase().includes(mark)) || para;
-    return hit.replace(/\*\*/g, '').trim();
+    return hit.replace(/\*/g, '').trim();
   }
   return '';
 }
