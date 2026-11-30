@@ -269,6 +269,7 @@ function openPop(el, s) {
       if (row) row.outerHTML = '<span class="wl-has" aria-label="In your words">✓</span>';
     }
   };
+  pop._top = document.getElementById('view')?.scrollTop ?? 0;
   if (navigator.vibrate) navigator.vibrate(8);
 }
 
@@ -297,7 +298,9 @@ function wireWords(view, s) {
     if (el && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); openPop(el, s); }
   });
   view.addEventListener('pointerdown', (e) => { if (pop && !e.target.closest('.word-pop, .pw')) closePop(); }, { capture: true });
-  view.addEventListener('scroll', () => { if (pop) closePop(); }, { passive: true });
+  // the popup sits inside the page and moves with the text, so small layout nudges
+  // (a toast, the header updating) shouldn't close it; scrolling away does
+  view.addEventListener('scroll', () => { if (pop && Math.abs(view.scrollTop - (pop._top ?? view.scrollTop)) > 90) closePop(); }, { passive: true });
 }
 
 // ---------- read aloud ----------
