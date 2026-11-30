@@ -8,6 +8,7 @@ import * as social from './social.js';
 import { BADGES, newlyEarned, badgeById, wordOfDay } from './badges.js';
 import { pageTransition, closeOverlay, fadeAway, SPEAKER_SVG } from './motion.js';
 import { exerciseFor, gapFor, checkAnswer } from './practice.js';
+import { initPages, renderPages, leavePages } from './pages.js';
 import { initMoments, renderMoments, openComposer, refresh as refreshMoments, resetMoments, socialCounts } from './moments-ui.js';
 
 const view = document.getElementById('view');
@@ -69,6 +70,7 @@ function badgeContext() {
     friends: c.friends || 0,
     momentsPosted: c.momentsPosted || 0,
     wotdAdded: c.wotdAdded || 0,
+    pagesRead: Object.keys((state.settings.pages || {}).read || {}).length,
   };
 }
 
@@ -1472,16 +1474,17 @@ function toast(msg) {
   setTimeout(() => fadeAway(t), 1900);
 }
 
-const TAB_ORDER = ['learn', 'review', 'moments', 'words', 'me', 'settings'];
+const TAB_ORDER = ['learn', 'review', 'pages', 'moments', 'words', 'me', 'settings'];
 function go(t) {
   if (t === 'stats') t = 'me';
   const from = TAB_ORDER.indexOf(tab), to = TAB_ORDER.indexOf(t);
   const switching = from !== to && view.childElementCount > 0;
   const render = () => {
+    if (tab === 'pages' && t !== 'pages') leavePages();
     tab = t;
     updateChrome();
     view.scrollTop = 0;
-    ({ learn: renderLearn, review: renderReview, moments: () => renderMoments(view), words: renderWords, me: renderMe, settings: renderSettings })[t]();
+    ({ learn: renderLearn, review: renderReview, pages: () => renderPages(view), moments: () => renderMoments(view), words: renderWords, me: renderMe, settings: renderSettings })[t]();
     // the page itself slides in, so the card shouldn't also rise from the deck
     if (switching) view.querySelectorAll('.stack').forEach((s) => s.classList.add('settled'));
   };
@@ -1522,6 +1525,35 @@ async function init() {
   // Count reviews already done today (so the daily limit survives reloads)
   const today = todayStr();
   session.reviewedToday = Object.values(state.progress).filter((c) => c.last === today).length;
+  initPages({
+    state: () => state, persist, esc, speak, toast, SPEAKER_SVG, today: todayStr,
+    currentTab: () => tab,
+    transition: (fn, dir) => pageTransition(fn, dir),
+    hasWord: (g) => {
+      if (g.id && state.progress[g.id]) return true;
+      const own = ownWords().find((w) => w.sv.toLowerCase() === g.l.toLowerCase());
+      return !!(own && state.progress[own.id]);
+    },
+    // add a word from a story: the bank card when the word is in the bank, otherwise your own card
+    // with the story's sentence as its example
+    addFromStory: ({ lemma, en, id, level, sentence, story }) => {
+      const bankWord = id && wordById(id);
+      if (bankWord) {
+        if (!state.progress[id]) addWord(bankWord);
+      } else {
+        const nid = 'custom-' + lemma.toLowerCase().replace(/\s+/g, '-').slice(0, 40) + '-' + Date.now().toString(36);
+        const w = { id: nid, sv: lemma, en, pos: '', forms: '', level: level || 'B2', source: 'pages',
+          examples: sentence ? [{ sv: sentence, en: `From the story “${story}”` }] : [], t: Date.now() };
+        state.custom.push(w);
+        reindex();
+        addWord(w);
+      }
+      persist();
+      updateChrome();
+      return true;
+    },
+    onRead: () => {},
+  });
   initMoments({
     esc, toast, googleIcon, confetti, burst,
     signIn: (p) => sync.signIn(p),
