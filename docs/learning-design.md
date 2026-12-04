@@ -29,3 +29,11 @@ What WordSv does to help words stick, and why. Written November 2026.
 - Kelly list A1–C1 (6,930 words) with Folkets lexikon translations and context.
 - Hand-written informal/formal example pairs for the first 200 content words of each level (1,000 words). Next step: extend batch by batch (`tools/examples/register_*.tsv`).
 - 191 phrasal verbs and ~120 slang and everyday-speech words, each with a usage note and two labelled examples.
+
+## Pages (graded reading)
+
+- Five shelves, A1–C1, 100 short stories each. Length, reading time and read-aloud speed grow with the level.
+- Bold words are each story's key words: tap or press and hold for the meaning and an add button.
+- Any other word can be pressed and held too. `src/lexicon.js` turns the word as written ("gick", "barnen", "skrivits") back into dictionary entries: the bank's listed forms, regular Swedish endings, a short list of irregular words, particle verbs from the words around it ("gav upp"), and compounds split into known parts ("köks + bordet"). About 93% of the words in the stories are found; most of the rest are names.
+- Adding a word adds the bank card when the word is in the bank, otherwise your own card with the story's sentence as the example.
+- The open story and how far you've scrolled are remembered when you visit another tab, and after the app restarts.

@@ -1,5 +1,8 @@
 // Pages: short stories to read, on paper-coloured pages, on five shelves from A1 to C1. Bold words can
-// be pressed (and held) to see the translation and add the word to your words.
+// be pressed (and held) to see the translation and add the word to your words. Any other word can be
+// pressed and held too: it's looked up in the app's dictionary.
+
+import { buildIndex, find, splitCompound, WORD_RE } from './lexicon.js';
 
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'];
 const ABOUT = {
@@ -19,7 +22,29 @@ let current = null;    // number of the open story, or null for the library
 let topic = 'all';
 let speaking = false;
 
-export function initPages(c) { ctx = c; }
+export function initPages(c) {
+  ctx = c;
+  const view = document.getElementById('view');
+  view?.addEventListener('scroll', () => notePlace(view), { passive: true });
+}
+
+// ---------- where you were: the open story and how far down, also after visiting another tab ----------
+const PLACE_KEY = 'wordsv-pages-place';
+let place = (() => { try { return JSON.parse(localStorage.getItem(PLACE_KEY)) || {}; } catch { return {}; } })();
+let saveTimer = null;
+function savePlace(now = false) {
+  clearTimeout(saveTimer);
+  const save = () => { try { localStorage.setItem(PLACE_KEY, JSON.stringify(place)); } catch { /* private mode */ } };
+  if (now) save(); else saveTimer = setTimeout(save, 400);
+}
+function notePlace(view) {
+  if (!ctx || ctx.currentTab() !== 'pages') return;
+  const level = shelf();
+  if (current != null && view.querySelector('.reader')) place.story = { level, n: current, top: Math.round(view.scrollTop) };
+  else if (view.querySelector('.library')) (place.lib || (place.lib = {}))[level] = Math.round(view.scrollTop);
+  else return;
+  savePlace();
+}
 
 function loadShelf(level) {
   if (SHELVES[level]) return Promise.resolve(SHELVES[level]);
@@ -73,11 +98,22 @@ export async function renderPages(view) {
     }
     if (ctx.currentTab() !== 'pages' || shelf() !== level) return;
   }
-  if (current != null && SHELVES[level].find((s) => s.n === current)) renderStory(view, current);
-  else renderLibrary(view);
+  // come back to the story you were reading, where you left it
+  const open = place.story;
+  if (current == null && open && open.level === level && SHELVES[level].some((s) => s.n === open.n)) current = open.n;
+  if (current != null && SHELVES[level].find((s) => s.n === current)) {
+    renderStory(view, current);
+    view.scrollTop = open && open.n === current && open.level === level ? open.top || 0 : 0;
+  } else {
+    renderLibrary(view);
+    view.scrollTop = place.lib?.[level] || 0;
+  }
 }
 
 export function leavePages() {
+  const view = document.getElementById('view');
+  if (view) notePlace(view);
+  savePlace(true);
   stopReading();
   closePop();
   delete document.body.dataset.tab;
@@ -89,6 +125,8 @@ async function switchShelf(view, level) {
   p.level = level;
   topic = 'all';
   current = null;
+  place.story = null;
+  savePlace(true);
   ctx.persist();
   if (!SHELVES[level]) {
     view.querySelector('.lib-body')?.classList.add('dim');
@@ -131,7 +169,7 @@ function renderLibrary(view) {
       <header class="lib-head">
         <h1>Pages</h1>
         ${shelfHTML(p, level)}
-        <p class="lib-about">${esc(ABOUT[level])} Press and hold a <b class="pw demo">bold word</b> to see what it means.</p>
+        <p class="lib-about">${esc(ABOUT[level])} Press and hold any word to look it up. The <b class="pw demo">bold words</b> are the story's key words.</p>
         <div class="lib-meter" aria-label="${readCount} of ${STORIES.length} read"><i style="width:${(readCount / STORIES.length) * 100}%"></i></div>
         <p class="lib-count">${readCount} of ${STORIES.length} ${level} stories read</p>
       </header>
@@ -165,6 +203,8 @@ function renderLibrary(view) {
 function openStory(view, n) {
   current = n;
   progress().last[shelf()] = n;
+  place.story = { level: shelf(), n, top: 0 };
+  savePlace(true);
   ctx.persist();
   ctx.transition(() => { renderStory(view, n); view.scrollTop = 0; }, 'fwd');
 }
@@ -172,11 +212,21 @@ function openStory(view, n) {
 // ---------- reader ----------
 const SIZES = [17, 19, 21, 23];
 
+// every plain word sits in its own span so it can be pressed and looked up; bold words stay as they are
+function wrapWords(text) {
+  return ctx.esc(text.replace(WORD_RE, (w) => `\u0001${w}\u0002`)).replace(/\u0001/g, '<span class="tw">').replace(/\u0002/g, '</span>');
+}
+
 function storyHTML(s) {
   const { esc } = ctx;
   return s.paras.map((para) => {
-    const html = esc(para).replace(/\*\*(.+?)\*\*/g, (_, w) => `<b class="pw" data-w="${w.toLowerCase()}" tabindex="0" role="button">${w}</b>`)
-      .replace(/\*([^*]+?)\*/g, '<i>$1</i>'); // notes, letters and signs
+    const html = para.split(/(\*\*.+?\*\*)/).map((part) => {
+      if (part.length > 4 && part.startsWith('**') && part.endsWith('**')) {
+        const w = part.slice(2, -2);
+        return `<b class="pw" data-w="${esc(w.toLowerCase())}" tabindex="0" role="button">${esc(w)}</b>`;
+      }
+      return wrapWords(part);
+    }).join('').replace(/\*([^*]+?)\*/g, '<i>$1</i>'); // notes, letters and signs
     return `<p${para.startsWith('–') ? ' class="line"' : ''}>${html}</p>`;
   }).join('');
 }
@@ -222,7 +272,10 @@ function renderStory(view, n) {
   view.querySelectorAll('.back-pages').forEach((b) => b.onclick = () => {
     stopReading();
     current = null;
-    ctx.transition(() => { renderLibrary(view); view.scrollTop = 0; }, 'back');
+    place.story = null;
+    savePlace(true);
+    // back to the list where you left it
+    ctx.transition(() => { renderLibrary(view); view.scrollTop = place.lib?.[level] || 0; }, 'back');
   });
   view.querySelectorAll('[data-size]').forEach((b) => b.onclick = () => {
     p.size = Math.max(0, Math.min(SIZES.length - 1, size + +b.dataset.size));
@@ -234,7 +287,7 @@ function renderStory(view, n) {
   const next = view.querySelector('.next-story');
   if (next) next.onclick = () => { stopReading(); openStory(view, nextStory.n); };
   const up = view.querySelector('.next-shelf');
-  if (up) up.onclick = async () => { stopReading(); current = null; await switchShelf(view, nextShelf); view.scrollTop = 0; };
+  if (up) up.onclick = async () => { stopReading(); current = null; place.story = null; await switchShelf(view, nextShelf); view.scrollTop = 0; };
   view.querySelector('.add-all').onclick = () => {
     const added = Object.values(s.gloss).filter((g) => !ctx.hasWord(g)).map((g) => addGlossWord(s, g, true)).filter(Boolean).length;
     ctx.toast(added ? `Added ${added} words to your words` : 'You already have all these words');
@@ -301,24 +354,62 @@ function addGlossWord(s, g, quiet = false) {
   return ok;
 }
 
-// ---------- the word pop-up: press and hold (a tap works too) ----------
+// ---------- the word pop-up ----------
+// bold words: a tap or a press and hold. Any other word: press and hold, and it's looked up.
 let pop = null;
+let popTimer = null;
 function closePop() {
+  clearTimeout(popTimer);
   if (pop) { pop.remove(); pop = null; }
-  document.querySelectorAll('.pw.active').forEach((x) => x.classList.remove('active'));
+  document.querySelectorAll('.pw.active, .tw.active').forEach((x) => x.classList.remove('active'));
+}
+
+// put the pop-up above the word, or below it if there's no room
+function showPop(el, html, cls = '') {
+  closePop();
+  el.classList.add('active');
+  pop = document.createElement('div');
+  pop.className = 'word-pop' + (cls ? ' ' + cls : '');
+  pop.setAttribute('role', 'dialog');
+  pop.innerHTML = `<div class="wp-body">${html}</div>`;
+  const reader = el.closest('.paper-wrap');
+  reader.appendChild(pop);
+  const r = el.getClientRects()[0] || el.getBoundingClientRect(); // a word split over two lines: its first part
+  const box = reader.getBoundingClientRect();
+  const pw = Math.min(310, box.width - 24);
+  pop.style.width = pw + 'px';
+  let left = r.left - box.left + r.width / 2 - pw / 2;
+  left = Math.max(12, Math.min(box.width - pw - 12, left));
+  pop.style.left = left + 'px';
+  // the room on screen between the reader's top bar and the tab bar
+  const vb = document.getElementById('view')?.getBoundingClientRect() || { top: 0, bottom: innerHeight };
+  const barBottom = reader.querySelector('.reader-bar')?.getBoundingClientRect().bottom || vb.top;
+  const tabTop = document.querySelector('.tabbar')?.getBoundingClientRect().top || vb.bottom;
+  const roomAbove = r.top - 12 - Math.max(vb.top, barBottom) - 8;
+  const roomBelow = Math.min(vb.bottom, tabTop) - 8 - (r.bottom + 12);
+  let ph = pop.offsetHeight;
+  const above = ph <= roomAbove || (ph > roomBelow && roomAbove > roomBelow);
+  const room = above ? roomAbove : roomBelow;
+  if (ph > room) {
+    // too tall for the space: the inside scrolls
+    const body = pop.querySelector('.wp-body');
+    body.style.maxHeight = Math.max(150, room - (ph - body.offsetHeight)) + 'px';
+    ph = pop.offsetHeight;
+  }
+  pop.style.top = (above ? r.top - box.top - ph - 10 : r.bottom - box.top + 10) + reader.scrollTop + 'px';
+  pop.classList.add(above ? 'above' : 'below');
+  pop.style.setProperty('--arrow', r.left - box.left + r.width / 2 - left + 'px');
+  pop._top = document.getElementById('view')?.scrollTop ?? 0;
+  if (navigator.vibrate) navigator.vibrate(8);
+  return pop;
 }
 
 function openPop(el, s) {
-  closePop();
   const { esc } = ctx;
   const g = s.gloss[el.dataset.w];
   if (!g) return;
-  el.classList.add('active');
   const has = ctx.hasWord(g);
-  pop = document.createElement('div');
-  pop.className = 'word-pop';
-  pop.setAttribute('role', 'dialog');
-  pop.innerHTML = `
+  const box = showPop(el, `
     <div class="wp-head">
       <b class="wp-lemma" lang="sv">${esc(g.l)}</b>
       ${g.lv ? `<span class="pill level">${esc(g.lv)}</span>` : ''}
@@ -326,24 +417,9 @@ function openPop(el, s) {
     </div>
     ${g.f.toLowerCase() !== g.l.toLowerCase() ? `<p class="wp-form">In the text: <i lang="sv">${esc(el.textContent)}</i></p>` : ''}
     <p class="wp-en">${esc(g.en)}</p>
-    ${has ? '<p class="wp-has">✓ In your words</p>' : '<button class="btn primary wide wp-add">+ Add to my words</button>'}`;
-  const reader = el.closest('.paper-wrap');
-  reader.appendChild(pop);
-  // place it above the word, or below if there's no room
-  const r = el.getBoundingClientRect();
-  const box = reader.getBoundingClientRect();
-  const pw = Math.min(300, box.width - 24);
-  pop.style.width = pw + 'px';
-  let left = r.left - box.left + r.width / 2 - pw / 2;
-  left = Math.max(12, Math.min(box.width - pw - 12, left));
-  pop.style.left = left + 'px';
-  const ph = pop.offsetHeight;
-  const above = r.top - ph - 12 > 70;
-  pop.style.top = (above ? r.top - box.top - ph - 10 : r.bottom - box.top + 10) + reader.scrollTop + 'px';
-  pop.classList.add(above ? 'above' : 'below');
-  pop.style.setProperty('--arrow', r.left - box.left + r.width / 2 - left + 'px');
-  pop.querySelector('.speak').onclick = (e) => ctx.speak(g.l, e.currentTarget);
-  const add = pop.querySelector('.wp-add');
+    ${has ? '<p class="wp-has">✓ In your words</p>' : '<button class="btn primary wide wp-add">+ Add to my words</button>'}`);
+  box.querySelector('.speak').onclick = (e) => ctx.speak(g.l, e.currentTarget);
+  const add = box.querySelector('.wp-add');
   if (add) add.onclick = () => {
     if (addGlossWord(s, g)) {
       add.outerHTML = '<p class="wp-has">✓ Added to your words</p>';
@@ -351,34 +427,160 @@ function openPop(el, s) {
       if (row) row.outerHTML = '<span class="wl-has" aria-label="In your words">✓</span>';
     }
   };
-  pop._top = document.getElementById('view')?.scrollTop ?? 0;
-  if (navigator.vibrate) navigator.vibrate(8);
+}
+
+// ---------- looking up any word ----------
+let LEX = null, lexSize = -1;
+function lexicon() {
+  const words = ctx.words();
+  if (!LEX || words.length !== lexSize) { LEX = buildIndex(words); lexSize = words.length; }
+  return LEX;
+}
+const shelfLex = {}; // level -> form -> gloss line, from every story on the shelf
+function shelfGloss(level) {
+  if (!shelfLex[level] && SHELVES[level]) {
+    const m = new Map();
+    SHELVES[level].forEach((st) => Object.entries(st.gloss).forEach(([f, g]) => { if (!m.has(f)) m.set(f, g); }));
+    shelfLex[level] = m;
+  }
+  return shelfLex[level] || new Map();
+}
+
+// the next or previous word, if only a space is between them ("gav upp", "i dag")
+function near(el, dir) {
+  let n = dir > 0 ? el.nextSibling : el.previousSibling;
+  if (n && n.nodeType === 3 && /^[  ]+$/.test(n.textContent)) n = dir > 0 ? n.nextSibling : n.previousSibling;
+  return n && n.nodeType === 1 && n.classList.contains('tw') ? n : null;
+}
+
+function lookup(el, s) {
+  const idx = lexicon();
+  const sg = shelfGloss(shelf());
+  const word = el.textContent;
+  const low = word.toLowerCase();
+  const out = [];
+  const seen = new Set();
+  const fromGloss = (g) => {
+    const k = g.id || `${g.l}|${g.en}`;
+    if (seen.has(k) || seen.has(`${g.l}|${g.en}`)) return;
+    seen.add(k); seen.add(`${g.l}|${g.en}`);
+    out.push({ lemma: g.l, en: g.en, id: g.id, level: g.lv, pos: '' });
+  };
+  const fromBank = (w) => {
+    if (seen.has(w.id) || seen.has(`${w.sv}|${w.en}`)) return;
+    seen.add(w.id); seen.add(`${w.sv}|${w.en}`);
+    out.push({ lemma: w.sv, en: w.en, id: w.id, level: w.level, pos: w.pos || '' });
+  };
+  // phrases first: particle verbs and fixed expressions around the word
+  const p1 = near(el, -1), p2 = p1 && near(p1, -1), n1 = near(el, 1), n2 = n1 && near(n1, 1);
+  const join = (...els) => (els.every(Boolean) ? els.map((e) => e.textContent.toLowerCase()).join(' ') : null);
+  [join(p2, p1, el), join(p1, el, n1), join(el, n1, n2), join(p1, el), join(el, n1)].filter(Boolean).forEach((ph) => {
+    if (s.gloss[ph]) fromGloss(s.gloss[ph]);
+    (idx.get(ph) || []).filter((w) => w.sv.includes(' ')).forEach(fromBank);
+    if (sg.get(ph)) fromGloss(sg.get(ph));
+  });
+  // then the word itself: this story's word list, the dictionary, the other stories' word lists
+  if (s.gloss[low]) fromGloss(s.gloss[low]);
+  (find(idx, word) || []).forEach(fromBank);
+  if (sg.get(low)) fromGloss(sg.get(low));
+  return out.slice(0, 4);
+}
+
+// the sentence the word is in, used as the example on a card of your own
+function sentenceAround(el) {
+  const text = el.closest('p').textContent.replace(/^–\s*/, '');
+  const parts = text.split(/(?<=[.!?…])\s+/);
+  const w = el.textContent.toLowerCase();
+  return (parts.find((x) => x.toLowerCase().split(/[^\p{L}-]+/u).includes(w)) || text).trim();
+}
+
+const POS = { 'aux verb': 'verb', 'phrasal verb': 'particle verb', particip: 'participle', conj: 'conjunction' };
+
+function senseHTML(r, i, big) {
+  const { esc } = ctx;
+  const has = ctx.hasWord({ id: r.id, l: r.lemma });
+  const pos = r.pos ? `<span class="wp-pos">${esc(POS[r.pos] || r.pos)}</span>` : '';
+  const head = `<div class="wp-head">
+      <b class="wp-lemma" lang="sv">${esc(r.lemma)}</b>${pos}
+      ${r.level ? `<span class="pill level">${esc(r.level)}</span>` : ''}
+      <button class="speak mini" data-say="${esc(r.lemma)}" aria-label="Listen to ${esc(r.lemma)}">${ctx.SPEAKER_SVG}</button>
+    </div>`;
+  if (big) {
+    return `<div class="wp-sense">${head}<p class="wp-en">${esc(r.en)}</p>
+      ${has ? '<p class="wp-has">✓ In your words</p>' : `<button class="btn primary wide wp-add" data-i="${i}">+ Add to my words</button>`}</div>`;
+  }
+  // several meanings: each one compact, with its own small add button
+  return `<div class="wp-sense">${head}<div class="wp-line"><p class="wp-en">${esc(r.en)}</p>
+    ${has ? '<span class="wp-has">✓ In your words</span>' : `<button class="wp-add-mini" data-i="${i}" aria-label="Add ${esc(r.lemma)} to my words">+ Add</button>`}</div></div>`;
+}
+
+function openLookup(el, s, view) {
+  const { esc } = ctx;
+  const word = el.textContent;
+  let results = lookup(el, s);
+  let note = '';
+  if (!results.length) {
+    // a compound the dictionary doesn't have as one word: show its parts
+    const c = splitCompound(lexicon(), word);
+    if (c) {
+      const pick = (ws) => ws.slice(0, 1).map((w) => ({ lemma: w.sv, en: w.en, id: w.id, level: w.level, pos: w.pos || '' }));
+      results = [...pick(c.headWords), ...pick(c.tailWords)];
+      note = `<p class="wp-form">Not in the dictionary as one word. It's made of <i lang="sv">${esc(c.split[0])}</i> + <i lang="sv">${esc(c.split[1])}</i>:</p>`;
+    }
+  }
+  if (!results.length) {
+    showPop(el, `<p class="wp-none"><b lang="sv">${esc(word)}</b> isn't in the app's dictionary${/^[A-ZÅÄÖ]/.test(word) ? ' (it may be a name)' : ''}.</p>`, 'small');
+    popTimer = setTimeout(closePop, 2600);
+    return;
+  }
+  const differs = !note && results.every((r) => r.lemma.toLowerCase() !== word.toLowerCase());
+  const head = note || (differs ? `<p class="wp-form">In the text: <i lang="sv">${esc(word)}</i></p>` : '');
+  const big = results.length === 1;
+  const box = showPop(el, `${head}<div class="wp-senses">${results.map((r, i) => senseHTML(r, i, big)).join('')}</div>`, big ? '' : 'many');
+  box.querySelectorAll('[data-say]').forEach((b) => b.onclick = () => ctx.speak(b.dataset.say, b));
+  box.querySelectorAll('[data-i]').forEach((b) => b.onclick = () => {
+    const r = results[+b.dataset.i];
+    if (ctx.hasWord({ id: r.id, l: r.lemma })) return;
+    const ok = ctx.addFromStory({ lemma: r.lemma, en: r.en, id: r.id, level: r.level, sentence: sentenceAround(el), story: s.title });
+    if (!ok) return;
+    ctx.toast(`“${r.lemma}” added to your words`);
+    b.outerHTML = b.classList.contains('wp-add-mini') ? '<span class="wp-has">✓ Added</span>' : '<p class="wp-has">✓ Added to your words</p>';
+    if (view.querySelector('.word-list')) refreshRows(view, s);
+  });
 }
 
 function wireWords(view, s) {
   const text = view.querySelector('.page-text');
   let timer = null, startX = 0, startY = 0, opened = false;
   text.addEventListener('pointerdown', (e) => {
-    const el = e.target.closest('.pw');
-    if (!el) return;
+    const el = e.target.closest('.pw, .tw');
+    if (!el || e.button > 0) return;
     startX = e.clientX; startY = e.clientY; opened = false;
     el.classList.add('pressing');
-    timer = setTimeout(() => { opened = true; el.classList.remove('pressing'); openPop(el, s); }, 380);
+    const bold = el.classList.contains('pw');
+    timer = setTimeout(() => {
+      opened = true;
+      el.classList.remove('pressing');
+      if (bold) openPop(el, s); else openLookup(el, s, view);
+    }, bold ? 380 : 450);
   });
   const cancel = () => { clearTimeout(timer); text.querySelectorAll('.pressing').forEach((x) => x.classList.remove('pressing')); };
   text.addEventListener('pointermove', (e) => { if (Math.hypot(e.clientX - startX, e.clientY - startY) > 10) cancel(); });
   text.addEventListener('pointercancel', cancel);
+  text.addEventListener('pointerleave', cancel);
   text.addEventListener('pointerup', (e) => {
     const el = e.target.closest('.pw');
     const moved = Math.hypot(e.clientX - startX, e.clientY - startY) > 10;
     cancel();
-    if (el && !opened && !moved) openPop(el, s); // a short tap opens it too
+    if (el && !opened && !moved) openPop(el, s); // a short tap opens a bold word too
   });
-  text.addEventListener('contextmenu', (e) => { if (e.target.closest('.pw')) e.preventDefault(); });
+  text.addEventListener('contextmenu', (e) => { if (e.target.closest('.pw, .tw')) e.preventDefault(); });
   text.addEventListener('keydown', (e) => {
     const el = e.target.closest('.pw');
     if (el && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); openPop(el, s); }
   });
+  if (view._popWired) return; // the view stays the same element from story to story
+  view._popWired = true;
   view.addEventListener('pointerdown', (e) => { if (pop && !e.target.closest('.word-pop, .pw')) closePop(); }, { capture: true });
   // the popup sits inside the page and moves with the text, so small layout nudges
   // (a toast, the header updating) shouldn't close it; scrolling away does

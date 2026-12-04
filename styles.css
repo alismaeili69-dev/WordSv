@@ -939,6 +939,12 @@ body[data-tab="pages"] .tabbar { background: var(--paper-page); }
 .pw.active { background: rgba(138, 52, 24, .16); box-shadow: 0 0 0 3px rgba(138, 52, 24, .16); }
 @media (prefers-color-scheme: dark) { .pw.pressing, .pw.active { background: rgba(226, 168, 103, .18); box-shadow: 0 0 0 3px rgba(226, 168, 103, .18); } }
 .pw:focus-visible { outline: 2px solid var(--ink-accent); outline-offset: 2px; }
+/* every other word: press and hold to look it up */
+.tw { border-radius: 3px; transition: background-color .2s .12s, box-shadow .2s .12s; }
+.tw.pressing, .tw.active { background: rgba(138, 52, 24, .12); box-shadow: 0 0 0 3px rgba(138, 52, 24, .12); }
+@media (prefers-color-scheme: dark) { .tw.pressing, .tw.active { background: rgba(226, 168, 103, .16); box-shadow: 0 0 0 3px rgba(226, 168, 103, .16); } }
+/* on touch screens a long press looks a word up instead of selecting text */
+@media (pointer: coarse) { .page-text { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; } }
 .page-end { text-align: center; color: var(--ink-accent); font-size: 22px; margin: 26px 0 8px; }
 .page-words { border-top: 1px solid var(--paper-line); margin-top: 18px; padding-top: 18px; font-family: -apple-system, sans-serif; }
 .page-words h2 { font-family: var(--serif); font-size: 21px; margin: 0 0 10px; }
@@ -973,6 +979,23 @@ body[data-tab="pages"] .tabbar { background: var(--paper-page); }
 .wp-en { margin: 8px 0 12px; font-size: 17px; line-height: 1.35; }
 .wp-has { margin: 0; color: var(--ink-accent); font-weight: 650; }
 .word-pop .btn.primary { background: var(--ink-accent); min-height: 44px; --glow: rgba(138, 52, 24, .5); }
+.wp-pos { font-size: 12px; color: var(--ink-muted); white-space: nowrap; }
+.wp-head .wp-lemma + .wp-pos { margin-left: -2px; }
+.wp-body { overflow-y: auto; overscroll-behavior: contain; }
+.word-pop.many .wp-lemma { font-size: 20px; }
+.word-pop.many .wp-en { margin: 0; font-size: 16px; flex: 1; line-height: 1.3; }
+.wp-line { display: flex; align-items: center; gap: 10px; margin-top: 4px; }
+.wp-sense + .wp-sense { border-top: 1px dashed var(--paper-line); margin-top: 10px; padding-top: 10px; }
+.wp-add-mini { border: 0; background: rgba(138, 52, 24, .1); color: var(--ink-accent); font: inherit; font-weight: 650; font-size: 14px;
+  border-radius: 999px; padding: 8px 14px; min-height: 36px; cursor: pointer; white-space: nowrap; flex: none; }
+.wp-line .wp-has { font-size: 14px; white-space: nowrap; }
+@media (prefers-color-scheme: dark) { .word-pop .speak { background: rgba(226, 168, 103, .14); } }
+.wp-add-mini:active { transform: scale(.97); }
+@media (prefers-color-scheme: dark) { .wp-add-mini { background: rgba(226, 168, 103, .16); } }
+.word-pop.small { padding: 12px 14px; }
+.wp-none { margin: 0; font-size: 15px; line-height: 1.4; color: var(--ink-muted); }
+.wp-none b { color: var(--ink); font-family: var(--serif); font-size: 17px; }
+.wp-form + .wp-senses { margin-top: 8px; }
 @media (prefers-color-scheme: dark) { .word-pop .btn.primary { color: #1B1712; } }
 .tabbar button span { white-space: nowrap; }
 @media (max-width: 380px) { .tabbar button { font-size: 10px; } .tabbar svg { width: 22px; height: 22px; } }

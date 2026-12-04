@@ -1529,6 +1529,7 @@ async function init() {
     state: () => state, persist, esc, speak, toast, SPEAKER_SVG, today: todayStr,
     currentTab: () => tab,
     transition: (fn, dir) => pageTransition(fn, dir),
+    words: () => allWords(), // the dictionary the story words are looked up in
     hasWord: (g) => {
       if (g.id && state.progress[g.id]) return true;
       const own = ownWords().find((w) => w.sv.toLowerCase() === g.l.toLowerCase());
