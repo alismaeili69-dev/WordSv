@@ -15,11 +15,9 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  deploy:
+  # Test, build the icons and pack only the files the app needs (not tools/, shots/ or tests/).
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -34,9 +32,23 @@ jobs:
         run: |
           pip install pillow
           python tools/make_icons.py
+      - name: Collect the site
+        run: |
+          mkdir _site
+          cp -r index.html styles.css sw.js manifest.webmanifest PRIVACY.md src data fonts icons _site/
+          du -sh _site
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: _site
+
+  # A separate job, as in GitHub's own template: the uploaded site is registered before deploy looks for it.
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - id: deployment
         uses: actions/deploy-pages@v4
