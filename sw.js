@@ -1,9 +1,9 @@
 // Offline support: network first (so updates arrive), cached copy when offline.
-const CACHE = 'wordsv-v18';
+const CACHE = 'wordsv-v19';
 const SHELL = [
   './', 'index.html', 'styles.css', 'manifest.webmanifest',
   'src/app.js', 'src/srs.js', 'src/storage.js', 'src/swipe.js', 'src/stats.js', 'src/merge.js', 'src/sync.js', 'src/firebase-config.js', 'src/social.js', 'src/badges.js', 'src/moments-ui.js', 'src/photo.js', 'src/motion.js', 'src/practice.js', 'src/pages.js', 'src/idb.js', 'fonts/bricolage.woff2',
-  'data/words.json', 'data/kelly.json', 'data/phrasal.json', 'data/slang.json', 'data/context.json', 'data/pages.json', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png',
+  'data/words.json', 'data/kelly.json', 'data/phrasal.json', 'data/slang.json', 'data/context.json', 'data/pages/index.json', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png',
 ];
 
 self.addEventListener('install', (e) => {

@@ -1,42 +1,79 @@
-// Pages: short stories to read, on paper-coloured pages. Bold words can be pressed (and held) to see
-// the translation and add the word to your words.
+// Pages: short stories to read, on paper-coloured pages, on five shelves from A1 to C1. Bold words can
+// be pressed (and held) to see the translation and add the word to your words.
+
+const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'];
+const ABOUT = {
+  A1: 'Very short stories in simple Swedish: everyday words, short sentences, mostly the present tense.',
+  A2: 'Short stories about everyday life, with the past tense and a few longer sentences.',
+  B1: 'Stories with feelings, plans and opinions, in relaxed everyday Swedish.',
+  B2: 'Longer stories in everyday Swedish, mostly B2 with some C1 words.',
+  C1: 'Rich, longer stories with idioms, nuance and a mix of informal and formal Swedish.',
+};
+const RATE = { A1: 0.8, A2: 0.85, B1: 0.9, B2: 0.92, C1: 0.95 }; // read-aloud speed
 
 let ctx = null;        // functions from app.js
-let STORIES = null;    // data/pages.json, loaded the first time the tab opens
-let loading = null;
+const SHELVES = {};    // level -> stories, loaded the first time a shelf is opened
+const loading = {};
+let COUNTS = null;     // data/pages/index.json: how many stories each shelf has
 let current = null;    // number of the open story, or null for the library
 let topic = 'all';
 let speaking = false;
 
 export function initPages(c) { ctx = c; }
 
-function load() {
-  if (STORIES) return Promise.resolve(STORIES);
-  if (!loading) {
-    loading = fetch('data/pages.json').then((r) => r.json()).then((d) => (STORIES = d))
-      .catch((e) => { loading = null; throw e; });
+function loadShelf(level) {
+  if (SHELVES[level]) return Promise.resolve(SHELVES[level]);
+  if (!loading[level]) {
+    loading[level] = Promise.all([
+      fetch(`data/pages/${level}.json`).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }),
+      COUNTS ? COUNTS : fetch('data/pages/index.json').then((r) => r.json()).catch(() => ({})),
+    ]).then(([d, counts]) => { COUNTS = counts; return (SHELVES[level] = d); })
+      .catch((e) => { loading[level] = null; throw e; });
   }
-  return loading;
+  return loading[level];
 }
 
+// reading progress lives in settings (so it syncs): read keys are "A1-12", last is per shelf
 const progress = () => {
   const s = ctx.state().settings;
-  return s.pages || (s.pages = { read: {}, last: null, size: 0 });
+  const p = s.pages || (s.pages = { read: {}, last: {}, size: 0 });
+  // stories from before the shelves were all B2
+  if (Object.keys(p.read || {}).some((k) => /^\d+$/.test(k))) {
+    const read = {};
+    Object.entries(p.read).forEach(([k, v]) => { read[/^\d+$/.test(k) ? `B2-${k}` : k] = v; });
+    p.read = read;
+    if (!p.level) p.level = 'B2';
+  }
+  if (!p.read) p.read = {};
+  if (typeof p.last === 'number') p.last = { B2: p.last };
+  if (!p.last || typeof p.last !== 'object') p.last = {};
+  return p;
 };
+const key = (level, n) => `${level}-${n}`;
+const readIn = (p, level) => Object.keys(p.read).filter((k) => k.startsWith(level + '-')).length;
+
+// the shelf to show: the one used last, else the easiest level the learner has turned on
+function shelf() {
+  const p = progress();
+  if (LEVELS.includes(p.level)) return p.level;
+  const on = ctx.state().settings.levels || [];
+  return LEVELS.find((l) => on.includes(l)) || 'A1';
+}
 
 export async function renderPages(view) {
   document.body.dataset.tab = 'pages';
-  if (!STORIES) {
+  const level = shelf();
+  if (!SHELVES[level]) {
     view.innerHTML = '<div class="paper-wrap"><p class="paper-loading">Opening the book…</p></div>';
-    try { await load(); } catch {
+    try { await loadShelf(level); } catch {
       view.innerHTML = `<div class="paper-wrap"><section class="empty"><h2>Couldn't load the stories</h2>
         <p>Check your connection and try again.</p><button class="btn primary" id="pagesRetry">Try again</button></section></div>`;
       view.querySelector('#pagesRetry').onclick = () => renderPages(view);
       return;
     }
-    if (ctx.currentTab() !== 'pages') return;
+    if (ctx.currentTab() !== 'pages' || shelf() !== level) return;
   }
-  if (current != null && STORIES.find((s) => s.n === current)) renderStory(view, current);
+  if (current != null && SHELVES[level].find((s) => s.n === current)) renderStory(view, current);
   else renderLibrary(view);
 }
 
@@ -46,24 +83,59 @@ export function leavePages() {
   delete document.body.dataset.tab;
 }
 
+async function switchShelf(view, level) {
+  const p = progress();
+  if (p.level === level && SHELVES[level]) return;
+  p.level = level;
+  topic = 'all';
+  current = null;
+  ctx.persist();
+  if (!SHELVES[level]) {
+    view.querySelector('.lib-body')?.classList.add('dim');
+    try { await loadShelf(level); } catch { ctx.toast('Couldn\'t load that shelf. Check your connection.'); return; }
+    if (ctx.currentTab() !== 'pages' || shelf() !== level) return;
+  }
+  renderLibrary(view);
+}
+
 // ---------- library ----------
+function shelfHTML(p, level) {
+  // five spines on a shelf, each a little taller than the last
+  return `<div class="shelf" role="tablist" aria-label="Level">
+    ${LEVELS.map((l) => {
+      const total = COUNTS?.[l] || 0;
+      const done = readIn(p, l);
+      return `<button class="spine ${l === level ? 'on' : ''}" role="tab" aria-selected="${l === level}" data-level="${l}" ${total ? '' : 'disabled'}
+        aria-label="${l}, ${done} of ${total} read">
+        <b>${l}</b><span>${total ? `${done}/${total}` : 'soon'}</span>
+      </button>`;
+    }).join('')}
+  </div>`;
+}
+
 function renderLibrary(view) {
   current = null;
   const { esc } = ctx;
   const p = progress();
+  const level = shelf();
+  const STORIES = SHELVES[level];
   const topics = [...new Set(STORIES.map((s) => s.topic))];
-  const readCount = Object.keys(p.read).length;
-  const list = STORIES.filter((s) => topic === 'all' || (topic === 'unread' ? !p.read[s.n] : s.topic === topic));
-  const last = p.last && STORIES.find((s) => s.n === p.last && !p.read[s.n]);
-  const next = last || STORIES.find((s) => !p.read[s.n]);
+  const readCount = readIn(p, level);
+  const isRead = (s) => p.read[key(level, s.n)];
+  const list = STORIES.filter((s) => topic === 'all' || (topic === 'unread' ? !isRead(s) : s.topic === topic));
+  const lastN = p.last[level];
+  const last = lastN && STORIES.find((s) => s.n === lastN && !isRead(s));
+  const next = last || STORIES.find((s) => !isRead(s));
   view.innerHTML = `
     <div class="paper-wrap library">
       <header class="lib-head">
         <h1>Pages</h1>
-        <p>${STORIES.length} short stories in everyday Swedish, mostly B2 with some C1 words. Press and hold a <b class="pw demo">bold word</b> to see what it means.</p>
+        ${shelfHTML(p, level)}
+        <p class="lib-about">${esc(ABOUT[level])} Press and hold a <b class="pw demo">bold word</b> to see what it means.</p>
         <div class="lib-meter" aria-label="${readCount} of ${STORIES.length} read"><i style="width:${(readCount / STORIES.length) * 100}%"></i></div>
-        <p class="lib-count">${readCount} of ${STORIES.length} read</p>
+        <p class="lib-count">${readCount} of ${STORIES.length} ${level} stories read</p>
       </header>
+      <div class="lib-body">
       ${next ? `
       <button class="continue" data-open="${next.n}">
         <span class="continue-label">${last ? 'Continue reading' : readCount ? 'Next story' : 'Start here'}</span>
@@ -75,20 +147,24 @@ function renderLibrary(view) {
       </div>
       <ol class="toc">
         ${list.map((s) => `
-          <li><button class="toc-item ${p.read[s.n] ? 'read' : ''}" data-open="${s.n}">
+          <li><button class="toc-item ${isRead(s) ? 'read' : ''}" data-open="${s.n}">
             <span class="toc-n">${s.n}</span>
             <span class="toc-main"><b>${esc(s.title)}</b><span class="toc-ctx">${esc(s.context)}</span></span>
-            <span class="toc-meta">${p.read[s.n] ? '<span class="toc-check" aria-label="Read">✓</span>' : `${s.minutes} min`}</span>
+            <span class="toc-meta">${isRead(s) ? '<span class="toc-check" aria-label="Read">✓</span>' : `${s.minutes} min`}</span>
           </button></li>`).join('') || '<li class="toc-empty">Nothing here yet. You have read them all!</li>'}
       </ol>
+      </div>
     </div>`;
+  view.querySelectorAll('[data-level]').forEach((b) => b.onclick = () => switchShelf(view, b.dataset.level));
   view.querySelectorAll('[data-topic]').forEach((b) => b.onclick = () => { topic = b.dataset.topic; renderLibrary(view); });
   view.querySelectorAll('[data-open]').forEach((b) => b.onclick = () => openStory(view, +b.dataset.open));
+  // keep the chosen spine in view on narrow screens
+  view.querySelector('.spine.on')?.scrollIntoView?.({ block: 'nearest', inline: 'nearest' });
 }
 
 function openStory(view, n) {
   current = n;
-  progress().last = n;
+  progress().last[shelf()] = n;
   ctx.persist();
   ctx.transition(() => { renderStory(view, n); view.scrollTop = 0; }, 'fwd');
 }
@@ -107,9 +183,12 @@ function storyHTML(s) {
 
 function renderStory(view, n) {
   const { esc } = ctx;
+  const level = shelf();
+  const STORIES = SHELVES[level];
   const s = STORIES.find((x) => x.n === n);
   const i = STORIES.indexOf(s);
   const nextStory = STORIES[i + 1];
+  const nextShelf = !nextStory && LEVELS[LEVELS.indexOf(level) + 1];
   const p = progress();
   const size = SIZES[p.size || 0] ? p.size || 0 : 0;
   view.innerHTML = `
@@ -123,7 +202,7 @@ function renderStory(view, n) {
         </div>
       </div>
       <article class="page">
-        <p class="page-meta">Story ${s.n}, ${esc(s.topic)}, about ${s.minutes} min</p>
+        <p class="page-meta">${level} story ${s.n}, ${esc(s.topic)}, about ${s.minutes} min</p>
         <h1 class="page-title">${esc(s.title)}</h1>
         <p class="page-context" lang="en">${esc(s.context)}</p>
         <div class="page-text">${storyHTML(s)}</div>
@@ -134,7 +213,7 @@ function renderStory(view, n) {
           <button class="btn ghost wide add-all">Add all new words</button>
         </section>
         <div class="page-actions" lang="en">
-          ${nextStory ? `<button class="btn primary wide next-story">Next story: ${esc(nextStory.title)}</button>` : ''}
+          ${nextStory ? `<button class="btn primary wide next-story">Next story: ${esc(nextStory.title)}</button>` : nextShelf && COUNTS?.[nextShelf] ? `<button class="btn primary wide next-shelf">On to the ${nextShelf} shelf</button>` : ''}
           <button class="btn ghost wide back-pages">All pages</button>
         </div>
       </article>
@@ -154,6 +233,8 @@ function renderStory(view, n) {
   view.querySelector('.listen-story').onclick = (e) => toggleReading(s, e.currentTarget);
   const next = view.querySelector('.next-story');
   if (next) next.onclick = () => { stopReading(); openStory(view, nextStory.n); };
+  const up = view.querySelector('.next-shelf');
+  if (up) up.onclick = async () => { stopReading(); current = null; await switchShelf(view, nextShelf); view.scrollTop = 0; };
   view.querySelector('.add-all').onclick = () => {
     const added = Object.values(s.gloss).filter((g) => !ctx.hasWord(g)).map((g) => addGlossWord(s, g, true)).filter(Boolean).length;
     ctx.toast(added ? `Added ${added} words to your words` : 'You already have all these words');
@@ -171,7 +252,8 @@ function renderStory(view, n) {
     if (current !== s.n || !end.isConnected) { view.removeEventListener('scroll', checkEnd); return; }
     if (end.getBoundingClientRect().top < view.getBoundingClientRect().bottom - 40) {
       view.removeEventListener('scroll', checkEnd);
-      if (!p.read[s.n]) { p.read[s.n] = ctx.today(); ctx.persist(); ctx.onRead(Object.keys(p.read).length); }
+      const k = key(level, s.n);
+      if (!p.read[k]) { p.read[k] = ctx.today(); ctx.persist(); ctx.onRead(Object.keys(p.read).length); }
     }
   };
   view.addEventListener('scroll', checkEnd, { passive: true });
@@ -327,7 +409,7 @@ function toggleReading(s, btn) {
     const u = new SpeechSynthesisUtterance(para.textContent.replace(/^–\s*/, ''));
     u.lang = 'sv-SE';
     if (voice) u.voice = voice;
-    u.rate = 0.92;
+    u.rate = RATE[shelf()] || 0.92;
     u.onend = next;
     u.onerror = () => stopReading();
     speechSynthesis.speak(u);
