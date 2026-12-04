@@ -1,0 +1,363 @@
+# 36
+title: Nämndemannen
+topic: Samhälle
+context: Retired postman Rolf serves as a lay judge at the district court. In a case about an elderly woman who was cheated out of her savings, he must weigh his feelings against the evidence.
+---
+Rolf hade varit brevbärare i Örebro i fyrtio år. När han gick i pension tyckte hans fru att han behövde något att göra, något som inte bestod i att sitta i garaget och lyssna på radio. Det var hon som föreslog att han skulle bli **nämndeman**.
+
+I Sverige dömer inte domare ensamma i **tingsrätten**. Vid de flesta brottmål sitter en **lagfaren** domare tillsammans med tre nämndemän, vanliga medborgare som har valts av kommunfullmäktige. Tanken är att **rättskipningen** ska förankras i allmänhetens rättsuppfattning. Nämndemännen har lika mycket att säga till om som domaren. Var och en har en röst.
+
+Rolf blev vald för en period på fyra år. Han gick en kort utbildning. Han lärde sig om **bevisbörda**, om att det är åklagaren som ska bevisa att den åtalade är skyldig, och att kravet är att det ska vara ”ställt utom rimligt tvivel”. Han tyckte att det lät enkelt.
+
+Det var innan han satt med i sitt första stora mål.
+
+Det gällde ett bedrägeri. En kvinna på åttiotre år hade blivit av med nästan hela sitt sparkapital, sexhundratusen kronor, efter att någon hade ringt henne och **utgett sig** för att vara från hennes bank. Rösten i telefonen hade sagt att hennes konto var hackat och att hon måste flytta sina pengar till ett ”säkert konto”. Hon hade gjort det. Pengarna var borta.
+
+Den åtalade var en man i tjugofemårsåldern. Polisen hade spårat en del av pengarna till ett konto som han hade tillgång till. Han nekade till brott. Han sa att han hade lånat ut sitt konto till en bekant mot betalning, utan att veta vad det skulle användas till.
+
+Rolf satt i rättssalen i tre dagar och lyssnade. Han såg den gamla kvinnan vittna. Hon var liten och skör och skämdes över att hon hade blivit lurad. Hon sa att hon inte vågade svara i telefon längre. Hon sa att pengarna hade varit tänkta till hennes barnbarns utbildning.
+
+Rolf kände en vrede som han inte hade känt på länge. Han tittade på den unge mannen på de åtalades bänk och tänkte att han förtjänade att straffas så hårt som möjligt.
+
+Sedan började **överläggningen**.
+
+De satt i ett litet rum bakom rättssalen: domaren, Rolf och de två andra nämndemännen, en lärarinna och en ung kvinna som jobbade inom IT. Domaren, en lugn kvinna i femtioårsåldern, bad dem gå igenom bevisningen punkt för punkt.
+
+Det var då Rolf märkte att hans känslor och bevisen inte riktigt pekade åt samma håll.
+
+Det var klart att den unge mannen hade **upplåtit** sitt konto. Det erkände han själv. Pengarna hade gått genom det. Men åklagaren skulle bevisa att han hade vetat, eller åtminstone borde ha förstått, att det rörde sig om brottslig verksamhet. Det fanns sms där han fick instruktioner om att ta ut pengar. Men det fanns inga bevis för att han hade varit med när samtalet till kvinnan ringdes.
+
+Lärarinnan tyckte att han borde dömas för grovt bedrägeri. Han måste ha förstått, menade hon. Ingen lånar ut sitt konto mot betalning utan att förstå att det är något skumt.
+
+IT-kvinnan var mer tveksam. Hon påpekade att det fanns unga människor som blev utnyttjade som så kallade **målvakter** av kriminella nätverk, ofta under press eller hot. Det var fortfarande brottsligt, men det var en annan sak än att ha planerat bedrägeriet.
+
+Rolf lyssnade. Han var fortfarande arg. Men han märkte att han inte var arg på det som bevisen faktiskt visade. Han var arg på den röst i telefonen som hade lurat kvinnan. Och den rösten satt inte i rättssalen.
+
+Domaren förklarade de juridiska skillnaderna. Det fanns olika brott med olika straff. Grovt bedrägeri krävde att man kunde bevisa att han hade deltagit i själva bedrägeriet. **Penningtvätt** krävde att man kunde bevisa att han hade förstått att pengarna kom från brott och hjälpt till att dölja det.
+
+De diskuterade i fyra timmar.
+
+Till slut röstade Rolf för att döma mannen för grov penningtvätt men inte för bedrägeriet. Han kom fram till att bevisen räckte för att visa att mannen hade förstått att något var fel, men inte för att visa att han hade varit med och planerat det. Lärarinnan och domaren landade i samma slutsats. IT-kvinnan ville ha ett lägre straff men accepterade majoritetens bedömning.
+
+Mannen dömdes till fängelse. Det var ett kännbart straff. Men det var inte det hårdaste möjliga.
+
+Rolf gick hem den kvällen och satt länge i köket.
+
+– Hur kändes det? frågade hans fru.
+
+– Konstigt, sa Rolf. Jag ville att han skulle få betala för allt. Men vi kunde bara döma honom för det vi kunde bevisa. Och jag tror att det var rätt.
+
+Han har suttit som nämndeman i många mål sedan dess. Han har lärt sig att skilja på sin **avsky** för ett brott och sin uppgift att bedöma en människa. Han säger att det är det svåraste han har gjort, och det viktigaste.
+
+– Det är lätt att vara rättvis när man inte bryr sig, säger han. Det svåra är att vara **rättvis** när man bryr sig väldigt mycket.
+---
+nämndeman = lay judge
+bevisbörda = burden of proof
+överläggningen > överläggning = deliberation
+målvakter > målvakt = goalkeeper; here: money mule
+avsky = disgust
+rättvis = fair, just
+tingsrätten > tingsrätt = district court
+lagfaren = legally trained
+rättskipningen > rättskipning = administration of justice
+utgett sig > utge sig = pose as, pretend to be
+upplåtit > upplåta = grant use of, lend out
+penningtvätt = money laundering
+
+# 37
+title: Konsten att förlora
+topic: Vänner
+context: Two old friends have played chess every Thursday for forty years. When one starts losing, the other realises something is wrong that has nothing to do with chess.
+---
+Torsdagar var schackdagar. Så hade det varit sedan 1984. Ingvar och Leif hade träffats på en schackklubb i Västerås när de var i trettioårsåldern, och sedan dess hade de spelat varje torsdag kväll, först på klubben och sedan, när klubben lades ner, hemma hos varandra. Varannan torsdag hos Ingvar, varannan hos Leif.
+
+De hade spelat genom giftermål, skilsmässor, födslar och begravningar. De hade spelat när Leifs fru dog och när Ingvar blev **förtidspensionerad** efter en arbetsskada. De pratade inte så mycket när de spelade. Det behövdes inte.
+
+Under alla år hade de varit jämna. Ingvar hade ett anteckningsblock där han förde statistik. Efter nästan fyrtio år och två tusen partier ledde han med elva vinster. Leif hävdade att anteckningsblocket var **manipulerat**.
+
+Men under hösten började något förändras.
+
+Leif började förlora. Inte bara ibland, utan nästan varje gång. Och det var inte på vanligt sätt. Han gjorde misstag som han aldrig hade gjort förut. Han lämnade pjäser **obevakade**. Han glömde vilka drag han hade planerat. En gång flyttade han en **löpare** som om den var en **springare** och märkte det inte förrän Ingvar påpekade det.
+
+Ingvar sa ingenting först. Han tänkte att Leif var trött. Han var trots allt sjuttiofyra år.
+
+Men det fortsatte. Och det var inte bara schacket. Leif hade börjat upprepa sig. Han berättade samma historia två gånger under samma kväll. En torsdag kom han inte alls. När Ingvar ringde sa Leif att han hade trott att det var onsdag.
+
+Ingvar visste vad det kunde vara. Hans egen mamma hade fått **demens** i slutet av sitt liv. Han kände igen tecknen. Men han visste inte vad han skulle göra.
+
+Han hade aldrig pratat med Leif om något allvarligt. De pratade om schack, om fotboll och om vädret. När Leifs fru hade dött hade Ingvar inte sagt något om det alls. Han hade bara dukat upp brädet som vanligt och låtit Leif vinna, utan att Leif visste det. Det var deras sätt.
+
+Men det här gick inte att lösa genom att låta någon vinna.
+
+En torsdag i november bestämde han sig. De satt i Leifs kök. Leif hade just förlorat sitt tredje parti i rad. Han satt och stirrade på brädet med en förvirrad min.
+
+– Leif, sa Ingvar. Jag tror att du borde gå till doktorn.
+
+Leif tittade upp. För ett ögonblick såg Ingvar något i hans ögon. Rädsla, kanske. Sedan blev han arg.
+
+– Bara för att jag förlorar i schack? Du har blivit bättre, det är allt.
+
+– Jag har inte blivit bättre, sa Ingvar. Du har blivit sämre. Och du glömmer saker. Det har du märkt själv.
+
+Det blev tyst. Leif reste sig och gick fram till fönstret. Han stod där länge med ryggen mot Ingvar.
+
+– Jag vet, sa han till slut, mycket tyst. Jag har vetat det ett tag. Jag har varit för rädd för att säga något.
+
+Ingvar reste sig och ställde sig bredvid honom. Han lade en hand på hans axel. Det var första gången på fyrtio år som han gjorde det.
+
+– Jag följer med dig, sa han.
+
+Han höll sitt löfte. Han följde med Leif till vårdcentralen, till **minnesmottagningen** och till alla undersökningar. Det tog några månader innan **diagnosen** var klar. Det var Alzheimers sjukdom, i ett tidigt **skede**.
+
+Det var en tung dag. Men det fanns också något som liknade lättnad. Nu visste de. Nu kunde de planera.
+
+De fortsatte spela schack. Läkaren hade sagt att det var bra för Leif att hålla igång hjärnan. Men de spelade annorlunda nu. Ingvar började förklara sina drag högt. Han frågade Leif vad han tänkte göra. Ibland lät han Leif ta tillbaka ett drag. Det fanns inget anteckningsblock längre.
+
+Några partier vann Leif fortfarande. Då var han glad som ett barn. Ingvar visste inte alltid om Leif vann för att han spelade bra eller för att Ingvar lät honom. Han bestämde sig för att det inte spelade någon roll.
+
+Leif flyttade till ett boende efter två år. Ingvar kom på besök varje torsdag. Han tog med sig brädet. Mot slutet kunde Leif inte längre spela. Han visste inte alltid vem Ingvar var. Men han tittade på pjäserna med något som liknade **igenkänning**, och han log när Ingvar ställde upp dem.
+
+Ingvar satt där varje torsdag och flyttade pjäserna för dem båda. Han berättade om dragen, som om Leif fortfarande förstod. Kanske gjorde han det, på något sätt.
+
+Leif dog en torsdag i mars. Ingvar var där.
+
+Han har inte spelat schack sedan dess. Han har slängt anteckningsblocket. Men han har lärt sig något som han inte hade lärt sig under fyrtio år av att vinna och förlora.
+
+– Det finns saker som är viktigare än att **vinna**, säger han när folk frågar. Leif lärde mig det. Han lärde mig att det viktigaste är att man sitter mittemot varandra. Att man fortsätter att **dyka upp**.
+---
+förtidspensionerad = retired early (on disability grounds)
+manipulerat > manipulera = manipulate, rig
+demens = dementia
+diagnosen > diagnos = diagnosis
+vinna = win
+dyka upp = show up, turn up
+obevakade > obevakad = unguarded
+löpare = bishop (chess)
+springare = knight (chess)
+minnesmottagningen > minnesmottagning = memory clinic
+skede = stage, phase
+igenkänning = recognition
+
+# 38
+title: Vargen
+topic: Natur
+context: In a village in Värmland, a wolf kills several sheep. Sheep farmer Elin and wildlife researcher Daniel meet at a heated village meeting, and both of them are partly right.
+---
+Det var en morgon i maj som Elin hittade dem. Sju av hennes **tackor** låg döda i hagen bakom ladugården. Två lamm var borta. Stängslet var trasigt på ett ställe där en stor gran hade fallit under vintern och hon inte hade hunnit laga det. På marken syntes stora tassavtryck i leran.
+
+Hon behövde inte vänta på länsstyrelsens **besiktning** för att veta vad det var. Det var en varg.
+
+Elin hade haft får i femton år. Det var inte en stor gård, kanske femtio tackor, men det var hennes liv. Hon kände varje djur. Hon hade hjälpt dem att föda och hade suttit uppe med sjuka lamm i köket. Nu stod hon i hagen och kände en blandning av sorg och raseri som hon aldrig hade känt förut.
+
+Nyheten spreds snabbt i byn. Inom en vecka hade det ordnats ett möte i **bygdegården**. Det kom nästan hundra personer. Där fanns fårbönder, jägare, pensionärer och barnfamiljer. Där fanns också representanter från länsstyrelsen och en ung viltforskare från Grimsö forskningsstation som hette Daniel.
+
+Stämningen var **upprörd** från första början.
+
+En jägare reste sig och sa att vargarna måste skjutas. Alla. Han sa att folk på landsbygden inte längre vågade låta sina barn gå ensamma till skolbussen. Han sa att politikerna i Stockholm inte förstod hur det var att leva bland vargar.
+
+En äldre kvinna sa att hon inte längre vågade gå i skogen och plocka svamp.
+
+Daniel fick ordet. Han var nervös. Han visste att han befann sig i fiendeland.
+
+Han förklarade att vargstammen i Sverige var relativt liten och starkt **inavlad**. Att Sverige hade **åtaganden** enligt EU-rätten att se till att vargen hade en livskraftig population. Att risken för att en varg skulle angripa en människa var ytterst liten. Att det fanns bidrag att söka för rovdjursavvisande stängsel.
+
+Han sa allt detta lugnt och sakligt. Det hjälpte inte.
+
+– Det är lätt för dig att säga, ropade någon. Du bor inte här.
+
+Det var då Elin reste sig. Hon hade inte tänkt säga något, men hon kunde inte låta bli.
+
+– Jag vill säga en sak till Daniel, sa hon. Det är inte rädslan för att bli biten. Jag vet att vargar sällan angriper människor. Det är något annat. Det är att jag gjorde allt rätt. Jag hade stängsel. Jag sköter mina djur. Och ändå ligger sju tackor döda. Och det enda jag får är en blankett och några tusenlappar i **ersättning**. Ni pratar om vargen som en art. För mig var det Doris, Greta och fem andra som jag har känt i flera år.
+
+Det blev tyst i salen. Daniel tittade på henne. Han såg ut att ha blivit träffad.
+
+– Det har du rätt i, sa han. Jag är ledsen. Jag har pratat om siffror. Men det här handlar inte bara om siffror.
+
+Mötet slutade utan någon lösning. Men efteråt kom Daniel fram till Elin. Han frågade om han fick komma ut till hennes gård.
+
+Han kom dagen därpå. De gick runt i hagen tillsammans. Han tittade på stängslet och förklarade var vargen troligen hade tagit sig in. Han berättade att det var en ung hane som förmodligen hade vandrat in från Norge och letade efter ett eget **revir**. Han sa att det var möjligt att länsstyrelsen skulle ge **skyddsjakt** på just den vargen, eftersom den hade angripit tamdjur innanför stängsel.
+
+Elin berättade om sitt liv. Om att det var svårt att få fårskötsel att gå ihop även utan varg. Om att de unga flyttade från byn. Om att hon ibland kände sig som en ensam röst mot en stad som inte förstod.
+
+Daniel berättade om sitt. Om att han hade vuxit upp i en förort i Göteborg och blivit förälskad i den svenska naturen som barn. Om att han såg vargen som en del av ett ekosystem som hade varit trasigt i hundra år. Om att han ofta kände sig som en ensam röst mot människor som inte ville förstå.
+
+De skrattade lite åt det. De var båda ensamma röster.
+
+Länsstyrelsen beslutade om skyddsjakt på den unga hanvargen. Den sköts i juni. Elin kände ingen triumf, bara en trött lättnad.
+
+Daniel hjälpte henne att söka bidrag för ett nytt, högre stängsel med elektriska trådar. Han ordnade så att forskningsstationen satte upp viltkameror runt hennes hagar för att studera hur rovdjur rörde sig i området. Elin fick tillgång till bilderna. Hon började följa **lodjur**, rävar och en och annan björn på skärmen.
+
+De är fortfarande inte överens om allt. Elin tycker att vargstammen borde vara mindre. Daniel tycker att den inte borde minska mer. Men de har hittat ett sätt att prata med varandra.
+
+– Det är lätt att göra vargen till en symbol, säger Elin. För stadsfolk eller för landsbygden. Men det är inte en symbol som river mina får. Det är ett djur. Och det är inte en symbol som förlorar dem. Det är jag.
+
+Daniel brukar citera henne när han föreläser. Han säger att hon lärde honom att förvaltning av rovdjur inte bara handlar om **biologi**. Det handlar lika mycket om människor.
+---
+upprörd = upset, agitated
+inavlad = inbred
+ersättning = compensation
+skyddsjakt = protective hunting (licensed culling)
+biologi = biology
+tackor > tacka = ewe
+besiktning = inspection
+bygdegården > bygdegård = village hall
+åtaganden > åtagande = commitment, obligation
+revir = territory
+lodjur = lynx
+
+# 39
+title: Högläsaren
+topic: Kultur
+context: Former actor Gösta volunteers reading aloud at a care home. Most residents seem uninterested, until he starts reading a book none of them expects.
+---
+Gösta hade varit skådespelare i fyrtio år. Han hade spelat på Dramaten, på Stadsteatern och på turnéteatrar i varje svensk småstad med en scen. Han hade spelat kungar och tiggare, mördare och helgon. Hans röst hade en gång beskrivits av en kritiker som ”en cello som lärt sig tala”.
+
+Nu var han åttio och pensionerad, och rösten var lite **skrovligare**. Men han ville fortfarande använda den.
+
+Det var därför han anmälde sig som frivillig **högläsare** på ett äldreboende i Bromma. En gång i veckan skulle han läsa högt för de boende i **allrummet**. Personalen var tacksam. Det fanns för lite tid för sådant.
+
+Det första tillfället var en besvikelse.
+
+Han hade valt en klassiker, ett kapitel ur *Gösta Berlings saga* av Selma Lagerlöf. Han tyckte att det var passande, med tanke på namnet. Han läste med **inlevelse** och dramatik, med pauser och betoning. Han gjorde rösterna.
+
+Av de tolv personer som satt i rummet somnade fyra. Två pratade med varandra hela tiden. En man satt och tittade ut genom fönstret. En kvinna frågade tre gånger när det var dags för kaffe.
+
+Gösta gick hem och kände sig **förödmjukad**. Han hade spelat inför fulla salonger. Nu kunde han inte ens hålla tolv pensionärer vakna.
+
+Andra gången valde han Strindberg. Det gick ännu sämre.
+
+Tredje gången kom han in i allrummet och hittade en bok på ett bord. Den hade blivit kvarglömd av en av undersköterskorna. Det var en gammal samling barnvisor och **ramsor**. Den hette *Sjung med oss, mamma*.
+
+Han bläddrade i den av nyfikenhet. Den var från fyrtiotalet. Han kände igen nästan allt.
+
+**På ett infall** började han läsa högt.
+
+*Mors lilla Olle i skogen gick…*
+
+Det hände något i rummet. En kvinna som hade suttit med slutna ögon öppnade dem. Mannen vid fönstret vände sig om. Kvinnan som ville ha kaffe slutade fråga.
+
+Gösta fortsatte. Han läste ramsor och visor som de alla hade hört som barn, vid köksbord och sängar för sjuttio, åttio år sedan. Han märkte att några av de boende rörde läpparna. Sedan började en kvinna sjunga, med svag och darrig röst. Sedan en till.
+
+När han kom till *Byssan lull* sjöng halva rummet.
+
+Efteråt kom en undersköterska fram till honom med tårar i ögonen.
+
+– Den där kvinnan som sjöng först, sa hon. Hon heter Margit. Hon har inte sagt ett ord på ett halvår.
+
+Gösta förstod plötsligt något som han inte hade förstått under hela sin karriär.
+
+Han hade alltid trott att högläsning handlade om att framföra en text. Om tolkning, röst och dramatik. Men för de här människorna handlade det om något annat. Det handlade om **igenkänning**. Om att höra något som de en gång hade burit inom sig, som fortfarande fanns där, under **glömskan**.
+
+Han ändrade sin repertoar. Han läste visor och ramsor. Han läste psalmer, som många kunde utantill. Han läste dikter som man hade lärt sig i folkskolan: Fröding, Karlfeldt, Boye. Han läste ur gamla läseböcker. Ibland läste han ur böcker som han visste att de hade läst som unga, som *Röda rummet* eller Moa Martinsons romaner.
+
+Och han lärde sig att läsa annorlunda. Mindre dramatiskt. Långsammare. Med pauser som lät dem hinna med. Han lärde sig att titta upp från boken och se vem som rörde läpparna. Han lärde sig att sluta läsa när någon började berätta något eget.
+
+För det var det som hände allt oftare. Texten blev en **dörr**. En dikt om en sommaräng fick en gammal man att berätta om sin barndoms gård i Småland. En psalm fick en kvinna att berätta om sin konfirmation 1938. Margit, som inte hade talat på ett halvår, började prata om sin mamma.
+
+Gösta kom tillbaka varje vecka i fem år. Rummet var alltid fullt. Personalen började kalla honom ”Torsdagsgösta”.
+
+Han har varit med om många applåder i sitt liv. Men det som han minns allra mest är en enda kväll. Han läste en vaggvisa. Margit, som då var nittiosex och mycket svag, satt längst fram. När han var klar tog hon hans hand.
+
+– Mamma brukade läsa så, sa hon. Precis så.
+
+Hon dog två veckor senare.
+
+Gösta har fått många priser under sin karriär. Men han säger att det var den meningen som var hans största **recension**.
+---
+högläsare = person who reads aloud
+förödmjukad = humiliated
+igenkänning = recognition
+dörr = door
+recension = review
+skrovligare > skrovlig = rough, hoarse
+allrummet > allrum = common room
+inlevelse = empathy, feeling (in performance)
+ramsor > ramsa = rhyme, chant
+på ett infall = on a whim
+glömskan > glömska = forgetfulness, oblivion
+
+# 40
+title: Det sista samtalet
+topic: Familj
+context: Daniel and his father have not spoken properly in fifteen years. When his father is admitted to a hospice, Daniel has one week to decide what to say.
+---
+Det var hans syster som ringde. Daniel stod på en byggarbetsplats i Malmö när telefonen surrade i fickan. Han tänkte inte svara. Han och hans syster pratade sällan, och när de gjorde det handlade det oftast om pappa.
+
+Han svarade ändå.
+
+– Pappa har flyttats till ett **hospice**, sa hon. Läkarna säger att det handlar om veckor. Kanske dagar.
+
+Daniel sa ingenting.
+
+– Han frågar efter dig, sa hon.
+
+Han och hans pappa hade inte haft en riktig konversation på femton år. Det hade inte varit ett stort gräl, ingen dramatisk scen. Det hade varit något långsammare och mer **förödande**. Pappa hade velat att Daniel skulle ta över familjens möbelsnickeri i Hässleholm. Daniel hade velat bli arkitekt. Pappa hade sagt att arkitekter var ”folk som ritar saker som andra får bygga”. Daniel hade flyttat till Lund och sedan Malmö och kommit hem allt mer sällan.
+
+Han hade aldrig blivit arkitekt. Han hade blivit **byggledare**. Pappa hade aldrig frågat om hans jobb. Daniel hade aldrig frågat om snickeriet, som pappa hade sålt för några år sedan.
+
+Det fanns en **avgrund** mellan dem, byggd av tystnader.
+
+Han åkte till Hässleholm nästa dag. Under bilresan försökte han tänka ut vad han skulle säga. Han hade femton år av saker han aldrig hade sagt. Han hade ilska och sorg och, längst in, något som han inte ville erkänna. En längtan efter att pappa skulle säga att han var stolt.
+
+Hospicet låg i ett ljust hus med en trädgård. Det var lugnt och tyst där. Personalen var vänlig på ett sätt som fick Daniel att förstå hur nära döden var.
+
+Pappa låg i ett rum med utsikt mot trädgården. Han var mager, mycket magrare än Daniel mindes. Hans händer, som en gång hade varit stora och starka och luktat **sågspån**, låg tunna på täcket.
+
+– Daniel, sa han. Du kom.
+
+– Ja.
+
+Daniel satte sig på stolen bredvid sängen. Det var tyst. Han hade tänkt ut så många saker att säga. Nu kom ingenting.
+
+Pappa tittade ut genom fönstret.
+
+– Den där magnolian, sa han. Den är vacker.
+
+– Ja.
+
+De satt i tystnad. Det var en annan sorts tystnad än den de hade haft i femton år. Den var inte fientlig. Den var bara trött.
+
+Daniel kom tillbaka varje dag den veckan. De pratade om små saker. Om vädret, om maten, om fotboll. Daniel väntade på att något stort skulle sägas. Han vågade inte säga det själv.
+
+På fredagen hade pappa en bättre dag. Han var mer vaken. Han bad Daniel öppna en låda i nattduksbordet.
+
+Där låg en pärm. Daniel öppnade den. Det var **tidningsurklipp**. Artiklar om byggprojekt i Malmö. En ny skola. Ett bostadsområde vid hamnen. En renoverad simhall. På flera av urklippen hade pappa ringat in en mening med blyerts. *Byggledare Daniel Persson.*
+
+Daniel stirrade på pärmen.
+
+– Jag visste inte att du visste, sa han.
+
+– Din syster berättade, sa pappa. Jag sparade allt. Jag visste bara inte hur jag skulle säga det.
+
+Han tittade på Daniel. Hans ögon var blanka.
+
+– Jag hade fel, sa han. Om arkitekter. Om allt. Du bygger saker som håller. Det är det enda som spelar någon roll.
+
+Daniel kunde inte svara. Han tog sin pappas hand, den tunna handen som en gång hade luktat sågspån, och höll den.
+
+– Jag var också **envis**, sa han till slut. Jag kunde ha ringt.
+
+– Vi är lika, sa pappa. Det var det som var problemet.
+
+De pratade i flera timmar den eftermiddagen. Om snickeriet, om Daniels arbete, om mamma som hade dött för tio år sedan och som de båda saknade. Om allt det som de hade låtit bli osagt. Det var inte en enda stor **försoning**. Det var många små.
+
+Pappa dog fyra dagar senare. Daniel var där. Hans syster var där. Det var lugnt.
+
+På begravningen pratade Daniel om sin pappa. Han berättade om händerna som luktade sågspån. Han berättade om pärmen. Han sa att han hade slösat bort femton år på att vänta på att någon annan skulle ta första steget.
+
+– Jag vill inte säga att det var försent, sa han. För det var det inte. Vi fick en vecka. Men jag önskar att vi hade haft femton år.
+
+Daniel har pärmen hemma nu. Han har lagt till ett urklipp till. Det är **dödsannonsen**. Under den har han skrivit med blyerts: *Möbelsnickare Erik Persson. Han byggde saker som höll. Mig också.*
+
+Han ringer sin syster varje söndag nu. De pratar om allt möjligt. Ibland om ingenting alls. Det spelar ingen roll. Det viktiga är att de inte **tiger**.
+---
+hospice = hospice
+avgrund = chasm, abyss
+envis = stubborn
+försoning = reconciliation
+tiger > tiga = be silent, keep quiet
+förödande = devastating
+byggledare = construction manager
+sågspån = sawdust
+tidningsurklipp = newspaper cutting
+dödsannonsen > dödsannons = death notice, obituary
