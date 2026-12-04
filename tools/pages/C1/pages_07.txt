@@ -1,0 +1,358 @@
+# 31
+title: Skärgårdsdoktorn
+topic: Hälsa
+context: Dr. Henrik takes a summer job as the only doctor on an island in the Stockholm archipelago. He is used to big hospitals and specialists, and nothing prepares him for island medicine.
+---
+Henrik var specialist i kardiologi på Karolinska. Han var van vid avancerad utrustning, långa korridorer och ett telefonnummer till en kollega för varje tänkbart problem. Han var också, enligt sin fru, på väg att bli en människa som bara pratade om arbete.
+
+Det var hon som hittade annonsen. En vårdcentral i Stockholms ytterskärgård sökte en läkare för sommaren. Ön hade tvåhundra **bofasta** på vintern och närmare tretusen på sommaren, när fritidshusen fylldes.
+
+– Det blir som semester, sa hans fru. Fast med stetoskop.
+
+Det blev inte som semester.
+
+Vårdcentralen var ett rött trähus med en väntsal, två mottagningsrum och ett litet labb. Där fanns en sjuksköterska, Birgitta, som hade jobbat där i trettio år och kände alla på ön. Det fanns en **defibrillator**, en EKG-apparat och ett skåp med de vanligaste medicinerna. Om något allvarligt hände fick man ringa efter ambulansbåten eller, om det var riktigt illa, helikoptern.
+
+Den första veckan var Henrik nästan **förolämpad** av hur enkla fallen var. En pojke som hade trampat på en glasbit. En gammal fiskare som behövde förnya sitt recept på blodtrycksmedicin. En sommargäst som hade bränt sig i solen och ville ha något starkare än aftersun.
+
+– Det här kunde en sjuksköterska klara själv, sa han till Birgitta.
+
+Birgitta log på ett sätt som han inte riktigt förstod.
+
+– Vänta tills det blåser, sa hon.
+
+Det blåste den tredje veckan. En storm kom in från Östersjön och låg kvar i två dygn. Inga båtar gick. Helikoptern kunde inte flyga. Ön var helt **isolerad**.
+
+Och det var då, mitt i natten, som telefonen ringde.
+
+Det var en kvinna på norra delen av ön. Hennes man, sjuttiotvå år, hade fått bröstsmärtor och ont i vänster arm. Henrik visste vad det kunde vara. Han hade sett hundratals sådana fall. Men på Karolinska fanns det alltid ett **kateterlabb**, en hjärtintensiv och ett team. Här fanns han, Birgitta och en gammal Volvo.
+
+De körde genom stormen med regnet **piskande** mot vindrutan. Mannen låg i soffan, grå i ansiktet och svettig. Henrik tog ett EKG med den bärbara apparaten. Det bekräftade det han fruktade. En hjärtinfarkt.
+
+Han ringde till kardiologjouren på Karolinska. Det var en kollega som han kände. Tillsammans gick de igenom alternativen. Utan transport kunde mannen inte få den behandling han behövde på sjukhuset. Men det fanns en annan möjlighet. Vårdcentralen hade ett **blodproppslösande** läkemedel som kunde ges direkt. Det var inte förstahandsvalet på ett sjukhus, eftersom det innebar risker för blödning. Men i en situation som denna kunde det rädda livet.
+
+Henrik vägde riskerna. Han förklarade dem för mannen och hans fru, så lugnt och tydligt han kunde. Mannen nickade svagt.
+
+– Gör det du tror är rätt, doktorn.
+
+De gav läkemedlet. Sedan satt Henrik bredvid soffan hela natten och övervakade honom. Birgitta kokade kaffe och höll frun sällskap i köket. Stormen ven runt huset.
+
+Vid femtiden på morgonen började mannens EKG förbättras. Vid sjutiden hade färgen kommit tillbaka i hans ansikte. Vid tiotiden lade sig vinden, och helikoptern kunde äntligen lyfta. Han flögs in till Karolinska och genomgick en **ballongvidgning** samma eftermiddag.
+
+Han överlevde.
+
+Henrik åkte tillbaka till vårdcentralen och satte sig i väntsalen. Han var mer utmattad än han hade varit efter något pass på sjukhuset.
+
+Birgitta satte sig bredvid honom.
+
+– Nu förstår du, sa hon.
+
+Han förstod. På sjukhuset var han en specialist i ett stort maskineri. Här var han **allmänläkare**, kardiolog, psykolog och ibland nästan präst. Han hade inget team att luta sig mot. Han hade bara sin kunskap, sitt omdöme och en sjuksköterska som visste vilken väg som var **farbar** när det stormade.
+
+Resten av sommaren såg han de enkla fallen med andra ögon. Pojken med glasbiten, den gamla fiskaren, sommargästen med solbränna. De var inte enkla. De var människor som hade valt att bo på en plats där vården var långt borta, och som behövde någon som tog dem på allvar.
+
+När han åkte därifrån i augusti stod hälften av öns bofasta på bryggan och vinkade. Mannen med hjärtinfarkten var där, med sin fru. Han hade med sig en rökt flundra inslagen i tidningspapper.
+
+– För att du stannade hos oss den natten, sa han.
+
+Henrik är tillbaka på Karolinska nu. Men varje sommar tar han fyra veckors tjänstledigt och åker ut till ön. Hans fru säger att han har blivit en annan människa. Han pratar inte längre bara om arbete. Han pratar om stormar, om flundror och om en sjuksköterska som heter Birgitta som har lärt honom mer om **läkekonst** än alla hans professorer.
+---
+defibrillator = defibrillator
+isolerad = isolated, cut off
+blodproppslösande = clot-dissolving (thrombolytic)
+allmänläkare = general practitioner
+läkekonst = the art of medicine
+bofasta > bofast = permanent resident
+förolämpad = insulted, offended
+piskande > piska = lash, whip
+kateterlabb = cath lab
+ballongvidgning = balloon angioplasty
+farbar = passable
+
+# 32
+title: Ödehuset
+topic: Mysterium
+context: A young couple buys an abandoned house in Hälsingland at a bargain price. While renovating, they find a sealed room and a diary that reveals the house's past.
+---
+Huset hade stått tomt i trettio år när Malin och Ahmed köpte det. Det var en stor hälsingegård med två våningar, **snickarglädje** runt fönstren och ett tak som läckte på minst fyra ställen. Mäklaren hade varit ovanligt ärlig. Hon hade sagt att huset var en ”renoveringsdröm för den som är **händig**” och att det hade varit svårt att sälja.
+
+– Varför? hade Malin frågat.
+
+Mäklaren hade tvekat.
+
+– Folk i byn pratar, sa hon. Gamla historier. Inget att bry sig om.
+
+Priset var så lågt att de inte kunde låta bli. De sa upp sin hyreslägenhet i Uppsala och flyttade upp i april, med en släpvagn full av verktyg och en optimism som snart skulle prövas.
+
+Det första de lärde sig var att byn verkligen pratade. När de handlade i den lilla affären tittade folk på dem med en blandning av nyfikenhet och något som liknade oro. En gammal man vid kassan frågade om de hade hittat ”rummet” än.
+
+– Vilket rum? frågade Ahmed.
+
+Mannen skakade bara på huvudet och gick.
+
+Det var i juni som de hittade det. Ahmed höll på att riva ut en gammal garderob på övervåningen när han märkte att väggen bakom lät ihålig. Han knackade. Det ekade. Han tog fram en **kofot** och bände loss en panel.
+
+Bakom fanns en dörr. Den var **igenspikad** med kraftiga brädor.
+
+De stod och tittade på den i flera minuter. Malin kände hur det kröp i nacken.
+
+– Vi borde kanske ringa någon, sa hon.
+
+– Vem då? Spökjouren?
+
+De skrattade nervöst. Sedan tog Ahmed bort brädorna.
+
+Rummet var litet, kanske sex kvadratmeter. Det fanns ett smalt fönster som hade målats över så att inget ljus kom in. Det fanns en järnsäng utan madrass, en pall och ett litet skrivbord. Allt var täckt av ett tjockt lager damm. På skrivbordet låg en bok.
+
+Det var en dagbok. Den var skriven med en vacker, lite gammaldags handstil. Den första sidan var daterad 1931. Den var skriven av en kvinna som hette Elsa.
+
+De satt uppe hela natten och läste.
+
+Elsa hade varit dotter till gårdens ägare. Hon hade varit tjugotvå år när hon blev förälskad i en ung man från en annan by, en **dräng** utan **egendom**. Hennes far hade förbjudit förhållandet. När hon vägrade lyda hade han låst in henne i rummet. Hon skrev om ensamheten, om hur hon hörde livet på gården fortsätta utanför och om hur hon försökte hålla modet uppe.
+
+Läsningen blev allt svårare. Malin fick lägga ifrån sig boken flera gånger.
+
+Men dagboken slutade inte i tragedi. De sista sidorna var skrivna i en annan ton. Elsa beskrev hur hennes mor i hemlighet hade tagit med sig nyckeln en natt. Hur hon hade klättrat ut genom fönstret och flytt i mörkret. Den sista meningen löd: *I morgon är jag fri. Jag kommer aldrig att se det här huset igen, och jag kommer aldrig att ångra det.*
+
+Malin och Ahmed satt tysta när de hade läst klart.
+
+– Vad hände med henne? sa Malin.
+
+Det blev en sorts **besatthet**. De besökte kommunens arkiv och hembygdsföreningen. De letade i kyrkböcker. De pratade med de äldsta i byn. Långsamt kunde de lägga pusslet.
+
+Elsa hade flytt till Gävle med sin dräng. De hade gift sig och flyttat till Amerika 1934. Fadern hade spikat igen rummet efter hennes flykt och vägrat nämna hennes namn. När han dog hade huset gått i arv till en kusin som aldrig bodde där. Det var därför det hade stått tomt. Och det var därför byn pratade. Historien om flickan som låstes in hade levt kvar som en **skröna**, men ingen visste hur den slutade.
+
+Malin hittade, efter månader av sökande, en släktforskarsida på nätet. Där fanns en kvinna i Minnesota som hade lagt upp sitt **stamträd**. Hennes farmor hade hetat Elsa och hade kommit från Hälsingland.
+
+Malin skrev ett mejl. Svaret kom samma dag.
+
+*Farmor pratade aldrig om Sverige. Hon sa bara att hon hade lämnat ett hus där hon inte var fri. Hon blev nittiosex år gammal. Hon hade nio barnbarn. Hon var den lyckligaste människa jag har känt.*
+
+Året därpå kom kvinnan från Minnesota på besök med sin dotter. De stod länge i det lilla rummet, som Malin och Ahmed nu hade gjort i ordning med ljusa väggar och fönstret skrapat rent så att solen strömmade in.
+
+– Hon sa att hon aldrig skulle se huset igen, sa kvinnan. Men det känns som om hon är här ändå. På ett bra sätt.
+
+Rummet är nu ett gästrum. Malin och Ahmed kallar det Elsas rum. Dagboken har de lämnat över till landsarkivet, men de har en kopia av den sista sidan inramad på väggen.
+
+Byn pratar fortfarande om huset. Men det är andra historier nu. Om paret från Uppsala som tog sig an ett **ödehus** och väckte en gammal historia till liv. Och om en flicka som klättrade ut genom ett fönster och aldrig ångrade sig.
+---
+igenspikad = nailed shut
+besatthet = obsession
+skröna = tall tale, legend
+ödehus = abandoned house
+snickarglädje = decorative woodwork, gingerbread trim
+händig = handy, good with tools
+kofot = crowbar
+dräng = farmhand
+egendom = property
+stamträd = family tree
+
+# 33
+title: Recensionen
+topic: Kultur
+context: Theatre critic Ulrika writes a harsh review of a play by a young debut playwright. A week later, the playwright asks to meet her.
+---
+Ulrika hade varit teaterkritiker på en av Stockholms stora dagstidningar i tjugo år. Hon var respekterad och fruktad i ungefär lika delar. Hennes recensioner var välskrivna, kunniga och ofta **skoningslösa**. Hon tyckte att det var hennes plikt. En kritiker som bara skrev snällt, brukade hon säga, var inte en kritiker utan en reklamskribent.
+
+En fredag i mars gick hon på premiären av en ny pjäs på en liten scen på Söder. Den var skriven av en debutant, en ung kvinna som hette Linnea. Pjäsen handlade om en familj i en norrländsk bruksort som splittrades när fabriken lades ner.
+
+Ulrika gick hem och skrev sin recension samma kväll.
+
+Hon var inte elak, tyckte hon själv. Hon var ärlig. Hon skrev att pjäsen hade ett viktigt ämne men att den drunknade i sina egna ambitioner. Att dialogen var **styltig** och att karaktärerna kändes som **schabloner**: den bittre fadern, den **uppoffrande** modern, den rebelliska sonen. Att den andra akten tappade fart. Hon gav pjäsen två av fem i betyg.
+
+Hon avslutade med en mening som hon var ganska nöjd med: *Linnea Holm har uppenbart något på hjärtat. Hon har bara ännu inte lärt sig att lita på att publiken förstår det utan att hon skriker.*
+
+Recensionen publicerades på lördagen. Pjäsen fick dåligt med publik och lades ner efter tre veckor.
+
+En vecka senare fick Ulrika ett mejl. Det var från Linnea. Hon frågade om de kunde ses.
+
+Ulrika tvekade. Hon hade fått sådana mejl förut. Det brukade sluta med en arg författare som ville förklara varför hon hade fel. Men något i tonen fick henne att svara ja.
+
+De träffades på ett kafé vid Mariatorget. Linnea var yngre än Ulrika hade trott, kanske tjugosex, med en nervös energi och ett anteckningsblock på bordet.
+
+– Jag vill inte gräla, sa Linnea direkt. Jag vill förstå.
+
+Hon tog fram recensionen, som hon hade skrivit ut och fyllt med anteckningar i marginalen.
+
+– Du skriver att karaktärerna är schabloner, sa hon. Kan du förklara exakt vad du menar? Vilka **repliker** kändes falska?
+
+Ulrika blev förvånad. Ingen hade någonsin frågat henne det förut. Folk brukade antingen tacka henne eller hata henne. De brukade inte vilja lära sig något.
+
+Hon började förklara. Hon pekade på en scen där fadern höll ett långt tal om sin bitterhet. Hon sa att ingen människa pratar så om sina känslor, särskilt inte en man från en bruksort i Norrland. Det var för tydligt. Det lämnade ingenting åt publiken att upptäcka själv.
+
+Linnea antecknade.
+
+– Min pappa är en sådan man, sa hon efter en stund. Han jobbade på bruket i tjugofem år. När det lades ner sa han ingenting. Han satt bara i garaget och lagade saker som inte var trasiga. I ett år.
+
+Ulrika var tyst.
+
+– Det var det jag ville **skildra**, sa Linnea. Men jag var rädd att publiken inte skulle förstå. Så jag lät honom säga allt. Och då blev det fel.
+
+– Ja, sa Ulrika långsamt. Garaget hade varit mycket starkare än talet.
+
+De satt på kaféet i tre timmar. De pratade om teater, om dialog och om skillnaden mellan det man säger och det man menar. Ulrika märkte att hon tyckte om den unga kvinnan. Hon märkte också något mindre bekvämt. Att hon, i sin recension, hade varit så fokuserad på att vara **träffsäker** att hon hade missat det som faktiskt fanns i pjäsen: ett äkta och smärtsamt **ärende**.
+
+Två år senare satte en stadsteater i Norrland upp en ny version av pjäsen. Linnea hade skrivit om den helt. Fadern höll inget tal. Han satt i garaget. Hela andra akten utspelade sig där, mellan fadern och sonen, med nästan inga ord.
+
+Ulrika åkte upp för att se premiären. Hon satt längst bak.
+
+Hennes recension den här gången var lång. Hon gav pjäsen fem av fem. Men det mest uppmärksammade var en mening i slutet, där hon skrev något hon aldrig tidigare hade skrivit i en recension.
+
+*Jag var en av dem som **sågade** den första versionen. Jag stod fast vid min kritik. Men jag missade det viktigaste: att det fanns en dramatiker här som var värd att vänta på. Det är en kritikers uppgift att se det också.*
+
+Linnea har sedan dess skrivit fyra pjäser. Ulrika har recenserat alla. Hon har inte alltid varit positiv. Men de träffas fortfarande på kaféet vid Mariatorget efter varje premiär. Linnea har alltid med sig recensionen, med anteckningar i marginalen.
+
+– Det är det bästa **gensvar** jag har fått, säger Ulrika ibland. Att någon tar mina ord på så stort allvar att hon vill gräla om dem.
+---
+skoningslösa > skoningslös = merciless
+schabloner > schablon = stereotype, cliché
+ärende = errand; here: purpose, message
+gensvar = response
+styltig = stilted
+uppoffrande = self-sacrificing
+repliker > replik = line (in a play)
+skildra = depict, portray
+träffsäker = accurate, spot-on
+sågade > såga = pan (a review), slate
+
+# 34
+title: Flygskam
+topic: Resor
+context: Climate-conscious Tove has stopped flying. Her sister Rana, who lives in Australia, wants her to come to her wedding. The two argue, and both have a point.
+---
+Det var fem år sedan Tove hade flugit senast. Hon hade bestämt sig efter att ha läst en rapport om **utsläpp** från flyget. Hon hade räknat ut att en enda resa till Thailand motsvarade ungefär lika mycket **koldioxid** som en vanlig svensk bil släppte ut på ett helt år. Det hade fått henne att tänka om.
+
+Sedan dess reste hon bara med tåg. Hon hade åkt till Berlin, Paris och Rom. Hon hade tagit nattåget till Narvik och sett norrsken genom fönstret. Hon tyckte om det, faktiskt. Det tog längre tid, men resan blev en del av upplevelsen.
+
+Hon pratade gärna om det. Kanske lite för gärna, hade hennes vänner påpekat. Hon hade blivit en av dem som folk kände att de måste försvara sig inför. Det kallades **flygskam**, ett svenskt ord som hade blivit känt i hela världen.
+
+Hennes syster Rana bodde i Melbourne. Hon hade flyttat dit för åtta år sedan för att forska i marinbiologi och träffat en australiensare som hette Sam. Nu skulle de gifta sig.
+
+Inbjudan kom i januari. Bröllopet skulle vara i november, på en strand utanför Melbourne.
+
+Tove läste inbjudan och kände hur magen **knöt** sig.
+
+Hon ringde Rana samma kväll.
+
+– Jag vet inte hur jag ska ta mig dit, sa hon.
+
+Det blev tyst i luren.
+
+– Med flyg, sa Rana. Som alla andra.
+
+– Du vet att jag inte flyger.
+
+– Tove. Det är mitt bröllop.
+
+Det blev ett av de värsta grälen de hade haft sedan de var tonåringar. Rana sa att Tove satte sina principer före sin familj. Tove sa att Rana hade valt att bo på andra sidan jorden och inte kunde begära att alla andra skulle ta konsekvenserna. Rana sa att hon hade flyttat dit för att forska om korallrev som höll på att dö av klimatförändringar, så hon behövde inga lektioner. Tove lade på luren.
+
+Hon låg sömnlös i flera nätter. Hon hade alltid sett sitt beslut som enkelt. Nu kändes det inte enkelt längre.
+
+Hon pratade med sin mamma, som tyckte att hon skulle åka. Hon pratade med en vän i klimatrörelsen, som tyckte att hon inte skulle göra det. Vännen sa att det var just när det kostade något som principer betydde något. Hon pratade med en äldre kollega, som sa något som fastnade.
+
+– Principer är till för att hjälpa oss leva, sa hon. Inte för att hindra oss från att leva.
+
+Tove undersökte alternativen. Hon kunde ta tåg till Kina, sedan båt till Australien. Det skulle ta fem veckor och kosta en förmögenhet. Hon hade inte så mycket semester. Hon kunde **klimatkompensera** för flygresan, men hon var skeptisk till många av de projekt som sålde sådan kompensation. Hon kunde stanna hemma och följa bröllopet via videolänk.
+
+Ingenting kändes rätt.
+
+Det var Rana som till slut bröt **dödläget**. Hon skrev ett långt mejl. Hon bad om ursäkt för en del av det hon hade sagt. Hon skrev att hon förstod Toves beslut och att hon faktiskt beundrade henne för det. Men hon skrev också något som fick Tove att gråta.
+
+*Jag har inte sett dig på fyra år. Jag vet inte om jag kommer att flytta hem. Jag vill inte att mina barn ska växa upp utan att känna sin moster. Jag kan inte lösa klimatkrisen åt dig. Men jag kan be dig om en sak. Kom. Och stanna länge.*
+
+Tove bestämde sig för att flyga.
+
+Men hon gjorde det på sitt sätt. Hon tog tjänstledigt i tre månader. Hon flög till Australien och stannade där hela tiden, i stället för att flyga dit för en vecka. Hon hjälpte till med bröllopet. Hon följde med Rana ut till korallreven och såg med egna ögon de bleka, döende reven som hennes syster forskade om. Hon skrev en serie artiklar om resan, om sitt **dilemma** och om de svåra **avvägningar** som många människor står inför.
+
+Artiklarna väckte debatt. En del läsare tyckte att hon var **hycklare**. Andra tyckte att hon var ärlig på ett sätt som var sällsynt i klimatdebatten. Tove tyckte att båda hade en poäng.
+
+Hon flyger fortfarande inte för nöjes skull. Men hon har blivit mindre **dogmatisk**. Hon dömer inte längre andra för deras val. Hon har insett att människor kan dela samma oro för klimatet men komma till olika slutsatser om vad de själva ska göra.
+
+Bröllopet var vackert. Tove höll tal. Hon avslutade med att säga att hon hade rest tjugotusen kilometer för att vara där, och att det var den svåraste och bästa resa hon någonsin hade gjort.
+
+Rana grät. Sam, som inte förstod svenska, grät ändå.
+
+Nästa år föds Ranas första barn. Tove har redan bokat tåget till Kina. Hon tänker ta resten med båt. Hon har räknat ut att hon har semesterdagar nog, om hon sparar.
+---
+flygskam = flight shame
+klimatkompensera = carbon-offset
+dilemma = dilemma
+dogmatisk = dogmatic
+utsläpp = emissions
+koldioxid = carbon dioxide
+knöt > knyta sig = knot up, tighten
+dödläget > dödläge = deadlock, stalemate
+avvägningar > avvägning = trade-off, balance
+hycklare = hypocrite
+
+# 35
+title: Mentorn
+topic: Jobb
+context: Fifty-nine-year-old engineer Bo is asked to mentor twenty-six-year-old Yasmin, who has just joined the company. Bo is reluctant, and Yasmin has her own doubts.
+---
+När chefen frågade Bo om han kunde vara **mentor** åt en nyanställd sa han nej. Han sa det vänligt men bestämt. Han var femtionio år och hade jobbat som ingenjör på samma elkraftföretag i trettiofyra år. Han hade sina rutiner, sina projekt och sin pension **inom synhåll**. Han hade ingen lust att hålla någon i handen.
+
+Chefen frågade igen veckan därpå. Bo sa nej igen. Tredje gången sa chefen att det inte var en fråga.
+
+Den nyanställda hette Yasmin. Hon var tjugosex, hade en masterexamen från KTH och hade gjort sitt **examensarbete** om smarta **elnät**. Hon pratade snabbt, tänkte snabbt och hade, enligt Bo, en tendens att tro att allt som var gammalt var dåligt.
+
+Deras första möte var en katastrof.
+
+Bo visade henne ett system för att övervaka transformatorstationer som han själv hade varit med och utvecklat på nittiotalet. Han var stolt över det. Det hade fungerat utan större problem i tjugofem år.
+
+Yasmin tittade på det i tio minuter.
+
+– Det här är ganska **föråldrat**, sa hon. Med en modern molnplattform kunde man få realtidsdata från alla stationer och använda maskininlärning för att förutse fel.
+
+Bo kände hur han blev varm i ansiktet.
+
+– Det här systemet har aldrig missat ett fel, sa han kort.
+
+– Det har inte förutsett något heller, sa Yasmin. Det reagerar bara.
+
+Mötet slutade där. Bo gick hem och klagade för sin fru. Yasmin gick hem och skrev till en vän att hennes mentor var en dinosaurie.
+
+De följande veckorna träffades de så sällan som möjligt. Bo skickade henne dokument att läsa. Yasmin läste dem och skickade tillbaka kommentarer som Bo tyckte var **näsvisa**.
+
+Det var en januarinatt som allting ändrades.
+
+En kraftig storm drog in över Mälardalen. Träd föll över ledningar. Tiotusentals hushåll blev **strömlösa**. Klockan två på natten ringde larmcentralen till Bo. En transformatorstation utanför Enköping hade slagits ut, och reservsystemet hade inte startat som det skulle.
+
+Bo åkte dit. Han ringde Yasmin på vägen. Han visste inte riktigt varför. Kanske ville han visa henne hur det verkliga arbetet såg ut.
+
+De stod tillsammans i den iskalla stationen med pannlampor och försökte förstå vad som hade gått fel. Bo kände anläggningen utan och innan. Han visste vilka komponenter som var gamla, vilka som hade krånglat förut och vilka genvägar som fanns. Men han kunde inte hitta felet.
+
+Det var Yasmin som hittade det. Hon kopplade in sin bärbara dator och började analysera loggfiler från de senaste månaderna. Hon såg ett mönster: små **spänningsvariationer** som hade återkommit oftare och oftare under hösten. Ingen hade reagerat på dem, eftersom de låg under larmgränsen. Men tillsammans pekade de på en komponent i reservsystemet som höll på att ge upp.
+
+Bo visste exakt var komponenten satt och hur man kopplade förbi den. Yasmin visste att den var där. Tillsammans fick de igång strömmen igen klockan fem på morgonen.
+
+De satt i Bos bil efteråt och drack kaffe ur hans termos. Ingen av dem sa något på en lång stund.
+
+– Du hade rätt, sa Bo till slut. Om att systemet bara reagerar.
+
+– Och du hade rätt, sa Yasmin. Om att man måste veta var sakerna sitter.
+
+Efter den natten förändrades deras relation. De började arbeta tillsammans på riktigt. Bo lärde henne allt han visste om de gamla anläggningarna: hur de var byggda, var svagheterna fanns och vilka beslut som hade fattats och varför. Yasmin visade honom hur man kunde använda data för att se problem innan de uppstod.
+
+De utvecklade tillsammans ett nytt system för att övervaka stationerna. Det byggde på Bos gamla system men lade till Yasmins analyser. Det rullades ut på alla företagets stationer under de följande två åren.
+
+När Bo gick i pension höll Yasmin ett tal på hans avtackning. Hon berättade om deras första möte, och alla skrattade. Sedan blev hon allvarlig.
+
+– Jag trodde att jag skulle lära mig av honom hur man gjorde förr, sa hon. Det gjorde jag. Men det viktigaste jag lärde mig var att den som har gjort något länge ofta vet saker som inte står i någon dokumentation. Det finns ingen **algoritm** för **erfarenhet**.
+
+Bo höll också ett kort tal.
+
+– Jag sa nej tre gånger till att bli mentor, sa han. Det var det dummaste jag har sagt på trettiofyra år. Jag trodde att jag skulle ge. Jag visste inte att jag skulle få.
+
+Yasmin är nu själv mentor åt två nyanställda. Hon har en regel som hon säger till dem första dagen: *Säg aldrig att något är föråldrat förrän du har förstått varför det fortfarande fungerar.*
+---
+mentor = mentor
+föråldrat > föråldrad = outdated, obsolete
+näsvisa > näsvis = cheeky, impertinent
+algoritm = algorithm
+erfarenhet = experience
+inom synhåll = within sight
+examensarbete = degree project, thesis
+elnät = power grid
+strömlösa > strömlös = without power
+spänningsvariationer > spänningsvariation = voltage fluctuation
