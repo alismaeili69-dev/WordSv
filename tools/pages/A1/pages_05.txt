@@ -1,0 +1,466 @@
+# 41
+title: Söndag
+topic: Vardag
+context: Hugo has a plan for Sunday: to do nothing at all. It is harder than he thinks.
+---
+Det är söndag. Hugo har en **plan**. I dag ska han inte göra något. Ingenting alls.
+
+Han vaknar klockan nio. Han ligger kvar i sängen. Det är **skönt**.
+
+Klockan tio är han hungrig. Han går upp och gör frukost. Det är okej. Man måste äta.
+
+Han sätter sig i soffan. Han tittar ut genom fönstret. Han ser att fönstret är **smutsigt**.
+
+Nej, tänker han. Inte i dag.
+
+Han tittar på tv. Han ser ett program om matlagning. Han blir hungrig igen. Han tittar i kylskåpet. Det är nästan tomt.
+
+Han går till affären. Det är okej. Man måste äta.
+
+På vägen hem ser han sin granne Bertil. Bertil håller på att bära en stor soffa. Han behöver hjälp.
+
+Hugo hjälper honom. Det tar en timme.
+
+Hemma lagar han lunch. Sedan diskar han. Sedan ser han att golvet är smutsigt. Han dammsuger. Sedan ser han fönstret igen. Han tvättar det.
+
+Klockan sex sätter han sig i soffan. Han är **trött**.
+
+Han tänker på dagen. Han har handlat, burit en soffa, lagat mat, diskat, dammsugit och tvättat fönster.
+
+– Okej, säger han. Det var inte ingenting.
+
+Han tittar ut genom det rena fönstret. Solen går ner. Det är **vackert**.
+
+Han ler. I morgon är det måndag. Då ska han jobba.
+
+Det blir nog **lugnare**.
+---
+plan = plan
+skönt > skön = nice, comfortable
+smutsigt > smutsig = dirty
+trött = tired
+vackert > vacker = beautiful
+lugnare > lugn = calmer, quieter
+
+# 42
+title: Hunden Bosse
+topic: Djur
+context: Bosse is a big dog who loves everybody. But he loves one person more than all the others: the postman.
+---
+Bosse är en stor hund. Han är brun och har långa **öron**. Han bor hos familjen Ek i ett gult hus i Gävle.
+
+Bosse älskar alla. Han älskar barnen. Han älskar katten. Han älskar grannarna. Men han älskar en person mer än alla andra.
+
+**Brevbäraren**.
+
+Brevbäraren heter Jamal. Han kommer varje dag klockan elva. Bosse vet det. Klockan tio och femtio sitter han vid dörren och väntar.
+
+När Jamal kommer skäller Bosse inte. Han **viftar** på svansen så mycket att hela kroppen rör sig. Han hoppar och dansar.
+
+Jamal har alltid något i fickan. Ett litet **kex** till Bosse. Han klappar honom och säger:
+
+– Hej, kompis.
+
+Sedan går han vidare till nästa hus. Bosse tittar efter honom länge.
+
+En dag kommer en annan brevbärare. Det är en kvinna. Bosse tittar på henne. Han viftar inte på svansen. Han lägger sig på mattan och suckar.
+
+Nästa dag kommer kvinnan igen. Och nästa. Bosse äter nästan ingenting. Han är **ledsen**.
+
+– Vad är det med Bosse? frågar barnen.
+
+Mamma ringer till posten. Jamal har semester. Han är i Marocko i tre veckor.
+
+Tre veckor senare, klockan elva, öppnas brevlådan. Bosse hör ljudet. Han springer till dörren.
+
+Det är Jamal. Han är brun av solen.
+
+Bosse hoppar, dansar och skäller av glädje. Jamal skrattar.
+
+– Jag har **saknat** dig också, kompis.
+---
+öron > öra = ear
+brevbäraren > brevbärare = postman
+viftar > vifta = wag
+kex = biscuit, cracker
+ledsen = sad
+saknat > sakna = miss
+
+# 43
+title: Fotboll
+topic: Vänner
+context: The under-nine football team from Tyresö has never won a match. Today they play the best team in the league.
+---
+Laget heter Tyresö Tigers. Alla spelare är åtta år. De har spelat tio **matcher**. De har förlorat alla.
+
+I dag spelar de mot Hammarby. Hammarby är bäst i **serien**. De har vunnit alla matcher.
+
+Tränaren heter Linda. Hon samlar barnen innan matchen.
+
+– Det är inte viktigt att vinna, säger hon. Det viktiga är att ha roligt. Och att hjälpa varandra.
+
+– Men vi vill vinna, säger Ahmed.
+
+– Bara en gång, säger Selma.
+
+Matchen börjar. Hammarby gör ett **mål** efter två minuter. Sedan ett till. Det står 2–0.
+
+Tyresö Tigers springer och springer. De är trötta. Men de ger inte upp.
+
+I andra halvlek får Selma bollen. Hon springer. Hon passar till Ahmed. Ahmed **skjuter**.
+
+Mål!
+
+Alla Tyresö Tigers skriker. Föräldrarna skriker. Linda hoppar upp och ner.
+
+Det står 2–1. Det är två minuter kvar.
+
+Hammarby får bollen. De springer mot målet. De skjuter. Men Tigers **målvakt**, en liten kille som heter Noel, tar bollen. Han håller den hårt.
+
+Domaren blåser i visslan. Matchen är slut.
+
+Tyresö Tigers har förlorat igen. 2–1.
+
+Men barnen jublar ändå. De har gjort ett mål mot de bästa! De dansar på planen.
+
+Linda tittar på dem och ler.
+
+– Nu, säger hon, har vi roligt på riktigt.
+
+De äter glass efter matchen. Ahmed får två, eftersom han gjorde mål.
+---
+matcher > match = match, game
+serien > serie = league, series
+mål = goal
+skjuter > skjuta = shoot
+målvakt = goalkeeper
+
+# 44
+title: Glassen
+topic: Säsonger
+context: It is the hottest day of the summer in Stockholm. Little Wilma has been waiting all day for an ice cream.
+---
+Det är **varmt**. Det är trettio grader i Stockholm. Det är den varmaste dagen i hela sommaren.
+
+Wilma är fem år. Hon är i stan med sin pappa. De har gått i affärer hela förmiddagen. Wilma är trött och svettig.
+
+– Pappa, säger hon. Kan vi köpa **glass**?
+
+– Snart, säger pappa. Efter lunch.
+
+De äter lunch. Wilma äter inte mycket. Hon tänker bara på glass.
+
+Efter lunch går de till en **glasskiosk** vid vattnet. Det är lång kö. Alla vill ha glass i dag.
+
+De står i kön i tjugo minuter. Wilma tittar på alla sorter. Choklad, jordgubb, vanilj, päron, citron. Hon kan inte välja.
+
+– Jordgubb, säger hon till slut. Nej, choklad. Nej, jordgubb!
+
+Pappa köper en **strut** med jordgubbsglass. Den är stor och rosa. Wilma håller den med båda händerna. Hon ser så lycklig ut.
+
+Hon tar ett steg. Hon tar ett till. Sedan snubblar hon.
+
+Glassen faller. Den landar på marken. Platt.
+
+Wilma tittar på glassen. Hennes **läppar** börjar darra.
+
+En flicka i kön har sett allt. Hon är kanske tio år. Hon har en stor chokladglass. Hon kommer fram till Wilma.
+
+– Här, säger hon. Vi kan dela.
+
+Wilma tittar på flickan. Hon slutar darra.
+
+De sitter på en bänk och äter chokladglassen tillsammans. Pappa köper en ny strut till flickan.
+
+En **fiskmås** äter jordgubbsglassen på marken. Den ser också mycket lycklig ut.
+---
+varmt > varm = warm, hot
+glass = ice cream
+glasskiosk = ice cream kiosk
+strut = cone
+läppar > läpp = lip
+fiskmås = gull
+
+# 45
+title: Röda strumpor
+topic: Humor
+context: Oscar has just moved away from home. He does his laundry for the first time.
+---
+Oscar är nitton år. Han har flyttat hemifrån. Han har en liten lägenhet i Karlstad. Det är **fantastiskt**. Han får göra vad han vill.
+
+Efter två veckor har han inga rena kläder. Han måste **tvätta**.
+
+Han har aldrig tvättat förut. Mamma har alltid tvättat. Hur svårt kan det vara?
+
+Han tar alla kläder. Vita skjortor. Blå jeans. Gröna tröjor. Och ett par nya röda strumpor. Han lägger allt i **tvättmaskinen**. Han häller i tvättmedel. Han trycker på en knapp där det står 60.
+
+Han väntar i två timmar. Sedan öppnar han maskinen.
+
+Alla kläder är **rosa**.
+
+Vita skjortor: rosa. Underkläder: rosa. Hans fina vita tröja: rosa.
+
+Oscar ringer mamma.
+
+– Mamma! Alla mina kläder är rosa!
+
+Mamma är tyst en stund. Sedan skrattar hon.
+
+– Röda strumpor? frågar hon.
+
+– Hur vet du det?
+
+– Det hände pappa också. 1998.
+
+Mamma förklarar. Vitt för sig. Färgat för sig. Läs **lappen** i kläderna.
+
+Oscar kan inte köpa nya kläder. Han har inga pengar. Han går till skolan i en rosa skjorta.
+
+– Snygg skjorta, säger en tjej i klassen. Var köpte du den?
+
+– Jag gjorde den själv, säger Oscar.
+
+Hon skrattar. Han skrattar. De fikar tillsammans efter lektionen.
+
+Oscar har fortfarande den rosa skjortan. Den är hans **lyckoskjorta** nu.
+---
+fantastiskt > fantastisk = fantastic, amazing
+tvätta = do the laundry, wash
+tvättmaskinen > tvättmaskin = washing machine
+rosa = pink
+lappen > lapp = (care) label, note
+lyckoskjorta = lucky shirt
+
+# 46
+title: Ett brev
+topic: Vänner
+context: Eighty-year-old Gunnel gets a real letter in the post. That doesn't happen often anymore.
+---
+Gunnel är åttio år. Varje dag går hon till **brevlådan**. Varje dag är det samma sak. Reklam. Räkningar. Mer reklam.
+
+Ingen skriver brev längre. Alla skickar sms och mejl. Gunnel har en telefon, men hon tycker inte om den. Knapparna är för små.
+
+En dag i maj ligger det ett **kuvert** i brevlådan. Det är blått. Det står hennes namn på det. Det är skrivet för hand.
+
+Gunnel blir så glad att händerna skakar. Hon sätter sig vid köksbordet och öppnar det.
+
+*Hej Gunnel,*
+
+*Du känner inte mig. Jag heter Moa och jag är tio år. Vi skriver brev till äldre människor i vår klass. Jag fick ditt namn av min lärare.*
+
+*Jag tycker om hästar och pannkakor. Jag har en lillebror som är jobbig. Vad tycker du om? Hur var det när du var tio år?*
+
+*Hälsningar, Moa*
+
+Gunnel läser brevet tre gånger. Sedan tar hon fram papper och en **penna**.
+
+Hon skriver om när hon var tio. Om gården i Småland. Om hästen som hette Stjärna. Om sin storebror, som också var jobbig.
+
+Hon skriver fyra sidor. Hon postar brevet nästa dag.
+
+Två veckor senare kommer ett nytt brev. Moa har skrivit igen. Hon har ritat en häst.
+
+De skriver brev hela **året**. Gunnel sätter alla teckningar på kylskåpet.
+
+I juni kommer Moa och hennes mamma på **besök**. Moa har med sig pannkakor.
+
+– Hej Gunnel, säger hon. Nu känner jag dig.
+---
+brevlådan > brevlåda = letterbox, mailbox
+kuvert = envelope
+penna = pen
+året > år = year
+besök = visit
+
+# 47
+title: Påsk
+topic: Säsonger
+context: It is Easter in Sweden. Six-year-old Selma dresses up as an Easter witch for the first time.
+---
+Det är **påsk**. I Sverige klär barnen ut sig till påskkärringar. Det är små häxor.
+
+Selma är sex år. Hon har väntat hela veckan. Mamma målar röda **kinder** på henne. Hon får en gammal sjal och en lång kjol. Hon har en kvast och en kaffepanna.
+
+– Nu är du en riktig påskkärring, säger mamma.
+
+Selma har gjort påskkort. Hon har ritat gula **kycklingar** och ägg. Hon ska ge korten till grannarna. Och kanske få godis.
+
+Först knackar hon hos Berit. Berit är gammal och snäll.
+
+– Glad påsk! säger Selma och ger henne ett kort.
+
+– Åh, så fint! säger Berit. Hon ger Selma ett litet **ägg** av choklad.
+
+Sedan knackar hon hos familjen Ali. De har tre barn. Alla barn tittar på Selma.
+
+– Varför ser du ut så? frågar den minsta.
+
+– Jag är en påskkärring, säger Selma.
+
+Familjen Ali har aldrig sett en påskkärring. De ger henne en banan. Sedan frågar de mamma om allt.
+
+Nästa år är det fyra påskkärringar på gatan. Selma och de tre barnen från familjen Ali. De har kvastar och röda kinder.
+
+De går tillsammans från dörr till dörr.
+
+Berit ger alla fyra ett chokladägg. Hon har köpt **extra**.
+---
+påsk = Easter
+kinder > kind = cheek
+kycklingar > kyckling = chicken, chick
+ägg = egg
+extra = extra
+
+# 48
+title: Babyn
+topic: Familj
+context: Sofia is from Greece. Her husband is Swedish. Their baby is three months old. Which language should she speak?
+---
+Sofia kommer från Grekland. Hennes man Johan är svensk. De bor i Uppsala. De har en liten **dotter**. Hon heter Elena och är tre månader.
+
+Sofia pratar svenska. Hon har lärt sig i fem år. Men hon tänker: Vilket **språk** ska jag prata med Elena?
+
+Hon frågar Johan.
+
+– Prata grekiska, säger Johan. Jag pratar svenska. Då lär hon sig båda.
+
+– Men du förstår inte grekiska, säger Sofia.
+
+– Då lär jag mig också, säger Johan.
+
+Så Sofia pratar grekiska med Elena. Hon sjunger grekiska **sånger** för henne. Hon berättar om Aten, om havet och om farmor.
+
+Johan pratar svenska. Han läser svenska böcker för Elena. Han sjunger ”Blinka lilla stjärna”.
+
+Johan börjar förstå lite grekiska. Han lär sig ord som mjölk, sova och **älskling**.
+
+Ett år senare säger Elena sitt första **ord**.
+
+Johan och Sofia sitter i soffan. Elena sitter på golvet. Hon tittar på dem. Hon pekar på katten.
+
+– Gata, säger hon.
+
+Det betyder katt på grekiska.
+
+Sofia blir så glad. Johan blir också glad.
+
+Nästa vecka pekar Elena på katten igen.
+
+– Katt, säger hon.
+
+Nu kan hon säga katt på två språk. Katten bryr sig inte. Den sover.
+---
+dotter = daughter
+språk = language
+sånger > sång = song
+ord = word
+älskling = darling, sweetheart
+
+# 49
+title: Bilen startar inte
+topic: Vardag
+context: It is minus twenty degrees in Luleå. Erik has to go to work, but his car won't start.
+---
+Det är februari i Luleå. Det är minus tjugo grader. Erik ska åka till jobbet. Han sätter sig i bilen och vrider om **nyckeln**.
+
+Ingenting händer. Bilen säger bara klick.
+
+Han försöker igen. Klick. Klick.
+
+– Nej, säger Erik. Inte i dag.
+
+Han har ett viktigt möte klockan åtta. Det är tjugo minuter dit med bil.
+
+Han går ut. Det är mörkt och mycket kallt. Han tittar på grannens hus. Grannen heter Kjell. Han är sjuttio år och har bott i Luleå i hela sitt liv.
+
+Erik knackar på. Kjell öppnar i morgonrock.
+
+– Bilen startar inte, säger Erik.
+
+– **Motorvärmare**? frågar Kjell.
+
+– Va?
+
+– Har du inte kopplat in motorvärmaren?
+
+Erik vet inte vad det är. Han kommer från Göteborg. Där är vintrarna inte så kalla.
+
+Kjell tar på sig en stor jacka och följer med ut. Han visar Erik en **sladd** i bilen. Den ska kopplas till ett **uttag** på väggen. Då blir motorn varm på natten.
+
+Sedan tar Kjell fram startkablar. Han kopplar sin bil till Eriks bil. Efter fem minuter startar bilen.
+
+– Tack! säger Erik. Hur kan jag tacka dig?
+
+– Koppla in motorvärmaren, säger Kjell. Varje kväll. Det är tack nog.
+
+Erik kommer till mötet klockan åtta och fem. Han berättar om bilen.
+
+Alla på mötet skrattar. Alla kommer från Luleå.
+
+– Välkommen till **norra** Sverige, säger chefen.
+---
+nyckeln > nyckel = key
+motorvärmare = engine heater
+sladd = cable, cord
+uttag = (electrical) socket
+norra = northern
+
+# 50
+title: Tandborsten
+topic: Familj
+context: Four-year-old Lukas does not want to brush his teeth. Every evening is a battle. Then his dad invents a game.
+---
+Lukas är fyra år. Han tycker inte om att borsta **tänderna**. Varje kväll är det samma sak.
+
+– Lukas, dags att borsta tänderna!
+
+– Nej!
+
+– Jo!
+
+– NEJ!
+
+Han springer och gömmer sig. Under sängen. Bakom soffan. I garderoben. Mamma och pappa är trötta.
+
+En kväll har pappa en idé. Han tar Lukas **tandborste**. Den är grön och har en liten dinosaurie på sig.
+
+– Lukas, säger pappa. Vet du vad? Det bor små **monster** i dina tänder.
+
+Lukas kommer fram bakom soffan.
+
+– Monster?
+
+– Ja. Små sockermonster. De äter godis och kakor. Men de är rädda för dinosaurier.
+
+Lukas tittar på tandborsten. Den har en dinosaurie.
+
+– Kan dinosaurien äta monstren? frågar han.
+
+– Ja, säger pappa. Om du hjälper den.
+
+Lukas öppnar munnen. Pappa borstar. Lukas gör dinosaurieljud. Rrrrooaar.
+
+– Där är ett monster! säger pappa. Och där! Bra, nu är det borta.
+
+De borstar i två minuter. Lukas skrattar hela tiden.
+
+– Är alla monster **döda**? frågar han.
+
+– Alla, säger pappa. Tills i morgon.
+
+Nästa kväll står Lukas i badrummet innan pappa säger något.
+
+– Kom, pappa, säger han. Monstren **väntar**.
+
+Mamma tittar på pappa.
+
+– Du är ett **geni**, säger hon.
+
+Pappa ler. Han säger inte att han såg idén på YouTube.
+---
+tänderna > tand = tooth
+tandborste = toothbrush
+monster = monster
+döda > död = dead
+väntar > vänta = wait
+geni = genius
