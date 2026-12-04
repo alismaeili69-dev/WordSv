@@ -1,0 +1,346 @@
+# 41
+title: Betygsinflationen
+topic: Studier
+context: Upper-secondary teacher Katarina is pressured by a parent to raise a student's grade. She has to decide between fairness, kindness and the school's reputation.
+---
+Det var tre dagar före betygssättningen när mejlet kom. Katarina hade undervisat i svenska och historia på ett gymnasium i Lund i arton år. Hon hade fått många mejl från föräldrar. Men det här var annorlunda.
+
+Det kom från pappan till en elev som hette Viktor. Viktor gick sista året och skulle söka till läkarprogrammet. Han behövde högsta betyg i alla ämnen för att ha en chans. I svenska låg han på ett B. Katarina hade tänkt sätta ett B.
+
+Pappan var advokat. Det märktes. Mejlet var artigt, välformulerat och fullt av **underförstådda** hot. Han skrev att han hade gått igenom Viktors uppgifter och att han ”utifrån **kunskapskraven**” inte kunde förstå varför sonen inte hade fått A. Han påpekade att andra elever på andra skolor fick A för mindre. Han nämnde att han kände rektorn. Han avslutade med att säga att han ”utgick från att betyget skulle bli rättvist”.
+
+Katarina läste mejlet tre gånger. Sedan gick hon och hämtade kaffe.
+
+Det var inte första gången hon kände trycket. Det fanns något som alla lärare pratade om men som sällan sades högt. **Betygsinflation**. Under de senaste tjugo åren hade **snittbetygen** i Sverige stigit kraftigt, utan att elevernas kunskaper hade blivit bättre i samma takt, enligt flera **granskningar**. Det fanns många förklaringar. Skolor konkurrerade om elever. Föräldrar hade blivit mer krävande. Betygen hade blivit en **valuta** som avgjorde framtiden, och alla ville ha mer av den.
+
+Katarina hade alltid försökt stå emot. Hon satte betyg efter vad eleverna faktiskt kunde. Det gjorde att hennes elever ibland fick lägre betyg än elever med samma kunskaper på andra skolor. Det kändes orättvist mot hennes elever. Men att ge efter kändes orättvist mot alla andra.
+
+Hon tog fram Viktors arbeten och gick igenom dem igen. Han var duktig, det fanns ingen tvekan om det. Hans texter var tydliga och välstrukturerade. Men de saknade något. De var korrekta men inte djupa. Han analyserade inte. Han **återberättade** skickligt men tog sällan ställning eller drog egna slutsatser. Det var precis det som skilde ett B från ett A.
+
+Hon ringde sin kollega Peter, som undervisade i samma ämne.
+
+– Han får ett B, sa Peter direkt. Det vet du. Låt dig inte skrämmas.
+
+– Men om han inte kommer in på läkarprogrammet på grund av mig?
+
+– Då kommer han inte in på grund av att han inte hade A-kunskaper i svenska, sa Peter. Det är inte ditt ansvar att kompensera för ett system som är trasigt.
+
+Det var lätt för Peter att säga. Det kändes inte lika enkelt för Katarina.
+
+Hon bestämde sig för att göra något hon inte hade gjort förut. Hon bad Viktor om ett samtal. Inte med pappan, utan med Viktor själv.
+
+Han kom in i hennes klassrum efter skolan. Han såg nervös ut. Han visste uppenbarligen om mejlet.
+
+– Jag ber om ursäkt för pappa, sa han direkt. Jag bad honom att inte skicka det.
+
+Katarina blev förvånad.
+
+– Jag vill förklara varför du har fått B, sa hon. Inte för att försvara mig. Utan för att du ska förstå vad som saknas.
+
+Hon gick igenom hans texter med honom. Hon visade vad det var som skilde dem från ett A. Hon visade exempel på analys. Viktor lyssnade och nickade.
+
+– Jag förstår, sa han till slut. Jag har alltid skrivit det jag tror att lärarna vill höra. Jag har aldrig vågat skriva vad jag själv tycker.
+
+– Varför inte?
+
+Han ryckte på axlarna.
+
+– För att det kan vara fel. Och om det är fel får man inte A.
+
+Katarina kände en våg av sorg. Där satt en begåvad ung man som hade lärt sig att det viktigaste inte var att tänka utan att **prestera**. Det var, tänkte hon, kanske den verkliga kostnaden för betygsjakten.
+
+Hon satte ett B.
+
+Pappan klagade till rektorn. Rektorn, som till Katarinas lättnad stod på hennes sida, förklarade att betygen sattes av lärarna enligt kunskapskraven och att hon hade dokumenterat sin bedömning noggrant. Pappan **överklagade** inte vidare.
+
+Viktor kom inte in på läkarprogrammet det året. Han tog ett sabbatsår och läste upp sitt betyg på **komvux**. Där hade han en lärare som lät honom skriva fritt om saker han brann för. Han skrev en uppsats om medicinsk etik som fick lärarna att lyfta på ögonbrynen. Han fick A.
+
+Han kom in på läkarprogrammet året därpå. Han skickade ett mejl till Katarina. Det var kort.
+
+*Tack för att du inte gav mig ett A jag inte förtjänade. Jag hade aldrig lärt mig att tänka själv annars.*
+
+Katarina har mejlet utskrivet i sin skrivbordslåda. Hon tar fram det ibland, när trycket blir för stort. Det påminner henne om att ett betyg inte bara är en **siffra**. Det är ett löfte om vad någon faktiskt kan.
+---
+underförstådda > underförstådd = implied, implicit
+betygsinflation = grade inflation
+valuta = currency
+siffra = figure, digit
+kunskapskraven > kunskapskrav = knowledge requirements (grading criteria)
+snittbetygen > snittbetyg = average grade
+granskningar > granskning = review, inspection
+återberättade > återberätta = retell, summarise
+prestera = perform, achieve
+överklagade > överklaga = appeal
+komvux = municipal adult education
+
+# 42
+title: Nattredaktören
+topic: Jobb
+context: Late at night, night editor Jens receives an unconfirmed report that a well-known politician has been involved in an accident. He has minutes to decide whether to publish.
+---
+Klockan var tjugo över ett på natten när tipset kom. Jens satt ensam på nyhetsdesken på en av Sveriges största nättidningar. Han hade varit nattredaktör i sex år. Han var van vid lugna nätter med en och annan trafikolycka, ett väderlarm eller en fotbollsmatch i Sydamerika som gick på övertid.
+
+Det här var inte en lugn natt.
+
+Tipset kom via mejl från en person som sa sig ha bevittnat en bilolycka på en landsväg utanför Västerås. Personen skrev att en av de inblandade var en välkänd minister. Det fanns en suddig bild bifogad. Den visade en bil i diket, blåljus och en man som stod vid vägkanten. Det kunde vara ministern. Det kunde vara någon annan.
+
+Jens kände hur pulsen steg.
+
+Han visste vad det betydde om det stämde. Det var en **toppnyhet**. Om de var först skulle artikeln läsas av hundratusentals människor. Om de inte var först skulle någon annan tidning ta den.
+
+Han visste också vad det betydde om det inte stämde.
+
+Han ringde polisens presstjänst. Ingen svarade. Han ringde regionens **ledningscentral**. En trött röst bekräftade att det hade varit en olycka på den vägen. Två bilar. Inga allvarligt skadade. Mer ville de inte säga. De ville inte bekräfta vilka som var inblandade.
+
+Han ringde ministerns pressekreterare. Det gick till **röstbrevlådan**. Han skickade ett sms.
+
+Han tittade på klockan. Kvart i två.
+
+Han såg på sociala medier. Ryktet hade redan börjat spridas. Någon hade lagt upp samma suddiga bild med texten *Är det här ministern?!* Den hade delats några hundra gånger. Kommentarerna var redan fulla av spekulationer: om alkohol, om fortkörning, om en hemlig älskarinna i bilen.
+
+Jens förstod att han stod inför ett **vägval**.
+
+Han kunde publicera en kort artikel nu. *Minister **uppges** vara inblandad i olycka.* Han kunde skriva att uppgifterna var obekräftade. Det gjorde andra medier ibland. Det skulle ge klick, och det skulle ge tidningen en plats i nyhetsflödet.
+
+Men han tänkte på något som hans första chef hade sagt till honom. *En publicerad nyhet går inte att avpublicera. Den lever kvar, även om du rättar den.*
+
+Han tänkte också på en annan sak. Om han publicerade och det inte var ministern skulle han ha kopplat en oskyldig persons namn till en olycka och till alla spekulationer som följde med. Om det var ministern skulle han ha publicerat utan att veta något om **omständigheterna**. Ingen visste om någon hade druckit. Ingen visste vems fel det var.
+
+Han bestämde sig för att vänta.
+
+Han skrev ett utkast. Han förberedde allt. Men han publicerade inte. Han fortsatte ringa. Han hittade numret till en reporter på lokaltidningen i Västerås och väckte henne. Hon lovade att åka ut till platsen.
+
+Klockan tjugo i tre ringde hon tillbaka.
+
+Det var inte ministern. Det var en lokal företagare som var lik ministern på håll. Han hade **väjt** för ett rådjur och kört i diket. Ingen var skadad. Ingen hade druckit. Den andra bilen hade stannat för att hjälpa till.
+
+Jens lutade sig tillbaka i stolen. Hans händer skakade lite.
+
+Han raderade utkastet.
+
+Men det var inte över. På morgonen hade ryktet spridit sig. Två mindre sajter hade publicerat artiklar med rubriker som *Uppgifter: Minister i olycka*. De rättade sig senare, men då hade artiklarna redan delats tiotusentals gånger. Företagaren från Västerås fick sitt namn och sin bild spridd på nätet med kommentarer som anklagade honom för **rattfylleri**. Han hade inte druckit en droppe.
+
+Jens tidning publicerade en artikel på förmiddagen. Den handlade inte om olyckan. Den handlade om hur ett **rykte** spreds under en natt och vad det hade fått för konsekvenser för en oskyldig man. Det var Jens som skrev den. Den blev en av veckans mest lästa.
+
+Hans chef kom fram till honom efteråt.
+
+– Bra beslut i natt, sa hon. Det hade varit lätt att vara först.
+
+– Jag var nästan, sa Jens ärligt. Jag hade fingret på knappen.
+
+– Det är därför det var ett bra beslut, sa hon. Det är lätt att vänta när man inte frestas.
+
+Jens har fortfarande nattpass. Han har satt upp en lapp ovanför sin skärm. Det står bara fyra ord på den: *Hellre rätt än först.* Han säger att det är den viktigaste regeln inom **journalistik**, och den svåraste att följa klockan två på natten.
+---
+toppnyhet = top story
+vägval = crossroads, choice of direction
+rykte = rumour; reputation
+journalistik = journalism
+ledningscentral = command centre
+röstbrevlådan > röstbrevlåda = voicemail
+uppges > uppge = state, report (uppges = is reported)
+omständigheterna > omständighet = circumstance
+väjt > väja = swerve
+rattfylleri = drink-driving
+
+# 43
+title: Linje 4
+topic: Stad
+context: Bus driver Shirin drives the same city route in Stockholm every day. Over the years, her bus has become a small community, and one winter she discovers how much it means to people.
+---
+Shirin hade kört blåbuss linje 4 i Stockholm i tolv år. Hon kände rutten som sin egen ficka. Från Radiohuset på Gärdet, genom Östermalm, över Västerbron och vidare till Södermalm och Gullmarsplan. Hon kände varje **gupp**, varje rödljus som var för långt och varje hållplats där folk brukade springa i sista sekund.
+
+Hon kände också passagerarna. Inte alla, förstås. Linje 4 var en av stadens mest **trafikerade** busslinjer, och de flesta resenärerna var främlingar som klev på och av utan att lyfta blicken från sina mobiler. Men det fanns en kärna av **stamresenärer** som åkte samma tid varje dag.
+
+Det var gamle herr Lindqvist, som klev på vid Fridhemsplan varje morgon klockan nio och alltid sa ”god morgon, chaufför” med samma formella ton. Det var en ung mamma med tvillingar i en dubbelvagn som alltid behövde hjälp med rampen. Det var en tonårspojke med hörlurar som aldrig sa något men som alltid nickade när han klev av. Det var en äldre kvinna med **käpp** som hette Signe och som brukade sitta längst fram och berätta om sina barnbarn.
+
+Shirin hade kommit till Sverige från Iran som tjugoåring. Hon hade varit lärare där. I Sverige hade det varit svårt att få sin utbildning godkänd, och efter några år av **praktikplatser** och språkkurser hade hon tagit busskörkort. Hon hade trott att det skulle vara tillfälligt. Det blev det inte. Och hon hade, till sin förvåning, upptäckt att hon trivdes.
+
+– En buss är som ett litet samhälle, brukade hon säga till sin man. Alla sorters människor. Alla på väg någonstans.
+
+En vinter blev det tydligt hur sant det var.
+
+Det var i januari, under en **köldknäpp**. Termometern visade minus tjugo. En morgon klev inte herr Lindqvist på vid Fridhemsplan. Shirin noterade det men tänkte inte så mycket på det. Människor blir sjuka. Människor reser bort.
+
+Men han kom inte nästa dag heller. Eller dagen efter.
+
+Den fjärde dagen pratade hon med Signe.
+
+– Herr Lindqvist, sa hon. Han har inte varit med på några dagar. Vet du något?
+
+Signe visste inte. Men tonårspojken som satt bakom dem tog av sig hörlurarna. Det var första gången Shirin hörde hans röst.
+
+– Han bor i samma hus som min mormor, sa han. Jag kan kolla.
+
+Pojken hette Elias. Samma eftermiddag ringde han till bussbolagets kundtjänst och bad att få prata med föraren på linje 4. Det var ett märkligt samtal, men till slut fick han tag på Shirin.
+
+Herr Lindqvist hade fallit i sin lägenhet. Han hade legat på golvet i ett dygn innan en granne hörde honom. Han låg nu på sjukhus med en bruten **höft**.
+
+– Han har ingen familj, sa Elias. Mormor säger att ingen har hälsat på honom.
+
+Det som hände sedan förvånade Shirin. När hon berättade det för Signe nästa morgon, berättade Signe det för den unga mamman med tvillingarna. Den unga mamman berättade det för en kvinna som satt bredvid henne. Inom en vecka visste nästan alla stamresenärerna.
+
+Signe skrev ett kort. Hon lät det gå runt i bussen. Folk skrev hälsningar. Den unga mamman lät tvillingarna rita teckningar. En man i kostym som Shirin aldrig hade pratat med skrev en hel sida. Elias tog med sig kortet och teckningarna till sjukhuset.
+
+Herr Lindqvist grät, berättade Elias efteråt. Han sa att han inte hade trott att någon visste vem han var.
+
+Han kom tillbaka till bussen i april. Han hade en **rullator** nu. Shirin sänkte bussen och fällde ut rampen åt honom. När han klev på applåderade hela främre delen av bussen.
+
+– God morgon, chaufför, sa han, med samma formella ton som alltid. Men hans röst darrade.
+
+Shirin har funderat mycket på den vintern. Hon brukar säga att stora städer kan vara de ensammaste platserna i världen. Folk bor tätt men lever ensamma. De sitter bredvid varandra varje dag utan att veta varandras namn.
+
+Men hon har också lärt sig att det inte krävs mycket för att det ska förändras. En fråga. Ett namn. Ett kort som går runt i en buss.
+
+– Bussen är inte bara ett **transportmedel**, säger hon. Det är en av få platser kvar där olika människor faktiskt möts. Det gäller bara att lägga märke till varandra.
+
+Elias har slutat ha hörlurar på morgonbussen. Han sitter bredvid herr Lindqvist nu. De pratar om fotboll. Ingen av dem kan särskilt mycket om det. Men det spelar ingen roll.
+---
+stamresenärer > stamresenär = regular passenger
+transportmedel = means of transport
+gupp = bump
+trafikerade > trafikerad = busy (with traffic)
+käpp = walking stick
+praktikplatser > praktikplats = work placement, internship
+köldknäpp = cold snap
+höft = hip
+rullator = rollator, walking frame
+
+# 44
+title: Sorgens tidtabell
+topic: Hälsa
+context: Six months after her husband's sudden death, Gunilla feels everyone expects her to be "over it". At a grief support group she meets people who understand that grief has no timetable.
+---
+Det hade gått sex månader sedan Lars dog när Gunilla märkte att folk hade slutat fråga.
+
+I början hade alla frågat. Hur mår du? Behöver du något? Ska jag komma förbi? Telefonen hade ringt hela tiden. Grannarna hade lämnat matlådor utanför dörren. Hennes **väninnor** hade tagit med henne på promenader och lyssnat när hon grät.
+
+Nu var det tyst.
+
+Det var inte så att folk hade slutat bry sig. Hon förstod det. De hade sina egna liv. Det fanns barn som skulle hämtas, jobb som skulle göras, semestrar som skulle planeras. Och i deras ögon hade det gått sex månader. Det var väl dags att gå vidare?
+
+Men Gunilla hade inte gått vidare. Hon vaknade fortfarande varje natt klockan tre, samma tid som hon hade fått samtalet från sjukhuset. Lars hade fått en hjärtinfarkt på golfbanan. Han hade varit sextiofyra år och fullt frisk, eller det hade de trott. Han hade lämnat hemmet på morgonen och sagt att han skulle vara hemma till lunch. Han kom aldrig hem.
+
+Hon dukade fortfarande för två ibland innan hon kom på sig själv. Hon hade fortfarande hans röst på telefonsvararen, och hon ringde ibland bara för att höra den. Hon hade inte orkat tömma hans garderob.
+
+En kväll när hon träffade sin syster sa systern, med all **välmening**, att hon kanske borde börja **gå vidare**.
+
+– Det har gått ett halvår, Gunilla. Lars hade inte velat att du skulle sitta så här.
+
+Gunilla svarade inte. Men hon gick hem och grät mer än hon hade gjort på flera veckor. Inte bara av sorg utan av något som kändes som skam. Var det något fel på henne? Borde hon ha kommit längre?
+
+Det var hennes läkare på vårdcentralen som föreslog en **sorgegrupp**. Gunilla var skeptisk. Hon tyckte inte om att prata om känslor med främlingar. Men hon var desperat nog att gå dit.
+
+Gruppen träffades i ett rum i kyrkans församlingshem varannan tisdag. Det var åtta personer. En **diakon** ledde samtalen. Det fanns en man som hade förlorat sin fru i cancer för två år sedan. Det fanns en ung kvinna vars bror hade **omkommit** i en trafikolycka. Det fanns ett äldre par som hade förlorat sin vuxna dotter.
+
+Gunilla sa nästan ingenting den första gången. Hon bara lyssnade. Och hon märkte något som förvånade henne. Mannen som hade förlorat sin fru för två år sedan grät fortfarande när han pratade om henne. Ingen i rummet tyckte att det var konstigt.
+
+Andra gången berättade Gunilla om sin syster. Om ”gå vidare”.
+
+Det blev tyst en stund. Sedan sa diakonen, en lugn kvinna med grått hår:
+
+– Det finns en föreställning om att sorg har en **tidtabell**. Att man ska vara ledsen i några månader och sedan bli som förut. Men sorg fungerar inte så. Den är inte en sjukdom som man blir frisk från. Den är snarare något man lär sig att bära.
+
+Mannen som hade förlorat sin fru nickade.
+
+– Det första året var jag i chock, sa han. Det andra året började jag förstå att hon verkligen var borta. Det var på många sätt värre. Ingen förstod det. Alla trodde att jag borde ha kommit längre.
+
+Den unga kvinnan sa att hon brukade tänka på sorgen som vågor. Ibland var det lugnt i veckor. Sedan kom en låt på radion, eller en doft, och då slog vågen över henne igen.
+
+Gunilla kände hur något lossnade i bröstet. Det var första gången på sex månader som hon kände sig **normal**.
+
+Hon gick i gruppen i ett och ett halvt år. Hon grät mycket. Hon skrattade också, mer än hon hade trott. Hon lärde sig att sorg och glädje kunde finnas samtidigt. Att hon kunde sakna Lars och ändå njuta av en solig morgon. Att det inte var ett **svek** mot honom.
+
+Hon tömde hans garderob efter ett år. Hon gjorde det tillsammans med deras son. De hittade saker som fick dem att skratta: en hawaiiskjorta som Lars hade köpt på en resa och aldrig vågat ha på sig, en låda full av golfbollar med små ansikten ritade på. Hon behöll skjortan. Hon har den ibland som **nattlinne**.
+
+Gunilla leder nu själv en sorgegrupp i församlingshemmet. Det första hon säger till de nya deltagarna är alltid detsamma.
+
+– Det finns ingen rätt tid. Ni ska inte komma över det här. Ni ska lära er att leva med det. Det tar den tid det tar.
+
+Hon har inte raderat Lars röst från telefonsvararen. Hon ringer den inte så ofta längre. Men ibland, när det är tyst i huset, gör hon det fortfarande. Hon tror inte att det kommer att sluta. Och hon har slutat tro att det **måste**.
+---
+gå vidare = move on
+sorgegrupp = grief support group
+tidtabell = timetable
+normal = normal
+måste = must
+väninnor > väninna = (female) friend
+välmening = good intentions
+diakon = deacon
+omkommit > omkomma = die, be killed (in an accident)
+svek = betrayal
+nattlinne = nightgown
+
+# 45
+title: Ensamvargen
+topic: Vänner
+context: Programmer Mattias has always preferred his own company. When his company moves to a shared office with no fixed desks, he is forced into contact with colleagues, and one of them doesn't give up on him.
+---
+Mattias hade alltid trivts bäst ensam. Han hade jobbat som programmerare på ett försäkringsbolag i Stockholm i nio år och hade under den tiden ätit lunch med kollegor ungefär fem gånger. Han hade ett hörnrum med en dörr som gick att stänga. Han hade hörlurar som stängde ute allt ljud. Han hade en välorganiserad **tillvaro** där han kunde arbeta i timmar utan att prata med någon.
+
+Det var inte så att han ogillade människor. Han tyckte bara att de var **ansträngande**. Samtal krävde energi, och han hade inte så mycket av den att ge bort.
+
+Sedan bestämde ledningen att bolaget skulle flytta till ett nytt kontor. Ett så kallat **aktivitetsbaserat** kontor. Inga fasta platser. Inga egna rum. Varje morgon skulle man välja ett skrivbord i ett stort öppet landskap. Det fanns ”fokusrum” som man kunde boka, men de var alltid upptagna.
+
+Mattias kände sig som en fisk på land.
+
+Den första veckan försökte han komma tidigt för att få en plats i ett hörn. Men det fanns andra med samma idé. Den andra veckan försökte han jobba hemifrån, men hans chef påpekade att man ville att folk skulle vara på kontoret minst tre dagar i veckan.
+
+Den tredje veckan hamnade han bredvid Nadia.
+
+Nadia jobbade på marknadsavdelningen. Hon var allt som Mattias inte var. Hon pratade högt, skrattade ofta och verkade känna alla på kontoret. Hon hälsade på honom första morgonen med ett stort leende.
+
+– Hej! Du är han som aldrig äter lunch, va?
+
+Mattias visste inte vad han skulle svara. Han nickade kort och tog på sig hörlurarna.
+
+Nadia lät sig inte **nedslås**. Nästa dag satte hon sig bredvid honom igen. Hon frågade vad han jobbade med. Han svarade så kort han kunde. Hon frågade om han hade sett en film som alla pratade om. Han hade inte det.
+
+Han började **undvika** henne. Han satte sig på andra platser. Men det var något märkligt med kontoret: hon dök ofta upp där han var.
+
+En dag, efter ungefär en månad, kom hon fram till honom med två kaffekoppar.
+
+– Okej, sa hon och ställde ner den ena framför honom. Jag förstår att du inte vill prata. Det är helt okej. Men jag har ett problem som jag tror att du kan lösa.
+
+Det visade sig att marknadsavdelningen hade en databas med kundinformation som var fullständigt kaotisk. De hade lagt flera veckor på att försöka sortera den. Nadia visade honom. Mattias tittade på skärmen i tio sekunder och såg exakt vad som var fel.
+
+Han fixade det på en eftermiddag.
+
+Nadia stirrade på honom som om han hade gått på vatten.
+
+– Du är ett **geni**, sa hon.
+
+– Det var ett enkelt problem, sa Mattias. Men han märkte att han log.
+
+Efter det började de prata. Inte mycket, och inte ofta. Men Nadia kom ibland med problem som hon inte kunde lösa, och Mattias löste dem. Och han märkte att det inte var så ansträngande att prata med henne som han hade trott. Hon förstod när han behövde vara tyst. Hon frågade aldrig mer än han ville svara på.
+
+En dag frågade hon om han ville följa med på lunch.
+
+– Bara vi två, sa hon. Jag lovar att inte prata hela tiden.
+
+Han tvekade. Sedan sa han ja.
+
+De åt lunch tillsammans en gång i veckan efter det. Han fick veta att hon hade vuxit upp i Rinkeby, att hennes föräldrar kom från Eritrea och att hon hade varit väldigt blyg som barn. Hon berättade att hon hade lärt sig att vara social för att överleva i skolan. Att det fortfarande ibland kostade henne mycket energi.
+
+– Du också? sa Mattias förvånat.
+
+– Alla har sitt sätt att hantera världen, sa Nadia. Du stänger dörren. Jag pratar tills ingen hör att jag är nervös.
+
+Mattias tänkte länge på det. Han hade alltid trott att människor som Nadia hade det lätt. Att de var födda sociala. Det hade aldrig slagit honom att de också kunde kämpa.
+
+Han är fortfarande en **ensamvarg**. Han jobbar fortfarande bäst ensam med hörlurarna på. Men han har en vän nu. Och genom Nadia har han lärt känna några till. Han äter lunch med kollegor ibland. Han har varit med på en afterwork. Han gick hem efter en timme, men han var där.
+
+Han har insett något om sig själv. Han behövde aldrig bli någon annan. Han behövde bara någon som accepterade honom som han var, och som var tillräckligt **envis** för att inte ge upp.
+
+Nadia brukar skämta om att hon har **tämjt** en varg. Mattias brukar svara att det är fel. Vargar tämjs inte, säger han. De väljer sin **flock**.
+---
+ansträngande = tiring, demanding
+aktivitetsbaserat > aktivitetsbaserad = activity-based (office)
+geni = genius
+ensamvarg = lone wolf
+envis = stubborn, persistent
+tillvaro = existence, life
+nedslås > låta sig nedslås = be discouraged
+undvika = avoid
+tämjt > tämja = tame
+flock = pack, flock
