@@ -1,0 +1,357 @@
+# 32
+title: Cykelturen på Öland
+topic: Resor
+context: Three retired friends from Kalmar decide to cycle around the island of Öland. It is 300 kilometres. They are all over seventy.
+---
+Gunnar, Birgitta och Leif hade känt varandra i femtio år. De hade jobbat på samma skola i Kalmar. Nu var de **pensionärer** och hade mycket tid.
+
+– Vi borde cykla runt **Öland**, sa Leif en dag på fikat.
+
+– Det är trehundra kilometer, sa Birgitta.
+
+– Vi har ju tid, sa Leif.
+
+Gunnar tyckte att det var en galen idé. Han var sjuttiotre och hade ont i knäna. Men han ville inte vara den som sa nej.
+
+De planerade i flera månader. De köpte nya cykelbyxor. Birgitta köpte en elcykel, och de andra retades med henne. De bokade små hotell och vandrarhem längs vägen.
+
+En morgon i juni cyklade de över **bron** från Kalmar. Det blåste. Bron var lång och hög. Gunnar tittade inte ner.
+
+Första dagen cyklade de femtio kilometer. Det var platt och vackert. De såg gamla väderkvarnar, kor på ängar och havet på båda sidor. På kvällen var Gunnar så trött att han somnade vid middagsbordet.
+
+Andra dagen regnade det. De cyklade ändå, i regnkläder. Leif fick **punktering**. Det tog en timme att laga den. Birgitta åkte förbi dem på sin elcykel och vinkade.
+
+– Vem skrattar nu? ropade hon.
+
+Tredje dagen kom de till Långe Jan, Sveriges högsta **fyr**, längst ner på ön. De klättrade upp för de många trapporna. Däruppe såg de hela södra Öland och havet åt alla håll. Det var värt varje kilometer.
+
+Femte dagen var Gunnars knän bättre, inte sämre. Han kände sig starkare än han hade gjort på flera år.
+
+Sjunde dagen var de tillbaka vid bron. De stannade och tittade på varandra. De var solbrända, smutsiga och mycket trötta.
+
+– Vi gjorde det, sa Gunnar.
+
+– Nästa år, sa Leif, cyklar vi runt Gotland.
+
+– Det är ännu längre, sa Birgitta.
+
+– Vi har ju tid, sa Leif.
+
+Gunnar skrattade. Sedan tänkte han efter.
+
+– Jag köper en **elcykel**, sa han.
+
+Leif blev tyst. Sedan sa han:
+
+– Jag också.
+---
+Öland = Öland (island in the Baltic Sea)
+bron > bro = bridge
+punktering = puncture, flat tyre
+fyr = lighthouse
+elcykel = electric bike
+pensionärer > pensionär = pensioner, retiree
+
+# 33
+title: Doktorn i telefonen
+topic: Teknik
+context: Seventy-year-old Kerstin has a rash on her arm. Her grandson says she can see a doctor on her phone. She doesn't believe him.
+---
+Kerstin hade fått **utslag** på armen. Det var rött och kliade. Det hade inte gått över på en vecka.
+
+Hon ringde vårdcentralen. Det var lång kö. Den första tiden hon kunde få var om tre veckor.
+
+– Tre veckor! sa hon till sitt barnbarn Elias, som var på besök. Jag kan inte vänta så länge.
+
+– Du kan träffa en doktor i **mobilen**, sa Elias. I dag. Kanske om en halvtimme.
+
+Kerstin tittade på honom som om han hade sagt något dumt.
+
+– En doktor i mobilen? Hur ska han kunna se min arm?
+
+– Med kameran.
+
+Elias laddade ner en **app** på hennes telefon. Han visade henne hur hon loggade in med BankID. Hon fick fylla i några frågor. Hur länge hade hon haft utslag? Kliade det? Hade hon feber?
+
+Efter tjugo minuter ringde det. Det var ett videosamtal. På skärmen satt en ung läkare med vit rock.
+
+– Hej Kerstin, sa hon. Jag heter Anna. Jag ser att du har utslag. Kan du visa mig?
+
+Kerstin höll upp armen framför kameran. Hon höll den för nära. Sedan för långt bort. Elias hjälpte henne.
+
+Läkaren tittade noga.
+
+– Det ser ut som **eksem**, sa hon. Har du bytt tvättmedel nyligen?
+
+Kerstin tänkte efter. Ja! Hon hade köpt ett nytt tvättmedel för två veckor sedan. Det hade varit på extrapris.
+
+– Byt tillbaka till det gamla, sa läkaren. Jag skriver ut en **salva**. Du kan hämta den på apoteket i dag.
+
+Samtalet tog sju minuter.
+
+Kerstin satt kvar med telefonen i handen. Hon kunde inte riktigt tro det.
+
+– Sju minuter, sa hon. Och jag behövde inte ens ta på mig **skorna**.
+
+Hon hämtade salvan på apoteket samma eftermiddag. Efter en vecka var utslagen borta.
+
+Nu berättar Kerstin för alla sina väninnor om doktorn i mobilen. Hon har visat fyra av dem hur man gör.
+
+– Men jag vill fortfarande träffa min vanliga doktor ibland, säger hon. På riktigt. Det är trevligare.
+
+Elias håller med. Han tycker att mormor är ganska **modern** ändå.
+---
+utslag = rash
+mobilen > mobil = mobile phone
+app = app
+eksem = eczema
+skorna > sko = shoe
+modern = modern
+salva = ointment, cream
+
+# 34
+title: Farmor och BankID
+topic: Teknik
+context: Eighty-four-year-old Gun wants to learn to use BankID so she can pay her bills herself. Her granddaughter is a patient teacher. Almost.
+---
+Farmor Gun var åttiofyra år. Hon hade alltid betalat sina **räkningar** på banken. Hon gick dit med papperen, stod i kö och pratade med kvinnan i kassan.
+
+Men nu hade banken stängt kontoret i hennes stad. Hon måste betala på nätet. Och för det behövde hon **BankID**.
+
+– Jag lär dig, sa hennes barnbarn Moa, som var nitton.
+
+De satt vid köksbordet med farmors nya telefon. Moa förklarade.
+
+– Först öppnar du appen. Sedan väljer du en **säkerhetskod**. Sex siffror. Det ska vara något som bara du vet.
+
+– Ett, två, tre, fyra, fem, sex? föreslog farmor.
+
+– Nej, farmor. Det är för lätt.
+
+– Mitt födelseår?
+
+– Nej. Inte heller.
+
+Det tog en timme att välja kod. Farmor skrev upp den på en lapp. Moa tog lappen och rev sönder den.
+
+– Man får inte skriva upp den, sa hon. Om någon hittar lappen kan de ta dina pengar.
+
+Farmor suckade. Sedan övade hon. Hon loggade in på banken. Hon loggade ut. Hon loggade in igen. Hon glömde koden två gånger. Moa var tålmodig. Nästan alltid.
+
+Efter tre besök kunde farmor betala en räkning själv. Hon var mycket stolt. Hon ringde Moa direkt efteråt.
+
+– Jag har betalat elräkningen!
+
+– Bra, farmor!
+
+Men Moa ville också lära henne en viktig sak till.
+
+– Om någon ringer och säger att de är från banken, sa hon, och ber dig logga in med BankID, så lägger du på. Direkt. Banken ringer aldrig och ber om det.
+
+– Varför skulle någon göra det?
+
+– För att stjäla dina pengar. Det heter **bedrägeri**.
+
+Farmor nickade allvarligt.
+
+Två månader senare ringde någon. En man sa att han var från banken och att hennes konto var i fara. Han bad henne logga in.
+
+Farmor lyssnade lugnt. Sedan sa hon:
+
+– Mitt barnbarn har lärt mig om sådana som du. Hej då.
+
+Hon lade på. Sedan ringde hon Moa och berättade.
+
+– Du är en **hjälte**, farmor, sa Moa.
+
+Farmor skrattade. Men hon var mycket nöjd.
+---
+räkningar > räkning = bill
+BankID = BankID (Swedish electronic ID)
+säkerhetskod = security code
+bedrägeri = fraud, scam
+hjälte = hero
+
+# 35
+title: Svärföräldrarna
+topic: Familj
+context: Samir is going to meet his Swedish girlfriend's parents for the first time. He has prepared for weeks.
+---
+Samir hade varit tillsammans med Linnea i ett år. Nu skulle han träffa hennes **föräldrar** för första gången. De bodde i en liten stad i Dalarna.
+
+Han var nervös. Han hade frågat sina svenska kollegor om allt. Vad ska man ta med? Blommor, sa de. Eller choklad. Vad ska man prata om? Vädret, sa de. Och inte om pengar. Ska man ta av sig skorna? Ja, alltid.
+
+– Var bara dig själv, sa Linnea.
+
+Samir tyckte att det var ett dåligt råd. Han var mycket nervös när han var sig själv.
+
+De åkte tåg till Dalarna. Linneas pappa Lars mötte dem på stationen. Han var lång och tyst och hade en stor mustasch. Han tog Samirs hand och sa:
+
+– Lars.
+
+Det var allt han sa under hela bilresan.
+
+Linneas mamma Eva var annorlunda. Hon kramade Samir direkt och pratade hela tiden. Hon hade lagat älgstek. Samir hade aldrig ätit älg.
+
+Middagen var lite **stel**. Eva pratade. Linnea pratade. Lars åt och sa ingenting. Samir försökte prata om vädret. Det tog fem minuter.
+
+Efter maten gick Lars ut i **garaget**. Linnea gav Samir en blick.
+
+– Gå ut till honom, viskade hon.
+
+Samir gick ut. Lars stod vid en gammal motorcykel. Han höll på att laga något.
+
+Samir tittade på motorcykeln. Den var en gammal BMW från sjuttiotalet. Samirs pappa hade haft en precis likadan i Libanon. Samir hade hjälpt honom att laga den som barn.
+
+– Det är **förgasaren**, sa Samir. Den behöver rengöras.
+
+Lars tittade upp. Han såg **överraskad** ut.
+
+– Kan du motorcyklar?
+
+– Lite, sa Samir.
+
+De stod i garaget i tre timmar. De pratade om motorer, om Samirs pappa och om Lars ungdom. När de kom in igen var klockan halv tolv.
+
+Eva och Linnea satt i soffan och skrattade.
+
+– Vad har ni pratat om? frågade Eva.
+
+– Förgasare, sa Lars. Sedan lade han handen på Samirs axel.
+
+– Han är bra, sa han till Linnea.
+
+Det var det **längsta** Linnea hade hört sin pappa säga om en pojkvän.
+---
+föräldrar > förälder = parent
+stel = stiff, awkward
+garaget > garage = garage
+överraskad = surprised
+längsta > lång = longest
+förgasaren > förgasare = carburettor
+
+# 36
+title: Överraskningsfesten
+topic: Familj
+context: Mum turns fifty. The family plans a big surprise party. Keeping the secret is the hard part.
+---
+Mamma Annika skulle fylla femtio år i mars. Pappa och barnen bestämde sig för att ha en **överraskningsfest**.
+
+– Hon får inte veta något, sa pappa. Ingenting.
+
+Det var svårare än de trodde.
+
+Först måste de bjuda alla. Pappa skapade en grupp i en app. Han bjöd in fyrtio personer. Familj, vänner, kollegor. Problemet var att han bjöd in mamma också. Av **misstag**.
+
+Han märkte det efter två minuter. Han tog bort henne direkt. Hon hade inte sett det. Tror de.
+
+Sedan måste de **gömma** saker. Ballonger, pappersfat, presenter. Allt låg i garaget under en presenning. Mamma gick in i garaget en gång för att hämta en cykel. Pappa sprang efter henne och började prata om bilen. Han pratade så mycket att hon glömde cykeln.
+
+Dottern Klara, som var åtta, var den största **risken**. Hon hade aldrig hållit en hemlighet i hela sitt liv.
+
+– Mamma, sa hon en dag vid frukosten. Du kommer inte att få en fest.
+
+Det blev tyst vid bordet. Mamma tittade på Klara. Pappa tittade i taket.
+
+– Okej, sa mamma.
+
+– Det blir inga ballonger heller, sa Klara.
+
+Pappa sparkade henne lätt under bordet.
+
+Festen var på en lördag. Mammas bästa väninna Lena tog med henne på en promenad. Under tiden kom alla gäster. De gömde sig i vardagsrummet. Någon släckte lampan.
+
+Mamma och Lena kom hem. Mamma öppnade dörren. Pappa tände ljuset.
+
+– **Grattis**! ropade alla.
+
+Mamma blev helt tyst. Hon satte handen för munnen. Sedan började hon gråta och skratta på samma gång.
+
+– Jag hade ingen aning, sa hon. Ingen aning alls!
+
+Pappa var mycket stolt. Klara var stoltast.
+
+Senare på kvällen, när alla gäster hade gått, satt pappa och mamma i soffan.
+
+– Visste du verkligen ingenting? frågade han.
+
+Mamma log.
+
+– Jag såg gruppen i appen, sa hon. Och Klaras ballonger. Och presenterna i garaget.
+
+Pappa stönade.
+
+– Men jag visste inte att alla skulle komma, sa mamma. Det var den bästa **överraskningen**.
+---
+överraskningsfest = surprise party
+gömma = hide
+risken > risk = risk
+grattis = congratulations
+överraskningen > överraskning = surprise
+misstag = mistake
+
+# 37
+title: Ringen
+topic: Kärlek
+context: Oskar plans to propose to his girlfriend on a mountain in Jämtland. He drops the ring in the snow.
+---
+Oskar hade köpt en **ring**. Den var av guld med en liten blå sten. Han hade burit den i fickan i två veckor. Han hade en plan.
+
+Han och Fanny skulle åka till fjällen i Jämtland. De skulle åka skidor upp till en topp, där man kunde se långt åt alla håll. Där skulle han **fria**.
+
+Det var en fin dag. Solen sken och snön glittrade. De åkte upp i liften och skidade sedan sista biten upp till toppen. Oskar var så nervös att hans händer svettades i handskarna.
+
+På toppen var det vackert. Fjäll överallt. Himlen var blå.
+
+– Wow, sa Fanny.
+
+Oskar tog av sig handsken. Han tog fram ringen ur fickan. Han gick ner på ett knä i snön.
+
+Och då tappade han den.
+
+Ringen föll ur hans kalla fingrar. Den landade i snön och försvann. Snön var djup och lös.
+
+– Nej, sa Oskar. Nej, nej, nej.
+
+– Vad är det? frågade Fanny.
+
+– Ingenting, sa Oskar. Han grävde i snön med händerna.
+
+– Har du tappat något?
+
+– Nej. Ja. Kanske.
+
+Fanny tittade på honom. Han låg på knä i snön och grävde som en hund. Hon förstod ingenting.
+
+Han grävde i fem minuter. Hans händer var röda och kalla. Ingen ring. Han ville gråta.
+
+– Oskar, sa Fanny. Vad letar du efter?
+
+Han satte sig i snön. Han gav upp.
+
+– En ring, sa han. Jag skulle fråga om du vill gifta dig med mig.
+
+Fanny blev helt tyst. Sedan föll hon ner på knä bredvid honom. Hon började också gräva.
+
+De grävde tillsammans. De skrattade och grät lite. Det blev kallt.
+
+Efter tjugo minuter skrek Fanny. Hon höll upp något som glittrade i solen. Ringen.
+
+Hon gav den till Oskar.
+
+– Fråga nu, sa hon. **Ordentligt**.
+
+Han frågade. Hon svarade ja.
+
+De åkte ner från toppen med ringen säkert på Fannys finger. Hon tog inte av sig handsken på hela **dagen**.
+
+Nu har de en bild på väggen hemma. Två personer på knä i snön, röda i ansiktet, med ett stort **hål** i snön framför sig.
+
+Det är deras **förlovningsbild**.
+---
+ring = ring
+ordentligt = properly
+dagen > dag = day
+hål = hole
+förlovningsbild = engagement photo
+fria = propose (marriage)
