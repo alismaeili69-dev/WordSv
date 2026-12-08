@@ -3,17 +3,17 @@ title: Lotten
 topic: Humor
 context: Every Friday, Berit buys a lottery ticket. One Friday, she thinks she has won a million kronor.
 ---
-Berit köpte en **lott** varje fredag. Hon hade gjort det i trettio år. Hon hade aldrig vunnit mer än hundra kronor. Men hon tyckte om att drömma.
+Berit köpte en lott varje fredag. Hon hade gjort det i trettio år. Hon hade aldrig vunnit mer än hundra kronor. Men hon tyckte om att **drömma**.
 
 – Om jag vinner, sa hon till sin man Sven, köper vi ett hus vid havet.
 
 – Om du vinner, sa Sven, köper jag en ny bil.
 
-En fredag kväll satt hon framför tv:n och tittade på **dragningen**. Hon hade lotten i handen. Hon jämförde siffrorna.
+En fredag kväll satt hon **framför** tv:n och tittade på dragningen. Hon hade lotten i handen. Hon jämförde siffrorna.
 
 Sju. Hon hade sju. Fjorton. Hon hade fjorton. Tjugotre. Hon hade tjugotre.
 
-Hon slutade andas.
+Hon slutade **andas**.
 
 Trettioett. Fyrtio. Fyrtiotvå.
 
@@ -25,7 +25,7 @@ Sven kom springande från köket. Han hade en disktrasa i handen.
 
 – Vad är det? Har du ramlat?
 
-– Vi har **vunnit**! Vi har vunnit en miljon!
+– Vi har vunnit! Vi har vunnit en miljon!
 
 Sven tittade på lotten. Han tittade på tv:n. Han satte sig i soffan.
 
@@ -35,21 +35,21 @@ De planerade hela kvällen. Huset vid havet. Bilen. En resa till Italien. Pengar
 
 Klockan elva ville Berit titta på lotten en gång till. Hon ville bara se siffrorna igen.
 
-Hon läste. Sedan läste hon datumet.
+Hon läste. Sedan läste hon **datumet**.
 
 Det stod *15 mars*. Det var den åttonde mars i dag.
 
-Lotten var för **nästa** vecka.
+Lotten var för nästa vecka.
 
-Berit satt tyst länge. Sven tittade på henne.
+Berit satt **tyst** länge. Sven tittade på henne.
 
 – Vad är det?
 
 Hon visade honom. Han läste. Han satte ner champagneglaset.
 
-Det var tyst i fem sekunder. Sedan började Sven skratta. Han skrattade så att han fick tårar i ögonen. Berit började också skratta.
+Det var tyst i fem sekunder. Sedan började Sven **skratta**. Han skrattade så att han fick tårar i ögonen. Berit började också skratta.
 
-– Vi hade en **miljon** i fyra timmar, sa hon.
+– Vi hade en miljon i fyra timmar, sa hon.
 
 – Det var fyra bra timmar, sa Sven.
 
@@ -59,25 +59,26 @@ Nästa fredag tittade de på dragningen igen. Med samma lott. Berit hade inte en
 
 Berit köper fortfarande en lott varje fredag. Men hon kollar datumet först.
 ---
-lott = lottery ticket
-vunnit > vinna = win
-nästa = next
-miljon = million
+drömma = dream
+framför > framföra = present, give
+andas > anda = spirit, atmosphere; breath
+datumet > datum = date
+tyst = quiet
+skratta = laugh
 firat > fira = celebrate
-dragningen > dragning = (lottery) draw
 
 # 77
 title: Den lånade bilen
 topic: Humor
 context: Petter borrows his father-in-law's beloved car to drive to IKEA. What could possibly go wrong?
 ---
-Petter och hans fru Lina skulle köpa en ny säng. De hade ingen egen bil. Linas pappa Rolf hade en stor Volvo. Den var hans **stolthet**. Den var tolv år gammal men glänste som ny.
+Petter och hans fru Lina skulle köpa en ny **säng**. De hade ingen egen bil. Linas pappa Rolf hade en stor Volvo. Den var hans stolthet. Den var tolv år gammal men glänste som ny.
 
 – Får jag låna bilen på lördag? frågade Petter. Vi ska till IKEA.
 
 Rolf tittade på honom länge.
 
-– Okej, sa han. Men var **försiktig**. Och tvätta den innan du lämnar tillbaka den.
+– Okej, sa han. Men var försiktig. Och tvätta den innan du lämnar tillbaka den.
 
 På lördagen hämtade Petter bilen. Rolf stod på trappan och tittade på när han körde iväg.
 
@@ -107,7 +108,7 @@ Petter ringde till Rolf. Hans händer skakade.
 
 Han berättade. Rolf var tyst länge. Petter väntade på att han skulle skrika.
 
-Sedan började Rolf skratta.
+Sedan började Rolf **skratta**.
 
 – Vilken stolpe? frågade han.
 
@@ -115,7 +116,7 @@ Sedan började Rolf skratta.
 
 Rolf skrattade ännu mer.
 
-– Jag backade in i samma stolpe 2019, sa han. Lina vet inte om det. Samma buckla. Samma ställe. Jag lagade den hos en kompis.
+– Jag backade in i samma stolpe 2019, sa han. Lina vet inte om det. Samma buckla. Samma ställe. Jag **lagade** den hos en kompis.
 
 Petter visste inte vad han skulle säga.
 
@@ -133,19 +134,20 @@ Rolf tittade på bakluckan. Han nickade.
 
 – Nu har vi en **hemlighet**, sa han.
 ---
-stolthet = pride
-försiktig = careful
-buckla = dent
-hemlighet = secret
-bakluckan > baklucka = boot lid, tailgate
+säng = bed
 backspegeln > backspegel = rear-view mirror
+buckla = dent
+bakluckan > baklucka = boot lid, tailgate
+skratta = laugh
+lagade > laga = cook; repair
+hemlighet = secret
 
 # 78
 title: Skansen
 topic: Resor
 context: A class of ten-year-olds from Luleå visits Skansen, the open-air museum in Stockholm. One boy disappears.
 ---
-Klass fyra från en skola i Luleå var på **klassresa** i Stockholm. Det var tjugotvå barn och tre vuxna. I dag skulle de besöka **Skansen**. Det är ett museum utomhus, med gamla hus från hela Sverige och svenska djur som björnar, vargar och älgar.
+Klass fyra från en skola i Luleå var på **klassresa** i Stockholm. Det var **tjugotvå** barn och tre vuxna. I dag skulle de besöka **Skansen**. Det är ett museum utomhus, med gamla hus från hela Sverige och svenska djur som björnar, vargar och älgar.
 
 – Alla håller ihop, sa läraren Annika. Vi har en kompis var. Om du inte ser din kompis, säger du till direkt.
 
@@ -177,7 +179,7 @@ Annika sprang dit. Lägergården var ett område med samiska **kåtor** och rena
 
 Annika kunde inte vara arg. Hon satte sig bredvid honom. Hon var så **lättad** att hon ville gråta.
 
-Den gamla mannen berättade om renar och om livet i fjällen. Isak svarade honom på samiska. Några ord. Mannen log stort.
+Den gamla mannen berättade om renar och om livet i fjällen. Isak svarade honom på samiska. Några ord. Mannen **log** stort.
 
 – Du har en bra farmor, sa han.
 
@@ -189,27 +191,28 @@ På tåget hem till Luleå frågade Annika vad som var bäst med resan.
 
 – Mannen på Skansen, sa Isak. Jag ska berätta för farmor.
 
-Annika log. Hon räknade barnen en gång till. **Tjugotvå**.
+Annika log. Hon räknade barnen en gång till. Tjugotvå.
 ---
 klassresa = class trip
+Tjugotvå = twenty-two
 Skansen = Skansen (open-air museum in Stockholm)
 vargarna > varg = wolf
-lättad = relieved
-Tjugotvå = twenty-two
 kåtor > kåta = Sami tent, hut
+lättad = relieved
+log > le = smile
 
 # 79
 title: Hela familjen är förkyld
 topic: Hälsa
 context: It's November. First the youngest child gets a cold, then everyone else. Mum has a big presentation on Friday.
 ---
-Det började med Alfred, som var tre. På måndagen kom han hem från förskolan med rinnande näsa och **hosta**.
+Det började med Alfred, som var tre. På måndagen kom han hem från **förskolan** med **rinnande** näsa och hosta.
 
 På tisdagen var det storasyster Signe, sju år. Hon hade ont i halsen och ville inte äta.
 
 På onsdagen var det pappa Jonas. Han låg i soffan och sa att han höll på att dö. Han hade trettiosju och tre i feber.
 
-Mamma Hanna var den enda som var frisk. Och hon hade en viktig **presentation** på jobbet på fredagen. Den var för styrelsen. Den var den viktigaste presentationen på hela året.
+Mamma Hanna var den enda som var **frisk**. Och hon hade en viktig presentation på jobbet på fredagen. Den var för styrelsen. Den var den viktigaste presentationen på hela året.
 
 – Jag får inte bli sjuk, sa hon. Jag får inte bli sjuk.
 
@@ -249,8 +252,9 @@ Efteråt sa ordföranden:
 
 Hanna åkte hem och sov i fjorton timmar.
 ---
-hosta = cough
-presentation = presentation
+förskolan > förskola = preschool
+rinnande > rinna = flow, run
+frisk = healthy
 näsdukar > näsduk = tissue, handkerchief
 kråka = crow
 förkyld = with a cold
@@ -261,13 +265,13 @@ title: Rean
 topic: Vardag
 context: It is the first day of the January sale. Agnes has queued since six in the morning for a coat she has wanted all year.
 ---
-Agnes hade velat ha **kappan** i ett helt år. Den hängde i ett skyltfönster på Drottninggatan i Stockholm. Den var mörkgrön, lång och mjuk. Den kostade fyratusen kronor. Det var för dyrt.
+Agnes hade velat ha kappan i ett helt år. Den hängde i ett skyltfönster på Drottninggatan i Stockholm. Den var mörkgrön, lång och mjuk. Den kostade fyratusen kronor. Det var för dyrt.
 
-Men nu var det mellandagsrea. Kappan skulle kosta hälften. Agnes visste det, för hon hade frågat i butiken.
+Men nu var det mellandagsrea. Kappan skulle kosta hälften. Agnes visste det, för hon hade frågat i **butiken**.
 
 **Rean** började klockan åtta. Agnes stod utanför butiken klockan sex. Det var mörkt och kallt. Det var minus tio grader. Hon var inte ensam. Det stod redan tjugo personer i kön.
 
-Hon hade en termos med kaffe och en filt. Hon stampade med fötterna för att hålla dem varma.
+Hon hade en termos med **kaffe** och en filt. Hon stampade med fötterna för att hålla dem varma.
 
 Bredvid henne stod en äldre dam. Hon hette Gunilla och var sjuttio år. Hon hade stått i reakön varje år i fyrtio år.
 
@@ -275,9 +279,9 @@ Bredvid henne stod en äldre dam. Hon hette Gunilla och var sjuttio år. Hon had
 
 – En grön kappa, sa Agnes. Och du?
 
-– Ingenting, sa Gunilla. Jag står här för att det är **trevligt**. Man träffar folk.
+– Ingenting, sa Gunilla. Jag står här för att det är trevligt. Man träffar folk.
 
-De pratade i två timmar. Om kläder, om Stockholm, om livet. Gunilla hade varit **sömmerska** och visste allt om tyger. Hon berättade att man skulle titta på sömmarna och känna på materialet innan man köpte något.
+De pratade i två timmar. Om kläder, om Stockholm, om livet. Gunilla hade varit **sömmerska** och visste allt om **tyger**. Hon berättade att man skulle titta på sömmarna och känna på materialet innan man köpte något.
 
 Klockan åtta öppnades dörrarna. Folk sprang in. Agnes sprang till kappavdelningen.
 
@@ -305,12 +309,12 @@ De gick och åt frukost tillsammans. Agnes betalade.
 
 Nästa vecka gick de till en **secondhandbutik** som Gunilla kände till. Där hittade Agnes en grön kappa av riktig ull från sjuttiotalet. Den kostade fyrahundra kronor.
 
-Den är mycket **finare**.
+Den är mycket finare.
 ---
-kappan > kappa = (woman's) coat
+butiken > butik = shop
 rean > rea = sale
-trevligt > trevlig = nice, pleasant
+kaffe = coffee
+sömmerska = seamstress
+tyger > tyg = fabric, cloth
 storlek = size
 secondhandbutik = second-hand shop
-finare > fin = nicer, finer
-sömmerska = seamstress

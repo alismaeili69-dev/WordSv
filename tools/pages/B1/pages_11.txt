@@ -3,9 +3,9 @@ title: Kusinens bröllop
 topic: Familj
 context: At her cousin's wedding in Skåne, Elin is seated next to her ex-boyfriend. Her family has no idea they used to be together.
 ---
-Elins kusin Sofia skulle gifta sig i juli. Bröllopet var på ett gammalt slott i Skåne. Det var hundra gäster, en **stråkorkester** och en tårta i fem våningar.
+Elins **kusin** Sofia skulle gifta sig i juli. **Bröllopet** var på ett gammalt slott i Skåne. Det var hundra gäster, en **stråkorkester** och en tårta i fem våningar.
 
-Elin var glad för Sofias skull. Men hon var också lite **nervös**. Hon hade gjort slut med sin pojkvän i våras. Hon var ensam för första gången på fem år.
+Elin var glad för Sofias skull. Men hon var också lite nervös. Hon hade gjort slut med sin pojkvän i våras. Hon var ensam för första gången på fem år.
 
 När hon kom till middagen letade hon efter sin plats. Hon hittade sitt namn på ett litet kort. Sedan läste hon namnet på kortet bredvid.
 
@@ -47,7 +47,7 @@ Resten av middagen pratade de. Försiktigt i början. Sedan mer avslappnat. De p
 
 Det var konstigt. Han var samma person och samtidigt inte. Han hade blivit vuxen. Det hade hon också.
 
-Efter middagen var det dans. Sofias mamma, Elins **faster**, kom fram till bordet.
+Efter middagen var det dans. Sofias mamma, Elins faster, kom fram till bordet.
 
 – Så trevligt att ni två har hittat varandra, sa hon. Ni verkar ha mycket gemensamt!
 
@@ -59,13 +59,13 @@ De blev inte ihop igen. Det var aldrig meningen. Men de skickar ett sms ibland. 
 
 – Ibland behöver man bara ett **avslut**, säger Elin. Det fick jag på ett bröllop. Det var inte ens mitt eget.
 ---
-nervös = nervous
-pinsamt > pinsam = embarrassing
-avslut = closure
-brudgummens > brudgum = bridegroom
-feg = cowardly
-faster = aunt (father's sister)
+kusin = cousin
+Bröllopet > bröllop = wedding
 stråkorkester = string orchestra
+brudgummens > brudgum = bridegroom
+pinsamt > pinsam = embarrassing
+feg = cowardly
+avslut = closure
 
 # 58
 title: Stopp på Autobahn
@@ -76,7 +76,7 @@ Familjen Ek skulle köra bil från Göteborg till Italien. Det var en lång resa
 
 Första dagen gick bra. De tog färjan från Göteborg till Kiel. De körde genom norra Tyskland. Barnen, Alma och Ludvig, spelade spel på sina telefoner.
 
-Andra dagen, mitt på **motorvägen** söder om Frankfurt, började bilen låta konstigt. Det knackade i motorn. Sedan kom det rök från motorhuven. Sedan började en röd lampa blinka.
+Andra dagen, mitt på **motorvägen** **söder** om Frankfurt, började bilen låta konstigt. Det knackade i **motorn**. Sedan kom det rök från motorhuven. Sedan började en röd lampa blinka.
 
 Mikael körde in på **vägrenen**. Bilen stannade. Den startade inte igen.
 
@@ -92,11 +92,11 @@ Det var Alma, tretton år, som räddade dem. Hon hade läst tyska i skolan i tv�
 
 Hennes tyska var inte perfekt. Men mannen förstod. Han skulle komma om en timme.
 
-Familjen satt i **diket** bredvid vägen och väntade. Det var varmt. De hade bara en flaska vatten. Ludvig grät. Mikael var arg på sig själv.
+Familjen satt i diket bredvid vägen och väntade. Det var varmt. De hade bara en flaska vatten. Ludvig grät. Mikael var arg på sig själv.
 
-Bärgningsbilen kom. Föraren var en stor man med mustasch som hette Klaus. Han lastade upp bilen. Familjen fick sitta i hans hytt.
+Bärgningsbilen kom. Föraren var en stor man med **mustasch** som hette Klaus. Han lastade upp bilen. Familjen fick sitta i hans hytt.
 
-Han körde dem till en liten verkstad i en by. Mekanikern tittade på motorn. Det var **kopplingen**. Det skulle ta tre dagar att få fram nya delar.
+Han körde dem till en liten verkstad i en by. Mekanikern tittade på motorn. Det var kopplingen. Det skulle ta tre dagar att få fram nya delar.
 
 Tre dagar. I en liten tysk by som ingen av dem hade hört talas om.
 
@@ -114,16 +114,16 @@ Men när de kom hem och någon frågade om resan, pratade de inte om Italien.
 
 De pratade om byn. Om Frau Weber. Om Klaus med mustaschen. Om Almas tyska.
 
-– Det **bästa** med semestern var när bilen gick sönder, säger Ludvig.
+– Det bästa med semestern var när bilen gick sönder, säger Ludvig.
 
 Nästa sommar ska de åka tillbaka till byn. Med flit den här gången.
 ---
 motorvägen > motorväg = motorway
-bärgningsfirma = recovery service, towing company
-bästa > bäst = best
+söder = south
+motorn > motor = engine, motor
 vägrenen > vägren = hard shoulder
-diket > dike = ditch
-kopplingen > koppling = clutch
+bärgningsfirma = recovery service, towing company
+mustasch = moustache
 vinrankorna > vinranka = vine
 
 # 59
@@ -131,11 +131,11 @@ title: Höstmörkret
 topic: Säsonger
 context: Maria moved to Umeå from Brazil in the summer. Now it is November, and the darkness is making her sad. A colleague shows her some Swedish tricks.
 ---
-Maria kom till Umeå i juni. Hon hade fått jobb som forskare på universitetet. Sommaren var fantastisk. Det var ljust nästan hela natten. Folk satt ute och grillade. Hon badade i havet och plockade blåbär.
+Maria kom till Umeå i juni. Hon hade fått jobb som forskare på universitetet. Sommaren var fantastisk. Det var ljust nästan hela natten. Folk satt ute och grillade. Hon **badade** i havet och plockade blåbär.
 
 Sedan kom hösten.
 
-I oktober började det bli mörkt tidigt. I november gick solen upp klockan halv nio och ner klockan halv tre. Det var grått, blött och kallt. Det regnade nästan varje dag.
+I oktober började det bli mörkt tidigt. I november gick solen upp klockan halv nio och ner klockan halv tre. Det var **grått**, blött och kallt. Det **regnade** nästan varje dag.
 
 Maria blev **nedstämd**. Hon var trött hela tiden. Hon ville inte gå ut. Hon åt choklad och sov mycket. Hon saknade solen i São Paulo. Hon saknade sin familj.
 
@@ -145,7 +145,7 @@ Maria blev **nedstämd**. Hon var trött hela tiden. Hon ville inte gå ut. Hon 
 
 Karin log.
 
-– Vi har **knep**, sa hon. Jag ska visa dig.
+– Vi har knep, sa hon. Jag ska visa dig.
 
 Första knepet var ljus. Karin tog med Maria till en affär och de köpte **ljusslingor**, levande ljus och en adventsstjärna. De hängde upp dem i Marias lägenhet. Fönstren lyste varmt i mörkret.
 
@@ -155,7 +155,7 @@ Det var sant. Maria hade inte märkt det förut.
 
 Andra knepet var att gå ut. Varje dag, mitt på dagen, när det var som ljusast. Även om det regnade.
 
-– **Dagsljuset** är viktigt, sa Karin. Även när det är grått. Gå en promenad på lunchen.
+– Dagsljuset är viktigt, sa Karin. Även när det är grått. Gå en promenad på lunchen.
 
 Maria började gå runt universitetet varje lunch. Tjugo minuter. Hon märkte att hon mådde lite bättre efteråt.
 
@@ -163,9 +163,9 @@ Tredje knepet var D-vitamin. Karin gav henne en burk.
 
 – Vi får inte tillräckligt med sol på vintern, sa hon. Alla tar det här.
 
-Fjärde knepet var det viktigaste. Det var **gemenskap**.
+Fjärde knepet var det viktigaste. Det var gemenskap.
 
-– Vi träffas, sa Karin. Vi bjuder hem varandra. Vi fikar. Vi tänder ljus och äter glögg och pepparkakor. Vi gör mörkret mysigt.
+– Vi träffas, sa Karin. Vi bjuder hem varandra. Vi fikar. Vi tänder ljus och äter glögg och pepparkakor. Vi gör mörkret **mysigt**.
 
 Hon bjöd Maria på middag med sina vänner. Det var tio personer runt ett bord med ljus. De åt älgkött och potatis och pratade länge. Maria kände sig inte ensam för första gången på flera veckor.
 
@@ -183,15 +183,15 @@ Nu har hon bott i Umeå i fem år. Hon har fortfarande svårt med november. Men 
 
 Och varje år, när den första snön faller, skickar hon en bild till sin mamma i Brasilien.
 
-*Det är **mysigt** här nu*, skriver hon.
+*Det är mysigt här nu*, skriver hon.
 ---
+badade > bada = swim, bathe
+grått > grå = grey
+regnade > regna = rain
 nedstämd = low, down (in mood)
 höstmörkret > höstmörker = autumn darkness
-gemenskap = togetherness, community
-mysigt > mysig = cosy
-knep = trick
 ljusslingor > ljusslinga = string of lights
-dagsljuset > dagsljus = daylight
+mysigt > mysig = cosy
 
 # 60
 title: Svartsjuka
@@ -216,9 +216,9 @@ Han försökte låta bli att tänka på det. Men det gick inte. Varje gång Ebba
 
 Ebba märkte att något var fel. Men hon förstod inte vad.
 
-En kväll när Ebba duschade låg hennes telefon på soffan. Den vibrerade. Det var ett meddelande. Från Jonathan.
+En kväll när Ebba duschade låg hennes telefon på **soffan**. Den **vibrerade**. Det var ett meddelande. Från Jonathan.
 
-Marcus visste att han inte borde. Men han tog telefonen. Han kände till koden. Han läste.
+Marcus visste att han inte borde. Men han tog telefonen. Han kände till **koden**. Han läste.
 
 *Tack för i dag! Det var så skönt att prata. Jag är så glad för er skull. Ses i morgon!*
 
@@ -240,11 +240,11 @@ Hon tittade på honom.
 
 Marcus kunde inte ljuga.
 
-– Ja, sa han. Förlåt. Jag var svartsjuk. På Jonathan.
+– Ja, sa han. **Förlåt**. Jag var svartsjuk. På Jonathan.
 
 Ebba var tyst länge. Hon var arg. Det syntes.
 
-– Du läste mina meddelanden för att du inte **litade** på mig, sa hon.
+– Du läste mina meddelanden för att du inte litade på mig, sa hon.
 
 – Ja.
 
@@ -254,7 +254,7 @@ Ebba var tyst länge. Hon var arg. Det syntes.
 
 Hon satte sig i soffan. Långt ifrån honom.
 
-De pratade hela natten. Om **förtroende**. Om varför han var osäker. Om hans förra flickvän, som hade varit **otrogen**. Om att det inte var Ebbas fel.
+De pratade hela natten. Om förtroende. Om varför han var osäker. Om hans förra flickvän, som hade varit otrogen. Om att det inte var Ebbas fel.
 
 Det tog flera veckor innan det kändes bra igen.
 
@@ -268,9 +268,10 @@ Marcus skrattade och grät samtidigt.
 
 Han har aldrig läst hennes telefon igen. Och han har blivit god vän med Jonathan.
 ---
-svartsjuka = jealousy
-upplåst = unlocked
-förtroende = trust
-otrogen = unfaithful
 obehagligt > obehaglig = unpleasant
-litade > lita på = trust
+svartsjuka = jealousy
+soffan > soffa = sofa
+vibrerade > vibrera = vibrate
+koden > kod = code
+upplåst = unlocked
+Förlåt > förlåta = forgive

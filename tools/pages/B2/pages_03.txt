@@ -3,7 +3,7 @@ title: Personnumret
 topic: Byråkrati
 context: Mateo has moved from Argentina to work in Linköping. He soon learns that in Sweden, almost nothing works without a personal identity number.
 ---
-Den första veckan i Sverige var Mateo optimistisk. Han hade ett jobb, en tillfällig lägenhet och en kollega som hade lovat att visa honom stan. Det enda han behövde var att öppna ett bankkonto, skaffa ett mobilabonnemang och skriva in sig på vårdcentralen.
+Den första veckan i Sverige var Mateo optimistisk. Han hade ett jobb, en **tillfällig** lägenhet och en kollega som hade lovat att visa honom stan. Det enda han behövde var att öppna ett bankkonto, skaffa ett mobilabonnemang och skriva in sig på vårdcentralen.
 
 – Har du personnummer? frågade kvinnan på banken.
 
@@ -11,7 +11,7 @@ Den första veckan i Sverige var Mateo optimistisk. Han hade ett jobb, en tillf�
 
 – Då kan jag tyvärr inte öppna ett konto åt dig.
 
-Mobilbutiken sa samma sak. Gymmet också. Till och med biblioteket ville ha ett personnummer för att ge honom ett lånekort.
+Mobilbutiken sa samma sak. **Gymmet** också. Till och med biblioteket ville ha ett personnummer för att ge honom ett lånekort.
 
 – Det är som ett **lösenord** till hela landet, sa hans kollega Fredrik när de åt lunch. Utan det finns du liksom inte.
 
@@ -21,11 +21,11 @@ Mobilbutiken sa samma sak. Gymmet också. Till och med biblioteket ville ha ett 
 
 Mateo ringde Skatteverket. Han hamnade i en telefonkö i fyrtio minuter och fick sedan veta att handläggningstiden var ”upp till tolv veckor”. Han behövde lön på ett konto. Han behövde BankID för att logga in på nästan allt. Han behövde, kort sagt, ett nummer.
 
-Hans chef, Annika, var **förstående**. Hon ringde löneavdelningen, som ringde banken, som skickade ett formulär på papper. Mateo fyllde i det och skickade det med vanlig post, något han inte hade gjort sedan 2009.
+Hans chef, Annika, var förstående. Hon ringde **löneavdelningen**, som ringde banken, som skickade ett formulär på papper. Mateo fyllde i det och skickade det med vanlig post, något han inte hade gjort sedan 2009.
 
-Under tiden lärde han sig **improvisera**. Han betalade med kontanter, vilket fick folk att titta på honom som om han hade tagit fram en sköldpadda ur fickan. Han använde ett utländskt simkort och betalade en förmögenhet för data. Han lånade Fredriks BankID-app för att boka tvättstugan – fast det visade sig vara olagligt, så de slutade med det ganska snabbt.
+Under tiden lärde han sig **improvisera**. Han betalade med kontanter, vilket fick folk att titta på honom som om han hade tagit fram en sköldpadda ur fickan. Han använde ett utländskt simkort och betalade en **förmögenhet** för data. Han lånade Fredriks BankID-app för att boka tvättstugan – fast det visade sig vara olagligt, så de slutade med det ganska snabbt.
 
-En kväll satt han på balkongen och ringde sin syster i Buenos Aires.
+En kväll satt han på **balkongen** och ringde sin syster i Buenos Aires.
 
 – Hur är Sverige? frågade hon.
 
@@ -35,13 +35,13 @@ Hon skrattade. – Det låter som en dystopisk roman.
 
 – Det är en dystopisk roman. Men folk är snälla, och alla tåg har wifi.
 
-Efter sju veckor kom brevet. Ett vitt kuvert från Skatteverket, med hans namn och tio siffror som från och med nu skulle följa honom resten av livet i Sverige. Han höll det i handen som om det vore ett **diplom**.
+Efter sju veckor kom brevet. Ett vitt kuvert från Skatteverket, med hans namn och tio siffror som från och med nu skulle följa honom resten av livet i Sverige. Han höll det i handen som om det vore ett diplom.
 
-På en enda eftermiddag öppnade han bankkonto, skaffade BankID, köpte ett mobilabonnemang, registrerade sig på vårdcentralen och fick ett lånekort på biblioteket. Allt gick på några minuter. Bibliotekarien, en äldre man med glasögon på näsan, gav honom kortet och sa:
+På en enda eftermiddag öppnade han bankkonto, skaffade BankID, köpte ett mobilabonnemang, registrerade sig på vårdcentralen och fick ett lånekort på biblioteket. Allt gick på några minuter. Bibliotekarien, en äldre man med **glasögon** på näsan, gav honom kortet och sa:
 
 – Välkommen till Linköping.
 
-Det kändes konstigt nog som att det var första gången någon sa det och **menade** det officiellt.
+Det kändes konstigt nog som att det var första gången någon sa det och menade det officiellt.
 
 På kvällen bjöd han Fredrik på middag – med kort, för första gången.
 
@@ -49,17 +49,18 @@ På kvällen bjöd han Fredrik på middag – med kort, för första gången.
 
 – Inte riktigt, sa Mateo. Jag måste lära mig att stå i kö utan att prata först.
 
-– Det tar ungefär tio år, sa Fredrik. Men du har ju ett **nummer** nu. Du har tid.
+– Det tar ungefär tio år, sa Fredrik. Men du har ju ett nummer nu. Du har tid.
 
-Mateo skrattade, och för första gången sedan han landade på Arlanda kändes det som att han inte bara var på **besök**.
+Mateo skrattade, och för första gången sedan han landade på Arlanda kändes det som att han inte bara var på besök.
 ---
+tillfällig = temporary
+Gymmet > gym = gym
 lösenord = password
-förstående = understanding (sympathetic)
+löneavdelningen > löneavdelning = payroll department
 improvisera = improvise
-diplom = diploma
-menade > mena = mean
-nummer = number
-besök = visit
+förmögenhet = fortune, wealth
+balkongen > balkong = balcony
+glasögon = glasses
 
 # 12
 title: Bastun
@@ -70,7 +71,7 @@ context: Hanna's Finnish-Swedish colleague drags her to a public sauna by the se
 
 Hanna drog upp halsduken över näsan. Det var minus fem grader och blåste från havet. Hon hade sagt ja till det här i ett svagt ögonblick på en after work, och nu ångrade hon sig.
 
-Bastun såg ut som en blandning mellan ett konstverk och ett skjul. Den var byggd av trä och korrugerad plåt och stod precis vid vattnet, med en lång brygga som ledde ner i havet. Inne i omklädningsrummet var det varmt och fuktigt, och kvinnor i alla åldrar och storlekar rörde sig omkring utan minsta tecken på **blyghet**.
+Bastun såg ut som en blandning mellan ett **konstverk** och ett skjul. Den var byggd av trä och korrugerad plåt och stod precis vid vattnet, med en lång **brygga** som ledde ner i havet. Inne i omklädningsrummet var det varmt och fuktigt, och kvinnor i alla åldrar och storlekar rörde sig omkring utan minsta tecken på **blyghet**.
 
 – Ska man vara naken? viskade Hanna.
 
@@ -78,7 +79,7 @@ Bastun såg ut som en blandning mellan ett konstverk och ett skjul. Den var bygg
 
 Hanna valde baddräkt. Riikka valde inte.
 
-Bastun var mörk och luktade trä och rök. Det satt kanske tolv personer på de olika nivåerna, tysta, med slutna ögon. Riikka gick direkt upp till den översta bänken. Hanna satte sig på den nedersta. Värmen var så **intensiv** att det kändes som att andas in en hårtork.
+Bastun var mörk och luktade trä och rök. Det satt kanske tolv personer på de olika nivåerna, tysta, med slutna ögon. Riikka gick direkt upp till den översta **bänken**. Hanna satte sig på den nedersta. Värmen var så intensiv att det kändes som att andas in en hårtork.
 
 – Det här är inte varmt, viskade Riikka. Vänta bara.
 
@@ -118,8 +119,10 @@ De gick in i bastun och ut i havet tre gånger till. Mellan varven satt de på e
 
 På vägen hem satt Hanna på spårvagnen med blött hår och röda kinder och kände sig konstigt lugn. Hon bokade nästa bastupass innan hon ens kommit hem. Det fanns uppenbarligen två sorters människor. Och hon hade precis **bytt sida**.
 ---
+konstverk = work of art
+brygga = jetty, pier
 blyghet = shyness
-intensiv = intense
+bänken > bänk = bench
 salig = blissful
 ödmjuk = humble
 bikten > bikt = confession
@@ -134,13 +137,13 @@ context: At a consultancy in Malmö, the newest employee is told it's tradition 
 
 – Är det sant? frågade Pernilla och tittade runt bland kollegorna.
 
-Alla nickade. Allvarligt. Lite för allvarligt.
+Alla **nickade**. Allvarligt. Lite för allvarligt.
 
-Hon hade jobbat på konsultfirman i tre veckor. Hon hade inte sjungit offentligt sedan hon var nio år och glömde texten i skolans julspel. Men det verkade omöjligt att säga nej utan att verka **otrevlig**, så hon sa ja.
+Hon hade jobbat på **konsultfirman** i tre veckor. Hon hade inte sjungit offentligt sedan hon var nio år och glömde texten i skolans julspel. Men det verkade omöjligt att säga nej utan att verka **otrevlig**, så hon sa ja.
 
 Det hon inte visste var att det var första gången på tjugo år som företaget skulle ha ett luciatåg. Karl-Johan hade hittat på ”traditionen” i fikarummet två minuter innan hon kom in. Men det var för sent nu. Hela kontoret hade **engagerat** sig.
 
-Ekonomichefen Gunilla tog fram ett lucialinne från sin vind. Det var lite gulnat och luktade naftalin, men det gick att använda. Någon köpte en krona med batteridrivna ljus på Clas Ohlson. Tomtenissarna, stjärngossarna och tärnorna rekryterades bland IT-avdelningen, som visade sig vara oväntat **entusiastisk**.
+**Ekonomichefen** Gunilla tog fram ett lucialinne från sin vind. Det var lite gulnat och luktade naftalin, men det gick att använda. Någon köpte en krona med **batteridrivna** ljus på Clas Ohlson. Tomtenissarna, stjärngossarna och tärnorna rekryterades bland IT-avdelningen, som visade sig vara oväntat entusiastisk.
 
 – Kan vi ha riktiga ljus? frågade en av programmerarna.
 
@@ -158,7 +161,7 @@ De gick genom kontorslandskapet, förbi skrivborden där kollegor satt med kaffe
 
 Allt gick perfekt. Tills de kom till köket.
 
-Det var där Oskar, som vanligt, svängde åt fel håll. Han krockade med en tärna, som tappade sitt ljus, som rullade in under kaffemaskinen, där det – trots att det var batteridrivet – på något **mystiskt** sätt utlöste ett larm. Inte brandlarmet, utan inbrottslarmet. Ett öronbedövande tjut fyllde hela våningen.
+Det var där Oskar, som vanligt, svängde åt fel håll. Han krockade med en tärna, som tappade sitt ljus, som rullade in under kaffemaskinen, där det – trots att det var batteridrivet – på något mystiskt sätt utlöste ett larm. Inte brandlarmet, utan inbrottslarmet. Ett öronbedövande tjut fyllde hela våningen.
 
 I trettio sekunder stod alla stilla. Sen började Pernilla skratta. Och så började hela luciatåget skratta, och sen hela kontoret, medan larmet tjöt och Gunilla desperat letade efter koden.
 
@@ -170,18 +173,19 @@ Senare den dagen kom VD:n fram till henne.
 
 – Så nästa år är det den nyaste som får vara Lucia?
 
-– Ja, sa VD:n. Om inte du vill **fortsätta**?
+– Ja, sa VD:n. Om inte du vill fortsätta?
 
 Pernilla tänkte efter. Hon tänkte på larmet, på skrattet, på Oskar som fortfarande såg skyldig ut vid kaffemaskinen.
 
 – Jag tar det, sa hon. Men Oskar får gå **längst bak**.
 ---
+nickade > nicka = nod
+konsultfirman > konsultfirma = consultancy firm
 otrevlig = unfriendly, rude
 engagerat > engagera sig = get involved
-entusiastisk = enthusiastic
+Ekonomichefen > ekonomichef = finance director
+batteridrivna > batteridriven = battery-powered
 iver = eagerness, zeal
-mystiskt > mystisk = mysterious
-fortsätta = continue
 längst bak = at the very back
 
 # 14
@@ -189,13 +193,13 @@ title: Grannens hund
 topic: Djur
 context: Ali works from home and barely knows his neighbours. Then the old woman next door breaks her hip and asks if he can walk her dog.
 ---
-Ali hade bott i trappuppgången i två år och kunde räkna sina samtal med grannarna på ena handens fingrar. Man sa hej i hissen. Man nickade vid soprummet. Det var det.
+Ali hade bott i trappuppgången i två år och kunde räkna sina samtal med grannarna på ena handens fingrar. Man sa hej i **hissen**. Man **nickade** vid soprummet. Det var det.
 
-Därför blev han förvånad när det ringde på dörren en tisdag och det stod en ambulansman utanför.
+Därför blev han förvånad när det ringde på dörren en tisdag och det stod en **ambulansman** utanför.
 
 – Ursäkta, sa ambulansmannen. Din granne, Ingrid, har ramlat. Vi ska ta med henne till sjukhuset. Hon undrar om du kan ta hand om hunden.
 
-Ali tittade förbi honom. På en bår i trapphuset låg den lilla gamla damen från lägenheten mittemot, blek men vid medvetande. Bredvid henne satt en tax och tittade upp på Ali med stora, **anklagande** ögon.
+Ali tittade förbi honom. På en **bår** i trapphuset låg den lilla gamla damen från lägenheten mittemot, **blek** men vid medvetande. Bredvid henne satt en tax och tittade upp på Ali med stora, anklagande ögon.
 
 – Han heter Sixten, sa Ingrid svagt. Han äter två gånger om dagen. Promenad morgon och kväll. Han gillar inte cyklar.
 
@@ -203,19 +207,19 @@ Ali tittade förbi honom. På en bår i trapphuset låg den lilla gamla damen fr
 
 Ambulansen åkte. Ali stod kvar i trapphuset med ett koppel i handen och en tax som vägrade röra sig.
 
-De första dagarna var en **kamp**. Sixten ville inte äta, ville inte gå ut och ville absolut inte sova i Alis lägenhet. Han satt vid dörren och gnällde. Ali läste allt om taxar på nätet och lärde sig att de var ”självständiga, envisa och intelligenta”, vilket på hundspråk tydligen betydde ”omöjliga”.
+De första dagarna var en kamp. Sixten ville inte äta, ville inte gå ut och ville absolut inte sova i Alis lägenhet. Han satt vid dörren och gnällde. Ali läste allt om taxar på nätet och lärde sig att de var ”självständiga, **envisa** och intelligenta”, vilket på hundspråk tydligen betydde ”omöjliga”.
 
 Men på fjärde dagen hände något. Ali satt vid datorn och jobbade när han kände något varmt mot benet. Sixten hade lagt sig på hans fot och somnat. Ali vågade inte röra sig på en timme.
 
-Promenaderna förändrade allt. Plötsligt pratade folk med honom. Damen med labradoren i parken berättade om sin skilsmässa. Pensionären på bänken vid lekplatsen gav Sixten hundgodis och berättade om sin tid som sjöman. Två barn frågade om de fick klappa honom, och deras pappa visade sig vara en ny granne på tredje våningen.
+Promenaderna förändrade allt. Plötsligt pratade folk med honom. Damen med labradoren i parken berättade om sin **skilsmässa**. Pensionären på **bänken** vid lekplatsen gav Sixten hundgodis och berättade om sin tid som sjöman. Två barn frågade om de fick klappa honom, och deras pappa visade sig vara en ny granne på tredje våningen.
 
 – Är det din hund? frågade folk.
 
-– Nej, sa Ali. Jag bara **lånar** honom.
+– Nej, sa Ali. Jag bara lånar honom.
 
 Han hälsade på Ingrid på sjukhuset varannan dag. Han tog med bilder på Sixten, och hon tittade på dem som om de vore bilder på ett barnbarn. Hon berättade om sitt liv: om sin man som dog för sex år sedan, om sin dotter som bodde i Australien, om hur Sixten var det som fick henne att gå ut varje dag.
 
-– Utan honom hade jag nog suttit hemma hela tiden, sa hon. Det är lätt att bli **osynlig** när man blir gammal.
+– Utan honom hade jag nog suttit hemma hela tiden, sa hon. Det är lätt att bli osynlig när man blir gammal.
 
 Ali tänkte på hur han själv hade bott i två år utan att veta hennes namn.
 
@@ -223,34 +227,35 @@ Efter fem veckor kom Ingrid hem, med rollator och en sjukgymnast som skulle komm
 
 – Tack, sa Ingrid till Ali. Jag vet inte vad jag hade gjort utan dig.
 
-– Det var inget, sa Ali. Men han tittade på Sixten och kände ett litet sting av **saknad**.
+– Det var inget, sa Ali. Men han tittade på Sixten och kände ett litet sting av saknad.
 
 Ingrid måste ha sett det.
 
-– Jag kan inte gå så långt än, sa hon. Läkaren säger att det tar tid. Kanske du skulle kunna ta kvällspromenaderna? Om det inte är för mycket **besvär**.
+– Jag kan inte gå så långt än, sa hon. Läkaren säger att det tar tid. Kanske du skulle kunna ta kvällspromenaderna? Om det inte är för mycket besvär.
 
 Ali log. – Inget besvär alls.
 
 Nu går han med Sixten varje kväll klockan sju. Ibland följer Ingrid med en bit, långsamt, med rollatorn. Och på fredagar äter de middag tillsammans – hon lagar, han diskar. Sixten får det som blir över.
 
-Det är det bästa **arrangemanget** han har varit med om.
+Det är det bästa arrangemanget han har varit med om.
 ---
-anklagande = accusing
-kamp = struggle, fight
-lånar > låna = borrow
-osynlig = invisible
-saknad = longing, sense of loss
-besvär = trouble, bother
-arrangemanget > arrangemang = arrangement
+hissen > hiss = lift, elevator
+nickade > nicka = nod
+ambulansman = paramedic
+bår = stretcher
+blek = pale
+envisa > envis = stubborn
+skilsmässa = divorce
+bänken > bänk = bench
 
 # 15
 title: Studentflaket
 topic: Studier
 context: It's graduation day for Swedish upper secondary school students. Leo's mother has prepared for months. Leo has prepared for about ten minutes.
 ---
-Klockan sex på morgonen var mamma redan uppe. Leo hörde henne genom väggen: dammsugaren, köksfläkten, och någon gång emellan ett telefonsamtal där hon sa ”ja, tjugo personer, minst” med en röst som lät både stolt och **stressad**.
+Klockan sex på morgonen var mamma redan uppe. Leo hörde henne genom väggen: dammsugaren, köksfläkten, och någon gång emellan ett **telefonsamtal** där hon sa ”ja, tjugo personer, minst” med en röst som lät både stolt och stressad.
 
-Det var studentdagen. Efter tolv år i skolan – tretton om man räknade förskoleklass – var det äntligen över. Leo hade inte sovit mycket. Kvällen innan hade hans klass haft en fest som slutat med att de badade i en fontän i centrum, vilket han **definitivt** inte tänkte berätta för mamma.
+Det var studentdagen. Efter tolv år i skolan – tretton om man räknade förskoleklass – var det äntligen över. Leo hade inte sovit mycket. Kvällen innan hade hans klass haft en fest som slutat med att de badade i en fontän i centrum, vilket han definitivt inte tänkte berätta för mamma.
 
 – Leo! ropade hon. Skylten!
 
@@ -262,13 +267,13 @@ Studentskylten. Den stora skylten med en bild av honom som barn, som familjen sk
 
 – Hela skolan kommer att se den!
 
-– Alla har pinsamma bilder. Det är hela **poängen**.
+– Alla har pinsamma bilder. Det är hela poängen.
 
-Han förhandlade i tio minuter och fick henne att välja en annan bild, där han hade kläder på sig men en tandställning som glänste som ett **smycke**. Det var en kompromiss.
+Han **förhandlade** i tio minuter och fick henne att välja en annan bild, där han hade kläder på sig men en tandställning som glänste som ett **smycke**. Det var en kompromiss.
 
-På skolgården var det kaos. Hundratals föräldrar, syskon, mor- och farföräldrar stod och trängdes med skyltar, ballonger och blommor. Musik dunkade från högtalare. Någonstans skrek någon ”Vi är bäst!” och ett tiotal röster svarade.
+På skolgården var det kaos. Hundratals föräldrar, syskon, mor- och farföräldrar stod och trängdes med skyltar, ballonger och blommor. Musik **dunkade** från högtalare. Någonstans skrek någon ”Vi är bäst!” och ett tiotal röster svarade.
 
-Inne i aulan satt Leos klass i sina vita studentmössor och väntade. Alla var nervösa, även fast det inte fanns någon anledning. Det var bara att springa ut. Ändå kändes det som att något stort höll på att hända.
+Inne i aulan satt Leos klass i sina vita studentmössor och väntade. Alla var **nervösa**, även fast det inte fanns någon anledning. Det var bara att springa ut. Ändå kändes det som att något stort höll på att hända.
 
 – Tänk att vi aldrig ska tillbaka hit, sa hans kompis Ebba.
 
@@ -278,9 +283,9 @@ Inne i aulan satt Leos klass i sina vita studentmössor och väntade. Alla var n
 
 Han tänkte efter. Hon hade rätt. Han skulle sakna allt annat.
 
-Sen öppnades dörrarna och de sprang ut. Musiken var så hög att den kändes i magen. Leo letade bland skyltarna efter sin familj och hittade dem till slut: mamma, pappa, lillasyster Alva, mormor och morfar, och… farbror Ingvar, som han inte hade sett på fem år. Mamma grät. Pappa grät. Till och med morfar, som aldrig grät, hade **fuktiga** ögon.
+Sen öppnades dörrarna och de sprang ut. Musiken var så hög att den kändes i magen. Leo letade bland skyltarna efter sin familj och hittade dem till slut: mamma, pappa, lillasyster Alva, mormor och **morfar**, och… **farbror** Ingvar, som han inte hade sett på fem år. Mamma grät. Pappa grät. Till och med morfar, som aldrig grät, hade fuktiga ögon.
 
-Alla hängde blommor och nallar och gosedjur runt hans hals tills han knappt kunde se. Sen var det dags för flaket.
+Alla hängde blommor och nallar och gosedjur runt hans hals tills han knappt kunde se. Sen var det dags för **flaket**.
 
 Klassen hade hyrt ett lastbilsflak som var dekorerat med björkris och en banderoll med ett skämt som var för grovt för att skriva här. De klättrade upp, lastbilen började åka, och i två timmar körde de långsamt genom stan och sjöng, skrek och vinkade åt alla de såg. Folk tutade. En gammal dam vinkade från ett fönster. En polisbil körde förbi och slog på sirenen för en sekund, som en hälsning.
 
@@ -290,7 +295,7 @@ På kvällen var det mottagning hemma. Mamma hade bakat i tre dagar. Det fanns s
 
 – Jag vet inte än, svarade Leo varje gång. Kanske jobba ett år. Kanske resa.
 
-Mamma såg **orolig** ut när han sa det. Men sent på kvällen, när alla hade gått och de satt i köket bland diskberget, tog hon hans hand.
+Mamma såg orolig ut när han sa det. Men sent på kvällen, när alla hade gått och de satt i köket bland diskberget, tog hon hans hand.
 
 – Du behöver inte veta, sa hon. Inte än. Jag visste inte heller när jag var nitton.
 
@@ -300,12 +305,13 @@ Mamma såg **orolig** ut när han sa det. Men sent på kvällen, när alla hade 
 
 Leo stirrade på henne. – Det har du aldrig berättat!
 
-Mamma log. – Alla har **hemligheter**, sa hon. Det är också hela poängen.
+Mamma log. – Alla har hemligheter, sa hon. Det är också hela poängen.
 ---
-stressad = stressed
-definitivt = definitely
-poängen > poäng = point
+telefonsamtal = phone call
+förhandlade > förhandla = negotiate
 smycke = piece of jewellery
-fuktiga > fuktig = damp, moist
-orolig = worried
-hemligheter > hemlighet = secret
+dunkade > dunka = thump, pound
+nervösa > nervös = nervous
+morfar = grandfather
+farbror = uncle
+flaket > flak = flatbed (of a truck); floe

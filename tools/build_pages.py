@@ -51,12 +51,29 @@ def parse(path):
 
 
 def load_bank():
+    """lemma -> every word with that lemma: the word list first, then data/dict_extra.json"""
     bank = {}
+    words = []
     for f in ("data/kelly.json", "data/words.json", "data/phrasal.json", "data/slang.json"):
-        for w in json.load(open(f, encoding="utf-8")):
-            bank.setdefault(w["sv"].lower(), w)
-            bank.setdefault(re.sub(r"^(en|ett|att) ", "", w["sv"].lower()), w)
+        words += json.load(open(f, encoding="utf-8"))
+    try:
+        words += json.load(open("data/dict_extra.json", encoding="utf-8"))["words"]
+    except FileNotFoundError:
+        pass
+    for w in words:
+        for k in {w["sv"].lower(), re.sub(r"^(en|ett|att) ", "", w["sv"].lower())}:
+            bank.setdefault(k, []).append(w)
     return bank
+
+ORDER = ["A1", "A2", "B1", "B2", "C1"]
+
+def best(hits, level):
+    """of several words with the same lemma, the word list's first, and the one nearest the shelf's level"""
+    def score(w):
+        lv = w.get("level") or "C1"
+        d = abs(ORDER.index(lv if lv in ORDER else "C1") - ORDER.index(level))
+        return (str(w["id"]).startswith("x-"), d)
+    return sorted(hits, key=score)[0]
 
 
 def build(level, bank):
@@ -72,7 +89,8 @@ def build(level, bank):
                     continue
                 form, lemma, en = m.group(1).strip(), (m.group(2) or m.group(1)).strip(), m.group(3).strip()
                 entry = {"f": form, "l": lemma, "en": en}
-                hit = bank.get(lemma.lower())
+                hits = bank.get(lemma.lower())
+                hit = best(hits, level) if hits else None
                 if hit:
                     entry["id"] = hit["id"]
                     if hit.get("level"):

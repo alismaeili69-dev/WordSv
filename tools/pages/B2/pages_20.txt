@@ -3,13 +3,13 @@ title: Korridorsköket
 topic: Studier
 context: In a student corridor in Lund, eight students from six countries share one kitchen. The dirty dishes are a war. Then someone suggests a corridor dinner.
 ---
-Korridor 4B i studentbostaden Delphi i Lund hade åtta rum och ett kök. Köket var ett **slagfält**.
+Korridor 4B i studentbostaden Delphi i Lund hade åtta rum och ett kök. Köket var ett slagfält.
 
 Det fanns en diskbänk som aldrig var tom. Det fanns ett kylskåp där ingen visste vems mat som var vems. Det fanns en lapp på väggen där någon hade skrivit ”DISKA EFTER ER!!!” med tre utropstecken, och under den en annan lapp där någon hade skrivit ”Vem är ’er’?” och under den en tredje lapp med ett ord som inte gick att trycka.
 
-De som bodde där var Linnea från Sundsvall, som pluggade medicin och aldrig var hemma. Kenji från Osaka, som pluggade fysik och var den enda som diskade. Marco från Neapel, som lagade fantastisk mat men använde varenda kastrull i köket. Fatou från Senegal och hennes kusin Awa, som pluggade ekonomi och talade fyra språk var. Jonas från Uppsala, som spelade gitarr klockan två på natten. Lukas från München, som hade ett schema för allt. Och Tilde från Göteborg, som var ny och fortfarande inte vågade gå in i köket när någon annan var där.
+De som bodde där var Linnea från Sundsvall, som pluggade medicin och aldrig var hemma. Kenji från Osaka, som pluggade fysik och var den enda som diskade. Marco från Neapel, som lagade fantastisk mat men använde varenda kastrull i köket. Fatou från Senegal och hennes kusin Awa, som pluggade ekonomi och talade fyra språk var. Jonas från Uppsala, som spelade gitarr klockan två på natten. Lukas från München, som hade ett **schema** för allt. Och Tilde från Göteborg, som var ny och fortfarande inte vågade gå in i köket när någon annan var där.
 
-De pratade sällan med varandra. När de pratade handlade det om disk.
+De pratade sällan med varandra. När de pratade handlade det om **disk**.
 
 En kväll i oktober stod Tilde i köket och kokade pasta när Marco kom in. Han tittade på hennes kastrull. Han tittade på hennes paket med färdig pastasås. Han såg ut som om han hade sett en olycka.
 
@@ -17,13 +17,13 @@ En kväll i oktober stod Tilde i köket och kokade pasta när Marco kom in. Han 
 
 – Lagar mat, sa Tilde.
 
-– Nej, sa Marco **allvarligt**. Det där är inte mat.
+– Nej, sa Marco allvarligt. Det där är inte mat.
 
-Han tog ifrån henne såsen och ställde den i skåpet. Sedan tog han fram tomater, vitlök, olivolja och basilika från sin hylla i kylen. På tjugo minuter hade han lagat en sås som fick hela korridoren att lukta Italien.
+Han tog ifrån henne såsen och ställde den i **skåpet**. Sedan tog han fram tomater, vitlök, olivolja och basilika från sin hylla i kylen. På tjugo minuter hade han lagat en sås som fick hela **korridoren** att lukta Italien.
 
 Kenji kom ut ur sitt rum och följde doften. Sedan Fatou och Awa. Sedan Jonas, med gitarren.
 
-De stod och åt pasta direkt ur kastrullen, med gafflar, i ett tyst och andäktigt **samförstånd**.
+De stod och åt pasta direkt ur kastrullen, med gafflar, i ett tyst och andäktigt samförstånd.
 
 – Vi borde göra det här oftare, sa Fatou.
 
@@ -31,13 +31,13 @@ De stod och åt pasta direkt ur kastrullen, med gafflar, i ett tyst och andäkti
 
 Lukas, som hade kommit sist, tog fram telefonen och började genast göra ett schema.
 
-Den första söndagen lagade Marco lasagne. Den andra lagade Fatou och Awa thieboudienne, en senegalesisk rätt med fisk och ris som tog fyra timmar och som var det godaste någon av dem någonsin hade ätit. Kenji gjorde ramen från grunden, med buljong som han hade kokat i två dagar. Lukas gjorde schnitzel och potatissallad och var mycket nervös. Jonas gjorde tacos, för det var det enda han kunde, och sa att det var en svensk nationalrätt, vilket ingen trodde på förrän Linnea **bekräftade** att det faktiskt var sant.
+Den första söndagen lagade Marco lasagne. Den andra lagade Fatou och Awa thieboudienne, en senegalesisk rätt med fisk och ris som tog fyra timmar och som var det godaste någon av dem någonsin hade ätit. Kenji gjorde ramen från grunden, med buljong som han hade kokat i två dagar. Lukas gjorde schnitzel och potatissallad och var mycket **nervös**. Jonas gjorde tacos, för det var det enda han kunde, och sa att det var en svensk nationalrätt, vilket ingen trodde på förrän Linnea bekräftade att det faktiskt var sant.
 
 Tilde gjorde köttbullar, med lingon och potatismos och gräddsås. Hon hade ringt sin mormor tre gånger under dagen för att fråga om receptet. Det blev perfekt. Marco tog tre portioner.
 
-Någonting förändrades i korridoren. Folk började prata med varandra. Inte bara på söndagar. De satt i köket på kvällarna och pluggade tillsammans. Kenji hjälpte Linnea med statistiken. Awa hjälpte Jonas med hans ekonomitenta. Lukas gjorde ett diskschema som alla faktiskt följde, och den arga lappen på väggen togs ner.
+Någonting förändrades i korridoren. Folk började prata med varandra. Inte bara på söndagar. De satt i köket på kvällarna och pluggade tillsammans. Kenji hjälpte Linnea med statistiken. Awa hjälpte Jonas med hans **ekonomitenta**. Lukas gjorde ett diskschema som alla faktiskt följde, och den arga lappen på väggen togs ner.
 
-Tilde slutade vara rädd för köket. Hon blev den som alltid kom ihåg allas födelsedagar och bakade tårtor.
+Tilde slutade vara rädd för köket. Hon blev den som alltid kom ihåg allas födelsedagar och **bakade** tårtor.
 
 Våren kom. Sedan sommaren. Sedan var det dags för flera av dem att flytta. Marco skulle hem till Neapel. Kenji skulle till Tokyo. Fatou och Awa skulle göra praktik i Paris.
 
@@ -47,13 +47,15 @@ Nu bor de **utspridda** över hela världen. De har en gruppchatt som heter ”4
 
 Tilde bor fortfarande i Lund. Hon har en ny korridor nu. Den första söndagen bjöd hon in alla på köttbullar.
 
-Det var en **tradition**, förklarade hon. Den hade hon ärvt.
+Det var en tradition, förklarade hon. Den hade hon ärvt.
 ---
-slagfält = battlefield
-allvarligt > allvarlig = seriously
-tradition = tradition
-samförstånd = mutual understanding
-bekräftade > bekräfta = confirm
+schema = timetable, schedule
+disk = washing-up; counter
+skåpet > skåp = cupboard
+korridoren > korridor = corridor
+nervös = nervous
+ekonomitenta = economics exam
+bakade > baka = bake
 utspridda > utspridd = scattered, spread out
 
 # 97
@@ -61,13 +63,13 @@ title: Pollensäsongen
 topic: Hälsa
 context: Every spring, when the birch trees bloom in Umeå, Jesper's life falls apart. This year he has a job interview on the worst pollen day of the year.
 ---
-Jesper hade varit allergisk mot björkpollen sedan han var sju år. Varje vår, i slutet av april eller början av maj, slog björkarna ut i Umeå. Staden kallas inte Björkarnas stad för inget. Det finns tusentals björkar längs gatorna, i parkerna och på gårdarna. För de flesta människor är det vackert. Ljusgröna löv, nytt liv, vår efter en lång vinter.
+Jesper hade varit allergisk mot **björkpollen** sedan han var sju år. Varje vår, i slutet av april eller början av maj, slog björkarna ut i Umeå. Staden kallas inte Björkarnas stad för inget. Det finns tusentals björkar längs gatorna, i parkerna och på gårdarna. För de flesta människor är det vackert. Ljusgröna **löv**, nytt liv, vår efter en lång vinter.
 
-För Jesper var det ett **helvete**.
+För Jesper var det ett helvete.
 
 Han nös. Han nös så många gånger i rad att han tappade räkningen. Hans ögon kliade och rann. Hans näsa var röd och **svullen**. Han kunde inte sova på nätterna för att han inte kunde andas genom näsan. Han såg ut som om han hade gråtit i tre veckor i sträck.
 
-Han hade provat allt. Tabletter, nässpray, ögondroppar. Han hade provat att äta lokal honung, eftersom någon på internet hade sagt att det hjälpte. Det hjälpte inte. Han hade provat att stanna inomhus med stängda fönster. Det hjälpte lite, men det var ingen lösning. Man kunde inte bo inomhus i en månad.
+Han hade provat allt. Tabletter, nässpray, **ögondroppar**. Han hade provat att äta lokal honung, eftersom någon på internet hade sagt att det hjälpte. Det hjälpte inte. Han hade provat att stanna **inomhus** med stängda fönster. Det hjälpte lite, men det var ingen lösning. Man kunde inte bo inomhus i en månad.
 
 I år var det värre än vanligt. Det hade varit en varm vår, och björkarna blommade samtidigt i hela stan. Pollenprognosen på SVT visade en mörkröd fläck över Umeå. ”Mycket höga **halter**”, sa meteorologen med en **medlidsam** min.
 
@@ -87,9 +89,9 @@ Vd:n hette Annika och var en kvinna i fyrtioårsåldern med kort hår och en kop
 
 – Björk? frågade hon.
 
-– Björk, sa Jesper **uppgivet**.
+– Björk, sa Jesper uppgivet.
 
-Annika nickade **förstående**. Sedan öppnade hon sin handväska och tog fram ett paket med näsdukar och en liten flaska ögondroppar.
+Annika nickade förstående. Sedan öppnade hon sin handväska och tog fram ett paket med näsdukar och en liten flaska ögondroppar.
 
 – Jag också, sa hon. Sedan 1991. Värsta veckan på året.
 
@@ -109,32 +111,33 @@ Det finns tre andra på kontoret som också är allergiska. De har startat en gr
 
 Annika är ordförande. Jesper är kassör.
 ---
-helvete = hell
-medlidsam = sympathetic, pitying
-uppgivet > uppgiven = resigned, defeated
-förstående = understanding
-överenskommelse = agreement
+björkpollen = birch pollen
+löv = leaf
 svullen = swollen
+ögondroppar = eye drops
+inomhus = indoors
 halter > halt = level, concentration
+medlidsam = sympathetic, pitying
+överenskommelse = agreement
 
 # 98
 title: Skolavslutningen
 topic: Säsonger
 context: The last day of school before summer. Swedish children sing the same old hymn in church every year. Teacher Mats has heard it thirty-one times. This year it means something different.
 ---
-Det var samma sak varje år. Den sista dagen före sommarlovet samlades hela skolan i kyrkan. Barnen hade finkläder: flickorna i ljusa klänningar, pojkarna i skjortor som var för stora eller för små. Föräldrarna stod längs väggarna med telefonerna redo. Rektorn höll ett kort tal. Prästen höll ett lite längre tal. Och sedan sjöng alla ”Den blomstertid nu kommer”.
+Det var samma sak varje år. Den sista dagen före sommarlovet samlades hela skolan i kyrkan. Barnen hade finkläder: flickorna i ljusa klänningar, pojkarna i **skjortor** som var för stora eller för små. Föräldrarna stod längs väggarna med telefonerna redo. Rektorn höll ett kort tal. Prästen höll ett lite längre tal. Och sedan sjöng alla ”Den blomstertid nu kommer”.
 
-Mats hade varit lärare på Hagaskolan i Örebro i trettioett år. Han hade hört den **psalmen** trettioett gånger i den här kyrkan. Han kunde den baklänges. Han brukade stå längst bak och tänka på vad han skulle grilla på kvällen.
+Mats hade varit lärare på Hagaskolan i Örebro i trettioett år. Han hade hört den psalmen trettioett gånger i den här kyrkan. Han kunde den baklänges. Han brukade stå längst **bak** och tänka på vad han skulle grilla på kvällen.
 
 Men i år var det annorlunda. I år var det hans sista skolavslutning.
 
 Han skulle gå i pension. Han hade inte berättat det för klassen förrän i maj, och då hade de reagerat på olika sätt. Några hade blivit ledsna. Några hade inte brytt sig. En pojke som hette Liam hade frågat om det betydde att de skulle få en roligare lärare. Mats hade sagt att det var mycket troligt.
 
-Hans klass var en sexa. Tjugofyra elever, tolv år gamla. Han hade haft dem sedan de var tio. De var en **besvärlig** klass, hade alla sagt. Högljudda, **rastlösa**, svåra att få tyst på. Mats hade älskat dem från första dagen.
+Hans klass var en sexa. Tjugofyra elever, tolv år gamla. Han hade haft dem sedan de var tio. De var en besvärlig klass, hade alla sagt. Högljudda, **rastlösa**, svåra att få tyst på. Mats hade älskat dem från första dagen.
 
-Nu satt de i de främre bänkarna i kyrkan. Han kunde se deras nackar. Wilma, som hade varit så **blyg** att hon inte sa ett ord på hela fyran, och som nu var klassens ordförande. Omar, som hade kommit från Syrien i trean utan att kunna svenska, och som nu läste mer än någon annan i klassen. Liam, som hade skrikit, slagits och vägrat göra läxor, och som i våras hade skrivit en novell om sin farfar som hade fått Mats att gråta.
+Nu satt de i de främre **bänkarna** i kyrkan. Han kunde se deras **nackar**. Wilma, som hade varit så blyg att hon inte sa ett ord på hela fyran, och som nu var klassens ordförande. Omar, som hade kommit från Syrien i trean utan att kunna svenska, och som nu läste mer än någon annan i klassen. Liam, som hade skrikit, slagits och vägrat göra **läxor**, och som i våras hade skrivit en novell om sin **farfar** som hade fått Mats att gråta.
 
-Prästen avslutade sitt tal. Organisten började spela de första tonerna.
+Prästen avslutade sitt tal. **Organisten** började spela de första tonerna.
 
 Och sedan hände något som inte stod i programmet.
 
@@ -144,7 +147,7 @@ Wilma reste sig. Hon gick fram till prästen och viskade något. Prästen nickad
 
 Hela klassen reste sig och vände sig om. Tjugofyra tolvåringar tittade rakt på Mats, som stod längst bak i kyrkan med händerna i fickorna.
 
-– Mats, sa Wilma. Du har varit vår lärare i tre år. Du har aldrig gett upp om oss. Även när vi var **hopplösa**. Vilket vi var ganska ofta.
+– Mats, sa Wilma. Du har varit vår lärare i tre år. Du har aldrig gett upp om oss. Även när vi var hopplösa. Vilket vi var ganska ofta.
 
 Folk i kyrkan skrattade.
 
@@ -164,27 +167,29 @@ Mats har varit pensionär i ett år nu. Han fiskar, han reser, han läser.
 
 Men varje år, den sista dagen före sommarlovet, går han till kyrkan och står längst bak. Han sjunger med i psalmen. Han tänker inte på grillen.
 
-Han tänker på tjugofyra **nackar** i de främre bänkarna.
+Han tänker på tjugofyra nackar i de främre bänkarna.
 ---
-besvärlig = difficult, troublesome
-hopplösa > hopplös = hopeless
-nackar > nacke = neck, back of the head
-psalmen > psalm = hymn
-blyg = shy
+skjortor > skjorta = shirt
+bak = at the back, behind
 rastlösa > rastlös = restless
+bänkarna > bänk = bench
+nackar > nacke = neck, back of the head
+läxor > läxa = homework
+farfar = grandfather
+Organisten > organist = organist
 
 # 99
 title: Seniorkursen
 topic: Teknik
 context: At a library in Falun, nineteen-year-old Nora teaches a course called "The Internet for Seniors". Her students are between 72 and 91. They teach her more than she expects.
 ---
-Nora hade sökt jobbet för att det stod ”extrajobb, flexibla tider” i annonsen. Hon pluggade på distans och behövde pengar. Hon hade inte läst ordentligt vad det handlade om.
+Nora hade sökt jobbet för att det stod ”extrajobb, flexibla tider” i annonsen. Hon pluggade på **distans** och behövde pengar. Hon hade inte läst ordentligt vad det handlade om.
 
 Det handlade om att lära pensionärer använda internet.
 
-Första lektionen var en tisdag i september i bibliotekets studierum. Där satt åtta personer runt ett bord, med surfplattor och telefoner framför sig som om de var bomber som kunde explodera när som helst.
+Första lektionen var en tisdag i september i bibliotekets studierum. Där satt åtta personer runt ett bord, med surfplattor och telefoner framför sig som om de var bomber som kunde **explodera** när som helst.
 
-Det var Gösta, nittioett, som hade varit lokförare och ville kunna se sina barnbarnsbarn på video. Det var Birgit, sjuttiosju, som hade blivit **änka** och inte visste hur man betalade räkningar när banken hade stängt sitt kontor i stan. Det var Ahmed, sjuttiotvå, som ville läsa nyheter från Irak. Det var tvillingsystrarna Märta och Maj, åttiofyra, som bara ville kunna skicka bilder till varandra fast de bodde i samma hus. Och det var tre till, som alla hade sina egna skäl.
+Det var Gösta, nittioett, som hade varit lokförare och ville kunna se sina barnbarnsbarn på video. Det var Birgit, sjuttiosju, som hade blivit änka och inte visste hur man betalade räkningar när banken hade stängt sitt kontor i stan. Det var Ahmed, sjuttiotvå, som ville läsa nyheter från Irak. Det var tvillingsystrarna Märta och Maj, åttiofyra, som bara ville kunna skicka bilder till varandra fast de bodde i samma hus. Och det var tre till, som alla hade sina egna skäl.
 
 – Okej, sa Nora. Vi börjar från början. Det här är en surfplatta. Man trycker här för att starta den.
 
@@ -198,13 +203,13 @@ Gösta tryckte. Ingenting hände. Han tryckte hårdare. Ingenting hände.
 
 Gösta höll in knappen i tjugo sekunder med en blick av total **koncentration**. Skärmen tändes. Han såg ut som om han hade landat på månen.
 
-Det var långsamt. Mycket långsammare än Nora hade trott. Saker som var **självklara** för henne var inte självklara för dem. Att man kunde svepa med fingret. Att ikonerna betydde något. Att man inte behövde trycka så hårt. Att ett lösenord inte skulle vara ”1234”, inte ens om man hade svårt att komma ihåg saker.
+Det var långsamt. Mycket långsammare än Nora hade trott. Saker som var **självklara** för henne var inte självklara för dem. Att man kunde **svepa** med fingret. Att ikonerna betydde något. Att man inte behövde trycka så hårt. Att ett **lösenord** inte skulle vara ”1234”, inte ens om man hade svårt att komma ihåg saker.
 
 Hon blev frustrerad ibland. Hon fick förklara samma sak fem, sex, sju gånger. Hon fick lära sig att tala långsammare, att inte använda ord som ”appa” och ”scrolla” och ”ladda ner”, att visa i stället för att berätta.
 
 Men hon lärde sig också andra saker.
 
-Hon lärde sig att Gösta hade kört tåg genom hela Sverige i fyrtio år och kunde namnen på varenda station mellan Malmö och Riksgränsen. Att Birgit hade varit med och startat den första förskolan i Falun på sjuttiotalet. Att Ahmed hade varit ingenjör och byggt broar i Bagdad. Att Märta och Maj hade varit med i ett dansband på femtiotalet och turnerat i hela Norrland.
+Hon lärde sig att Gösta hade kört tåg genom hela Sverige i fyrtio år och kunde namnen på varenda station mellan Malmö och Riksgränsen. Att Birgit hade varit med och startat den första förskolan i Falun på sjuttiotalet. Att Ahmed hade varit **ingenjör** och byggt broar i Bagdad. Att Märta och Maj hade varit med i ett dansband på femtiotalet och turnerat i hela Norrland.
 
 De var inte ”pensionärer”. De var människor med hela liv bakom sig. Det var bara tekniken som var ny.
 
@@ -212,7 +217,7 @@ Efter fyra veckor ringde Gösta sitt första videosamtal. Det var till hans barn
 
 – Hej, lilla vän. Det är gammelfarfar.
 
-Birgit grät. Ahmed grät. Nora gick ut i korridoren en stund för att hon inte ville att de skulle se att hon också grät.
+Birgit grät. Ahmed grät. Nora gick ut i **korridoren** en stund för att hon inte ville att de skulle se att hon också grät.
 
 Efter åtta veckor kunde alla på kursen skicka mejl, betala räkningar, ringa videosamtal och läsa nyheter. Märta och Maj skickade fyrtio bilder om dagen till varandra, mest på sina katter. Ahmed läste nyheter från Bagdad varje morgon och berättade för resten av gruppen vad som hände där.
 
@@ -220,31 +225,33 @@ På sista lektionen hade de med sig tårta.
 
 – Det här var den bästa kursen jag har gått, sa Gösta. Och jag har gått många kurser. Jag gick en kurs i ellok 1968.
 
-Nora fortsatte hålla kurserna i tre år, hela tiden hon pluggade. Hon har haft över hundra **deltagare**. Hon har lärt sig mer om svensk historia av dem än av något läromedel.
+Nora fortsatte hålla kurserna i tre år, hela tiden hon pluggade. Hon har haft över hundra deltagare. Hon har lärt sig mer om svensk historia av dem än av något läromedel.
 
 Nu är hon klar med sin utbildning. Hon har fått jobb som lärare. Hon undervisar tonåringar i samhällskunskap.
 
-Hon har märkt en sak. Hennes elever kan allt om teknik. De kan **navigera** på internet snabbare än hon kan blinka.
+Hon har märkt en sak. Hennes elever kan allt om teknik. De kan navigera på internet snabbare än hon kan blinka.
 
 Men de har aldrig pratat med någon som är nittio år. De vet inte hur det var att leva utan internet. Så nu tar hon med sina elever till biblioteket i Falun en gång per termin.
 
 Där får de träffa Gösta, Birgit och de andra. De får hjälpa till med tekniken. Och sedan får de lyssna.
 
-Det är den lektion hennes elever kommer ihåg **bäst**.
+Det är den lektion hennes elever kommer ihåg bäst.
 ---
+distans = distance
+explodera = explode
 koncentration = concentration
-deltagare = participant
-navigera = navigate
-bäst = best
-änka = widow
 självklara > självklar = obvious, self-evident
+svepa = sweep, wrap
+lösenord = password
+ingenjör = engineer
+korridoren > korridor = corridor
 
 # 100
 title: Sista sidan
 topic: Kultur
 context: Maryam came to Göteborg three years ago without a word of Swedish. Tonight she is about to finish the first Swedish novel she has ever read. It has taken her eight months.
 ---
-Det var en tisdag kväll i november. Regnet smattrade mot fönstret i lägenheten i Biskopsgården. Barnen sov. Maryams man satt i vardagsrummet och tittade på fotboll med ljudet nästan avstängt. Och Maryam satt vid köksbordet med en kopp te och en bok.
+Det var en tisdag kväll i november. Regnet smattrade mot fönstret i lägenheten i Biskopsgården. Barnen sov. Maryams man satt i **vardagsrummet** och tittade på fotboll med ljudet nästan avstängt. Och Maryam satt vid köksbordet med en kopp te och en bok.
 
 Hon hade fyra sidor kvar.
 
@@ -258,7 +265,7 @@ Hon hade nästan gett upp.
 
 Det hade varit så de första åren i Sverige. Hon hade nästan gett upp många gånger. När hon satt på SFI och inte förstod vad läraren sa. När hon stod i kassan på ICA och inte förstod vad kassörskan frågade. När hennes son kom hem från förskolan och pratade svenska med sina kompisar och hon inte kunde följa med. När hon ringde Försäkringskassan och blev kopplad runt i en timme och inte förstod ett ord.
 
-Det fanns dagar då hon kände sig som ett barn igen. Hon som hade varit apotekare i Herat. Som hade läst persisk poesi sedan hon var sju år gammal. Som kunde citera Rumi **utantill**. Här kunde hon inte ens förklara för läkaren var det gjorde ont.
+Det fanns dagar då hon kände sig som ett barn igen. Hon som hade varit **apotekare** i Herat. Som hade läst **persisk** poesi sedan hon var sju år gammal. Som kunde citera Rumi **utantill**. Här kunde hon inte ens förklara för läkaren var det gjorde ont.
 
 Men hon fortsatte.
 
@@ -276,7 +283,7 @@ Hon hade lagt ifrån sig boken och gått ut i vardagsrummet och sagt till sin ma
 
 Han hade tittat upp, förvirrad. – Ja?
 
-– Nej, sa hon. Du förstår inte. Jag **läser**.
+– Nej, sa hon. Du förstår inte. Jag läser.
 
 Nu satt hon här med fyra sidor kvar.
 
@@ -288,11 +295,11 @@ Sista sidan. Hon läste den två gånger. Sedan en tredje gång, högt, tyst fö
 
 Hon stängde boken. Hon satt stilla en lång stund.
 
-Hon tänkte på första sidan. Hur omöjligt det hade känts. Hur hon hade suttit där med ordboken och känt sig dum och liten och **främmande**. Och nu hade hon läst en hel bok. På ett språk som för tre år sedan hade låtit som **brus**.
+Hon tänkte på första sidan. Hur omöjligt det hade känts. Hur hon hade suttit där med ordboken och känt sig dum och liten och främmande. Och nu hade hon läst en hel bok. På ett språk som för tre år sedan hade låtit som **brus**.
 
-Det var inte bara en bok. Det var ett **bevis**. På att hon kunde. På att det gick. På att hon inte bara var en gäst i det här landet utan någon som kunde läsa det, förstå det, kanske till och med älska det lite.
+Det var inte bara en bok. Det var ett bevis. På att hon kunde. På att det gick. På att hon inte bara var en gäst i det här landet utan någon som kunde läsa det, förstå det, kanske till och med älska det lite.
 
-Hon reste sig och gick till bokhyllan. Den var nästan tom. Där fanns barnens böcker, några kokböcker och en tjock bok med Rumis dikter på persiska som hon hade haft med sig hela vägen från Afghanistan.
+Hon reste sig och gick till **bokhyllan**. Den var nästan tom. Där fanns barnens böcker, några kokböcker och en tjock bok med Rumis dikter på persiska som hon hade haft med sig hela vägen från Afghanistan.
 
 Hon ställde den svenska romanen bredvid Rumi. De stod där sida vid sida. Två språk. Två liv. Ett hem.
 
@@ -310,12 +317,12 @@ Och det gjorde hon. Hon har läst tjugotre svenska böcker sedan dess. Hon läse
 
 Men hon börjar aldrig en ny bok utan att först tänka på den där tisdagskvällen i november. På regnet mot fönstret. Och på hur det kändes att vända till den sista sidan och förstå att den inte var ett slut.
 
-Den var en **början**.
+Den var en början.
 ---
-främmande = foreign, like a stranger
-bevis = proof
-början = beginning
-läser > läsa = read
+vardagsrummet > vardagsrum = living room
+apotekare = pharmacist
+persisk = Persian
 utantill = by heart
-brus = noise, static
 vände blad > vända blad = turn the page
+brus = noise, static
+bokhyllan > bokhylla = bookshelf

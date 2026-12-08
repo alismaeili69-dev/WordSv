@@ -3,11 +3,11 @@ title: Matlådor för veckan
 topic: Mat
 context: Busy nurse Sofia decides to cook all her lunches for the week on Sunday. Her first attempt is not a success.
 ---
-Sofia jobbade som sjuksköterska. Hon jobbade långa pass och hade aldrig tid att laga mat. Hon köpte lunch varje dag. Det kostade mycket pengar och var inte särskilt **nyttigt**.
+Sofia jobbade som sjuksköterska. Hon jobbade långa pass och hade aldrig tid att **laga** mat. Hon köpte **lunch** varje dag. Det kostade mycket pengar och var inte särskilt nyttigt.
 
-– Du borde **förbereda** matlådor, sa hennes kollega Anna. På söndagen. För hela veckan.
+– Du borde **förbereda** matlådor, sa hennes **kollega** Anna. På söndagen. För hela veckan.
 
-Anna visade bilder på sin telefon. Fem fina matlådor i rad. Kyckling, ris, broccoli. Allt var perfekt.
+Anna visade bilder på sin **telefon**. Fem fina matlådor i rad. Kyckling, ris, **broccoli**. Allt var perfekt.
 
 Sofia bestämde sig. På söndagen skulle hon göra samma sak.
 
@@ -29,9 +29,9 @@ Hon berättade för Anna. Anna skrattade.
 
 – Du kan inte äta samma sak fem dagar, sa hon. Man blir galen. Gör två eller tre olika rätter. Och frys in en del.
 
-Nästa söndag försökte Sofia igen. Hon gjorde en stor gryta med kikärtor och tomater. Hon gjorde en pastasallad. Och hon gjorde **soppa**, som hon frös in i små portioner.
+Nästa söndag försökte Sofia igen. Hon gjorde en stor gryta med kikärtor och tomater. Hon gjorde en pastasallad. Och hon gjorde soppa, som hon frös in i små portioner.
 
-Det var mycket bättre. Hon hade **variation**. Maten var god. Hon sparade nästan tusen kronor i månaden.
+Det var mycket bättre. Hon hade variation. Maten var god. Hon sparade nästan tusen kronor i månaden.
 
 Efter två månader hade hon blivit riktigt bra. Kollegorna började titta på hennes lådor i lunchrummet.
 
@@ -39,29 +39,30 @@ Efter två månader hade hon blivit riktigt bra. Kollegorna började titta på h
 
 – Thailändsk curry, sa Sofia stolt.
 
-Nu har avdelningen en ny tradition. På fredagar tar alla med en matlåda och byter med någon annan. Sofia har lärt sig tio nya **recept** på det sättet.
+Nu har avdelningen en ny tradition. På fredagar tar alla med en matlåda och byter med någon annan. Sofia har lärt sig tio nya recept på det sättet.
 
 Kyckling med ris har hon inte gjort sedan dess.
 ---
-nyttigt > nyttig = healthy
+laga = cook; repair
+lunch = lunch
 förbereda = prepare
+kollega = colleague
+telefon = phone
+broccoli = broccoli
 mosig = mushy
-soppa = soup
-variation = variety
-recept = recipe
 
 # 64
 title: Bilsemester i Norge
 topic: Resor
 context: The Olsson family drives from Göteborg to the Norwegian fjords. The roads are narrow, the mountains are high, and Dad refuses to ask for directions.
 ---
-Familjen Olsson skulle åka på **bilsemester** till Norge. Pappa Per hade planerat resan i månader. De skulle köra från Göteborg till **fjordarna** på västkusten. Det var tvåtusen kilometer tur och retur.
+Familjen Olsson skulle åka på **bilsemester** till Norge. Pappa Per hade planerat resan i månader. De skulle köra från Göteborg till **fjordarna** på **västkusten**. Det var tvåtusen **kilometer** tur och retur.
 
 Mamma Lena, Erik som var tretton och Elsa som var nio satt i bilen. Bilen var full av väskor, mat och en kylväska.
 
-Första dagen gick bra. De körde till Oslo och sov på ett hotell.
+Första dagen gick bra. De körde till Oslo och sov på ett **hotell**.
 
-Andra dagen började vägarna bli smalare. Och högre. Och svängigare. De körde upp på **fjällen**. Det låg snö fast det var juli. Elsa mådde illa i baksätet.
+Andra dagen började vägarna bli **smalare**. Och högre. Och svängigare. De körde upp på fjällen. Det låg snö fast det var juli. Elsa mådde illa i baksätet.
 
 – Är vi framme snart? frågade hon var tionde minut.
 
@@ -89,7 +90,7 @@ Vattnet var mörkt och blankt som en spegel. Bergen gick rakt upp på båda sido
 
 Det var det vackraste någon av dem hade sett.
 
-– Det var **värt** det, sa Erik. Han hade inte sagt en positiv sak på hela resan.
+– Det var värt det, sa Erik. Han hade inte sagt en positiv sak på hela resan.
 
 De bodde en vecka i en stuga vid fjorden. De vandrade, fiskade och åkte båt. Elsa såg en **säl**. Erik lade bort sin telefon i tre dagar.
 
@@ -99,25 +100,26 @@ Mamma tittade på honom och log.
 
 – Du har lärt dig något, sa hon.
 
-– Jag ville bara se fler **byar**, sa pappa.
+– Jag ville bara se fler byar, sa pappa.
 ---
 bilsemester = driving holiday
-fjällen > fjäll = mountain (in Scandinavia)
-värt > värd = worth
-säl = seal
-byar > by = village
 fjordarna > fjord = fjord
+västkusten = the west coast
+kilometer = kilometre
+hotell = hotel
+smalare > smal = thin, narrow
+säl = seal
 
 # 65
 title: Isen
 topic: Natur
 context: It is the first cold week of winter. Two brothers want to skate on the lake. Their grandfather teaches them how to check the ice.
 ---
-Det hade varit kallt i en vecka. Minus tio grader varje dag. Sjön utanför morfars hus hade **frusit**. Isen var blank och svart, som glas.
+Det hade varit kallt i en vecka. Minus tio grader varje dag. **Sjön** utanför morfars hus hade frusit. Isen var blank och svart, som **glas**.
 
-Oliver och Leo var elva och nio år. De hade fått nya skridskor i julklapp. De ville åka på sjön direkt.
+**Oliver** och Leo var elva och nio år. De hade fått nya **skridskor** i julklapp. De ville åka på sjön direkt.
 
-– Vänta, sa morfar. Först kollar vi **isen**.
+– Vänta, sa morfar. Först kollar vi isen.
 
 Han tog på sig sin tjocka jacka och tog med sig några saker. En lång stav av metall. Ett rep. Och två små handtag med spikar, som han hängde runt halsen på pojkarna.
 
@@ -133,13 +135,13 @@ Morfar gick först ut på isen. Han slog med staven framför sig. Det lät dunk,
 
 Han gick längre ut. Han slog med staven. Det lät dunk, dunk, dunk. Sedan lät det annorlunda. Ett ihåligt ljud.
 
-– Här, sa morfar. Här är isen **tunn**. Här går vi inte.
+– Här, sa morfar. Här är isen tunn. Här går vi inte.
 
 Han förklarade. Isen är ofta tunnare nära bäckar och vassen. Svart is är starkare än vit is. Man ska aldrig åka ensam. Man ska alltid ha isdubbar och en vän.
 
 Han borrade ett litet hål med en isborr och mätte. Isen var tolv centimeter tjock.
 
-– Det räcker, sa han. Men bara här, inom de här stenarna.
+– Det räcker, sa han. Men bara här, inom de här **stenarna**.
 
 Han satte ut stenar på isen för att visa var de fick åka.
 
@@ -157,16 +159,17 @@ Morfar var tyst en stund.
 
 – Vad hände?
 
-– Min hund **räddade** mig. Han skällde tills en granne kom.
+– Min hund räddade mig. Han skällde tills en granne kom.
 
 Pojkarna sa ingenting. Men nästa dag hade de isdubbarna på sig hela tiden. Även när de åt lunch.
 ---
-frusit > frysa = freeze
-isen > is = ice
+Sjön > sjö = lake
+glas = glass
+Oliver > oliv = olive
+skridskor = (ice) skates
 isdubbar > isdubb = ice claws (safety picks)
-tunn = thin
+stenarna > sten = stone
 instrument = instrument
-räddade > rädda = save, rescue
 
 # 66
 title: Mormor på Facebook
@@ -179,15 +182,15 @@ Birgitta var sjuttioåtta år. Hennes dotter hade gett henne en **surfplatta** i
 
 Birgitta var försiktig först. Hon tittade bara. Hon tittade på bilder på sina fem barnbarn. Sedan på deras vänner. Sedan på deras vänners vänner.
 
-Sedan började hon **kommentera**.
+Sedan började hon kommentera.
 
 Det var som om en dörr hade öppnats.
 
-Hon kommenterade allt. En bild på Jonas lunch från 2015: *Ser gott ut! Äter du ordentligt? Kram mormor.* En bild på Sara på en fest: *Vilken fin klänning! Men är det inte kallt? Kram mormor.* En bild på Emil med en ny frisyr: *Du var finare med långt hår. Kram mormor.*
+Hon kommenterade allt. En bild på Jonas **lunch** från 2015: *Ser gott ut! Äter du **ordentligt**? Kram mormor.* En bild på Sara på en **fest**: *Vilken fin klänning! Men är det inte kallt? Kram mormor.* En bild på Emil med en ny frisyr: *Du var finare med långt **hår**. Kram mormor.*
 
 På en vecka skrev hon tvåhundra kommentarer.
 
-Barnbarnen började få **notiser** hela tiden. Deras kompisar skrattade.
+Barnbarnen började få notiser hela tiden. Deras kompisar skrattade.
 
 – Din mormor gillade min bild från 2014, sa Emils kompis.
 
@@ -213,29 +216,30 @@ Barnbarnen gillade varje bild. Ibland skrev de till och med en kommentar.
 
 *Ser gott ut, mormor! Kram.*
 
-Birgitta läste dem många gånger. Det var hennes favoritdel av **dagen**.
+Birgitta läste dem många gånger. Det var hennes favoritdel av dagen.
 ---
-konto = account
-kommentera = comment
-notiser > notis = notification
-dagen > dag = day
-skyldig = guilty
 surfplatta = tablet
+konto = account
+lunch = lunch
+ordentligt = properly
+fest = party
+hår = hair
+skyldig = guilty
 
 # 67
 title: Kaffemaskinen
 topic: Jobb
 context: The coffee machine at a busy office in Sundsvall breaks down on a Monday morning. Work almost stops.
 ---
-Det var måndag morgon på kontoret. Trettio personer kom till jobbet. Alla gick samma väg: först till köket, sedan till kaffemaskinen.
+Det var måndag morgon på **kontoret**. Trettio personer kom till jobbet. Alla gick samma väg: först till **köket**, sedan till kaffemaskinen.
 
-Den första som kom var Ulf. Han tryckte på knappen för kaffe. Ingenting hände. Han tryckte igen. Maskinen gav ett ledset ljud och en röd lampa började blinka.
+Den första som kom var Ulf. Han tryckte på knappen för **kaffe**. Ingenting hände. Han tryckte igen. **Maskinen** gav ett ledset ljud och en röd lampa började blinka.
 
 Han läste på **displayen**: *FEL 47. KONTAKTA SERVICE.*
 
 Ulf stod helt stilla. Sedan gick han ut i korridoren.
 
-– Kaffemaskinen är **trasig**, sa han.
+– Kaffemaskinen är trasig, sa han.
 
 Det blev tyst på hela kontoret.
 
@@ -261,33 +265,34 @@ Anette märkte det. Människor som aldrig pratade med varandra stod nu och skrat
 
 På onsdagen kom service och lagade den stora maskinen.
 
-Men Amirs gamla bryggare fick stå kvar. På fredagar använder de bara den. De kallar det **gammaldags** fredag.
+Men Amirs gamla bryggare fick stå kvar. På fredagar använder de bara den. De kallar det gammaldags fredag.
 
 Anette säger att det är bra för stämningen. Amir säger att det är bra för kaffet.
 
-Alla andra säger att det är bra för **pratet**.
+Alla andra säger att det är bra för pratet.
 ---
-trasig = broken
+kontoret > kontor = office
+köket > kök = kitchen
+kaffe = coffee
+Maskinen > maskin = machine
+displayen > display = display, screen
 bruksanvisningen > bruksanvisning = instruction manual
 kaffebryggare = coffee maker
-gammaldags = old-fashioned
-pratet > prat = chat, talk
-displayen > display = display, screen
 
 # 68
 title: Lucia på äldreboendet
 topic: Säsonger
 context: A preschool group visits a care home to sing Lucia songs. One old woman, who never talks, suddenly starts to sing.
 ---
-Den trettonde december gick förskolan Solrosen till **äldreboendet** i närheten. Det gjorde de varje år. Barnen var fem år och hade vita linnen, glitter i håret och ljus i händerna. Ljusen var elektriska, så att ingenting skulle brinna.
+Den trettonde december gick **förskolan** Solrosen till äldreboendet i närheten. Det gjorde de varje år. Barnen var fem år och hade vita linnen, glitter i håret och ljus i händerna. Ljusen var elektriska, så att ingenting skulle brinna.
 
-Förskolläraren Maja hade övat med barnen i tre veckor. De kunde fyra sånger. ”Sankta Lucia”, ”Staffan var en stalledräng”, ”Tomtarnas julnatt” och ”Pepparkaksgubben”.
+Förskolläraren Maja hade övat med barnen i tre veckor. De kunde fyra **sånger**. ”Sankta Lucia”, ”Staffan var en stalledräng”, ”**Tomtarnas** julnatt” och ”Pepparkaksgubben”.
 
 I äldreboendets matsal satt tjugo gamla människor. Några satt i rullstol. Några hade **rollatorer**. De väntade.
 
 Lamporna släcktes. Barnen gick in i ett långt led. Först kom Lucia, en liten flicka som hette Saga, med en krona av ljus. Sedan kom **tärnor**, stjärngossar och tomtar.
 
-De sjöng. De sjöng inte särskilt bra. Några sjöng för högt. Några glömde orden. En liten tomte började gråta för att han ville sitta i mammas knä. Men det spelade ingen roll.
+De **sjöng**. De sjöng inte särskilt bra. Några sjöng för högt. Några glömde orden. En liten tomte började gråta för att han ville sitta i mammas knä. Men det spelade ingen roll.
 
 De gamla tittade på barnen. Många log. Några grät lite.
 
@@ -305,31 +310,32 @@ När sången var slut var det helt tyst i rummet.
 
 – Jag var Lucia, sa Elsa. 1938. I Hudiksvall.
 
-Det var den första **meningen** hon hade sagt på ett år.
+Det var den första meningen hon hade sagt på ett år.
 
 Hennes dotter kom på besök samma eftermiddag. Personalen berättade. Dottern satte sig bredvid sin mamma och sjöng ”Sankta Lucia” för henne. Elsa sjöng med igen.
 
 Nästa år kommer förskolan tillbaka. Maja har bestämt att de ska stanna längre den här gången.
 
-Och de ska sjunga ”Sankta Lucia” **två** gånger.
+Och de ska sjunga ”Sankta Lucia” två gånger.
 ---
-äldreboendet > äldreboende = care home
+förskolan > förskola = preschool
+sånger > sång = song
+Tomtarnas > tomte = Santa; elf; gnome
 rollatorer > rollator = walking frame, rollator
-demens = dementia
-meningen > mening = sentence
-två = two
 tärnor > tärna = (Lucia) attendant, maid
+sjöng > sjunga = sing
+demens = dementia
 
 # 69
 title: Julmarknaden
 topic: Säsonger
 context: Lars sells his hand-carved wooden spoons at the Christmas market in Jönköping. On the last day, a young boy wants to buy one but doesn't have enough money.
 ---
-Varje år i december var det **julmarknad** på torget i Jönköping. Det fanns stånd med glögg, pepparkakor, ljus och julpynt. Det luktade kanel och rök.
+Varje år i december var det **julmarknad** på **torget** i Jönköping. Det fanns stånd med glögg, pepparkakor, ljus och julpynt. Det luktade kanel och rök.
 
-Lars hade ett stånd där i tjugo år. Han sålde **träslevar** och smörknivar som han hade **täljt** själv. Han var sjuttiotvå år och hade varit **snickare** i hela sitt liv. Nu täljde han bara för att han tyckte om det.
+Lars hade ett stånd där i tjugo år. Han sålde **träslevar** och smörknivar som han hade **täljt** själv. Han var sjuttiotvå år och hade varit snickare i hela sitt liv. Nu täljde han bara för att han tyckte om det.
 
-Han sålde inte så mycket. Folk tittade på slevarna, tyckte att de var fina, men gick vidare. Två hundra kronor för en slev var för dyrt, tyckte många.
+Han sålde inte så mycket. Folk tittade på slevarna, tyckte att de var fina, men gick vidare. Två hundra kronor för en **slev** var för dyrt, tyckte många.
 
 På marknadens sista dag kom en pojke fram till ståndet. Han var kanske tio år. Han hade en stor mössa och röda kinder av kylan.
 
@@ -341,9 +347,9 @@ Han tittade på slevarna länge. Han tog upp en liten slev av björk och kände 
 
 Pojken tog fram sin plånbok. Han räknade. Han hade sextiotre kronor.
 
-– Jag har inte så mycket, sa han tyst. Den är till min mamma. Hon tycker om att laga mat. Hon har haft det jobbigt i år.
+– Jag har inte så mycket, sa han tyst. Den är till min mamma. Hon tycker om att **laga** mat. Hon har haft det jobbigt i år.
 
-Lars tittade på pojken. Han tänkte på sin egen mamma, som hade lagat mat med en gammal **slev** i fyrtio år.
+Lars tittade på pojken. Han tänkte på sin egen mamma, som hade lagat mat med en gammal slev i fyrtio år.
 
 – Vet du vad, sa Lars. Den här sleven har en liten spricka. Ser du?
 
@@ -355,13 +361,13 @@ Det fanns ingen spricka. Pojken tittade noga.
 
 Pojkens ansikte lyste upp. Han betalade. Lars slog in sleven i rött papper och knöt ett snöre runt den.
 
-– God jul, sa Lars.
+– God **jul**, sa Lars.
 
 – God jul! sa pojken och sprang iväg.
 
 Två år senare kom en kvinna till Lars stånd på julmarknaden. Hon höll en slev i handen.
 
-– Min son köpte den här av dig, sa hon. Jag använder den varje dag. Han berättade om **sprickan**.
+– Min son köpte den här av dig, sa hon. Jag använder den varje dag. Han berättade om sprickan.
 
 Hon log.
 
@@ -370,8 +376,9 @@ Hon log.
 Hon köpte tre slevar. Hon betalade hela priset. Och hon kom tillbaka varje år efter det.
 ---
 julmarknad = Christmas market
+torget > torg = square
 träslevar > träslev = wooden spoon
-slev = ladle, spoon
-sprickan > spricka = crack
 täljt > tälja = whittle, carve
-snickare = carpenter
+slev = ladle, spoon
+laga = cook; repair
+jul = Christmas

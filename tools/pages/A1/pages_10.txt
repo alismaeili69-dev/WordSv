@@ -3,9 +3,9 @@ title: Tomater på balkongen
 topic: Natur
 context: Amra lives in a flat in Stockholm. She has no garden, but she has a small balcony and a big dream.
 ---
-Amra bor i en lägenhet i Rinkeby. Hon har ingen **trädgård**. Men hon har en liten balkong.
+Amra bor i en lägenhet i Rinkeby. Hon har ingen trädgård. Men hon har en liten balkong.
 
-När hon var barn i Bosnien hade familjen en stor trädgård. Där fanns tomater, paprika, gurka och bönor. Hon saknar det.
+När hon var barn i Bosnien hade **familjen** en stor trädgård. Där fanns tomater, paprika, gurka och bönor. Hon saknar det.
 
 I april köper hon **jord**, frön och tre stora krukor. Hon planterar tomater. Hennes grannar tittar på henne.
 
@@ -13,7 +13,7 @@ I april köper hon **jord**, frön och tre stora krukor. Hon planterar tomater. 
 
 Amra svarar inte. Hon vattnar varje dag.
 
-I maj kommer små gröna **plantor**. Amra pratar med dem varje morgon. Hon har läst att det hjälper.
+I maj kommer små **gröna** plantor. Amra pratar med dem varje morgon. Hon har läst att det hjälper.
 
 I juni är plantorna stora. De har gula blommor.
 
@@ -21,7 +21,7 @@ I juli kommer små gröna tomater. Amra är så glad. Hon tar bilder och skickar
 
 I augusti blir tomaterna röda. Det är tjugo tomater. Sedan fyrtio. Sedan sextio.
 
-Amra plockar en tomat. Den är varm av solen. Hon äter den direkt. Den smakar som i Bosnien. **Söt** och stark.
+Amra plockar en tomat. Den är varm av solen. Hon **äter** den direkt. Den smakar som i Bosnien. Söt och stark.
 
 Hon har för många tomater nu. Hon kan inte äta alla.
 
@@ -37,10 +37,10 @@ Lars tittar på tomaterna. Han tar en och smakar.
 
 Nästa år har Lars också krukor på sin balkong. Han frågar Amra om **råd** varje vecka.
 ---
-trädgård = garden
+familjen > familj = family
 jord = soil, earth
-plantor > planta = seedling, young plant
-söt = sweet
+gröna > grön = green
+äter > äta = eat
 ändå = after all, anyway
 råd = advice
 
@@ -49,11 +49,11 @@ title: Liseberg
 topic: Resor
 context: Twelve-year-old Mohammed visits Liseberg, the big amusement park in Göteborg, with his class. His friends want to go on the biggest ride.
 ---
-I dag åker klassen till **Liseberg**. Det är ett stort nöjesfält i Göteborg. Mohammed är tolv år. Han har aldrig varit där.
+I dag **åker** klassen till **Liseberg**. Det är ett stort nöjesfält i Göteborg. Mohammed är tolv år. Han har aldrig varit där.
 
-Alla barn är glada och höga på bussen. Läraren Peter säger att de ska vara tysta. Ingen lyssnar.
+Alla barn är glada och höga på bussen. **Läraren** Peter säger att de ska vara tysta. Ingen lyssnar.
 
-På Liseberg finns det många **attraktioner**. Karuseller, berg-och-dalbanor, ett spökhus och ett stort pariserhjul.
+På Liseberg finns det många attraktioner. Karuseller, berg-och-dalbanor, ett spökhus och ett stort pariserhjul.
 
 Mohammeds kompisar springer direkt till den största berg-och-dalbanan. Den heter Helix. Den är hög och snabb. Den åker upp och ner och runt.
 
@@ -61,13 +61,13 @@ Mohammed tittar på den. Hans mage gör en volt.
 
 – Kom, Mohammed! ropar Erik.
 
-– Jag … jag vill äta glass först, säger Mohammed.
+– Jag … jag vill **äta** glass först, säger Mohammed.
 
 Han äter en glass. Sedan en våffla. Sedan åker han i pariserhjulet med läraren. Det är lugnt och han ser hela Göteborg.
 
-Men kompisarna pratar bara om Helix. Igen och igen.
+Men kompisarna pratar bara om Helix. **Igen** och igen.
 
-På eftermiddagen står Mohammed i kön till Helix. Hans hjärta slår snabbt. Han är **rädd**. Men han vill inte vara den enda som inte åker.
+På eftermiddagen står Mohammed i kön till Helix. Hans hjärta slår snabbt. Han är rädd. Men han vill inte vara den enda som inte åker.
 
 Han sätter sig. Bygeln kommer ner. Tåget börjar åka.
 
@@ -77,15 +77,16 @@ Sedan är det slut. Han öppnar ögonen.
 
 Han skrattar. Han kan inte sluta skratta.
 
-– Igen! säger han. **Igen**!
+– Igen! säger han. Igen!
 
 Han åker fyra gånger. Erik åker bara två. Erik mår lite **illa**.
 
 På bussen hem sover alla. Utom Mohammed. Han tänker på Helix.
 ---
+åker > åka = go, ride
 Liseberg = Liseberg (amusement park in Göteborg)
-attraktioner > attraktion = ride, attraction
-rädd = scared
+Läraren > lärare = teacher
+äta = eat
 igen = again
 illa = bad (må illa = feel sick)
 
@@ -94,15 +95,15 @@ title: Ett sms
 topic: Kärlek
 context: Tove writes a text message to her best friend about a boy she likes. She sends it to the wrong person.
 ---
-Tove är sjutton år. Hon är **kär**. Han heter Isak. Han går i hennes klass. Han har mörkt hår och ett fint skratt.
+Tove är sjutton år. Hon är kär. Han heter Isak. Han går i hennes **klass**. Han har mörkt hår och ett fint skratt.
 
 Ingen vet att hon är kär. Bara hennes bästa kompis Lova.
 
-En kväll skriver Tove ett **sms** till Lova.
+En kväll **skriver** Tove ett sms till Lova.
 
-*Isak tittade på mig i dag!!! Tror du att han gillar mig? Han är SÅ söt. Hjälp!!!*
+*Isak tittade på mig i dag!!! Tror du att han **gillar** mig? Han är SÅ söt. **Hjälp**!!!*
 
-Hon trycker på skicka. Sedan tittar hon på skärmen.
+Hon trycker på **skicka**. Sedan tittar hon på skärmen.
 
 Hon har inte skickat till Lova. Hon har skickat till Isak.
 
@@ -110,7 +111,7 @@ Tove blir kall i hela kroppen. Hon kastar telefonen på sängen. Hon lägger kud
 
 – Nej, nej, nej, nej, säger hon.
 
-Hon vill flytta. Till ett annat land. Till **månen**.
+Hon vill flytta. Till ett annat land. Till månen.
 
 Telefonen piper. Hon vill inte titta. Hon tittar ändå.
 
@@ -124,7 +125,7 @@ Telefonen piper igen.
 
 *Ja, jag gillar dig. Jag har gillat dig sedan i höstas. Jag har inte vågat säga något.*
 
-Tove sitter helt stilla. Sedan skriker hon in i kudden. Av **glädje**.
+Tove sitter helt stilla. Sedan skriker hon in i kudden. Av glädje.
 
 Hon ringer Lova.
 
@@ -136,10 +137,11 @@ Tove har lärt sig en sak. Kolla alltid vem du skickar till.
 
 Men ibland är det bra att göra **fel**.
 ---
-kär = in love
-sms = text message
-månen > måne = moon
-glädje = joy
+klass = class
+skriver > skriva = write
+gillar > gilla = like
+Hjälp > hjälpa = help
+skicka = send, forward
 fel = mistake (göra fel = make a mistake)
 
 # 94
@@ -147,11 +149,11 @@ title: Mörkt klockan tre
 topic: Säsonger
 context: It is December in Umeå. It gets dark at two in the afternoon. Nadia from Ethiopia finds it hard. Her neighbour shows her how Swedes cope.
 ---
-Nadia kommer från Etiopien. Hon bor i Umeå sedan i augusti. Nu är det december.
+Nadia kommer från Etiopien. Hon bor i Umeå sedan i **augusti**. Nu är det **december**.
 
-Det är **mörkt**. Solen går upp klockan tio. Den går ner klockan två. Det är mörkt när hon går till jobbet. Det är mörkt när hon går hem.
+Det är mörkt. **Solen** går upp **klockan** tio. Den går ner klockan två. Det är mörkt när hon går till jobbet. Det är mörkt när hon går hem.
 
-Nadia är trött hela tiden. Hon vill bara sova. Hon är lite **ledsen**.
+Nadia är trött hela tiden. Hon vill bara sova. Hon är lite ledsen.
 
 En dag knackar grannen på. Hon heter Birgitta. Hon har en påse i handen.
 
@@ -163,7 +165,7 @@ I påsen finns **ljus**. Många ljus. Och en ljusstake med sju lampor. Och en st
 
 Hon hjälper Nadia. De sätter ljusstaken i fönstret. De hänger stjärnan i det andra fönstret. De tänder ljus på bordet.
 
-Lägenheten blir varm och gul. Det ser **mysigt** ut.
+Lägenheten blir varm och gul. Det ser mysigt ut.
 
 – Och nu, säger Birgitta, ska vi ut.
 
@@ -179,7 +181,7 @@ Sedan tittar Birgitta upp.
 
 – Titta, säger hon.
 
-Över himlen finns ett grönt **ljus**. Det rör sig. Det dansar.
+Över himlen finns ett grönt ljus. Det rör sig. Det dansar.
 
 – **Norrsken**, säger Birgitta.
 
@@ -187,10 +189,11 @@ Nadia står helt stilla. Hon har aldrig sett något så vackert.
 
 Kanske är mörkret inte bara dåligt, tänker hon.
 ---
-mörkt > mörk = dark
-ledsen = sad
+augusti = August
+december = December
+Solen > sol = sun
+klockan > klocka = clock, watch (klockan sju = at seven o'clock)
 ljus = candle; light
-mysigt > mysig = cosy
 norrsken = northern lights
 
 # 95
@@ -198,7 +201,7 @@ title: Långt hemifrån
 topic: Familj
 context: Every Sunday, Kofi in Linköping video calls his family in Ghana. Today, his little sister has news.
 ---
-Kofi kommer från Ghana. Han studerar i Linköping. Han har varit i Sverige i ett år. Han **saknar** sin familj.
+Kofi kommer från Ghana. Han **studerar** i Linköping. Han har varit i Sverige i ett år. Han **saknar** sin familj.
 
 Varje söndag klockan fyra ringer han dem. Det är **videosamtal**. Han ser mamma, pappa och lillasyster Ama på skärmen.
 
@@ -210,7 +213,7 @@ I dag är Ama mycket glad.
 
 – Vad då?
 
-– Jag har fått **stipendium**! Jag ska studera i Sverige! I Linköping! I augusti!
+– Jag har fått stipendium! Jag ska studera i Sverige! I Linköping! I augusti!
 
 Kofi tittar på skärmen. Han förstår inte.
 
@@ -236,10 +239,10 @@ Efter samtalet sitter han länge vid fönstret. Det regnar ute. Det är grått.
 
 Men i augusti kommer Ama. Då blir Sverige lite mer som **hemma**.
 ---
+studerar > studera = study
 saknar > sakna = miss
 videosamtal = video call
 nyheter > nyhet = news
-stipendium = scholarship
 kanelbullar > kanelbulle = cinnamon bun
 hemma = home (at home)
 
@@ -248,9 +251,9 @@ title: Bondgården
 topic: Djur
 context: A class from a city school in Malmö visits a farm in Skåne. Most children have never touched a cow.
 ---
-Klass tre från en skola i Malmö åker till en **bondgård**. Det är en stor gård i Skåne. Där bor kor, grisar, höns och en gammal häst.
+Klass tre från en skola i Malmö **åker** till en **bondgård**. Det är en stor gård i Skåne. Där bor kor, grisar, höns och en gammal **häst**.
 
-Bonden heter Mats. Han har stora händer och en keps.
+Bonden heter Mats. Han har stora **händer** och en keps.
 
 – Välkommen, säger han. Har ni sett en ko förut?
 
@@ -264,7 +267,7 @@ Först går de till **ladugården**. Det luktar starkt. Några barn håller för
 
 Korna är stora och bruna. De tittar på barnen med stora ögon. De tuggar hela tiden.
 
-– Ni får **klappa** dem, säger Mats.
+– Ni får klappa dem, säger Mats.
 
 Barnen är rädda först. Sedan klappar Selma en ko på nosen. Den är mjuk och varm. Kon slickar hennes hand med en lång tunga.
 
@@ -278,25 +281,25 @@ Till lunch äter de pannkakor. Mats har gjort dem med äggen från hönsen och m
 
 – Mjölken kommer inte från affären? frågar en flicka.
 
-– Inte först, säger Mats. Först kommer den från **kon**.
+– Inte först, säger Mats. Först kommer den från kon.
 
-På bussen hem luktar alla lite ko. Ingen bryr sig. Yusuf säger att han ska bli **bonde**.
+På bussen hem luktar alla lite ko. Ingen bryr sig. Yusuf säger att han ska bli bonde.
 ---
+åker > åka = go, ride
 bondgård = farm
+häst = horse
+händer > hand = hand (ta hand om = take care of)
 ladugården > ladugård = cowshed, barn
-klappa = pat, stroke
 ägg = egg
-kon > ko = cow
-bonde = farmer
 
 # 97
 title: Busshållplatsen
 topic: Vänner
 context: Every morning at 7.10, the same two people wait at a bus stop in Karlstad. They have never spoken. Then the bus doesn't come.
 ---
-Varje morgon klockan tio över sju står Henrik vid **busshållplatsen**. Han ska till jobbet.
+Varje morgon **klockan** tio över sju står Henrik vid **busshållplatsen**. Han ska till jobbet.
 
-Varje morgon står också en kvinna där. Hon har en röd mössa och en stor väska. Hon läser alltid en bok.
+Varje morgon står också en kvinna där. Hon har en röd mössa och en stor väska. Hon **läser** alltid en **bok**.
 
 De säger aldrig hej. De bara nickar. Det är **svenskt**.
 
@@ -320,7 +323,7 @@ De tittar på telefonen. Bussen är **inställd**. Det är för mycket snö.
 
 – Jag också! säger kvinnan. Jag är sjuksköterska.
 
-– Jag är **kock**, säger Henrik. Jag lagar maten.
+– Jag är kock, säger Henrik. Jag lagar maten.
 
 – Det är du som gör köttbullarna på onsdagar?
 
@@ -330,7 +333,7 @@ De tittar på telefonen. Bussen är **inställd**. Det är för mycket snö.
 
 De bestämmer sig för att gå. Det är tre kilometer. De går tillsammans i snön.
 
-De pratar hela vägen. Hon heter Annika. Hon läser **deckare**. Han läser också deckare. De har läst samma böcker.
+De pratar hela vägen. Hon heter Annika. Hon läser deckare. Han läser också deckare. De har läst samma böcker.
 
 De kommer fram en timme för sent. Båda två. De skrattar.
 
@@ -340,25 +343,25 @@ Nästa morgon står de vid hållplatsen igen. Bussen kommer i tid.
 
 – Hej, säger Henrik.
 
-De sitter **bredvid** varandra på bussen. Det har de gjort sedan dess.
+De sitter bredvid varandra på bussen. Det har de gjort sedan dess.
 ---
+klockan > klocka = clock, watch (klockan sju = at seven o'clock)
 busshållplatsen > busshållplats = bus stop
+läser > läsa = read
+bok = book
 svenskt > svensk = Swedish
 inställd = cancelled
-kock = cook, chef
-deckare = crime novel
-bredvid = next to
 
 # 98
 title: Kärlek på kursen
 topic: Kärlek
 context: Juan from Colombia and Olena from Ukraine sit next to each other in their Swedish class. They only have one language in common: bad Swedish.
 ---
-Juan kommer från Colombia. Han pratar spanska. Olena kommer från Ukraina. Hon pratar ukrainska och ryska.
+Juan kommer från Colombia. Han **pratar** spanska. Olena kommer från Ukraina. Hon pratar ukrainska och **ryska**.
 
-De går på samma **kurs** i svenska. De sitter bredvid varandra. Juan kan inte ukrainska. Olena kan inte spanska. De kan inte engelska.
+De går på samma kurs i **svenska**. De sitter bredvid varandra. Juan kan inte ukrainska. Olena kan inte spanska. De kan inte **engelska**.
 
-De har bara ett språk. Dålig svenska.
+De har bara ett **språk**. Dålig svenska.
 
 – Hej, säger Juan första dagen. Jag heter Juan. Jag är … från Colombia.
 
@@ -368,7 +371,7 @@ Det är allt de kan säga.
 
 Varje dag lär de sig fler ord. Och varje dag pratar de lite mer.
 
-– Jag har en **bror**, säger Juan.
+– Jag har en bror, säger Juan.
 
 – Jag har två systrar, säger Olena.
 
@@ -376,7 +379,7 @@ Varje dag lär de sig fler ord. Och varje dag pratar de lite mer.
 
 – Jag tycker om att laga mat.
 
-Efter tre månader kan de prata om allt. Om sina länder. Om sina familjer. Om sina **drömmar**. Allt på svenska. Det går långsamt. De gör många fel. Men de förstår varandra.
+Efter tre månader kan de prata om allt. Om sina länder. Om sina familjer. Om sina drömmar. Allt på svenska. Det går långsamt. De gör många fel. Men de förstår varandra.
 
 En dag frågar Juan:
 
@@ -388,16 +391,17 @@ Olena ler.
 
 På kaféet sitter de i tre timmar. Svenskan är fortfarande inte bra. Men det spelar ingen roll.
 
-Ett år senare gifter de sig. Juan säger sitt **löfte** på svenska. Olena säger sitt på svenska.
+Ett år senare gifter de sig. Juan säger sitt löfte på svenska. Olena säger sitt på svenska.
 
 Läraren från kursen sitter på första raden. Hon gråter.
 
 – Det här, säger hon till sin granne, är det **bästa** jag har lärt någon.
 ---
-kurs = course
-bror = brother
-drömmar > dröm = dream
-löfte = vow, promise
+pratar > prata = talk
+ryska > rysk = Russian
+svenska > svensk = Swedish
+engelska > engelsk = English
+språk = language
 bästa > bäst = best
 
 # 99
@@ -405,9 +409,9 @@ title: Diplomet
 topic: Studier
 context: After two years of Swedish classes, Samira takes her final test. Today she gets the results.
 ---
-Samira har läst svenska i två år. Hon har gått till SFI fyra dagar i veckan. Hon har gjort **läxor** varje kväll efter att barnen har somnat.
+Samira har **läst** **svenska** i två år. Hon har gått till SFI fyra dagar i veckan. Hon har gjort läxor varje kväll efter att barnen har somnat.
 
-Förra veckan gjorde hon det sista **provet**. Det var svårt. Hon skulle läsa, skriva, lyssna och prata.
+Förra veckan gjorde hon det sista provet. Det var svårt. Hon skulle läsa, skriva, lyssna och prata.
 
 I dag får hon resultatet.
 
@@ -417,7 +421,7 @@ Samira får sitt papper. Hon vågar inte titta. Hon blundar.
 
 Sedan öppnar hon ögonen.
 
-**Godkänd**.
+Godkänd.
 
 Hon läser det igen. Godkänd. Hon har klarat det.
 
@@ -433,7 +437,7 @@ Hemma sätter hon diplomet på väggen i vardagsrummet. Mitt på väggen. Där a
 
 Hennes son Adam är tio år. Han tittar på diplomet.
 
-– Mamma, säger han. Nu pratar du nästan lika bra svenska som jag.
+– Mamma, säger han. Nu pratar du **nästan** lika bra svenska som jag.
 
 – Nästan? säger Samira.
 
@@ -443,10 +447,10 @@ I morgon ska Samira söka **jobb**. Hon vill jobba på en förskola.
 
 Hon är inte rädd längre. Hon kan **språket**.
 ---
-läxor > läxa = homework
-provet > prov = test, exam
-godkänd = passed, approved
+läst > läsa = read
+svenska > svensk = Swedish
 diplom = certificate, diploma
+nästan = almost
 jobb = job
 språket > språk = language
 
@@ -457,9 +461,9 @@ context: Daniel came to Sweden exactly one year ago. He writes down what he has 
 ---
 I dag är det ett år sedan jag kom till Sverige. Jag sitter i mitt kök i Uppsala. Jag dricker kaffe. Jag tänker på året.
 
-För ett år sedan kunde jag inte säga ”hej”. Nu kan jag prata svenska. Inte **perfekt**. Men jag kan prata.
+För ett år sedan kunde jag inte säga ”hej”. Nu kan jag **prata** **svenska**. Inte perfekt. Men jag kan prata.
 
-Jag har lärt mig många saker. Jag skriver en lista.
+Jag har lärt mig många saker. Jag skriver en **lista**.
 
 *Ett. Svenskar tar av sig skorna inne. Alltid.*
 
@@ -469,7 +473,7 @@ Jag har lärt mig många saker. Jag skriver en lista.
 
 *Fyra. Det finns inget dåligt väder. Bara dåliga kläder.*
 
-*Fem. Det är mörkt på vintern och ljust på sommaren. Man **vänjer** sig. Nästan.*
+*Fem. Det är mörkt på vintern och ljust på sommaren. Man vänjer sig. Nästan.*
 
 *Sex. Allt ska vara lagom.*
 
@@ -477,9 +481,9 @@ Jag har lärt mig många saker. Jag skriver en lista.
 
 Jag tittar på listan. Jag ler.
 
-Det har inte alltid varit lätt. Första vintern var jag ledsen. Jag saknade min familj. Jag saknade solen. Jag förstod inte människorna.
+Det har inte alltid varit lätt. Första vintern var jag ledsen. Jag saknade min familj. Jag saknade **solen**. Jag förstod inte människorna.
 
-Men sedan träffade jag mina **grannar**. Mina kollegor. Mina kompisar på kursen. De hjälpte mig. De lärde mig ord. De bjöd mig på fika.
+Men sedan träffade jag mina grannar. Mina kollegor. Mina kompisar på kursen. De hjälpte mig. De lärde mig ord. De bjöd mig på fika.
 
 Nu har jag ett jobb. Jag har ett **lånekort** på biblioteket. Jag har en cykel. Jag har vänner.
 
@@ -489,11 +493,11 @@ Jag skriver en sak till på listan.
 
 *Åtta. Sverige är mitt **hem** nu. Inte mitt enda hem. Men ett hem.*
 
-Jag dricker upp kaffet. Sedan går jag ut i **solen**. Det är maj. Det är ljust.
+Jag dricker upp kaffet. Sedan går jag ut i solen. Det är maj. Det är ljust.
 ---
-perfekt = perfect
-vänjer > vänja sig = get used to
-grannar > granne = neighbour
+prata = talk
+svenska > svensk = Swedish
+lista = list
+solen > sol = sun
 lånekort = library card
 hem = home
-solen > sol = sun

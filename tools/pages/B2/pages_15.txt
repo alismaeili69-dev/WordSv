@@ -3,7 +3,7 @@ title: Tågluffen
 topic: Resor
 context: Two best friends from Sundsvall, just out of upper secondary school, go interrailing around Europe for a month. Their friendship is tested.
 ---
-Wilma och Ebba hade planerat tågluffen sedan de var femton. De hade ett gemensamt dokument med över hundra sidor. Där fanns tåglinjer, vandrarhem, sevärdheter, en budget för varje dag och en lista med saker de skulle äta i varje land. De hade känt varandra sedan förskolan. De var säkra på att de skulle klara en månad tillsammans.
+Wilma och Ebba hade planerat **tågluffen** sedan de var femton. De hade ett gemensamt dokument med över hundra sidor. Där fanns tåglinjer, vandrarhem, sevärdheter, en budget för varje dag och en lista med saker de skulle äta i varje land. De hade känt varandra sedan förskolan. De var säkra på att de skulle klara en månad tillsammans.
 
 Det tog fyra dagar innan det första bråket kom.
 
@@ -17,13 +17,13 @@ Det var i Berlin. Wilma ville gå på museum. Ebba ville gå på loppis. De hade
 
 De gick åt varsitt håll och träffades på vandrarhemmet på kvällen utan att prata med varandra.
 
-Det blev bättre i Prag. Det blev sämre i Wien, där Wilma tappade bort sitt **pass** och de fick spendera en hel dag på svenska ambassaden. Ebba var tålmodig hela dagen. Hon satt med Wilma i väntrummet i fem timmar, köpte smörgåsar och gjorde roliga ansikten för att få henne att skratta. Men på kvällen, när allt var löst, sa hon:
+Det blev bättre i Prag. Det blev sämre i Wien, där Wilma tappade bort sitt pass och de fick spendera en hel dag på svenska ambassaden. Ebba var tålmodig hela dagen. Hon satt med Wilma i väntrummet i fem timmar, köpte smörgåsar och gjorde roliga ansikten för att få henne att skratta. Men på kvällen, när allt var löst, sa hon:
 
-– Du borde ha haft passet i innerfickan. Som det stod i dokumentet.
+– Du borde ha haft passet i **innerfickan**. Som det stod i dokumentet.
 
-Wilma var för trött för att bråka. Men hon kom ihåg det.
+Wilma var för trött för att **bråka**. Men hon kom ihåg det.
 
-I Venedig regnade det i tre dagar. Vandrarhemmet hade vägglöss. De var trötta, smutsiga och hade spenderat för mycket pengar. Budgeten var **ett minne blott**. De åt pizza från samma ställe varje dag för att det var billigast.
+I Venedig regnade det i tre dagar. Vandrarhemmet hade vägglöss. De var trötta, smutsiga och hade spenderat för mycket pengar. Budgeten var **ett minne blott**. De åt **pizza** från samma ställe varje dag för att det var billigast.
 
 Den tredje kvällen satt de på sängarna och tittade på varandra.
 
@@ -45,13 +45,13 @@ Det var första gången någon av dem hade sagt det. Och det var konstigt nog en
 
 De bestämde sig för en ny regel. Varje tredje dag skulle de göra något var för sig. Bara några timmar. Sedan skulle de träffas och berätta.
 
-Det **förändrade** allt.
+Det förändrade allt.
 
-I Florens gick Wilma på Uffizierna i fyra timmar och såg Botticelli. Ebba gick på marknaden och köpte en läderväska av en gammal man som pratade med henne om sitt liv i en timme. På kvällen satt de på en trappa och åt glass och berättade för varandra. Det var som att få uppleva två städer.
+I Florens gick Wilma på Uffizierna i fyra timmar och såg Botticelli. Ebba gick på marknaden och köpte en läderväska av en gammal man som pratade med henne om sitt liv i en timme. På kvällen satt de på en trappa och åt **glass** och berättade för varandra. Det var som att få uppleva två städer.
 
 I Rom gick de båda vilse, var för sig, och hittade varandra av ren slump vid Fontana di Trevi. De skrattade så mycket att en polis kom fram och frågade om de var okej.
 
-I Barcelona var de vänner igen. På riktigt. På ett djupare sätt än innan. De hade sett varandra trötta, sura och **orättvisa**. De hade sett varandra gråta i ett väntrum och svära åt vägglöss. Och de var fortfarande kvar.
+I Barcelona var de vänner igen. På riktigt. På ett djupare sätt än innan. De hade sett varandra trötta, sura och orättvisa. De hade sett varandra gråta i ett väntrum och svära åt vägglöss. Och de var fortfarande kvar.
 
 Sista natten satt de på stranden i Barcelona och tittade på havet.
 
@@ -71,25 +71,27 @@ Varje tredje dag gör de något var för sig. Det är den viktigaste regeln. Den
 
 Den behöver inte göra det.
 ---
+tågluffen > tågluff = Interrail trip
 kompromissa = compromise
-pass = passport
-lättnad = relief
-förändrade > förändra = change
-orättvisa > orättvis = unfair
+innerfickan > innerficka = inside pocket
+bråka = argue, quarrel
 ett minne blott = a thing of the past
+pizza = pizza
+lättnad = relief
+glass = ice cream
 
 # 72
 title: Spelkvällen
 topic: Vänner
 context: Every Friday, four friends in Uppsala play board games. It's friendly. Mostly. Then someone brings a new game, and twenty years of hidden rivalry comes out.
 ---
-Spelkvällen hade funnits i tolv år. Varje fredag klockan sju träffades Martin, Elin, Jakob och Sara hemma hos någon av dem. Det fanns chips, dipp, öl och en hög med brädspel. De hade spelat allt. Monopol, Risk, Catan, Trivial Pursuit, Alfapet. Det var en helig tradition.
+Spelkvällen hade funnits i tolv år. Varje fredag klockan sju träffades Martin, Elin, Jakob och Sara hemma hos någon av dem. Det fanns **chips**, dipp, öl och en hög med brädspel. De hade spelat allt. Monopol, Risk, Catan, Trivial Pursuit, Alfapet. Det var en helig tradition.
 
-Det var också, om man skulle vara ärlig, ganska **tävlingsinriktat**.
+Det var också, om man skulle vara ärlig, ganska tävlingsinriktat.
 
 Martin var den som alltid räknade poängen och läste reglerna högt med en röst som en domare. Elin var den som alltid hittade **kryphål** i reglerna. Jakob var den som alltid förlorade och sedan påstod att han inte brydde sig. Och Sara var den som alltid vann, med ett lugnt leende som gjorde alla andra galna.
 
-En fredag i november kom Jakob med ett nytt spel. Det hette ”Förrädaren”. Det var ett samarbetsspel – alla skulle jobba tillsammans för att bygga ett slott – men en av spelarna var hemligt utsedd till förrädare och skulle försöka **sabotera**.
+En fredag i november kom Jakob med ett nytt spel. Det hette ”**Förrädaren**”. Det var ett samarbetsspel – alla skulle jobba tillsammans för att bygga ett slott – men en av spelarna var hemligt utsedd till förrädare och skulle försöka **sabotera**.
 
 – Det här blir kul, sa Jakob och delade ut korten.
 
@@ -101,15 +103,15 @@ Redan efter tio minuter började misstankarna. Elin tittade på Martin. – Varf
 
 – Strategiskt för vem?
 
-Martin rodnade. Det gjorde honom misstänkt. Han rodnade alltid, men nu var det plötsligt ett **bevis**.
+Martin rodnade. Det gjorde honom misstänkt. Han rodnade alltid, men nu var det plötsligt ett bevis.
 
 Sara sa ingenting. Hon log bara. Det gjorde alla andra misstänksamma mot henne också.
 
-Efter en timme hade det gått så långt att Elin hade anklagat Martin för att ha fuskat i Monopol 2014. Martin hade svarat med att påminna om att Elin hade gömt en stad i Catan under bordet 2017. Jakob hade sagt att han tyckte att det var löjligt, och sedan anklagat Sara för att ha ”manipulerat oss alla i tolv år”.
+Efter en timme hade det gått så långt att Elin hade anklagat Martin för att ha fuskat i Monopol 2014. Martin hade svarat med att påminna om att Elin hade gömt en stad i Catan under bordet 2017. Jakob hade sagt att han tyckte att det var löjligt, och sedan anklagat Sara för att ha ”**manipulerat** oss alla i tolv år”.
 
 – Vad menar du med det? sa Sara.
 
-– Du vinner alltid! sa Jakob. Alltid! Ingen kan vinna alltid. Det är statistiskt omöjligt.
+– Du vinner alltid! sa Jakob. Alltid! Ingen kan vinna alltid. Det är **statistiskt** omöjligt.
 
 – Jag är bara bra på spel.
 
@@ -121,7 +123,7 @@ Sedan började Elin skratta.
 
 Hon skrattade så att hon fick hålla sig för magen. Martin började också. Sedan Jakob. Till slut skrattade till och med Sara.
 
-– Vi är helt **sjuka**, sa Elin och torkade tårarna. Vi har varit vänner i tjugo år och vi bråkar om ett spel om ett slott.
+– Vi är helt sjuka, sa Elin och torkade tårarna. Vi har varit vänner i tjugo år och vi **bråkar** om ett spel om ett slott.
 
 – Det är inte bara ett spel, sa Jakob allvarligt. Det är principen.
 
@@ -129,59 +131,59 @@ Det gjorde att alla skrattade ännu mer.
 
 De spelade färdigt. Det visade sig att förrädaren var Jakob. Han hade fått kortet från början och hade lyckats sabotera hela slottet medan alla andra anklagade varandra. Han hade vunnit. För första gången på tolv år.
 
-Han reste sig och gjorde en segerdans runt vardagsrummet. Den var mycket pinsam.
+Han reste sig och gjorde en segerdans runt **vardagsrummet**. Den var mycket pinsam.
 
 – Det här är den bästa dagen i mitt liv, sa han.
 
-– Du är en hemsk människa, sa Sara. Jag är **imponerad**.
+– Du är en hemsk människa, sa Sara. Jag är imponerad.
 
-”Förrädaren” är numera förbjudet på spelkvällarna. Det var ett **enhälligt** beslut. Det är för farligt för vänskapen.
+”Förrädaren” är numera förbjudet på spelkvällarna. Det var ett enhälligt beslut. Det är för farligt för vänskapen.
 
 Men varje år, på den fredag i november då Jakob vann, plockar de fram det igen. Bara en gång. De kallar det Förrädardagen.
 
 Jakob har inte vunnit sedan dess. Men han säger att det inte spelar någon roll.
 
-Han har vunnit en gång. Det räcker för **resten** av livet.
+Han har vunnit en gång. Det räcker för resten av livet.
 ---
-tävlingsinriktat > tävlingsinriktad = competitive
-sabotera = sabotage
-bevis = proof, evidence
-sjuka > sjuk = sick; (colloquial) crazy
-imponerad = impressed
-resten > rest = the rest
+chips = crisps, chips
 kryphål = loophole
-enhälligt > enhällig = unanimous
+Förrädaren > förrädare = traitor
+sabotera = sabotage
+manipulerat > manipulera = manipulate, rig
+statistiskt > statistisk = statistical
+bråkar > bråka = argue, quarrel
+vardagsrummet > vardagsrum = living room
 
 # 73
 title: Aktivitetsbaserat kontor
 topic: Jobb
 context: Gunnar's government agency in Sundsvall moves to an "activity-based office". Nobody has their own desk anymore. Gunnar has had the same desk for twenty-two years.
 ---
-Gunnar hade haft samma skrivbord i tjugotvå år. Det stod vid fönstret på tredje våningen, med utsikt över Sundsvallsfjärden. På skrivbordet fanns en kaktus som hette Göran, ett foto av hans barn när de var små, en kaffekopp med texten ”Världens bästa **handläggare**” och en stol som han hade ställt in exakt rätt efter sin rygg 2004.
+Gunnar hade haft samma **skrivbord** i tjugotvå år. Det stod vid fönstret på tredje våningen, med utsikt över Sundsvallsfjärden. På skrivbordet fanns en kaktus som hette Göran, ett foto av hans barn när de var små, en kaffekopp med texten ”Världens bästa **handläggare**” och en stol som han hade ställt in exakt rätt efter sin rygg 2004.
 
 Sedan kom beskedet. **Myndigheten** skulle flytta till nya lokaler. Ett **aktivitetsbaserat** kontor.
 
 – Vad betyder det? frågade Gunnar på informationsmötet.
 
-En ung konsult från Stockholm i rutig kavaj förklarade med en powerpoint. Ingen skulle ha ett eget skrivbord längre. Man skulle välja plats varje morgon efter vilken aktivitet man skulle göra. Det fanns tysta rum för koncentration, öppna ytor för samarbete, telefonbås för samtal och något som kallades ”kreativa zoner” med sittsäckar.
+En ung **konsult** från Stockholm i rutig kavaj förklarade med en powerpoint. Ingen skulle ha ett eget skrivbord längre. Man skulle välja plats varje morgon efter vilken aktivitet man skulle göra. Det fanns tysta rum för **koncentration**, öppna ytor för samarbete, telefonbås för samtal och något som kallades ”kreativa zoner” med sittsäckar.
 
 – Det handlar om **flexibilitet**, sa konsulten. Om att bryta gamla mönster.
 
 Gunnar tittade på henne. Han tyckte om sina gamla mönster.
 
-Varje person fick ett skåp. Det var ungefär lika stort som en skokartong. Allt man hade skulle få plats där. Kaktusen fick inte plats. Inte fotot heller, om man ville ha plats för något annat.
+Varje person fick ett **skåp**. Det var ungefär lika stort som en skokartong. Allt man hade skulle få plats där. Kaktusen fick inte plats. Inte fotot heller, om man ville ha plats för något annat.
 
 Första dagen i de nya lokalerna kom Gunnar dit tjugo minuter tidigt. Han hittade en plats vid fönstret. Det var inte hans gamla fönster, men det var ett fönster. Han satte sig och andades ut.
 
 Nästa dag kom han dit på vanlig tid. Hans fönsterplats var tagen av en ung praktikant med hörlurar. Gunnar fick sitta vid en pelare. Det var ingen utsikt. Det var bara pelaren.
 
-Tredje dagen kom han dit trettio minuter tidigt. Platsen vid fönstret var tagen av Inger från ekonomi, som också hade kommit trettio minuter tidigt. De tittade på varandra. Det var en blick av **ömsesidig** förståelse.
+Tredje dagen kom han dit trettio minuter tidigt. Platsen vid fönstret var tagen av Inger från ekonomi, som också hade kommit trettio minuter tidigt. De tittade på varandra. Det var en blick av ömsesidig förståelse.
 
 Det blev ett krig. Ett tyst, artigt, svenskt krig. Folk började komma tidigare och tidigare. Några lämnade en kofta på stolen kvällen innan, vilket var förbjudet enligt reglerna. Någon satte en lapp på ett skrivbord: ”Upptaget”. Lappen försvann. En ny lapp dök upp: ”Det här är inte ett eget skrivbord. Se policydokumentet.”
 
 Gunnar började må dåligt. Han kunde inte koncentrera sig. Han saknade kaktusen. Han saknade sin stol.
 
-Sedan, en morgon i oktober, hittade han ett **hörn** som ingen annan verkade känna till. Det låg längst bort i korridoren, bakom kopieringsrummet. Det var ett litet bås med ett skrivbord, en stol och ett fönster. Det måste ha blivit kvar från en äldre planering. Det stod inte på kartan. Det hade inget namn.
+Sedan, en morgon i oktober, hittade han ett hörn som ingen annan verkade känna till. Det låg längst bort i korridoren, bakom kopieringsrummet. Det var ett litet bås med ett skrivbord, en stol och ett fönster. Det måste ha blivit kvar från en äldre planering. Det stod inte på kartan. Det hade inget namn.
 
 Gunnar satte sig där. Han tog fram fotot ur skåpet. Han ställde det på bordet.
 
@@ -201,17 +203,18 @@ Förra året kom samma konsult tillbaka för att utvärdera hur det aktivitetsba
 
 Gunnar svarade ärligt. ”Aldrig.”
 
-Han fick ett mejl från konsulten med en länk till en **utbildning** om förändringsarbete.
+Han fick ett mejl från konsulten med en länk till en utbildning om förändringsarbete.
 
 Han har inte klickat på den.
 ---
-aktivitetsbaserat > aktivitetsbaserad = activity-based
-flexibilitet = flexibility
-ömsesidig = mutual
-hörn = corner
-utbildning = training, course
+skrivbord = desk
 handläggare = case officer, administrator
 myndigheten > myndighet = government agency, authority
+aktivitetsbaserat > aktivitetsbaserad = activity-based
+konsult = consultant
+koncentration = concentration
+flexibilitet = flexibility
+skåp = cupboard
 
 # 74
 title: Hemlängtan
@@ -222,19 +225,19 @@ Det regnade i Göteborg. Det hade regnat i elva dagar. Klockan var halv fem på 
 
 Daniel satt i bilen utanför jobbet och kunde inte **förmå sig** att köra hem.
 
-Det var inget fel på hans liv. Tvärtom. Han hade bott i Sverige i tolv år. Han hade kommit hit som tjugofemåring med en resväska och en universitetsexamen i ingenjörsvetenskap som ingen här ville erkänna. Han hade läst svenska på kvällarna och diskat på restaurang på dagarna. Han hade **validerat** sin examen, fått jobb på Volvo, träffat Emma på en salsakurs och gift sig med henne. De hade en lägenhet i Majorna och en katt som hette Kanel.
+Det var inget fel på hans liv. Tvärtom. Han hade bott i Sverige i tolv år. Han hade kommit hit som tjugofemåring med en resväska och en universitetsexamen i ingenjörsvetenskap som ingen här ville erkänna. Han hade läst svenska på kvällarna och diskat på restaurang på dagarna. Han hade **validerat** sin **examen**, fått jobb på Volvo, träffat Emma på en salsakurs och gift sig med henne. De hade en lägenhet i Majorna och en katt som hette Kanel.
 
 Han pratade svenska utan att tänka. Han drömde på svenska. Han tyckte om surströmming, vilket fick hans svenska kollegor att respektera honom på ett nästan religiöst sätt.
 
-Men i kväll **längtade** han hem. Till ett hem som inte fanns längre.
+Men i kväll längtade han hem. Till ett hem som inte fanns längre.
 
-Han längtade till sin mammas kök i Shiraz, där det alltid luktade saffran och rosenvatten. Till sin pappas röst när han läste Hafez högt på kvällarna. Till ljuset – det varma, guldiga, oändliga ljuset. Till ljudet av gatorna, med motorcyklar och försäljare och grannar som ropade till varandra från balkongerna.
+Han längtade till sin mammas kök i Shiraz, där det alltid luktade saffran och **rosenvatten**. Till sin pappas röst när han läste Hafez högt på kvällarna. Till ljuset – det varma, guldiga, oändliga ljuset. Till ljudet av gatorna, med motorcyklar och försäljare och grannar som ropade till varandra från **balkongerna**.
 
 Hans pappa var död nu. Han hade inte kunnat åka hem till begravningen. Hans mamma var gammal och bodde hos hans syster. Han pratade med dem på video varje söndag, men skärmen kändes som en vägg av glas.
 
 Han startade bilen till slut och körde hem.
 
-Emma märkte det direkt. Hon såg det på hur han hängde upp jackan. Hur han inte sa något om regnet.
+Emma märkte det direkt. Hon såg det på hur han hängde upp **jackan**. Hur han inte sa något om regnet.
 
 – Vad är det? frågade hon.
 
@@ -242,15 +245,15 @@ Daniel visste inte hur han skulle förklara. Det fanns inget svenskt ord för de
 
 – Jag saknar… allt, sa han till slut. Det låter dumt.
 
-Emma sa ingenting. Hon gick fram och kramade honom länge.
+Emma sa ingenting. Hon gick fram och **kramade** honom länge.
 
-Sedan gjorde hon något han inte hade väntat sig. Hon gick till kryddhyllan och tog fram en liten burk med saffran, som han hade köpt i en iransk butik i Angered men aldrig använt. Hon tog fram ris. Hon letade upp ett recept på telefonen.
+Sedan gjorde hon något han inte hade väntat sig. Hon gick till kryddhyllan och tog fram en liten **burk** med saffran, som han hade köpt i en iransk butik i Angered men aldrig använt. Hon tog fram ris. Hon letade upp ett recept på telefonen.
 
 – Visa mig, sa hon. Hur din mamma gjorde.
 
 De lagade mat i två timmar. Daniel ringde sin mamma på video mitt i alltihop, och hon skrattade och gav instruktioner på farsi som han översatte till Emma. Hans syster var med också. Hon visade sina barn, som vinkade och ropade ”Hej Emma!” på svenska, det enda svenska ord de kunde.
 
-Riset blev för mjukt. Tahdig, den knapriga skorpan i botten av grytan, blev bränd. Emma såg **förtvivlad** ut.
+Riset blev för mjukt. Tahdig, den knapriga skorpan i botten av grytan, blev bränd. Emma såg förtvivlad ut.
 
 – Det är perfekt, sa Daniel. Det är precis som när mamma gjorde det första gången hon lagade det åt mig efter universitetet. Hon brände det också.
 
@@ -262,18 +265,20 @@ Emma lyssnade utan att säga något. När han var klar sa hon:
 
 – Läs en till.
 
-Det har blivit en tradition nu. Varje söndag lagar de iransk mat tillsammans och ringer hans mamma. Ibland läser han en dikt. Emma kan säga några meningar på farsi nu. Hennes **uttal** är fruktansvärt. Hans mamma älskar henne.
+Det har blivit en tradition nu. Varje söndag lagar de iransk mat tillsammans och ringer hans mamma. Ibland läser han en dikt. Emma kan säga några meningar på farsi nu. Hennes uttal är fruktansvärt. Hans mamma älskar henne.
 
 Daniel längtar fortfarande hem ibland. Det går inte över. Han har förstått att det aldrig kommer att göra det.
 
-Men han har också förstått att man kan ha två hem. Och att det ena kan **rymmas** i ett litet kök i Majorna, om man har någon att dela det med.
+Men han har också förstått att man kan ha två hem. Och att det ena kan rymmas i ett litet kök i Majorna, om man har någon att dela det med.
 ---
-längtade > längta = long, yearn
-förtvivlad = despairing, desperate
-uttal = pronunciation
-rymmas = fit, have room
 förmå sig = bring oneself (to do something)
 validerat > validera = validate (a qualification)
+examen = degree, examination
+rosenvatten = rose water
+balkongerna > balkong = balcony
+jackan > jacka = jacket
+kramade > krama = hug, squeeze
+burk = tin, jar
 
 # 75
 title: Elräkningen
@@ -282,7 +287,7 @@ context: When the electricity bill arrives at the Lindqvist family's house in Ö
 ---
 Elräkningen kom en tisdag i januari. Pappa Mikael öppnade kuvertet vid köksbordet medan resten av familjen åt frukost.
 
-Han blev alldeles tyst. Sedan blev han blek. Sedan röd.
+Han blev alldeles tyst. Sedan blev han **blek**. Sedan röd.
 
 – Fyratusen åttahundra kronor, sa han. För en månad.
 
@@ -290,13 +295,13 @@ Han blev alldeles tyst. Sedan blev han blek. Sedan röd.
 
 – Det är tre gånger så mycket som förra året!
 
-Det var elpriserna. Alla pratade om dem. På nyheterna, på jobbet, i fikarummet. Men det var en sak att höra om det och en helt annan att se det svart på vitt på en räkning med ens eget namn på.
+Det var **elpriserna**. Alla pratade om dem. På nyheterna, på jobbet, i fikarummet. Men det var en sak att höra om det och en helt annan att se det svart på vitt på en räkning med ens eget namn på.
 
-Mikael lade ner räkningen. Han tittade på sin familj med en **beslutsamhet** som de aldrig hade sett förut.
+Mikael lade ner räkningen. Han tittade på sin familj med en beslutsamhet som de aldrig hade sett förut.
 
 – Från och med i dag, sa han, sparar vi el.
 
-Det började harmlöst. Han satte upp lappar vid alla strömbrytare: ”SLÄCK!” Han köpte en mätare som man kopplade in i vägguttaget för att se hur mycket varje apparat drog. Han gick runt huset med den som en detektiv.
+Det började harmlöst. Han satte upp lappar vid alla strömbrytare: ”**SLÄCK**!” Han köpte en mätare som man kopplade in i vägguttaget för att se hur mycket varje apparat drog. Han gick runt huset med den som en detektiv.
 
 – Brödrosten! sa han. Den drar tusen watt!
 
@@ -304,7 +309,7 @@ Det började harmlöst. Han satte upp lappar vid alla strömbrytare: ”SLÄCK!�
 
 – Det blir mycket på ett år.
 
-Sedan blev det värre. Han sänkte värmen i hela huset till arton grader. Familjen började gå omkring i tjocka sockor och fleecetröjor inomhus. Lillebror Hugo, tio år, började sova i mössa.
+Sedan blev det värre. Han sänkte värmen i hela huset till arton grader. Familjen började gå omkring i tjocka sockor och fleecetröjor inomhus. Lillebror Hugo, tio år, började sova i **mössa**.
 
 Han införde en regel att man fick duscha högst fem minuter. Han ställde en äggklocka i badrummet. När den ringde stängde han av varmvattnet utifrån, via en kran i källaren, **oavsett** om man hade schampo i håret eller inte. Vera skrek så att hela kvarteret hörde.
 
@@ -320,7 +325,7 @@ Efter tre veckor höll familjen ett **krismöte** i köket. Utan Mikael. Han var
 
 – Jag vet, sa Vera. Men det här är för mycket.
 
-De bestämde sig för en **kompromiss**. På kvällen satte de sig ner med Mikael och presenterade den. Som ett förhandlingsförslag. Vera hade till och med gjort en powerpoint.
+De bestämde sig för en kompromiss. På kvällen satte de sig ner med Mikael och presenterade den. Som ett förhandlingsförslag. Vera hade till och med gjort en powerpoint.
 
 Femton minuter dusch, inte fem. Tjugo grader i vardagsrummet, arton i sovrummen. Inga tvättmaskiner klockan tre på natten. **I gengäld** skulle alla släcka efter sig, stänga av datorerna, och Vera lovade att sluta ladda telefonen hela natten.
 
@@ -338,16 +343,17 @@ Det visade sig att familjen sparade nästan lika mycket el med kompromissen som 
 
 Nu är det sommar. Elpriserna har gått ner igen. Värmen är avstängd. Ingen pratar om el längre.
 
-Men lapparna sitter kvar vid strömbrytarna. Och Hugo släcker fortfarande efter sig i varje rum. Det har blivit en **vana**.
+Men lapparna sitter kvar vid strömbrytarna. Och Hugo släcker fortfarande efter sig i varje rum. Det har blivit en vana.
 
 Ibland, när han går förbi en lampa som lyser i ett tomt rum, säger han ”Brödrosten!” med pappas röst.
 
 Det är familjens nya **internskämt**.
 ---
-beslutsamhet = determination
-krismöte = crisis meeting
-kompromiss = compromise
-vana = habit
-internskämt = inside joke
+blek = pale
+elpriserna > elpris = electricity price
+SLÄCK > släcka = extinguish, put out
+mössa = hat, beanie
 oavsett = regardless
+krismöte = crisis meeting
 i gengäld = in return
+internskämt = inside joke

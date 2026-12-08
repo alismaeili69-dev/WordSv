@@ -3,11 +3,11 @@ title: Gamern och farfar
 topic: Teknik
 context: Fourteen-year-old Liam plays video games all day. His grandfather thinks it is a waste of time, until Liam teaches him to play.
 ---
-Liam spelade **tv-spel** varje dag efter skolan. Tre timmar, ibland fyra. Han spelade ett spel där man byggde världar och **utforskade** dem tillsammans med andra spelare över hela världen.
+Liam spelade **tv-spel** varje dag efter skolan. Tre timmar, ibland fyra. Han spelade ett spel där man byggde världar och utforskade dem tillsammans med andra spelare över hela världen.
 
-Hans farfar Gösta bodde hos familjen sedan farmor dog. Han var åttio och tyckte att tv-spel var **slöseri** med tid.
+Hans farfar Gösta bodde hos familjen sedan **farmor** dog. Han var åttio och tyckte att tv-spel var slöseri med tid.
 
-– När jag var fjorton, sa han, var jag ute och byggde riktiga saker. Inte på en skärm.
+– När jag var fjorton, sa han, var jag ute och byggde riktiga saker. Inte på en **skärm**.
 
 – Det här är också att bygga, sa Liam. Bara på ett annat sätt.
 
@@ -17,7 +17,7 @@ Men en kväll, när hela familjen var borta, satt farfar ensam i vardagsrummet. 
 
 – Vad gör du? frågade farfar.
 
-– Jag bygger en **bro**, sa Liam. Över en flod.
+– Jag bygger en bro, sa Liam. Över en flod.
 
 Farfar kom närmare. Han tittade på skärmen. Han hade varit ingenjör i fyrtio år. Han hade byggt riktiga broar.
 
@@ -27,7 +27,7 @@ Liam tittade på honom.
 
 – Hur skulle du göra?
 
-Farfar satte sig bredvid honom. Han förklarade. Om bågar och **belastning** och hur man fördelar vikten. Liam lyssnade. Han byggde om bron. Den blev mycket bättre.
+Farfar satte sig bredvid honom. Han förklarade. Om **bågar** och belastning och hur man fördelar vikten. Liam lyssnade. Han byggde om bron. Den blev mycket bättre.
 
 – Vill du prova? frågade Liam.
 
@@ -35,7 +35,7 @@ Farfar tvekade. Sedan tog han tangentbordet.
 
 Han var hemsk i början. Han visste inte hur man rörde sig i spelet. Han föll ner i floden fyra gånger. Liam skrattade. Farfar skrattade också.
 
-Men han lärde sig. Efter en vecka kunde han röra sig i spelet. Efter två veckor byggde han egna saker. En stuga. En väderkvarn. En exakt kopia av huset där han hade vuxit upp i Värmland.
+Men han lärde sig. Efter en vecka kunde han röra sig i spelet. Efter två veckor byggde han egna saker. En **stuga**. En väderkvarn. En exakt kopia av huset där han hade vuxit upp i Värmland.
 
 Liams kompisar i spelet började märka honom. Han hade ett **användarnamn** som Liam hade hittat på: *IngenjörGösta80*. Folk från Tyskland, Brasilien och Japan frågade honom om råd. Hur bygger man en hållbar bro? Hur gör man ett tak som inte rasar?
 
@@ -56,25 +56,25 @@ Nu spelar de tillsammans två kvällar i veckan. Farfar säger fortfarande att t
 Men han säger det inte lika **övertygande** längre.
 ---
 tv-spel = video game
-bro = bridge
-övertygande = convincingly
-slöseri = waste
-utforskade > utforska = explore
-belastning = load
+farmor = grandmother
+skärm = screen
+bågar > båge = bow (for arrows); arch
+stuga = cottage, cabin
 användarnamn = username
+övertygande = convincingly
 
 # 42
 title: Midsommarbråket
 topic: Säsonger
 context: Every year, two families celebrate Midsummer together. This year, they argue about whether to have pickled herring. It gets out of hand.
 ---
-Familjen Berg och familjen Lind hade firat **midsommar** tillsammans i femton år. De var grannar i en villaförort utanför Örebro. Det var en tradition. Varannat år hos Bergs, varannat år hos Linds.
+Familjen Berg och familjen Lind hade firat midsommar tillsammans i femton år. De var grannar i en villaförort utanför Örebro. Det var en tradition. **Varannat** år hos Bergs, varannat år hos Linds.
 
-I år var det Linds tur. Och Lisa Lind hade bestämt sig för att **förnya** traditionen.
+I år var det Linds tur. Och Lisa Lind hade bestämt sig för att förnya traditionen.
 
 – Vi skippar sillen i år, sa hon. Ingen äter den ändå. Vi gör tapas i stället.
 
-När Anna Berg hörde det blev hon chockad.
+När Anna Berg hörde det blev hon **chockad**.
 
 – Ingen sill? På midsommar? Det är ju som jul utan skinka!
 
@@ -84,9 +84,9 @@ När Anna Berg hörde det blev hon chockad.
 
 – Du äter en bit varje år. Sedan ligger resten kvar och blir dålig.
 
-Det var sant. Men det var inte det som var poängen. Det var **principen**.
+Det var sant. Men det var inte det som var poängen. Det var principen.
 
-Diskussionen spred sig. Männen **tog ställning**. Per Berg höll med sin fru. Mats Lind höll med sin. Barnen tog ställning. Tonåringarna tyckte att tapas lät bra. De yngre barnen ville ha korv.
+Diskussionen spred sig. Männen tog ställning. Per Berg höll med sin fru. Mats Lind höll med sin. Barnen tog ställning. **Tonåringarna** tyckte att tapas lät bra. De yngre barnen ville ha korv.
 
 Det blev en gruppchatt som hette ”Midsommar 2.0”. Den fick sextio meddelanden på en dag. Någon skickade en länk till en artikel om midsommarsillens historia. Någon annan skickade en bild på en paella.
 
@@ -100,9 +100,9 @@ På midsommarafton kom familjen Berg till Linds trädgård. Stämningen var spä
 
 Sedan bar Elsa och Noah ut maten.
 
-På bordet stod tapas. Små rätter med oliver, ost, tortilla och räkor. Och mitt på bordet stod något nytt. En stor tallrik med små bitar av sill på bröd, med olika **röror**: en med äpple och curry, en med rödbetor, en med chili och lime.
+På bordet stod tapas. Små rätter med oliver, ost, tortilla och räkor. Och mitt på bordet stod något nytt. En stor tallrik med små bitar av sill på bröd, med olika röror: en med äpple och curry, en med rödbetor, en med chili och lime.
 
-– Sill-tapas, sa Noah.
+– **Sill-tapas**, sa Noah.
 
 – Det är en **kompromiss**, sa Elsa.
 
@@ -110,24 +110,22 @@ Det var tyst en stund. Sedan började Anna skratta. Lisa började också skratta
 
 Alla smakade. Sill-tapasen tog slut först av allt. Till och med tonåringarna åt.
 
-– Det här är **genialt**, sa Per. Varför har vi inte gjort så förut?
+– Det här är genialt, sa Per. Varför har vi inte gjort så förut?
 
-Efter maten dansade de runt midsommarstången som vanligt. De sjöng om små grodor som vanligt. Och Anna och Lisa satt på verandan på kvällen med ett glas vin och skrattade åt hela bråket.
+Efter maten dansade de runt midsommarstången som vanligt. De sjöng om små grodor som vanligt. Och Anna och Lisa satt på verandan på kvällen med ett glas vin och skrattade åt hela **bråket**.
 
 Nu är sill-tapas den nya traditionen. Elsa och Noah gör den varje år.
 
 De har till och med hittat på ett namn: Sillas.
 
-Ingen annan tycker att det är ett bra namn. Men det **spelar ingen roll**.
+Ingen annan tycker att det är ett bra namn. Men det spelar ingen roll.
 ---
-midsommar = Midsummer
-principen > princip = principle
+varannat = every other (ett-words)
+chockad = shocked
+Tonåringarna > tonåring = teenager
+sill-tapas = herring tapas
 kompromiss = compromise
-genialt > genial = brilliant
-spelar ingen roll = doesn't matter
-förnya = renew, update
-tog ställning > ta ställning = take sides, take a stand
-röror > röra = (mixed) spread, salad
+bråket > bråk = row, trouble
 
 # 43
 title: Kontorsväxten
@@ -154,13 +152,13 @@ Alla tittade på växten. Den var grön och **frodig**. Den hade nya blad.
 
 – Inte jag, sa alla andra.
 
-Det blev ett **mysterium**. Folk började prata om det. Vem vattnade växten? När? Varför sa de ingenting?
+Det blev ett mysterium. Folk började prata om det. Vem vattnade växten? När? Varför sa de ingenting?
 
-Jonas bestämde sig för att lösa mysteriet. Han satte en liten kamera på sin skärm, riktad mot hörnet. Den skulle filma hela natten.
+Jonas bestämde sig för att lösa mysteriet. Han satte en liten kamera på sin **skärm**, riktad mot hörnet. Den skulle filma hela natten.
 
 Nästa morgon tittade han på filmen tillsammans med halva kontoret. De satt runt hans dator med kaffe i händerna.
 
-Klockan sju på kvällen släcktes lamporna. Klockan nio kom städaren in. Det var en äldre kvinna som hette Gunvor. Hon dammsög. Hon tömde **papperskorgar**.
+Klockan sju på kvällen släcktes **lamporna**. Klockan nio kom städaren in. Det var en äldre kvinna som hette Gunvor. Hon dammsög. Hon tömde **papperskorgar**.
 
 Sedan gick hon fram till fikusen. Hon tog fram en liten kanna från sin vagn. Hon vattnade växten. Hon torkade av bladen med en trasa, ett efter ett. Hon pratade med den. Man kunde inte höra vad hon sa, men man såg att hennes mun rörde sig.
 
@@ -193,30 +191,31 @@ Nu stannar folk kvar lite längre på kvällarna ibland. Bara för att säga hej
 Och fikusen har fått ett namn. Den heter **Gunvors**. Den har en egen skylt.
 ---
 vattnade > vattna = water
-mysterium = mystery
-Gunvors = Gunvor's (here the plant's name)
 frodig = lush, thriving
-hedersgäst = guest of honour
+skärm = screen
+lamporna > lampa = lamp
 papperskorgar > papperskorg = wastepaper basket
+hedersgäst = guest of honour
+Gunvors = Gunvor's (here the plant's name)
 
 # 44
 title: Praktikanten
 topic: Jobb
 context: Seventeen-year-old Sara does a two-week work placement at a vet clinic. On her first day, she faints.
 ---
-Sara hade alltid velat bli **veterinär**. När hon var liten hade hon tagit hand om skadade fåglar och bortsprungna katter. Hon hade fyra marsvin och en hund. Hon läste böcker om djursjukdomar för skojs skull.
+Sara hade alltid velat bli veterinär. När hon var liten hade hon tagit hand om skadade fåglar och bortsprungna katter. Hon hade fyra marsvin och en hund. Hon läste böcker om djursjukdomar för skojs skull.
 
-När hon gick i gymnasiet fick hon göra **praktik** i två veckor. Hon valde en djurklinik i Uppsala. Det var en dröm som blev sann.
+När hon gick i gymnasiet fick hon göra praktik i två veckor. Hon valde en **djurklinik** i Uppsala. Det var en dröm som blev sann.
 
-Den första dagen var hon så glad att hon inte kunde sova natten innan. Hon kom en halvtimme för tidigt. Veterinären hette Åsa och var i femtioårsåldern. Hon var lugn och snabb och skrattade mycket.
+Den första dagen var hon så glad att hon inte kunde sova natten innan. Hon kom en **halvtimme** för tidigt. Veterinären hette Åsa och var i femtioårsåldern. Hon var lugn och snabb och skrattade mycket.
 
 – Vill du se en operation? frågade Åsa. Vi ska kastrera en katt.
 
 – Ja! sa Sara.
 
-Hon tog på sig en grön rock och munskydd. Hon stod bredvid operationsbordet. Katten låg **sövd** på bordet. Åsa tog fram en skalpell.
+Hon tog på sig en grön rock och **munskydd**. Hon stod bredvid operationsbordet. Katten låg **sövd** på bordet. Åsa tog fram en skalpell.
 
-Sara såg det första snittet. Hon såg **blodet**.
+Sara såg det första snittet. Hon såg blodet.
 
 Sedan såg hon ingenting.
 
@@ -260,13 +259,13 @@ Sara studerar nu till veterinär i Uppsala. Hon är i sitt tredje år. Hon svimm
 
 Hon har ett foto på Åsa på sin vägg. Under det har hon skrivit: *Res dig.*
 ---
-veterinär = vet
-praktik = work placement, internship
-blodet > blod = blood
-svimmat > svimma = faint
+djurklinik = animal clinic, vet's
+halvtimme = half-hour, half an hour
+munskydd = face mask
 sövd > söva = anaesthetise, put to sleep
-tål > tåla = stand, tolerate
 skam = shame
+svimmat > svimma = faint
+tål > tåla = stand, tolerate
 
 # 45
 title: Fjällräddningen
@@ -277,7 +276,7 @@ Nils var **fjällräddare** sedan tjugo år. Han bodde i en liten by i Jämtland
 
 En lördag i september ringde telefonen klockan tre på eftermiddagen.
 
-– Två vandrare från Göteborg, sa polisen. De ringde för en timme sedan. De har gått vilse nära Helags. Det blåser upp till storm.
+– Två **vandrare** från Göteborg, sa polisen. De ringde för en timme sedan. De har gått vilse nära Helags. Det blåser upp till storm.
 
 Nils tittade ut genom fönstret. Himlen hade blivit grå. Det började snöa. I september.
 
@@ -289,9 +288,9 @@ Vandrarna hade skickat sin position från telefonen innan batteriet tog slut. Ni
 
 De letade i två timmar. Det började bli mörkt. Nils började bli orolig.
 
-Sedan hörde han något. Ett svagt ljud. En **visselpipa**.
+Sedan hörde han något. Ett svagt ljud. En visselpipa.
 
-Han följde ljudet. Bakom en stor sten satt två personer. En man och en kvinna i trettioårsåldern. De hade satt upp sitt lilla tält **i lä** av stenen. De satt tätt ihop och frös.
+Han följde ljudet. Bakom en stor sten satt två personer. En man och en kvinna i trettioårsåldern. De hade satt upp sitt lilla **tält** i lä av stenen. De satt tätt ihop och **frös**.
 
 – Hej, sa Nils. Jag heter Nils. Nu ska vi hem.
 
@@ -311,7 +310,7 @@ Klockan elva på kvällen var de vid parkeringen. En ambulans väntade, men de b
 
 Nils nickade.
 
-– Det är därför ni lever, sa han **allvarligt**.
+– Det är därför ni lever, sa han allvarligt.
 
 Han körde hem och lade sig klockan ett på natten. Klockan sju gick han upp och åkte till jobbet.
 
@@ -324,9 +323,9 @@ Han har räddat över femtio personer under tjugo år. Han berättar sällan om 
 Men han har ett vykort på sitt kylskåp. Det är från vandrarna. *Vi har bestämt oss för att komma tillbaka nästa sommar*, står det. *Med bättre kläder. Och en visselpipa var.*
 ---
 fjällräddare = mountain rescuer
+vandrare = hiker
 pannlampa = head torch
-visselpipa = whistle
-allvarligt > allvarlig = seriously
-i lä = in the shelter (from the wind)
-frostskador > frostskada = frostbite
 räddningstjänsten > räddningstjänst = rescue service
+tält = tent
+frös > frysa = freeze
+frostskador > frostskada = frostbite

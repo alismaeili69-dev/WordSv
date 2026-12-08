@@ -9,7 +9,7 @@ Hon kände också människorna, fast de inte kände henne. Hon visste vem som å
 
 Det var en märklig sorts **intimitet**, tänkte hon ibland. Att veta så mycket om människor som aldrig hade sett henne.
 
-För det var precis så det var. Hon var **osynlig**. Inte på något dramatiskt sätt. Ingen var otrevlig. Men när hon kom in i ett rum med sin städvagn och någon fortfarande satt kvar, så tittade de inte upp. Eller så tittade de förbi henne, som man tittar förbi en möbel. På nitton år hade kanske fem personer frågat vad hon hette.
+För det var precis så det var. Hon var osynlig. Inte på något dramatiskt sätt. Ingen var otrevlig. Men när hon kom in i ett rum med sin städvagn och någon fortfarande satt kvar, så tittade de inte upp. Eller så tittade de förbi henne, som man tittar förbi en möbel. På nitton år hade kanske fem personer frågat vad hon hette.
 
 En kväll i november satt det någon kvar på sjätte våningen. En ung kvinna, kanske tjugofem år, med håret i en slarvig knut och tre tomma kaffemuggar framför sig. Hon stirrade på sin skärm med en blick som Gunnel kände igen. Det var blicken hos någon som hade slutat se vad hon tittade på.
 
@@ -25,7 +25,7 @@ Kvinnan ryckte till och tittade upp.
 
 Kvinnan stönade och lutade huvudet mot skrivbordet.
 
-– Jag har en **inlaga** som ska vara inne klockan nio i morgon. Och jag har inte ens kommit halvvägs.
+– Jag har en **inlaga** som ska vara inne klockan nio i morgon. Och jag har inte ens kommit **halvvägs**.
 
 Gunnel stängde av dammsugaren. Hon tvekade. Sedan gjorde hon något hon aldrig hade gjort förut på advokatbyrån. Hon satte sig på stolen mittemot.
 
@@ -57,34 +57,32 @@ Ida skrattade lite genom tårarna.
 
 Ida blev klar med sin inlaga klockan halv tre. Hon skickade den, stängde av datorn och gick hem. Innan hon gick lämnade hon en lapp på Gunnels vagn: *Tack. Du räddade mig i kväll. /Ida, rum 614.*
 
-Sedan dess har något förändrats. Inte för hela byrån, men för Ida. Hon hälsar på Gunnel när de möts. Ibland lämnar hon en kanelbulle på vagnen. En gång, när byrån hade sin julfest, insisterade hon på att Gunnel skulle bjudas in. Gunnel gick dit, lite **motvilligt**, och blev förvånad när två andra jurister också kom fram och presenterade sig.
+Sedan dess har något förändrats. Inte för hela byrån, men för Ida. Hon hälsar på Gunnel när de möts. Ibland lämnar hon en kanelbulle på vagnen. En gång, när byrån hade sin julfest, **insisterade** hon på att Gunnel skulle bjudas in. Gunnel gick dit, lite **motvilligt**, och blev förvånad när två andra jurister också kom fram och presenterade sig.
 
-– Jag vet vem du är, sa en av dem, en äldre **delägare** med grått skägg. Det är du som håller det här stället levande på nätterna.
+– Jag vet vem du är, sa en av dem, en äldre delägare med grått skägg. Det är du som håller det här stället levande på nätterna.
 
 Gunnel visste inte riktigt vad hon skulle svara. Så hon sa bara tack.
 
-Hon tänker ibland på hur lite som krävs. Ett namn. En blick som stannar. En matlåda. Det är inte stora saker. Men det är skillnaden mellan att vara en del av en plats och att bara **passera** genom den.
+Hon tänker ibland på hur lite som krävs. Ett namn. En blick som stannar. En matlåda. Det är inte stora saker. Men det är skillnaden mellan att vara en del av en plats och att bara passera genom den.
 
-Ida har fortfarande lappen. Gunnel vet det, för hon har sett den uppsatt på anslagstavlan i rum 614. Hon dammar runt den med extra **omsorg**.
+Ida har fortfarande lappen. Gunnel vet det, för hon har sett den uppsatt på anslagstavlan i rum 614. Hon dammar runt den med extra omsorg.
 ---
-intimitet = intimacy
-osynlig = invisible
-inlaga = written submission, brief (legal)
-motvilligt > motvillig = reluctantly
-passera = pass (through)
-omsorg = care
 heltäckningsmattan > heltäckningsmatta = wall-to-wall carpet
 slagfält = battlefield
+intimitet = intimacy
+inlaga = written submission, brief (legal)
+halvvägs = halfway, midway
 förskräckelse = horror, alarm
 biträdande jurist = associate lawyer
-delägare = partner (in a firm)
+insisterade > insistera = insist
+motvilligt > motvillig = reluctantly
 
 # 17
 title: Förfalskaren
 topic: Mysterium
 context: Art expert Jakob is asked to authenticate a newly discovered painting attributed to a famous Swedish nineteenth-century artist. Everything checks out, almost too well.
 ---
-Jakob Hellström hade arbetat som konstexpert på ett av Stockholms äldsta auktionshus i tjugotvå år. Han hade sett tusentals målningar passera genom sina händer. Han hade avslöjat dussintals förfalskningar och bekräftat ett antal sensationella fynd. Han var känd för sitt **omdöme** och för sin skepsis.
+Jakob Hellström hade arbetat som konstexpert på ett av Stockholms äldsta auktionshus i tjugotvå år. Han hade sett tusentals målningar passera genom sina händer. Han hade avslöjat dussintals förfalskningar och bekräftat ett antal sensationella fynd. Han var känd för sitt omdöme och för sin skepsis.
 
 Därför kände han en särskild sorts misstänksamhet när målningen kom in.
 
@@ -94,15 +92,15 @@ Säljaren var en äldre man från Malmö som påstod att målningen hade hängt 
 
 Allting stämde.
 
-Jakob gick igenom målningen med vanlig noggrannhet. **Penselföringen** var rätt, med de karakteristiska korta dragen i himlen. Färgerna var rätt. Duken var av en typ som användes vid den tiden. Han skickade prover på färgen till ett laboratorium, och de visade att pigmenten var **förenliga** med 1880-talet. Brevet granskades av en arkivarie som konstaterade att handstilen överensstämde med andra kända brev från konstnären.
+Jakob gick igenom målningen med vanlig noggrannhet. **Penselföringen** var rätt, med de karakteristiska korta dragen i himlen. Färgerna var rätt. **Duken** var av en typ som användes vid den tiden. Han skickade prover på färgen till ett laboratorium, och de visade att **pigmenten** var förenliga med 1880-talet. Brevet granskades av en arkivarie som konstaterade att handstilen överensstämde med andra kända brev från konstnären.
 
 Allting stämde. Och det var precis det som störde Jakob.
 
-– Det är för **perfekt**, sa han till sin kollega Annika. Den har varje kännetecken. Det är som om någon har gjort en checklista.
+– Det är för perfekt, sa han till sin kollega Annika. Den har varje kännetecken. Det är som om någon har gjort en checklista.
 
 Annika skrattade.
 
-– Du är **paranoid**, Jakob. Ibland är saker äkta.
+– Du är paranoid, Jakob. Ibland är saker äkta.
 
 Kanske hade hon rätt. Men Jakob kunde inte släppa det. Han tog hem målningen över helgen, något han egentligen inte fick göra, och satt med den i timmar i sin arbetsrumsbelysning.
 
@@ -124,24 +122,21 @@ Polisen kopplades in. Det visade sig att säljaren inte var någon ovetande arvi
 
 Under förhören sa konservatorn något som Jakob ofta tänker på.
 
-– Jag förfalskade aldrig konsten, sa han. Jag förfalskade bara **bevisen**. Konsten var min egen.
+– Jag förfalskade aldrig konsten, sa han. Jag förfalskade bara bevisen. Konsten var min egen.
 
 Det var en obehaglig tanke. Landskapet var faktiskt vackert. Om det inte hade burit en falsk signatur skulle det ha kunnat hänga på en vägg och glädja någon.
 
 Jakob behöll en kopia av röntgenbilden. Den hänger på hans kontor. Ett vackert landskap med en skål äpplen som spöke under ytan. Den påminner honom om att det som stämmer på alla punkter inte alltid är sant. Ibland är det bara mycket noggrant **iscensatt**.
 ---
-omdöme = judgement
-perfekt = perfect
-paranoid = paranoid
-krakelering = craquelure (crack pattern in paint)
-bevisen > bevis = evidence, proof
-iscensatt > iscensätta = stage, orchestrate
 husrum = lodging, a roof over one's head
 penselföringen > penselföring = brushwork
-förenliga > förenlig = consistent, compatible
+Duken > duk = tablecloth, cloth
+pigmenten > pigment = pigment
+krakelering = craquelure (crack pattern in paint)
 stilleben = still life
 medelmåttigt > medelmåttig = mediocre
 konservator = (art) conservator, restorer
+iscensatt > iscensätta = stage, orchestrate
 
 # 18
 title: Glaciären
@@ -182,7 +177,7 @@ Det var en karta från ett forskningsprojekt hon var med i. Den visade glaciäre
 
 Bertil tittade länge på kartan.
 
-– Så de där kalla morgnarna var inte **förgäves**, sa han.
+– Så de där kalla morgnarna var inte förgäves, sa han.
 
 – Nej, sa Alva. De var början.
 
@@ -196,7 +191,7 @@ På kvällen satt Bertil och Alva utanför stationen och såg solen sjunka bakom
 
 Bertil tänkte efter.
 
-– Ja, sa han. Men inte bara. Jag är ledsen över det som har försvunnit. Men jag är glad att någon fortsätter att mäta. Det är inte så att mätningar räddar glaciärer. Men man kan inte ta ansvar för något man inte har förstått. Och man kan inte förstå något man inte har **dokumenterat**.
+– Ja, sa han. Men inte bara. Jag är ledsen över det som har försvunnit. Men jag är glad att någon fortsätter att mäta. Det är inte så att mätningar räddar glaciärer. Men man kan inte ta ansvar för något man inte har förstått. Och man kan inte förstå något man inte har dokumenterat.
 
 Han log mot henne.
 
@@ -208,15 +203,13 @@ Alva lutade huvudet mot hans axel.
 
 Hon har behållit löftet. Hon skriver nu en avhandling om glaciärerna i Kebnekaisemassivet. På första sidan, under **tillägnan**, står det: *Till morfar, som borrade de första hålen.*
 ---
-morän = moraine
-avsmältning = melting, ablation
-referenspunkt = point of reference
-dokumenterat > dokumentera = document
 fältassistent = field assistant
 tjatigt > tjatig = tedious
 kala > kal = bare, barren
 karg = barren, bleak
-förgäves = in vain
+morän = moraine
+avsmältning = melting, ablation
+referenspunkt = point of reference
 glaciolog = glaciologist
 tillägnan = dedication (in a book)
 
@@ -239,11 +232,11 @@ Henning tittade på listan. Sedan tittade han på henne.
 
 – Du vill att jag ska säga ord, sa han.
 
-– Ja. Så att vi kan **bevara** dem.
+– Ja. Så att vi kan bevara dem.
 
 – Ord bevaras inte i en låda, sa Henning. Ord lever när någon säger dem till någon annan.
 
-Han ställde fram två koppar och började koka kaffe. Han hade ett gammalt kokkaffe som han lät stå och dra på spisen.
+Han ställde fram två koppar och började koka kaffe. Han hade ett gammalt kokkaffe som han lät stå och dra på **spisen**.
 
 – Sätt dig, sa han. Jag ska berätta om när älven frös 1947.
 
@@ -253,7 +246,7 @@ Han berättade i två timmar. Om isen som hade lagt sig på en enda natt. Om han
 
 Hon märkte också något annat. Orden på hennes lista dök upp i berättelserna, ett efter ett. Men de dök upp i sitt sammanhang, med sin rätta **betoning**, med de små tonfall som visade om något var roligt, sorgligt eller farligt. I listan hade de bara varit ord. I berättelserna var de levande.
 
-Hon kom tillbaka varje vecka i tre månader. Henning berättade om allt. Om skogsarbetet, om **flottningen** på älven, om kärleken till en flicka i grannbyn som han aldrig vågade **fria** till. Han sjöng gamla visor. Han svor på dialekt, med ett **ordförråd** som fick Maja att rodna.
+Hon kom tillbaka varje vecka i tre månader. Henning berättade om allt. Om skogsarbetet, om **flottningen** på älven, om kärleken till en flicka i grannbyn som han aldrig vågade fria till. Han sjöng gamla visor. Han svor på dialekt, med ett **ordförråd** som fick Maja att rodna.
 
 Ibland frågade hon om specifika ord. Han förklarade dem, men alltid genom en historia. Ordet för en viss sorts nyfallen snö kom med en berättelse om en älgjakt. Ordet för den särskilda tystnaden på vintern före gryningen kom med minnet av hans mor som stod och eldade i spisen.
 
@@ -277,18 +270,16 @@ Men Maja gjorde också något annat. Hon klippte ihop några av Hennings bästa 
 
 Hon har börjat lära sig dialekten med hjälp av inspelningarna. Hon säger att det går långsamt. Men hon säger också att hon pratar den med sin lilla son, varje kväll vid **nattningen**.
 
-Maja tänker på det ibland. Henning sa att ord inte lever i en låda. Kanske hade han rätt. Men ibland kan en låda vara ett **frö**.
+Maja tänker på det ibland. Henning sa att ord inte lever i en låda. Kanske hade han rätt. Men ibland kan en låda vara ett frö.
 ---
 dialektdöd = dialect death
-bevara = preserve
-betoning = stress, emphasis
-ordförråd = vocabulary
-rikssvenska = standard Swedish
-frö = seed
 bygdemålen > bygdemål = local dialect
 tätort = town, built-up area
+spisen > spis = stove, cooker
+betoning = stress, emphasis
 flottningen > flottning = timber floating
-fria = propose (marriage)
+ordförråd = vocabulary
+rikssvenska = standard Swedish
 nattningen > nattning = putting (a child) to bed
 
 # 20
@@ -298,21 +289,21 @@ context: Writer Fredrik earns his living secretly writing memoirs for celebritie
 ---
 Fredrik hade skrivit elva böcker. Nio av dem hade sålts i över hundra tusen exemplar. Två hade toppat bästsäljarlistorna. Hans namn stod inte på någon av dem.
 
-Han var **spökskrivare**. Han skrev memoarer åt kändisar: idrottsstjärnor, programledare, en och annan politiker. De pratade, han lyssnade och skrev. När boken kom ut stod deras namn på omslaget och deras ansikte på affischerna. I bästa fall stod hans namn i liten stil på sidan med tack, under rubriken ”Ett särskilt tack till”. Oftast inte ens där.
+Han var **spökskrivare**. Han skrev **memoarer** åt kändisar: idrottsstjärnor, programledare, en och annan politiker. De pratade, han lyssnade och skrev. När boken kom ut stod deras namn på omslaget och deras ansikte på **affischerna**. I bästa fall stod hans namn i liten stil på sidan med tack, under rubriken ”Ett särskilt tack till”. Oftast inte ens där.
 
-Han hade vant sig. Det var ett bra jobb, det betalade bra och han var duktig på det. Han hade en ovanlig förmåga att fånga människors röster. Läsarna trodde verkligen att det var kändisarna själva som skrev. Det var, tänkte han, hans yrkesstolthet: att vara helt **osynlig** i sin egen text.
+Han hade vant sig. Det var ett bra jobb, det betalade bra och han var duktig på det. Han hade en ovanlig förmåga att fånga människors röster. Läsarna trodde verkligen att det var kändisarna själva som skrev. Det var, tänkte han, hans **yrkesstolthet**: att vara helt osynlig i sin egen text.
 
 Hans senaste uppdrag var en av de största hittills. Daniel, en före detta landslagsfotbollsspelare som nu var expertkommentator på tv, ville skriva sin självbiografi. Förlaget hade betalat ett stort **förskott**. Daniel hade ett tydligt önskemål om bokens tema.
 
 – Den ska handla om ärlighet, sa han vid deras första möte. Om att våga vara sig själv. Om att inte låtsas.
 
-Fredrik antecknade. Han såg ingen **ironi** i det just då.
+Fredrik antecknade. Han såg ingen ironi i det just då.
 
-De träffades två gånger i veckan i fyra månader. Daniel var en bra berättare. Han berättade om uppväxten i en förort till Malmö, om sin stränga far, om **genombrottet** som artonåring och om skadan som tog slut på karriären. Han berättade om depression efter karriären och om hur han hade tagit sig ur den. Det var bra material. Fredrik skrev och skrev.
+De träffades två gånger i veckan i fyra månader. Daniel var en bra berättare. Han berättade om uppväxten i en förort till Malmö, om sin stränga far, om genombrottet som artonåring och om skadan som tog slut på karriären. Han berättade om depression efter karriären och om hur han hade tagit sig ur den. Det var bra material. Fredrik skrev och skrev.
 
 Men någonstans på vägen började Fredrik känna ett **obehag**.
 
-Det var inte att Daniel ljög. Det gjorde han inte, så vitt Fredrik visste. Det var att boken, som skulle handla om att inte låtsas, byggde på en enorm låtsas. Daniel hade aldrig skrivit en mening av den. Han hade inte ens läst hela **manuset**. Han bläddrade igenom kapitlen och sa ”snyggt” och ”det låter som jag”.
+Det var inte att Daniel ljög. Det gjorde han inte, så vitt Fredrik visste. Det var att boken, som skulle handla om att inte låtsas, byggde på en enorm låtsas. Daniel hade aldrig skrivit en mening av den. Han hade inte ens läst hela manuset. Han bläddrade igenom kapitlen och sa ”snyggt” och ”det låter som jag”.
 
 Det var just det som störde Fredrik. Det lät som Daniel. Fredrik hade gjort det för bra.
 
@@ -334,7 +325,7 @@ Daniel var tyst. Han rörde i sitt kaffe.
 
 – Det är en bok om ärlighet, fortsatte Fredrik. Jag tycker bara att det blir lite konstigt om den börjar med en lögn.
 
-Det var en risk att säga det. Daniel kunde bli arg. Förlaget kunde bli arg. Fredrik kunde förlora både uppdraget och sitt rykte som diskret spökskrivare.
+Det var en risk att säga det. Daniel kunde bli arg. Förlaget kunde bli arg. Fredrik kunde förlora både uppdraget och sitt rykte som **diskret** spökskrivare.
 
 Men Daniel blev inte arg. Han satt länge och tittade ut över vattnet.
 
@@ -352,15 +343,14 @@ Boken sålde bättre än någon av Fredriks tidigare. Recensenterna lyfte särsk
 
 Fredrik har tagit på sig nya uppdrag sedan dess. Han är fortfarande diskret om mycket. Men han har infört en ny regel. Han tar bara uppdrag där hans namn står med, åtminstone på titelsidan.
 
-– Jag vill inte längre vara ett spöke, säger han när folk frågar. Det visade sig att det var mer **ensamt** än jag trodde.
+– Jag vill inte längre vara ett spöke, säger han när folk frågar. Det visade sig att det var mer ensamt än jag trodde.
 ---
 spökskrivare = ghostwriter
-osynlig = invisible
-ironi = irony
-obehag = unease, discomfort
-förta = diminish, take away from
-ensamt > ensam = lonely
+memoarer = memoirs
+affischerna > affisch = poster
+yrkesstolthet = professional pride
 förskott = advance (payment)
-genombrottet > genombrott = breakthrough
-manuset > manus = manuscript
+obehag = unease, discomfort
+diskret = discreet
+förta = diminish, take away from
 förordet > förord = foreword, preface

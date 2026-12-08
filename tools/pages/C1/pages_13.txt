@@ -5,7 +5,7 @@ context: In Småland's "Kingdom of Crystal", one of the last old glassworks is c
 ---
 Glasbruket hade funnits i byn sedan 1871. Det hade en gång sysselsatt tvåhundra personer. Nu var de nio. Och om en månad skulle de vara noll.
 
-Bengt hade börjat på bruket när han var femton. Det var 1972. Han hade börjat som **springpojke**, burit glas och sopat golv. Sedan hade han fått lära sig att blåsa. Det hade tagit honom tio år att bli **mästare**, den som leder ett lag runt ugnen och gör de svåraste momenten. Han hade blåst glas i över femtio år. Hans skålar och vaser stod på museer i Stockholm, New York och Tokyo.
+Bengt hade börjat på bruket när han var femton. Det var 1972. Han hade börjat som **springpojke**, burit glas och sopat golv. Sedan hade han fått lära sig att blåsa. Det hade tagit honom tio år att bli mästare, den som leder ett lag runt ugnen och gör de svåraste momenten. Han hade blåst glas i över femtio år. Hans skålar och vaser stod på museer i Stockholm, New York och Tokyo.
 
 Nu skulle bruket stänga. Ägarna, ett internationellt designföretag, hade flyttat produktionen till en fabrik i Östeuropa där kostnaderna var lägre. Det var en logisk affär. Det var också slutet på något som hade funnits i byn i hundrafemtio år.
 
@@ -55,19 +55,17 @@ Nu har Sanna en liten **glashytta** med tre anställda. Hon säljer sina verk p�
 
 Bengt kommer fortfarande förbi ibland. Han står i hörnet och tittar. Han säger inte så mycket. Men när lärlingen blåser och glaset ger efter, ser Sanna att Bengt ler.
 
-Hans skål står i fönstret i hyttan. Solen lyser igenom den varje eftermiddag. Sanna säger att det är det viktigaste föremålet hon äger. Inte för att det är vackert, fast det är det. Utan för att det är ett **arv**.
+Hans skål står i fönstret i hyttan. Solen lyser igenom den varje eftermiddag. Sanna säger att det är det viktigaste föremålet hon äger. Inte för att det är vackert, fast det är det. Utan för att det är ett arv.
 ---
-mästare = master (craftsman)
-hantverk = craft, handicraft
-glashytta = (small) glassworks
-arv = inheritance, legacy
 springpojke = errand boy
-konsthantverksutbildning = arts and crafts training
 lärling = apprentice
+konsthantverksutbildning = arts and crafts training
 pipa = blowpipe (also: pipe)
+hantverk = craft, handicraft
 glödande = glowing, red-hot
 hyttan > hytta = glassworks (furnace hall)
 slocknande = dying out, fading
+glashytta = (small) glassworks
 
 # 62
 title: Sommarpratet
@@ -78,9 +76,9 @@ När telefonen ringde trodde Göran först att det var ett skämt.
 
 – Det här är Sveriges Radio, sa en vänlig kvinnoröst. Vi undrar om du skulle vilja vara **sommarvärd** i P1 i år.
 
-Göran var **vaktmästare** på en mellanstadieskola i Skövde. Han var femtioåtta år. Han hade aldrig gjort något som kunde kallas offentligt. Han lagade toaletter, bytte **glödlampor**, **skottade** snö och hade ett litet rum i källaren där barnen kom ner när de var ledsna, för det visste alla att man kunde göra hos Göran.
+Göran var **vaktmästare** på en mellanstadieskola i Skövde. Han var femtioåtta år. Han hade aldrig gjort något som kunde kallas offentligt. Han lagade toaletter, bytte **glödlampor**, skottade snö och hade ett litet rum i källaren där barnen kom ner när de var ledsna, för det visste alla att man kunde göra hos Göran.
 
-*Sommar i P1* var ett av de mest kända radioprogrammen i Sverige. Det hade sänts sedan 1959. Varje sommardag fick en person, oftast en känd skådespelare, författare eller idrottsstjärna, prata om sitt liv i en och en halv timme och välja musik. Miljontals människor lyssnade. Att bli inbjuden var en stor **ära**.
+*Sommar i P1* var ett av de mest kända radioprogrammen i Sverige. Det hade sänts sedan 1959. Varje sommardag fick en person, oftast en känd skådespelare, författare eller idrottsstjärna, prata om sitt liv i en och en halv timme och välja musik. Miljontals människor lyssnade. Att bli inbjuden var en stor ära.
 
 – Varför jag? frågade Göran.
 
@@ -90,13 +88,13 @@ Göran sa att han behövde tänka på saken.
 
 Han tänkte i tre dagar. Han var rädd. Han var inte van vid att prata om sig själv. Och han tyckte inte att hans liv var särskilt intressant. Han hade vuxit upp på en gård utanför Tidaholm, gått i yrkesskola, jobbat på en fabrik i tjugo år och sedan blivit vaktmästare. Han var gift, hade två vuxna barn och en hund. Vad fanns det att berätta?
 
-Det var hans fru som **övertalade** honom.
+Det var hans fru som övertalade honom.
 
 – Det är inte för att ditt liv är ovanligt, sa hon. Det är för att det är vanligt. Folk behöver höra att vanliga liv också är värda att berätta.
 
 Han tackade ja.
 
-Att skriva **manuset** var det svåraste han hade gjort. Han satt vid köksbordet varje kväll i två månader. Han skrev och strök och skrev igen. Han försökte vara rolig, men det lät tillgjort. Han försökte vara djup, men det lät **pretentiöst**. Han försökte skriva som de kända sommarvärdarna han hade lyssnat på, men det lät inte som han.
+Att skriva manuset var det svåraste han hade gjort. Han satt vid köksbordet varje kväll i två månader. Han skrev och strök och skrev igen. Han försökte vara rolig, men det lät **tillgjort**. Han försökte vara djup, men det lät pretentiöst. Han försökte skriva som de kända sommarvärdarna han hade lyssnat på, men det lät inte som han.
 
 En producent från radion, en ung man som hette Elias, hjälpte honom. De pratade i telefon flera gånger i veckan.
 
@@ -104,19 +102,19 @@ En producent från radion, en ung man som hette Elias, hjälpte honom. De pratad
 
 Göran förstod. Han började om från början. Den här gången skrev han som han pratade.
 
-Han berättade om sin pappa, som hade varit bonde och aldrig sagt att han älskade sina barn, men som gick ut i snöstormen för att hämta Göran när skolbussen hade fastnat. Han berättade om åren på fabriken, om kamraterna, om dagen då fabriken lades ner och han satt i bilen på parkeringen och grät. Han berättade om hur han hade blivit vaktmästare nästan av en slump, och om hur han hade upptäckt att han tyckte om barn mer än han trodde.
+Han berättade om sin pappa, som hade varit bonde och aldrig sagt att han älskade sina barn, men som gick ut i snöstormen för att hämta Göran när skolbussen hade fastnat. Han berättade om åren på fabriken, om kamraterna, om dagen då fabriken lades ner och han satt i bilen på **parkeringen** och grät. Han berättade om hur han hade blivit vaktmästare nästan av en slump, och om hur han hade upptäckt att han tyckte om barn mer än han trodde.
 
 Han berättade om alla barn som hade kommit ner till hans rum under tjugo år. Inte deras namn, det var de som skulle få berätta sina egna historier. Men om vad de hade lärt honom. Att man inte alltid behöver säga något för att hjälpa. Att ibland räcker det att laga en cykel tillsammans.
 
 Han valde musik som han tyckte om: dansband, lite Evert Taube, en låt av Kent som hans dotter hade spelat i tonåren och som han hade lärt sig att älska.
 
-Han spelade in programmet i Göteborg en dag i juni. Han var så nervös att han nästan inte kunde prata. Men Elias satt på andra sidan glaset och nickade, och efter några minuter glömde Göran mikrofonen.
+Han spelade in programmet i Göteborg en dag i juni. Han var så nervös att han nästan inte kunde prata. Men Elias satt på andra sidan glaset och nickade, och efter några minuter glömde Göran **mikrofonen**.
 
 Programmet sändes en tisdag i juli.
 
-Göran lyssnade inte själv. Han satt i trädgården och skötte om sina tomater. Han kunde inte **förmå sig** att höra sin egen röst.
+Göran lyssnade inte själv. Han satt i trädgården och skötte om sina **tomater**. Han kunde inte **förmå sig** att höra sin egen röst.
 
-Det var först på kvällen, när han tittade på sin telefon, som han förstod vad som hade hänt. Han hade fått hundratals meddelanden. Från gamla vänner, från före detta elever, från helt främmande människor. Många var från vaktmästare, städare, **lokalvårdare**, undersköterskor och andra som också gjorde osynliga jobb. *Tack för att du berättade vår historia*, skrev en. *Jag har aldrig hört någon säga det förut.*
+Det var först på kvällen, när han tittade på sin telefon, som han förstod vad som hade hänt. Han hade fått hundratals meddelanden. Från gamla vänner, från före detta elever, från helt främmande människor. Många var från vaktmästare, städare, lokalvårdare, undersköterskor och andra som också gjorde osynliga jobb. *Tack för att du berättade vår historia*, skrev en. *Jag har aldrig hört någon säga det förut.*
 
 Det kom också ett mejl från flickan som hade skrivit brevet. Hon var nu tjugotvå och pluggade till lärare.
 
@@ -124,31 +122,29 @@ Det kom också ett mejl från flickan som hade skrivit brevet. Hon var nu tjugot
 
 Göran är fortfarande vaktmästare. Han säger att ingenting har förändrats. Men hans fru säger att han går lite rakare i ryggen. Och barnen på skolan kallar honom fortfarande Göran. Fast numera säger de det med ett annat tonfall. Som om de visste något om honom som de inte visste förut.
 ---
-ära = honour
-manuset > manus = script
-pretentiöst > pretentiös = pretentious
+sommarvärd = host of Sommar i P1
 vaktmästare = caretaker, janitor
 glödlampor > glödlampa = light bulb
-skottade > skotta = shovel (snow)
-sommarvärd = host of Sommar i P1
-övertalade > övertala = persuade
+tillgjort > tillgjord = affected, artificial
+parkeringen > parkering = parking
+mikrofonen > mikrofon = microphone
+tomater > tomat = tomato
 förmå sig = bring oneself (to do something)
-lokalvårdare = cleaner (official term)
 
 # 63
 title: Pendlarparet
 topic: Kärlek
 context: Hanna lives in Stockholm and Daniel in Gothenburg. For three years they have met on weekends and spent hours on trains. Now one of them must decide whether to move.
 ---
-De hade träffats på ett tåg. Det var ironiskt nog det som gjorde det så svårt.
+De hade träffats på ett tåg. Det var **ironiskt** nog det som gjorde det så svårt.
 
-Hanna hade varit på väg hem till Stockholm efter en konferens i Göteborg. Daniel hade varit på väg till Stockholm för att hälsa på sin bror. Tåget hade stått stilla i Hallsberg i två timmar på grund av ett **signalfel**. De hade börjat prata i **bistrovagnen**. När tåget äntligen kom fram till Stockholm hade de redan bestämt att ses igen.
+Hanna hade varit på väg hem till Stockholm efter en konferens i Göteborg. Daniel hade varit på väg till Stockholm för att hälsa på sin bror. Tåget hade stått stilla i Hallsberg i två timmar på grund av ett signalfel. De hade börjat prata i **bistrovagnen**. När tåget äntligen kom fram till Stockholm hade de redan bestämt att ses igen.
 
-Det var tre år sedan. Sedan dess hade de varit ett **distansförhållande**.
+Det var tre år sedan. Sedan dess hade de varit ett distansförhållande.
 
 Det fungerade, på sitt sätt. De sågs varannan helg, ibland oftare. Varannan gång åkte Hanna till Göteborg, varannan gång åkte Daniel till Stockholm. Det tog tre timmar med snabbtåget när allt gick som det skulle. Det gjorde det inte alltid.
 
-De hade lärt sig allt om svenska järnvägar. De visste vilka **avgångar** som oftast var försenade och vilka vagnar som hade bäst **eluttag**. De visste att man skulle undvika fredagar efter klockan tre. De hade en gemensam app där de räknade hur många timmar de hade spenderat på tåg. Efter tre år var det över sexhundra.
+De hade lärt sig allt om svenska järnvägar. De visste vilka **avgångar** som oftast var **försenade** och vilka vagnar som hade bäst **eluttag**. De visste att man skulle **undvika** fredagar efter klockan tre. De hade en gemensam app där de räknade hur många timmar de hade spenderat på tåg. Efter tre år var det över sexhundra.
 
 – Det är som en heltidstjänst i fyra månader, sa Daniel en gång.
 
@@ -162,7 +158,7 @@ Hanna var trettiofyra. Daniel var trettiosex. De hade börjat prata om barn. Och
 
 Problemet var att ingen av dem ville.
 
-Hanna var jurist på en stor byrå i Stockholm. Hon hade jobbat hårt för att bli **delägare**, och det var nära nu. Hennes familj bodde i Stockholm. Hennes vänner bodde där. Hon älskade staden, med dess vatten, dess tunnelbana och dess tempo.
+Hanna var jurist på en stor byrå i Stockholm. Hon hade jobbat hårt för att bli delägare, och det var nära nu. Hennes familj bodde i Stockholm. Hennes vänner bodde där. Hon älskade staden, med dess vatten, dess tunnelbana och dess tempo.
 
 Daniel var lärare på ett gymnasium i Göteborg. Han var född och uppvuxen i staden. Han hade sina föräldrar, sina syskon och sitt fotbollslag där. Han hade sin båt i skärgården. Han tyckte att Stockholm var stressigt, dyrt och lite **högfärdigt**.
 
@@ -186,30 +182,29 @@ Mormor lyssnade. Sedan sa hon något som de båda kom ihåg.
 
 De gick hem och tänkte på det.
 
-För första gången slutade de prata om vem som skulle **offra** mest. I stället började de prata om vad de ville ha. Ett hus med trädgård. Närhet till natur och vatten. Barn som kunde växa upp nära sina far- och morföräldrar. Ett liv där ingen av dem behövde **pendla** tre timmar för att se de människor de älskade.
+För första gången slutade de prata om vem som skulle offra mest. I stället började de prata om vad de ville ha. Ett hus med trädgård. Närhet till natur och vatten. Barn som kunde växa upp nära sina far- och morföräldrar. Ett liv där ingen av dem behövde **pendla** tre timmar för att se de människor de älskade.
 
 De insåg att svaret inte var Stockholm. Det var inte heller Göteborg.
 
-De flyttade till Örebro. Det låg ungefär mittemellan. Det tog två timmar till Stockholm och tre till Göteborg. Hanna fick ett jobb på en byrå där, mindre prestigefyllt men med kortare arbetsdagar. Daniel fick en tjänst på ett gymnasium. De köpte ett hus med trädgård nära en sjö.
+De flyttade till Örebro. Det låg ungefär mittemellan. Det tog två timmar till Stockholm och tre till Göteborg. Hanna fick ett jobb på en byrå där, mindre **prestigefyllt** men med kortare arbetsdagar. Daniel fick en tjänst på ett gymnasium. De köpte ett hus med trädgård nära en sjö.
 
 Folk förstod inte. Örebro? Varför Örebro?
 
-– För att det var ett **gemensamt** val, sa Hanna. Ingen av oss fick vinna. Därför vann vi båda.
+– För att det var ett gemensamt val, sa Hanna. Ingen av oss fick vinna. Därför vann vi båda.
 
 De har två barn nu. De åker till Stockholm och Göteborg ungefär lika ofta för att träffa familjen. De tar fortfarande tåget. Hanna säger att det känns annorlunda nu. Förr åkte de tåg för att komma till varandra. Nu åker de tåg tillsammans.
 
 Appen med alla timmar har de kvar. Siffran står still på 623. Daniel säger att det är det bästa han har investerat sin tid i.
 ---
-distansförhållande = long-distance relationship
-högfärdigt > högfärdig = stuck-up, arrogant
-offra = sacrifice
-gemensamt > gemensam = joint, shared
-signalfel = signal failure
+ironiskt > ironisk = ironic
 bistrovagnen > bistrovagn = buffet car
 avgångar > avgång = departure
+försenade > försena = delay
 eluttag = power socket
-delägare = partner (in a firm)
+undvika = avoid
+högfärdigt > högfärdig = stuck-up, arrogant
 pendla = commute
+prestigefyllt > prestigefylld = prestigious
 
 # 64
 title: Domaren
@@ -228,7 +223,7 @@ Det blev **tumult** vid **sidlinjen**.
 
 En pappa i det anfallande lagets publik började skrika. Han kallade henne inkompetent. Han sa att hon inte borde få döma. Han sa att en tjej inte förstod fotboll. En annan förälder hängde på. Sedan en till. De skrek **glåpord** som Elsa aldrig hade hört från vuxna förut. Någon kastade en vattenflaska in på planen.
 
-Elsa stod mitt på planen och kände hur hon började darra. Hon försökte låta bli att visa det. Hon blåste slutsignalen och gick snabbt mot **omklädningsrummet**. Hon låste dörren och grät.
+Elsa stod mitt på planen och kände hur hon började **darra**. Hon försökte låta bli att visa det. Hon blåste slutsignalen och gick snabbt mot omklädningsrummet. Hon låste dörren och grät.
 
 Det var tränaren för det andra laget, en kvinna som hette Linda, som knackade på.
 
@@ -246,7 +241,7 @@ Elsa åkte hem och berättade för sin mamma. Hennes mamma blev rasande. Hon vil
 
 Men Linda ringde föreningen.
 
-Det visade sig att Elsa inte var ensam. Föreningen hade haft svårt att rekrytera unga domare i flera år. De som började slutade ofta efter en säsong. När föreningen gjorde en enkät visade det sig att nästan alla hade blivit utsatta för **trakasserier** från föräldrar eller ledare. Många av de unga kvinnliga domarna hade fått höra att de inte förstod fotboll för att de var tjejer.
+Det visade sig att Elsa inte var ensam. Föreningen hade haft svårt att rekrytera unga domare i flera år. De som började slutade ofta efter en säsong. När föreningen gjorde en enkät visade det sig att nästan alla hade blivit utsatta för trakasserier från föräldrar eller ledare. Många av de unga kvinnliga domarna hade fått höra att de inte förstod fotboll för att de var tjejer.
 
 Det var ett problem som fanns i hela landet. Svenska Fotbollförbundet hade **larmat** om det i flera år. Utan domare blev det inga matcher. Och utan unga domare skulle det inte finnas några domare alls i framtiden.
 
@@ -276,14 +271,13 @@ Hon är tjugo nu. Hon dömer i division två för damer och har som mål att en 
 
 Linda är fortfarande tränare. Hon ser ibland Elsa döma. Hon står alltid vid sidlinjen och applåderar när Elsa blåser av en offside.
 ---
-glåpord = taunts, verbal abuse
-trakasserier > trakasseri = harassment
-uppförandekod = code of conduct
 anfallaren > anfallare = forward, striker
-sidlinjen > sidlinje = touchline, sideline
 tumult = uproar
-omklädningsrummet > omklädningsrum = changing room
+sidlinjen > sidlinje = touchline, sideline
+glåpord = taunts, verbal abuse
+darra = tremble, shake
 larmat > larma = raise the alarm
+uppförandekod = code of conduct
 matchvärd = match host, steward
 defensiven > på defensiven = on the defensive
 
@@ -294,7 +288,7 @@ context: Fourteen-year-old Alva gets a drum kit for her birthday. Her new neighb
 ---
 Alva hade önskat sig ett trumset i tre år. Hennes föräldrar hade sagt nej varje gång. De bodde i en lägenhet i ett hyreshus i Linköping. Väggarna var tunna. Grannarna skulle bli galna.
 
-Till hennes fjortonårsdag fick hon det ändå. Hennes mormor, som tyckte att barn skulle få följa sina drömmar, hade betalat. Det var ett **begagnat** elektroniskt trumset med dämpade plattor och hörlurar. Det skulle, enligt säljaren, vara nästan ljudlöst.
+Till hennes fjortonårsdag fick hon det ändå. Hennes mormor, som tyckte att barn skulle få följa sina drömmar, hade betalat. Det var ett begagnat elektroniskt trumset med dämpade plattor och hörlurar. Det skulle, enligt säljaren, vara nästan ljudlöst.
 
 Det var det inte.
 
@@ -302,7 +296,7 @@ Bastrumman, även om den var elektronisk, hade en pedal som slog mot en platta. 
 
 Tre dagar efter födelsedagen ringde det på dörren.
 
-Utanför stod en gammal man. Han var kanske åttio, med vitt skägg, en sliten kofta och ett uttryck som tydligt sa att han var **missnöjd**. Han presenterade sig som Ivar och bodde på våningen under.
+Utanför stod en gammal man. Han var kanske åttio, med vitt skägg, en sliten kofta och ett uttryck som tydligt sa att han var missnöjd. Han presenterade sig som Ivar och bodde på våningen under.
 
 – Det dunkar, sa han. Varje dag. Mellan fyra och sex.
 
@@ -368,14 +362,12 @@ När hon frågade honom varför han till slut hade bestämt sig för att lära h
 
 – Du rusade i refrängerna, sa han. Det kunde jag inte stå ut med.
 ---
-missnöjd = dissatisfied, displeased
-fenomenal = phenomenal
-begagnat > begagnad = second-hand, used
 dovt > dov = dull, muffled
 fortplantade > fortplanta sig = propagate, travel (sound)
 muttrade > muttra = mutter
 förtvivlad = desperate, in despair
 metronomen > metronom = metronome
+fenomenal = phenomenal
 rostigt > rostig = rusty
 virvlar > virvel = (drum) roll
 ärg = verdigris, patina

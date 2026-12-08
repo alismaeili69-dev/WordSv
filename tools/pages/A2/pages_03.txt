@@ -3,9 +3,9 @@ title: Kräftskivan
 topic: Säsonger
 context: In August, Swedes have crayfish parties with paper hats, funny songs and a lot of noise. Mei from China goes to her first one.
 ---
-I augusti fick Mei en **inbjudan** från sin kollega Petra. Det stod: *Kräftskiva hos mig på lördag! Ta med dig något att dricka och glatt humör!*
+I augusti fick Mei en inbjudan från sin kollega Petra. Det stod: *Kräftskiva hos mig på lördag! Ta med dig något att dricka och glatt humör!*
 
-Mei visste inte vad en kräftskiva var. Hon googlade. Hon fick veta att svenskar äter **kräftor** i augusti. Små röda djur som ser ut som hummer, fast mindre. Man äter dem kalla. Med händerna.
+Mei visste inte vad en **kräftskiva** var. Hon googlade. Hon fick veta att svenskar äter **kräftor** i augusti. Små röda djur som ser ut som hummer, fast mindre. Man äter dem kalla. Med händerna.
 
 På lördagen kom hon till Petras trädgård i Lerum. Där hängde lyktor i träden. De var runda och såg ut som månar med ansikten. På bordet låg det kräftor på stora fat. Hundratals.
 
@@ -17,13 +17,13 @@ Mei satte sig. Hon tittade på kräftan på sin tallrik. Den tittade tillbaka p�
 
 – Hur äter man den? frågade hon.
 
-En man bredvid henne visade. Han bröt av huvudet. Han **sög** på det. Det lät högt. Sedan öppnade han stjärten och tog ut köttet.
+En man bredvid henne visade. Han bröt av huvudet. Han sög på det. Det lät högt. Sedan öppnade han stjärten och tog ut köttet.
 
 – Man ska suga, sa han. Det är det bästa.
 
-Mei försökte. Det var svårt. Kräftan sprutade vatten på hennes blus. Alla skrattade, men det var ett snällt skratt.
+Mei försökte. Det var svårt. Kräftan sprutade vatten på hennes blus. Alla **skrattade**, men det var ett snällt skratt.
 
-Sedan började de sjunga. Någon hade ett papper med sånger. De sjöng korta, roliga sånger och skålade efter varje sång. Mei förstod inte orden. Men hon förstod **stämningen**.
+Sedan började de **sjunga**. Någon hade ett papper med **sånger**. De sjöng korta, roliga sånger och skålade efter varje sång. Mei förstod inte orden. Men hon förstod **stämningen**.
 
 Efter en timme kunde hon äta kräftor lika snabbt som de andra. Hennes händer var kladdiga och luktade dill. Hon hade sjungit tio sånger. Hon hade skrattat mer än hon hade gjort på hela året.
 
@@ -35,33 +35,34 @@ Petra kom fram till henne.
 
 Petra skrattade så mycket att hon tappade sin hatt.
 
-När Mei kom hem lade hon pappershatten på hyllan. Den ligger kvar där. Nästa år ska hon ha en egen **kräftskiva**. Hon har redan börjat öva på sångerna.
+När Mei kom hem lade hon pappershatten på hyllan. Den ligger kvar där. Nästa år ska hon ha en egen kräftskiva. Hon har redan börjat öva på sångerna.
 ---
-inbjudan = invitation
+kräftskiva = crayfish party
 kräftor > kräfta = crayfish
-sög > suga = suck
+skrattade > skratta = laugh
+sjunga = sing
+sånger > sång = song
 stämningen > stämning = atmosphere, mood
 tysta > tyst = quiet
-kräftskiva = crayfish party
 
 # 17
 title: Mobilerna i skolan
 topic: Studier
 context: A school in Gävle decides that students must hand in their phones every morning. Thirteen-year-old Ella thinks it is the worst idea ever.
 ---
-En måndag i augusti sa rektorn något som fick hela skolan att protestera.
+En måndag i augusti sa rektorn något som fick hela skolan att **protestera**.
 
-– Från och med i dag, sa han, lämnar alla elever in sina **mobiler** på morgonen. Ni får dem tillbaka när skolan slutar.
+– Från och med i dag, sa han, lämnar alla elever in sina mobiler på morgonen. Ni får dem tillbaka när skolan slutar.
 
-Ella satt på sin plats i aulan och kunde inte tro det. Hela dagen utan telefon? Det var omöjligt. Hur skulle hon prata med sina kompisar? Hur skulle hon veta vad som hände?
+Ella satt på sin plats i aulan och kunde inte tro det. Hela dagen utan **telefon**? Det var omöjligt. Hur skulle hon prata med sina kompisar? Hur skulle hon veta vad som hände?
 
-– Det är **orättvist**, sa hon till sin kompis Nora.
+– Det är orättvist, sa hon till sin kompis Nora.
 
 – Det är som fängelse, sa Nora.
 
 På morgonen lade alla sina telefoner i ett skåp i klassrummet. Läraren låste skåpet. Ella kände sig naken.
 
-Första rasten visste ingen vad de skulle göra. Alla stod på skolgården och tittade på varandra. Det var tyst. Det var konstigt.
+Första rasten visste ingen vad de skulle göra. Alla stod på **skolgården** och tittade på varandra. Det var tyst. Det var konstigt.
 
 Sedan tog någon fram en fotboll. Några började spela. Några satte sig på bänken och pratade. Två killar spelade kort.
 
@@ -89,8 +90,9 @@ Journalisten skrev ner det. Det blev rubriken i tidningen.
 
 Ella skulle aldrig säga det till rektorn. Men hon lämnar in sin telefon utan att **klaga** nu.
 ---
-mobiler > mobil = mobile phone
-orättvist > orättvis = unfair
+protestera = protest
+telefon = phone
+skolgården > skolgård = schoolyard
 brännboll = Swedish bat-and-ball game (like rounders)
 koncentrera = concentrate
 förbudet > förbud = ban
@@ -105,9 +107,9 @@ Theo var hos morfar i Västerås under sportlovet. Han hade **tråkigt**. Morfar
 
 – Kom, sa morfar en dag. Jag ska visa dig något.
 
-De gick ut i **garaget**. Det var fullt av saker. Verktyg, gamla lampor, lådor med tidningar. Längst in, under en filt, stod en cykel.
+De gick ut i garaget. Det var fullt av saker. Verktyg, gamla lampor, lådor med tidningar. Längst in, under en filt, stod en **cykel**.
 
-Den var gammal och rostig. Däcken var platta. Kedjan var borta. Men man kunde se att den hade varit fin en gång. Den var blå och hade en lampa fram.
+Den var gammal och rostig. Däcken var platta. Kedjan var borta. Men man kunde se att den hade varit fin en gång. Den var **blå** och hade en lampa fram.
 
 – Den här köpte jag när jag var sexton, sa morfar. 1966. Jag sparade pengar i ett år.
 
@@ -115,7 +117,7 @@ Den var gammal och rostig. Däcken var platta. Kedjan var borta. Men man kunde s
 
 Morfar ryckte på axlarna.
 
-– Jag har tänkt laga den i trettio år, sa han. Men det har aldrig blivit av.
+– Jag har tänkt **laga** den i trettio år, sa han. Men det har aldrig blivit av.
 
 Theo tittade på cykeln. Sedan tittade han på morfar.
 
@@ -129,7 +131,7 @@ Under arbetet pratade de. Morfar berättade om när han var ung. Om flickan som 
 
 – Tre mil? sa Theo. Varje lördag?
 
-– Hon var **värd** det, sa morfar.
+– Hon var värd det, sa morfar.
 
 På fredagen målade de cykeln. Blå, som förut. På lördagen var den klar.
 
@@ -146,9 +148,10 @@ Theo cyklar på den varje dag till skolan. Folk frågar ofta var han har köpt d
 – Den är ett **arv**, säger Theo.
 ---
 tråkigt > tråkig = boring (ha tråkigt = be bored)
-garaget > garage = garage
+cykel = bicycle, cycle
+blå = blue
+laga = cook; repair
 rosten > rost = rust
-värd = worth
 vinglade > vingla = wobble
 arv = inheritance, heirloom
 
@@ -157,19 +160,19 @@ title: Brutet ben
 topic: Hälsa
 context: Twenty-year-old Kevin breaks his leg playing football. For six weeks he can't do anything he likes.
 ---
-Det hände i den sista matchen före sommaren. Kevin sprang efter bollen. En försvarare kom från sidan. De krockade. Kevin föll och hörde ett ljud som han aldrig skulle glömma.
+Det hände i den sista matchen före sommaren. Kevin sprang efter **bollen**. En försvarare kom från sidan. De krockade. Kevin föll och hörde ett ljud som han aldrig skulle glömma.
 
 Krack.
 
-På sjukhuset tog de **röntgen**. Benet var brutet på två ställen.
+På sjukhuset tog de **röntgen**. **Benet** var brutet på två ställen.
 
-– Sex veckor med gips, sa läkaren. Ingen fotboll på tre månader.
+– Sex veckor med gips, sa läkaren. Ingen **fotboll** på tre månader.
 
 Kevin var tjugo år. Fotboll var hela hans liv. Han tränade fem dagar i veckan. Nu kunde han inte ens gå till kylskåpet utan **kryckor**.
 
 Den första veckan var hemsk. Han låg i soffan och spelade tv-spel. Han var sur på alla. Hans mamma tog med mat till honom. Han sa knappt tack.
 
-Den andra veckan var han ännu mer **uttråkad**. Han hade spelat alla spel. Han hade sett alla serier.
+Den andra veckan var han ännu mer uttråkad. Han hade spelat alla spel. Han hade sett alla serier.
 
 Hans lillasyster Amira var tolv. Hon kom in i hans rum en dag med ett schackbräde.
 
@@ -181,7 +184,7 @@ Hans lillasyster Amira var tolv. Hon kom in i hans rum en dag med ett schackbrä
 
 Hon hade rätt. Han lärde sig.
 
-Amira var mycket bra. Hon spelade i en klubb. Hon vann tio gånger i rad. Kevin blev irriterad. Sedan blev han **envis**. Han tittade på videor på nätet om schack. Han läste en bok. Han spelade mot datorn på nätterna.
+Amira var mycket bra. Hon spelade i en **klubb**. Hon vann tio gånger i rad. Kevin blev irriterad. Sedan blev han envis. Han tittade på videor på nätet om schack. Han läste en bok. Han spelade mot datorn på nätterna.
 
 Vecka fyra vann han för första gången. Amira var arg i en hel dag. Sedan var hon stolt.
 
@@ -191,16 +194,17 @@ Men nu, ett år senare, spelar han fotboll igen. Fem dagar i veckan.
 
 Och på söndagarna spelar han schack med Amira. Han har till och med gått med i hennes klubb.
 
-– Det är som fotboll, säger han till sina kompisar i laget. Man måste tänka fem steg **framåt**.
+– Det är som fotboll, säger han till sina kompisar i laget. Man måste tänka fem steg framåt.
 
 Kompisarna tror honom inte. Men han har vunnit två turneringar.
 ---
+bollen > boll = ball
 röntgen = X-ray
+Benet > ben = leg; bone
+fotboll = football
 kryckor > krycka = crutch
-uttråkad = bored
-envis = stubborn
+klubb = club
 sjukgymnastik = physiotherapy
-framåt = forward, ahead
 
 # 20
 title: Allemansrätten
@@ -209,9 +213,9 @@ context: Two friends from Germany go camping in the Swedish forest. They are sur
 ---
 Lukas och Jonas kom från München. De hade åkt till Sverige för att **vandra** i två veckor. De hade ett tält, två ryggsäckar och en karta.
 
-Första kvällen var de i en skog i Värmland. Det började bli mörkt. De letade efter en camping.
+Första kvällen var de i en skog i Värmland. Det började bli mörkt. De letade efter en **camping**.
 
-– Det finns ingen camping här, sa Jonas och tittade i telefonen. Den närmaste är tjugo kilometer bort.
+– Det finns ingen camping här, sa Jonas och tittade i telefonen. Den närmaste är tjugo **kilometer** bort.
 
 De var trötta. De kunde inte gå tjugo kilometer till.
 
@@ -221,9 +225,9 @@ En äldre man kom gående på stigen med en hund. Lukas frågade honom på engel
 
 – Allemans… vad?
 
-Mannen förklarade. I Sverige får alla människor gå i naturen. Man får tälta en natt på de flesta ställen, även på någon annans mark. Man får plocka bär och svamp. Man får bada i sjöar.
+Mannen förklarade. I Sverige får alla människor gå i naturen. Man får tälta en natt på de flesta ställen, även på någon annans mark. Man får **plocka** bär och svamp. Man får bada i **sjöar**.
 
-– Men, sa mannen, det finns regler. Man ska inte störa och inte förstöra. Inte för nära någons hus. Ta med dig dina sopor. Var **försiktig** med eld.
+– Men, sa mannen, det finns regler. Man ska inte störa och inte förstöra. Inte för nära någons hus. Ta med dig dina sopor. Var försiktig med eld.
 
 Lukas och Jonas tittade på varandra. I Tyskland var det inte så.
 
@@ -239,15 +243,16 @@ Sista dagen träffade de en ung svensk familj vid en sjö. De delade kaffe och p
 
 – Varför finns det här i Sverige? frågade Jonas.
 
-– För att naturen tillhör **alla**, sa pappan. Men alla måste ta hand om den.
+– För att naturen tillhör alla, sa pappan. Men alla måste ta hand om den.
 
-Jonas skrev ner det i sin dagbok. Han tycker att det är den bästa **regeln** han har hört.
+Jonas skrev ner det i sin dagbok. Han tycker att det är den bästa regeln han har hört.
 ---
 vandra = hike
+camping = campsite
+kilometer = kilometre
 allemansrätten > allemansrätt = the right of public access (to nature)
-försiktig = careful
-alla = everybody
-regeln > regel = rule
+plocka = pick, gather
+sjöar > sjö = lake
 tältade > tälta = camp, pitch a tent
 
 # 21
@@ -255,7 +260,7 @@ title: Matlagningskursen
 topic: Mat
 context: Sixty-five-year-old Bengt has never cooked. After his wife dies, his daughter signs him up for a cooking course.
 ---
-Bengt var sextiofem år. I fyrtio år hade hans fru Marianne lagat all mat. Han hade aldrig kokat ett ägg. Han visste inte ens var **kastrullerna** fanns.
+Bengt var sextiofem år. I fyrtio år hade hans fru Marianne **lagat** all mat. Han hade aldrig kokat ett ägg. Han visste inte ens var **kastrullerna** fanns.
 
 När Marianne dog i våras åt Bengt mest färdigmat och smörgåsar. Han gick ner fem kilo. Hans dotter Sara blev orolig.
 
@@ -265,7 +270,7 @@ När Marianne dog i våras åt Bengt mest färdigmat och smörgåsar. Han gick n
 
 – Den börjar på tisdag.
 
-Kursen var i ett skolkök i Linköping. Det var tio personer där. De flesta var unga. Det fanns en ung man som skulle flytta hemifrån, två väninnor som ville lära sig thailändsk mat, ett nygift par. Och Bengt.
+**Kursen** var i ett skolkök i Linköping. Det var tio personer där. De flesta var unga. Det fanns en ung man som skulle flytta hemifrån, två väninnor som ville lära sig thailändsk mat, ett nygift par. Och Bengt.
 
 Läraren hette Mona. Hon var glad och pratade högt.
 
@@ -275,15 +280,15 @@ Bengt fick en kniv och en lök. Han tittade på löken. Han visste inte hur man 
 
 Mona kom fram och visade honom. Hur man håller kniven. Hur man skär utan att skära sig själv. Bengt grät, men det var bara löken.
 
-Han gjorde köttbullar. De var för stora och lite **ojämna**. Han stekte dem för länge. Potatismoset var klumpigt.
+Han gjorde köttbullar. De var för stora och lite ojämna. Han stekte dem för länge. Potatismoset var klumpigt.
 
 Men han hade lagat det själv. Han satt vid bordet i skolköket och åt. Det var det godaste han hade ätit sedan Marianne dog.
 
 Han kom tillbaka nästa tisdag. Och nästa. De lagade fisk, soppa, kyckling och **pannkakor**. Bengt blev bättre. Han började laga mat hemma också.
 
-Efter kursen bjöd han Sara på middag. Han hade lagat Mariannes gamla recept på kalops. Han hade hittat det i en låda i köket. Det var skrivet med hennes handstil.
+Efter kursen bjöd han Sara på **middag**. Han hade lagat Mariannes gamla recept på kalops. Han hade hittat det i en låda i köket. Det var skrivet med hennes handstil.
 
-Sara smakade. Hon blev tyst.
+Sara **smakade**. Hon blev tyst.
 
 – Det smakar som mamma lagade det, sa hon.
 
@@ -291,28 +296,30 @@ Bengt nickade. Han kunde inte säga något.
 
 Nu lagar han mat varje dag. Han har köpt nya kastruller. Och varje söndag kommer Sara och hennes barn på middag.
 
-Han lagar alltid för **mycket**. Precis som Marianne gjorde.
+Han lagar alltid för mycket. Precis som Marianne gjorde.
 ---
+lagat > laga = cook; repair
 kastrullerna > kastrull = saucepan
 matlagningskurs = cooking course
-ojämna > ojämn = uneven
+Kursen > kurs = course
 pannkakor > pannkaka = pancake
-mycket = much, a lot
+middag = dinner
+smakade > smaka = taste
 
 # 22
 title: Fel fest
 topic: Humor
 context: Johan is invited to a 40th birthday party. He arrives at the right street, but the wrong house.
 ---
-Johan hade blivit bjuden på fest. Hans nya kollega Peter skulle fylla fyrtio. Festen var på lördag klockan sju, på Ekvägen i en **villaförort** till Göteborg.
+Johan hade blivit bjuden på **fest**. Hans nya kollega Peter skulle fylla fyrtio. Festen var på lördag klockan sju, på Ekvägen i en **villaförort** till Göteborg.
 
-Johan köpte en flaska vin och en bok som present. Han tog bussen. Han hittade Ekvägen. Men han hade glömt **husnumret**. Var det 14 eller 41?
+Johan köpte en flaska **vin** och en bok som present. Han tog bussen. Han hittade Ekvägen. Men han hade glömt **husnumret**. Var det 14 eller 41?
 
 Han såg att det var ljus och musik i nummer 14. Folk stod på verandan och pratade. Det måste vara där.
 
 Han ringde på. En kvinna öppnade.
 
-– Hej! sa hon. Välkommen! Kom in!
+– Hej! sa hon. **Välkommen**! Kom in!
 
 Johan gick in. Han gav henne vinet. Hon blev glad. Det var mycket folk i huset. Han kände ingen. Men det var normalt. Han kände inte så många av Peters vänner.
 
@@ -336,7 +343,7 @@ Johan blev röd i hela ansiktet.
 
 – Jag är… på fel fest, sa han. Jag skulle till Peter. Han fyller fyrtio.
 
-Kvinnan började skratta. Sedan skrattade hela rummet. Födelsedagsbarnet skrattade mest.
+Kvinnan började **skratta**. Sedan skrattade hela rummet. Födelsedagsbarnet skrattade mest.
 
 – Sitt kvar! sa hon. Du har ju redan gett mig vin!
 
@@ -346,17 +353,19 @@ Peter öppnade.
 
 – Där är du! sa han. Var har du varit?
 
-– Det är en lång **historia**, sa Johan.
+– Det är en lång historia, sa Johan.
 
 Han berättade den på festen. Alla skrattade. Peter skrattade mest.
 
-Och nästa vecka fick Johan ett kort på posten. Det var från kvinnan i nummer 14. *Tack för vinet. Du är **välkommen** tillbaka.*
+Och nästa vecka fick Johan ett kort på posten. Det var från kvinnan i nummer 14. *Tack för vinet. Du är välkommen tillbaka.*
 ---
-husnumret > husnummer = house number
-födelsedagsbarnet > födelsedagsbarn = birthday girl/boy
-historia = story
-välkommen = welcome
+fest = party
 villaförort = suburb with detached houses
+vin = wine
+husnumret > husnummer = house number
+välkommen = welcome
+födelsedagsbarnet > födelsedagsbarn = birthday girl/boy
+skratta = laugh
 
 # 23
 title: Pappaledig
@@ -365,15 +374,15 @@ context: In Sweden, fathers often take months of parental leave. Martin stays ho
 ---
 Martin var **pappaledig** i sex månader. Hans fru Sofie hade gått tillbaka till jobbet. Nu var det han och dottern Wilma, ett år gammal, hela dagarna.
 
-Han hade trott att det skulle vara lätt. Han skulle läsa böcker när Wilma sov. Han skulle laga god mat. Han skulle kanske lära sig spela gitarr.
+Han hade trott att det skulle vara lätt. Han skulle läsa böcker när Wilma sov. Han skulle **laga** god mat. Han skulle kanske lära sig spela gitarr.
 
 Det blev inte så.
 
-Wilma sov bara en timme om dagen. Resten av tiden ville hon göra saker. Hon ville gå, fast hon inte kunde. Hon ville äta allt hon hittade på golvet. Hon ville ha **uppmärksamhet** hela tiden.
+Wilma sov bara en timme om dagen. Resten av tiden ville hon göra saker. Hon ville gå, fast hon inte kunde. Hon ville äta allt hon hittade på **golvet**. Hon ville ha **uppmärksamhet** hela tiden.
 
-Martin läste inga böcker. Han lagade mest pasta. Han lärde sig inte gitarr. Han lärde sig byta **blöja** på trettio sekunder.
+Martin läste inga böcker. Han lagade mest pasta. Han lärde sig inte gitarr. Han lärde sig byta **blöja** på trettio **sekunder**.
 
-Han var trött. Han kände sig **ensam**. Alla hans kompisar var på jobbet.
+Han var trött. Han kände sig ensam. Alla hans kompisar var på jobbet.
 
 En dag gick han till en öppen förskola. Det är ett ställe där föräldrar och små barn kan träffas och leka. Han var nervös. Han trodde att det bara skulle vara mammor där.
 
@@ -401,41 +410,42 @@ När ledigheten var slut och Martin gick tillbaka till jobbet var han glad. Men 
 
 Martin tänkte efter.
 
-– Det var det svåraste jobbet jag har haft, sa han. Och det **bästa**.
+– Det var det svåraste jobbet jag har haft, sa han. Och det bästa.
 ---
 pappaledig = on paternity leave
+laga = cook; repair
+golvet > golv = floor
 uppmärksamhet = attention
-ensam = lonely
-klubben > klubb = club
-bästa > bäst = best
 blöja = nappy, diaper
+sekunder > sekund = second
+klubben > klubb = club
 
 # 24
 title: Second hand
 topic: Vardag
 context: Emma decides not to buy any new clothes for a whole year. Only second-hand. Her friends think she will give up in a month.
 ---
-I januari bestämde Emma sig för något. Hon skulle inte köpa några nya **kläder** på ett år. Bara second hand.
+I januari bestämde Emma sig för något. Hon skulle inte köpa några nya kläder på ett år. Bara second hand.
 
 – Du klarar det inte, sa hennes kompis Linnea. Du köper ju nya kläder varje vecka.
 
-Det var sant. Emma älskade att shoppa. Hon hade en garderob som var så full att hon inte kunde stänga dörren. Men hon hade sett en **dokumentär** om hur kläder tillverkas. Om fabriker, om vatten och om hur mycket som slängs. Hon kunde inte sluta tänka på den.
+Det var sant. Emma älskade att shoppa. Hon hade en garderob som var så full att hon inte kunde stänga dörren. Men hon hade sett en dokumentär om hur kläder **tillverkas**. Om **fabriker**, om vatten och om hur mycket som **slängs**. Hon kunde inte sluta tänka på den.
 
-Första månaden var svår. Hon gick förbi sina favoritaffärer och tittade i fönstren. Hon såg en jacka som hon ville ha. Hon gick vidare.
+Första månaden var svår. Hon gick förbi sina **favoritaffärer** och tittade i **fönstren**. Hon såg en jacka som hon ville ha. Hon gick vidare.
 
 I stället gick hon till second hand-butiker. Det fanns många i Göteborg. Vissa var stora och luktade gamla kläder. Vissa var små och fina och sorterade allt efter färg.
 
-Hon lärde sig att man måste ha **tålamod**. Man hittar inte alltid något. Men ibland hittar man något fantastiskt.
+Hon lärde sig att man måste ha tålamod. Man hittar inte alltid något. Men ibland hittar man något fantastiskt.
 
-I mars hittade hon en ullkappa från sjuttiotalet för trehundra kronor. Den var perfekt. I maj hittade hon ett par nästan nya skor av ett dyrt märke. I augusti hittade hon en klänning som hon hade på sig på sin kusins bröllop. Alla frågade var hon hade köpt den.
+I mars hittade hon en ullkappa från sjuttiotalet för trehundra kronor. Den var **perfekt**. I maj hittade hon ett par nästan nya skor av ett dyrt märke. I augusti hittade hon en klänning som hon hade på sig på sin kusins bröllop. Alla frågade var hon hade köpt den.
 
 – Second hand, sa hon stolt.
 
-Hon började också **sälja** kläder som hon inte använde. Hon sålde dem på nätet och på en loppis. Hon tjänade fyratusen kronor. Hennes garderob gick att stänga igen.
+Hon började också sälja kläder som hon inte använde. Hon sålde dem på nätet och på en loppis. Hon tjänade fyratusen kronor. Hennes garderob gick att stänga igen.
 
 I december räknade hon. Hon hade köpt tjugotre plagg under året. Alla begagnade. Hon hade betalat ungefär en fjärdedel av vad hon brukade betala.
 
-– Okej, sa Linnea. Jag hade **fel**.
+– Okej, sa Linnea. Jag hade fel.
 
 – Vill du följa med nästa lördag? frågade Emma.
 
@@ -445,14 +455,14 @@ Nu har de en tradition. Första lördagen varje månad går de runt på second h
 
 Hennes motto är enkelt:
 
-– De **bästa** kläderna har redan haft ett liv.
+– De bästa kläderna har redan haft ett liv.
 ---
-kläder = clothes
-dokumentär = documentary
-tålamod = patience
-sälja = sell
-fel = wrong (ha fel = be wrong)
-bästa > bäst = best
+tillverkas > tillverka = make, manufacture
+fabriker > fabrik = factory
+slängs > slänga = throw away
+favoritaffärer > favoritaffär = favourite shop
+fönstren > fönster = window
+perfekt = perfect
 begagnat > begagnad = second-hand, used
 
 # 25
@@ -460,15 +470,15 @@ title: Spårvagnen
 topic: Stad
 context: On a tram in Göteborg, an elderly tourist from Japan is lost. Teenager Wilma decides to help, even though she will be late.
 ---
-Wilma satt på **spårvagnen** linje 6 på väg till skolan. Hon hade hörlurar i öronen och tittade ut genom fönstret. Hon var sen, som vanligt.
+Wilma satt på spårvagnen linje 6 på väg till skolan. Hon hade hörlurar i **öronen** och tittade ut genom **fönstret**. Hon var sen, som vanligt.
 
-Vid Järntorget klev ett äldre par på. De var japaner. De hade en stor karta och tittade oroligt på den. De pratade lågt med varandra.
+Vid Järntorget **klev** ett äldre par på. De var japaner. De hade en stor **karta** och tittade oroligt på den. De pratade lågt med varandra.
 
 Mannen gick fram till Wilma. Han visade kartan.
 
 – Excuse me, sa han. Botanical garden?
 
-Wilma tog av sig hörlurarna. Hon tittade på kartan. **Botaniska trädgården** låg åt andra hållet. De hade tagit fel spårvagn.
+Wilma tog av sig hörlurarna. Hon tittade på kartan. Botaniska **trädgården** låg åt andra hållet. De hade tagit fel spårvagn.
 
 – Wrong way, sa hon. You need to go back.
 
@@ -480,9 +490,9 @@ Hon tänkte på sin mormor. Mormor hade åkt till Japan en gång och gått vilse
 
 – Come with me, sa Wilma.
 
-Hon klev av med dem vid nästa **hållplats**. De väntade på en spårvagn åt andra hållet. Medan de väntade pratade de lite. På engelska, med händer och med översättning i telefonen. De hette Hiroshi och Keiko. De var på sin första resa till Europa. De hade varit gifta i femtio år.
+Hon klev av med dem vid nästa hållplats. De väntade på en spårvagn åt andra hållet. Medan de väntade pratade de lite. På engelska, med händer och med översättning i telefonen. De hette Hiroshi och Keiko. De var på sin första resa till Europa. De hade varit gifta i femtio år.
 
-Wilma följde dem ända till trädgårdens **ingång**. Keiko tog hennes hand och bugade.
+Wilma följde dem ända till trädgårdens ingång. Keiko tog hennes hand och bugade.
 
 – Thank you, sa hon. You are very kind.
 
@@ -500,9 +510,10 @@ Wilma har pappersfågeln på sitt skrivbord nu. Hon fick ett mejl från Hiroshi 
 
 *Kom och hälsa på oss*, stod det. *Vi visar dig rätt väg.*
 ---
-spårvagnen > spårvagn = tram
-Botaniska trädgården = the Botanical Garden (in Göteborg)
-hållplats = stop
-ingång = entrance
+öronen > öra = ear
+fönstret > fönster = window
+klev > kliva = step, climb
+karta = map
+trädgården > trädgård = garden
 trana = crane (bird)
 ursäkt = excuse; apology

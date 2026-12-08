@@ -9,7 +9,7 @@ Hugo var tretton när tandläkaren sa det.
 
 Hugo kände hur magen sjönk. Tandställning. Metall i munnen. Två år. I sjuan och åttan, de viktigaste åren.
 
-Han fick den i augusti, två veckor innan skolan började. Det gjorde ont i flera dagar. Han kunde bara äta soppa och yoghurt. Han tittade i spegeln och kände inte igen sig själv. Det glänste av metall när han öppnade munnen.
+Han fick den i augusti, två veckor innan skolan började. Det gjorde ont i flera dagar. Han kunde bara äta soppa och yoghurt. Han tittade i spegeln och kände inte igen sig själv. Det **glänste** av metall när han öppnade munnen.
 
 Första skoldagen bestämde han sig. Han skulle inte le. Han skulle inte skratta. Han skulle prata så lite som möjligt. Ingen skulle se hans tänder.
 
@@ -17,7 +17,7 @@ Det fungerade. I en vecka pratade han nästan inte med någon. När något var r
 
 Hans bästa kompis Arvid märkte att något var fel.
 
-– Vad är det med dig? frågade han på rasten. Du är så **sur**.
+– Vad är det med dig? frågade han på **rasten**. Du är så **sur**.
 
 – Jag är inte sur, sa Hugo med stängd mun.
 
@@ -31,7 +31,7 @@ Arvid tittade på honom. Sedan förstod han.
 
 Hugo nickade.
 
-Arvid började skratta. Inte elakt. Han öppnade munnen så stort han kunde.
+Arvid började skratta. Inte **elakt**. Han öppnade munnen så stort han kunde.
 
 Han hade också tandställning. Med blå **gummisnoddar**.
 
@@ -45,7 +45,7 @@ Han började skratta. Högt. Med öppen mun. Metallen glänste i solen. Han bryd
 
 Efter det var allt annorlunda. Han pratade igen. Han skrattade igen. Han valde gröna gummisnoddar nästa gång, för det var hans favoritfärg.
 
-Det gjorde fortfarande ont ibland. Han kunde inte äta **kola** eller tuggummi. Han fick borsta tänderna efter varje **måltid**.
+Det gjorde fortfarande ont ibland. Han kunde inte äta **kola** eller tuggummi. Han fick borsta tänderna efter varje måltid.
 
 Men två år gick snabbare än han hade trott.
 
@@ -58,9 +58,11 @@ När tandläkaren tog bort tandställningen tittade Hugo i spegeln. Hans tänder
 Det var nästan sant. Förutom den första veckan. Den räknar han inte.
 ---
 tandställning = braces
+glänste > glänsa = shine
+rasten > rast = break
 sur = grumpy, sulky
+elakt > elak = mean, nasty
 gummisnoddar > gummisnodd = rubber band
-måltid = meal
 kola = toffee
 
 # 92
@@ -70,7 +72,7 @@ context: Every morning, lonely seventy-five-year-old Birgit listens to a local r
 ---
 Birgit bodde ensam i en lägenhet i Gävle. Hennes man hade dött för fem år sedan. Hennes barn bodde i andra städer. Hon träffade inte så många människor.
 
-Men varje morgon klockan sju satte hon på **radion**. Det var en lokal kanal. **Programledaren** hette Jonas. Han var kanske fyrtio år och hade en varm och lugn röst. Han spelade gammal musik, pratade om vädret och läste upp meddelanden från **lyssnarna**.
+Men varje morgon klockan sju satte hon på radion. Det var en lokal kanal. **Programledaren** hette Jonas. Han var kanske fyrtio år och hade en varm och lugn röst. Han spelade gammal musik, pratade om vädret och läste upp meddelanden från lyssnarna.
 
 Birgit lyssnade varje dag i tre år. Hon drack sitt kaffe vid köksbordet och lyssnade. Det kändes som om Jonas pratade med henne. Bara med henne.
 
@@ -80,7 +82,7 @@ En morgon i februari sa Jonas något som fick henne att stanna med kaffekoppen i
 
 – I dag vill jag höra från er som bor ensamma, sa han. Hur har ni det? Vad gör ni för att inte känna er ensamma? Ring in.
 
-Birgit satt stilla. Hon tittade på telefonen. Hennes hjärta slog snabbt.
+Birgit satt **stilla**. Hon tittade på telefonen. Hennes hjärta slog snabbt.
 
 Hon ringde.
 
@@ -104,28 +106,29 @@ Det blev tyst i radion en sekund.
 
 – Det gör mig glad att du lyssnar, sa Jonas. Och ledsen att det är så tyst.
 
-De pratade i fem minuter. Om hennes man. Om hennes favoritlåtar. Om hennes balkong med pelargonier.
+De pratade i fem minuter. Om hennes man. Om hennes favoritlåtar. Om hennes **balkong** med **pelargonier**.
 
-Efter samtalet ringde telefonen hela dagen. Det var andra lyssnare. Folk som hade hört henne i radion. En kvinna i hennes ålder som bodde tre kvarter bort. En man som också var **änkling**. En ung mamma som undrade om Birgit ville träffa hennes barn ibland, eftersom de inte hade någon mormor i närheten.
+Efter samtalet ringde telefonen hela dagen. Det var andra lyssnare. Folk som hade hört henne i radion. En kvinna i hennes ålder som bodde tre **kvarter** bort. En man som också var änkling. En ung mamma som undrade om Birgit ville träffa hennes barn ibland, eftersom de inte hade någon **mormor** i närheten.
 
-Birgit fick fem nya **kontakter** på en dag.
+Birgit fick fem nya kontakter på en dag.
 
 Hon träffade kvinnan från tre kvarter bort på ett kafé. Hon hette Gerd. De blev vänner. Nu går de promenader varje dag.
 
-Och varje tisdag kommer den unga mamman med sina två barn. Birgit bakar bullar och läser sagor.
+Och varje tisdag kommer den unga mamman med sina två barn. Birgit **bakar** bullar och läser sagor.
 
 Hon lyssnar fortfarande på Jonas varje morgon. Men nu är det inte den enda rösten hon hör.
 
 Ett år senare ringde hon igen.
 
-– Det är Birgit från Gävle, sa hon. Jag ville bara säga **tack**.
+– Det är Birgit från Gävle, sa hon. Jag ville bara säga tack.
 ---
-radion > radio = radio
-kontakter > kontakt = contact
-tack = thank you
-programledaren > programledare = presenter, host
-lyssnarna > lyssnare = listener
-änkling = widower
+Programledaren > programledare = presenter, host
+stilla = still
+balkong = balcony
+pelargonier > pelargon = geranium
+kvarter = block, neighbourhood
+mormor = grandmother (mother's mother)
+bakar > baka = bake
 
 # 93
 title: Bonusbarnen
@@ -136,7 +139,7 @@ Martin hade varit tillsammans med Sara i ett år. Hon hade två barn från sitt 
 
 Han hade aldrig haft egna barn. Han visste inte riktigt hur man gjorde.
 
-Theo var lätt. Han var glad och nyfiken och tyckte att det var coolt att Martin kunde spela gitarr och laga cyklar. Efter en vecka var de vänner.
+Theo var lätt. Han var glad och nyfiken och tyckte att det var **coolt** att Martin kunde spela **gitarr** och laga cyklar. Efter en vecka var de vänner.
 
 Wilma var svår. Hon var tyst och kall. Hon gick till sitt rum när Martin kom in i ett rum. Hon svarade inte när han frågade något. Vid middagen pratade hon bara med sin mamma.
 
@@ -170,7 +173,7 @@ Det blev början. Varje kväll lärde han henne gitarr. Hon var bra. Hon hade **
 
 Men långsamt började hon prata. Om skolan. Om kompisar. Om en kille hon tyckte om. Om sin pappa, som bodde i Stockholm och som hon saknade.
 
-– Jag trodde att du ville ta hans **plats**, sa hon en kväll.
+– Jag trodde att du ville ta hans plats, sa hon en kväll.
 
 – Det vill jag inte, sa Martin. Ingen kan ta hans plats. Jag vill bara ha min egen.
 
@@ -183,8 +186,9 @@ Men på hennes sjuttonårsdag gav hon honom ett kort. Det stod: *Tack för gitar
 Martin har kortet i sin plånbok.
 ---
 bonusbarn = stepchild ("bonus child")
+coolt > cool = cool
+gitarr = guitar
 inkräktare = intruder
-plats = place
 bonuspappa = stepfather ("bonus dad")
 skjutsade > skjutsa = drive (someone), give a lift
 gehör = ear (for music)
@@ -194,27 +198,27 @@ title: Tågstrejken
 topic: Resor
 context: A train strike leaves hundreds of passengers stranded at Hallsberg station. Four strangers decide to share a hire car to Stockholm.
 ---
-Det var fredag eftermiddag. Hallsbergs station var full av människor. På skärmarna stod samma ord efter varje tåg: INSTÄLLT.
+Det var fredag eftermiddag. Hallsbergs **station** var full av människor. På **skärmarna** stod samma ord efter varje tåg: INSTÄLLT.
 
 Det var **strejk**. **Lokförarna** hade slutat jobba. Ingen visste hur länge det skulle hålla på.
 
 Fyra personer stod vid informationsdisken. De ville alla till Stockholm. De kände inte varandra.
 
-Ebba var tjugofem och skulle på sin bästa väns bröllop i morgon. Hon skulle hålla tal.
+Ebba var tjugofem och skulle på sin bästa väns **bröllop** i morgon. Hon skulle hålla tal.
 
 Hassan var fyrtio och skulle till ett viktigt möte på måndagen. Men han ville hem till sin familj över helgen först.
 
-Gunnel var sjuttio och skulle hälsa på sin dotter som just hade fått barn. Hennes första barnbarn.
+Gunnel var sjuttio och skulle hälsa på sin dotter som just hade fått barn. Hennes första **barnbarn**.
 
 Oskar var nitton och skulle bara hem. Han hade varit i Göteborg och hälsat på en tjej. Det hade gått dåligt.
 
-– Det finns en biluthyrning tvärs över gatan, sa Hassan. Om vi delar på en bil blir det inte så dyrt.
+– Det finns en **biluthyrning** tvärs över gatan, sa Hassan. Om vi delar på en bil blir det inte så dyrt.
 
-De tittade på varandra. Fyra främlingar. Men de hade inget annat **val**.
+De tittade på varandra. Fyra främlingar. Men de hade inget annat val.
 
 Biluthyrningen hade en bil kvar. En liten röd Toyota. Hassan körde. Gunnel satt fram. Ebba och Oskar satt bak.
 
-Första halvtimmen var det tyst och **stelt**. Ingen visste vad de skulle prata om.
+Första halvtimmen var det tyst och stelt. Ingen visste vad de skulle prata om.
 
 Sedan ringde Ebbas telefon. Det var bruden. Ebba berättade om strejken. Hon lovade att hon skulle komma. Efter samtalet suckade hon.
 
@@ -222,7 +226,7 @@ Sedan ringde Ebbas telefon. Det var bruden. Ebba berättade om strejken. Hon lov
 
 – Läs dem, sa Gunnel.
 
-Ebba läste. De andra lyssnade. Sedan började de hjälpa henne. Hassan hade hållit tal på sin brors bröllop. Gunnel hade hållit tal på sina barns bröllop. Oskar hade inget att **bidra** med, men han skrattade på rätt ställen.
+Ebba läste. De andra lyssnade. Sedan började de hjälpa henne. Hassan hade hållit tal på sin brors bröllop. Gunnel hade hållit tal på sina barns bröllop. Oskar hade inget att bidra med, men han skrattade på rätt ställen.
 
 Talet blev klart vid Arboga.
 
@@ -238,18 +242,19 @@ Vid Gunnels dotters port kramade hon alla tre.
 
 De skapade en grupp i en app. Den heter ”Strejkbilen”.
 
-Ebbas tal blev en **succé**. Hon skickade en film till gruppen. Hassan skickade bilder på sina barn. Gunnel skickade bilder på sitt barnbarn, en liten flicka som hette Saga.
+Ebbas tal blev en succé. Hon skickade en film till gruppen. Hassan skickade bilder på sina barn. Gunnel skickade bilder på sitt barnbarn, en liten flicka som hette Saga.
 
 Och Oskar? Han skickade ett meddelande en månad senare. *Tjejen i Göteborg ringde. Hon vill träffas igen.*
 
 Gruppen svarade med fyrtio hjärtan.
 ---
+station = station
+skärmarna > skärm = screen
 strejk = strike
-val = choice
-stelt > stel = stiff, awkward
 lokförarna > lokförare = train driver
-bidra = contribute
-succé = success, hit
+bröllop = wedding
+barnbarn = grandchild
+biluthyrning = car hire
 
 # 95
 title: Hemligheten i källaren
@@ -258,9 +263,9 @@ context: When Lina and Erik buy an old house in Norrköping, the previous owner 
 ---
 Huset var gammalt och vackert. Det låg i en lugn gata i Norrköping och hade en stor trädgård med äppelträd. Lina och Erik blev kära i det direkt.
 
-Den förra ägaren var en gammal man som hette Sven. Han var nittio och skulle flytta till ett äldreboende. Han visade dem runt i huset. Allt var i bra skick.
+Den förra ägaren var en gammal man som hette Sven. Han var nittio och skulle flytta till ett äldreboende. Han visade dem runt i huset. Allt var i bra **skick**.
 
-I källaren fanns en tvättstuga, ett förråd och en **dörr**. En gammal trädörr med ett **hänglås**.
+I källaren fanns en tvättstuga, ett förråd och en dörr. En gammal **trädörr** med ett **hänglås**.
 
 – Vad finns bakom den? frågade Erik.
 
@@ -272,7 +277,7 @@ Lina och Erik tittade på varandra. Det lät konstigt. Men Sven var gammal och h
 
 De köpte huset. De flyttade in. De målade om, bytte golv och planterade blommor. Dörren i källaren var stängd. De gick förbi den varje gång de tvättade.
 
-Det var svårt att låta bli att undra. Vad kunde det vara? Erik trodde att det var gamla möbler. Lina trodde att det var något hemligt. Pengar, kanske. Eller något **farligt**.
+Det var svårt att låta bli att undra. Vad kunde det vara? Erik trodde att det var gamla möbler. Lina trodde att det var något hemligt. Pengar, kanske. Eller något farligt.
 
 Deras vänner skämtade om det.
 
@@ -280,7 +285,7 @@ Deras vänner skämtade om det.
 
 – Eller ett skattrum, sa en annan.
 
-Lina och Erik höll sitt **löfte**. Dörren förblev stängd.
+Lina och Erik höll sitt löfte. Dörren förblev stängd.
 
 Två år senare fick de ett brev. Sven hade dött. Han hade blivit nittiotvå. Med brevet kom en liten nyckel.
 
@@ -290,9 +295,9 @@ De gick ner i källaren tillsammans. Erik låste upp hänglåset. Dörren **gnis
 
 Rummet bakom var litet och mörkt. Lina tände lampan.
 
-Väggarna var täckta av målningar. Hundratals. Landskap, blommor, ansikten. Alla målade av samma hand. Det fanns en **staffli** i mitten av rummet och lådor med färger.
+Väggarna var täckta av målningar. Hundratals. Landskap, blommor, ansikten. Alla målade av samma hand. Det fanns en **staffli** i mitten av rummet och **lådor** med färger.
 
-Och på varje tavla, i hörnet, stod samma namn. *Till Margit.*
+Och på varje **tavla**, i hörnet, stod samma namn. *Till Margit.*
 
 I en låda hittade de ett brev. Sven hade skrivit det.
 
@@ -306,12 +311,12 @@ Nu hänger några av tavlorna på ett konstgalleri i Norrköping. Utställningen
 
 Och en tavla hänger i Lina och Eriks vardagsrum. Den visar huset, med äppelträden i blom.
 
-Lina och Erik har låtit rummet i källaren vara kvar. De går in där ibland. Det känns som ett heligt **rum**.
+Lina och Erik har låtit rummet i källaren vara kvar. De går in där ibland. Det känns som ett heligt rum.
 ---
-dörr = door
-farligt > farlig = dangerous
-löfte = promise
-rum = room
+skick = condition, shape
+trädörr = wooden door
 hänglås = padlock
-staffli = easel
 gnisslade > gnissla = creak, squeak
+staffli = easel
+lådor > låda = box
+tavla = painting, picture

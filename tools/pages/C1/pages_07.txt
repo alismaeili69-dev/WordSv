@@ -21,7 +21,7 @@ Birgitta log på ett sätt som han inte riktigt förstod.
 
 – Vänta tills det blåser, sa hon.
 
-Det blåste den tredje veckan. En storm kom in från Östersjön och låg kvar i två dygn. Inga båtar gick. Helikoptern kunde inte flyga. Ön var helt **isolerad**.
+Det blåste den tredje veckan. En storm kom in från Östersjön och låg kvar i två dygn. Inga båtar gick. Helikoptern kunde inte flyga. Ön var helt isolerad.
 
 Och det var då, mitt i natten, som telefonen ringde.
 
@@ -47,7 +47,7 @@ Birgitta satte sig bredvid honom.
 
 – Nu förstår du, sa hon.
 
-Han förstod. På sjukhuset var han en specialist i ett stort maskineri. Här var han **allmänläkare**, kardiolog, psykolog och ibland nästan präst. Han hade inget team att luta sig mot. Han hade bara sin kunskap, sitt omdöme och en sjuksköterska som visste vilken väg som var **farbar** när det stormade.
+Han förstod. På sjukhuset var han en specialist i ett stort maskineri. Här var han **allmänläkare**, kardiolog, psykolog och ibland nästan präst. Han hade inget team att luta sig mot. Han hade bara sin kunskap, sitt omdöme och en sjuksköterska som visste vilken väg som var farbar när det stormade.
 
 Resten av sommaren såg han de enkla fallen med andra ögon. Pojken med glasbiten, den gamla fiskaren, sommargästen med solbränna. De var inte enkla. De var människor som hade valt att bo på en plats där vården var långt borta, och som behövde någon som tog dem på allvar.
 
@@ -57,17 +57,15 @@ När han åkte därifrån i augusti stod hälften av öns bofasta på bryggan oc
 
 Henrik är tillbaka på Karolinska nu. Men varje sommar tar han fyra veckors tjänstledigt och åker ut till ön. Hans fru säger att han har blivit en annan människa. Han pratar inte längre bara om arbete. Han pratar om stormar, om flundror och om en sjuksköterska som heter Birgitta som har lärt honom mer om **läkekonst** än alla hans professorer.
 ---
+bofasta > bofast = permanent resident
 defibrillator = defibrillator
-isolerad = isolated, cut off
+förolämpad = insulted, offended
+kateterlabb = cath lab
+piskande > piska = lash, whip
 blodproppslösande = clot-dissolving (thrombolytic)
+ballongvidgning = balloon angioplasty
 allmänläkare = general practitioner
 läkekonst = the art of medicine
-bofasta > bofast = permanent resident
-förolämpad = insulted, offended
-piskande > piska = lash, whip
-kateterlabb = cath lab
-ballongvidgning = balloon angioplasty
-farbar = passable
 
 # 32
 title: Ödehuset
@@ -108,7 +106,7 @@ Det var en dagbok. Den var skriven med en vacker, lite gammaldags handstil. Den 
 
 De satt uppe hela natten och läste.
 
-Elsa hade varit dotter till gårdens ägare. Hon hade varit tjugotvå år när hon blev förälskad i en ung man från en annan by, en **dräng** utan **egendom**. Hennes far hade förbjudit förhållandet. När hon vägrade lyda hade han låst in henne i rummet. Hon skrev om ensamheten, om hur hon hörde livet på gården fortsätta utanför och om hur hon försökte hålla modet uppe.
+Elsa hade varit dotter till gårdens ägare. Hon hade varit tjugotvå år när hon blev förälskad i en ung man från en annan by, en **dräng** utan egendom. Hennes far hade förbjudit förhållandet. När hon vägrade lyda hade han låst in henne i rummet. Hon skrev om ensamheten, om hur hon hörde livet på gården fortsätta utanför och om hur hon försökte hålla modet uppe.
 
 Läsningen blev allt svårare. Malin fick lägga ifrån sig boken flera gånger.
 
@@ -136,16 +134,15 @@ Rummet är nu ett gästrum. Malin och Ahmed kallar det Elsas rum. Dagboken har d
 
 Byn pratar fortfarande om huset. Men det är andra historier nu. Om paret från Uppsala som tog sig an ett **ödehus** och väckte en gammal historia till liv. Och om en flicka som klättrade ut genom ett fönster och aldrig ångrade sig.
 ---
-igenspikad = nailed shut
-besatthet = obsession
-skröna = tall tale, legend
-ödehus = abandoned house
 snickarglädje = decorative woodwork, gingerbread trim
 händig = handy, good with tools
 kofot = crowbar
+igenspikad = nailed shut
 dräng = farmhand
-egendom = property
+besatthet = obsession
+skröna = tall tale, legend
 stamträd = family tree
+ödehus = abandoned house
 
 # 33
 title: Recensionen
@@ -168,13 +165,13 @@ En vecka senare fick Ulrika ett mejl. Det var från Linnea. Hon frågade om de k
 
 Ulrika tvekade. Hon hade fått sådana mejl förut. Det brukade sluta med en arg författare som ville förklara varför hon hade fel. Men något i tonen fick henne att svara ja.
 
-De träffades på ett kafé vid Mariatorget. Linnea var yngre än Ulrika hade trott, kanske tjugosex, med en nervös energi och ett anteckningsblock på bordet.
+De träffades på ett **kafé** vid Mariatorget. Linnea var yngre än Ulrika hade trott, kanske tjugosex, med en nervös energi och ett anteckningsblock på bordet.
 
 – Jag vill inte gräla, sa Linnea direkt. Jag vill förstå.
 
 Hon tog fram recensionen, som hon hade skrivit ut och fyllt med anteckningar i marginalen.
 
-– Du skriver att karaktärerna är schabloner, sa hon. Kan du förklara exakt vad du menar? Vilka **repliker** kändes falska?
+– Du skriver att karaktärerna är schabloner, sa hon. Kan du förklara exakt vad du menar? Vilka repliker kändes falska?
 
 Ulrika blev förvånad. Ingen hade någonsin frågat henne det förut. Folk brukade antingen tacka henne eller hata henne. De brukade inte vilja lära sig något.
 
@@ -182,7 +179,7 @@ Hon började förklara. Hon pekade på en scen där fadern höll ett långt tal 
 
 Linnea antecknade.
 
-– Min pappa är en sådan man, sa hon efter en stund. Han jobbade på bruket i tjugofem år. När det lades ner sa han ingenting. Han satt bara i garaget och lagade saker som inte var trasiga. I ett år.
+– Min pappa är en sådan man, sa hon efter en stund. Han jobbade på bruket i tjugofem år. När det lades ner sa han ingenting. Han satt bara i **garaget** och lagade saker som inte var trasiga. I ett år.
 
 Ulrika var tyst.
 
@@ -190,7 +187,7 @@ Ulrika var tyst.
 
 – Ja, sa Ulrika långsamt. Garaget hade varit mycket starkare än talet.
 
-De satt på kaféet i tre timmar. De pratade om teater, om dialog och om skillnaden mellan det man säger och det man menar. Ulrika märkte att hon tyckte om den unga kvinnan. Hon märkte också något mindre bekvämt. Att hon, i sin recension, hade varit så fokuserad på att vara **träffsäker** att hon hade missat det som faktiskt fanns i pjäsen: ett äkta och smärtsamt **ärende**.
+De satt på kaféet i tre timmar. De pratade om teater, om dialog och om skillnaden mellan det man säger och det man menar. Ulrika märkte att hon tyckte om den unga kvinnan. Hon märkte också något mindre bekvämt. Att hon, i sin recension, hade varit så fokuserad på att vara **träffsäker** att hon hade missat det som faktiskt fanns i pjäsen: ett äkta och smärtsamt ärende.
 
 Två år senare satte en stadsteater i Norrland upp en ny version av pjäsen. Linnea hade skrivit om den helt. Fadern höll inget tal. Han satt i garaget. Hela andra akten utspelade sig där, mellan fadern och sonen, med nästan inga ord.
 
@@ -198,29 +195,28 @@ Ulrika åkte upp för att se premiären. Hon satt längst bak.
 
 Hennes recension den här gången var lång. Hon gav pjäsen fem av fem. Men det mest uppmärksammade var en mening i slutet, där hon skrev något hon aldrig tidigare hade skrivit i en recension.
 
-*Jag var en av dem som **sågade** den första versionen. Jag stod fast vid min kritik. Men jag missade det viktigaste: att det fanns en dramatiker här som var värd att vänta på. Det är en kritikers uppgift att se det också.*
+*Jag var en av dem som sågade den första versionen. Jag stod fast vid min kritik. Men jag missade det viktigaste: att det fanns en dramatiker här som var värd att vänta på. Det är en kritikers uppgift att se det också.*
 
 Linnea har sedan dess skrivit fyra pjäser. Ulrika har recenserat alla. Hon har inte alltid varit positiv. Men de träffas fortfarande på kaféet vid Mariatorget efter varje premiär. Linnea har alltid med sig recensionen, med anteckningar i marginalen.
 
 – Det är det bästa **gensvar** jag har fått, säger Ulrika ibland. Att någon tar mina ord på så stort allvar att hon vill gräla om dem.
 ---
 skoningslösa > skoningslös = merciless
-schabloner > schablon = stereotype, cliché
-ärende = errand; here: purpose, message
-gensvar = response
 styltig = stilted
+schabloner > schablon = stereotype, cliché
 uppoffrande = self-sacrificing
-repliker > replik = line (in a play)
+kafé = café
+garaget > garage = garage
 skildra = depict, portray
 träffsäker = accurate, spot-on
-sågade > såga = pan (a review), slate
+gensvar = response
 
 # 34
 title: Flygskam
 topic: Resor
 context: Climate-conscious Tove has stopped flying. Her sister Rana, who lives in Australia, wants her to come to her wedding. The two argue, and both have a point.
 ---
-Det var fem år sedan Tove hade flugit senast. Hon hade bestämt sig efter att ha läst en rapport om **utsläpp** från flyget. Hon hade räknat ut att en enda resa till Thailand motsvarade ungefär lika mycket **koldioxid** som en vanlig svensk bil släppte ut på ett helt år. Det hade fått henne att tänka om.
+Det var fem år sedan Tove hade flugit senast. Hon hade bestämt sig efter att ha läst en rapport om utsläpp från flyget. Hon hade räknat ut att en enda resa till Thailand motsvarade ungefär lika mycket koldioxid som en vanlig svensk bil släppte ut på ett helt år. Det hade fått henne att tänka om.
 
 Sedan dess reste hon bara med tåg. Hon hade åkt till Berlin, Paris och Rom. Hon hade tagit nattåget till Narvik och sett norrsken genom fönstret. Hon tyckte om det, faktiskt. Det tog längre tid, men resan blev en del av upplevelsen.
 
@@ -244,11 +240,11 @@ Det blev tyst i luren.
 
 – Tove. Det är mitt bröllop.
 
-Det blev ett av de värsta grälen de hade haft sedan de var tonåringar. Rana sa att Tove satte sina principer före sin familj. Tove sa att Rana hade valt att bo på andra sidan jorden och inte kunde begära att alla andra skulle ta konsekvenserna. Rana sa att hon hade flyttat dit för att forska om korallrev som höll på att dö av klimatförändringar, så hon behövde inga lektioner. Tove lade på luren.
+Det blev ett av de värsta **grälen** de hade haft sedan de var tonåringar. Rana sa att Tove satte sina principer före sin familj. Tove sa att Rana hade valt att bo på andra sidan jorden och inte kunde begära att alla andra skulle ta konsekvenserna. Rana sa att hon hade flyttat dit för att forska om korallrev som höll på att dö av klimatförändringar, så hon behövde inga lektioner. Tove lade på luren.
 
 Hon låg sömnlös i flera nätter. Hon hade alltid sett sitt beslut som enkelt. Nu kändes det inte enkelt längre.
 
-Hon pratade med sin mamma, som tyckte att hon skulle åka. Hon pratade med en vän i klimatrörelsen, som tyckte att hon inte skulle göra det. Vännen sa att det var just när det kostade något som principer betydde något. Hon pratade med en äldre kollega, som sa något som fastnade.
+Hon pratade med sin mamma, som tyckte att hon skulle åka. Hon pratade med en vän i **klimatrörelsen**, som tyckte att hon inte skulle göra det. Vännen sa att det var just när det kostade något som principer betydde något. Hon pratade med en äldre kollega, som sa något som fastnade.
 
 – Principer är till för att hjälpa oss leva, sa hon. Inte för att hindra oss från att leva.
 
@@ -262,7 +258,7 @@ Det var Rana som till slut bröt **dödläget**. Hon skrev ett långt mejl. Hon 
 
 Tove bestämde sig för att flyga.
 
-Men hon gjorde det på sitt sätt. Hon tog tjänstledigt i tre månader. Hon flög till Australien och stannade där hela tiden, i stället för att flyga dit för en vecka. Hon hjälpte till med bröllopet. Hon följde med Rana ut till korallreven och såg med egna ögon de bleka, döende reven som hennes syster forskade om. Hon skrev en serie artiklar om resan, om sitt **dilemma** och om de svåra **avvägningar** som många människor står inför.
+Men hon gjorde det på sitt sätt. Hon tog tjänstledigt i tre månader. Hon flög till Australien och stannade där hela tiden, i stället för att flyga dit för en vecka. Hon hjälpte till med bröllopet. Hon följde med Rana ut till korallreven och såg med egna ögon de bleka, döende reven som hennes syster forskade om. Hon skrev en serie artiklar om resan, om sitt dilemma och om de svåra **avvägningar** som många människor står inför.
 
 Artiklarna väckte debatt. En del läsare tyckte att hon var **hycklare**. Andra tyckte att hon var ärlig på ett sätt som var sällsynt i klimatdebatten. Tove tyckte att båda hade en poäng.
 
@@ -275,15 +271,14 @@ Rana grät. Sam, som inte förstod svenska, grät ändå.
 Nästa år föds Ranas första barn. Tove har redan bokat tåget till Kina. Hon tänker ta resten med båt. Hon har räknat ut att hon har semesterdagar nog, om hon sparar.
 ---
 flygskam = flight shame
-klimatkompensera = carbon-offset
-dilemma = dilemma
-dogmatisk = dogmatic
-utsläpp = emissions
-koldioxid = carbon dioxide
 knöt > knyta sig = knot up, tighten
+grälen > gräl = quarrel
+klimatrörelsen > klimatrörelse = climate movement
+klimatkompensera = carbon-offset
 dödläget > dödläge = deadlock, stalemate
 avvägningar > avvägning = trade-off, balance
 hycklare = hypocrite
+dogmatisk = dogmatic
 
 # 35
 title: Mentorn
@@ -338,7 +333,7 @@ De utvecklade tillsammans ett nytt system för att övervaka stationerna. Det by
 
 När Bo gick i pension höll Yasmin ett tal på hans avtackning. Hon berättade om deras första möte, och alla skrattade. Sedan blev hon allvarlig.
 
-– Jag trodde att jag skulle lära mig av honom hur man gjorde förr, sa hon. Det gjorde jag. Men det viktigaste jag lärde mig var att den som har gjort något länge ofta vet saker som inte står i någon dokumentation. Det finns ingen **algoritm** för **erfarenhet**.
+– Jag trodde att jag skulle lära mig av honom hur man gjorde förr, sa hon. Det gjorde jag. Men det viktigaste jag lärde mig var att den som har gjort något länge ofta vet saker som inte står i någon dokumentation. Det finns ingen **algoritm** för erfarenhet.
 
 Bo höll också ett kort tal.
 
@@ -347,12 +342,11 @@ Bo höll också ett kort tal.
 Yasmin är nu själv mentor åt två nyanställda. Hon har en regel som hon säger till dem första dagen: *Säg aldrig att något är föråldrat förrän du har förstått varför det fortfarande fungerar.*
 ---
 mentor = mentor
-föråldrat > föråldrad = outdated, obsolete
-näsvisa > näsvis = cheeky, impertinent
-algoritm = algorithm
-erfarenhet = experience
 inom synhåll = within sight
 examensarbete = degree project, thesis
 elnät = power grid
+föråldrat > föråldrad = outdated, obsolete
+näsvisa > näsvis = cheeky, impertinent
 strömlösa > strömlös = without power
 spänningsvariationer > spänningsvariation = voltage fluctuation
+algoritm = algorithm

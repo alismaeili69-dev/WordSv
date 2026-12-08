@@ -3,9 +3,9 @@ title: Mötet som aldrig tog slut
 topic: Humor
 context: A thirty-minute video meeting about a new expense-reporting procedure spirals out of control. Project coordinator Elin watches the clock with growing despair.
 ---
-Mötet var bokat mellan klockan tio och halv elva. Det stod i **kallelsen**. Ämnet var *Ny rutin för **reseräkningar** – kort avstämning*. Det fanns fyra punkter på **dagordningen**. Elin, som var projektsamordnare på en medelstor myndighet i Sundsvall, hade tänkt att hon skulle hinna äta lunch före sitt nästa möte klockan elva.
+Mötet var bokat mellan klockan tio och halv elva. Det stod i kallelsen. Ämnet var *Ny rutin för **reseräkningar** – kort avstämning*. Det fanns fyra punkter på dagordningen. Elin, som var **projektsamordnare** på en medelstor myndighet i Sundsvall, hade tänkt att hon skulle hinna äta lunch före sitt nästa möte klockan elva.
 
-Det var hennes första **misstag**.
+Det var hennes första misstag.
 
 Klockan tio loggade hon in. Det var fjorton deltagare. Sex av dem hade kameran avstängd. En av dem hade en profilbild av en katt. En annan, en man som hette Torbjörn, hade kameran på men satt i vad som tydligt var en bil.
 
@@ -17,13 +17,13 @@ Det tog sju minuter att lösa ljudproblemen. En deltagare hörde inget alls. En 
 
 Klockan sju minuter över tio började mötet på riktigt.
 
-Margareta presenterade den första punkten. Den nya rutinen innebar att man skulle fotografera sina kvitton med en app i stället för att lämna in dem på papper. Det var en enkel förändring. Elin trodde att det skulle ta fem minuter.
+Margareta presenterade den första punkten. Den nya rutinen innebar att man skulle fotografera sina **kvitton** med en app i stället för att lämna in dem på papper. Det var en enkel förändring. Elin trodde att det skulle ta fem minuter.
 
 Det tog tjugo.
 
 Först ville en kollega från ekonomiavdelningen veta om appen följde **dataskyddsförordningen**. Sedan ville någon annan veta vad som hände om man tappade bort kvittot innan man hann fotografera det. Sedan undrade Torbjörn, från bilen, om man fick fotografera kvitton medan man körde. Det fick man inte.
 
-Sedan uppstod en lång diskussion om huruvida en bild av ett kvitto var ett **original** eller en kopia, och vilka konsekvenser det hade för arkivlagen. Två deltagare var av olika uppfattning. Båda hade starka åsikter. Båda citerade paragrafer.
+Sedan uppstod en lång diskussion om huruvida en bild av ett kvitto var ett original eller en kopia, och vilka konsekvenser det hade för arkivlagen. Två deltagare var av olika uppfattning. Båda hade starka åsikter. Båda citerade paragrafer.
 
 Elin tittade på klockan. Halv elva. De var fortfarande på punkt ett.
 
@@ -67,21 +67,18 @@ Det finns en **efterskrift** till den här historien. Ett par veckor senare skic
 
 Förslagen antogs. Möteskulturen på avdelningen blev märkbart bättre.
 
-Uppföljningsmötet om punkt fyra blev aldrig av. Ingen vet vad punkt fyra handlade om. Det har blivit en sorts **legend** på myndigheten. Ibland, när någon föreslår ett möte, säger någon annan: ”Är det här en punkt fyra?”
+Uppföljningsmötet om punkt fyra blev aldrig av. Ingen vet vad punkt fyra handlade om. Det har blivit en sorts legend på myndigheten. Ibland, när någon föreslår ett möte, säger någon annan: ”Är det här en punkt fyra?”
 
 Då brukar mötet kunna ersättas med ett mejl.
 ---
-misstag = mistake
-original = original
-uppföljningsmöte = follow-up meeting
-legend = legend
-kallelsen > kallelse = notice of meeting
 reseräkningar > reseräkning = expense claim (for travel)
-dagordningen > dagordning = agenda
+projektsamordnare = project coordinator
+kvitton > kvitto = receipt
 dataskyddsförordningen > dataskyddsförordning = (GDPR) data protection regulation
 traktamenten > traktamente = per diem, travel allowance
 utläggning = long explanation, discourse
 hängmatta = hammock
+uppföljningsmöte = follow-up meeting
 efterskrift = postscript
 
 # 72
@@ -97,11 +94,11 @@ Lisa var inte religiös. Men något i tanken lockade. Att gå långsamt, dag eft
 
 Hon började i juni.
 
-De första dagarna var fruktansvärda. Hennes ryggsäck var för tung. Hennes kängor gav henne **skavsår**. Hon gick för fort, för hon var van vid att allt skulle gå fort. På kvällarna låg hon i sin sovsäck och grät av trötthet och av något annat som hon inte riktigt kunde sätta namn på.
+De första dagarna var fruktansvärda. Hennes **ryggsäck** var för tung. Hennes kängor gav henne **skavsår**. Hon gick för fort, för hon var van vid att allt skulle gå fort. På kvällarna låg hon i sin sovsäck och grät av trötthet och av något annat som hon inte riktigt kunde sätta namn på.
 
 Den femte dagen träffade hon Ragnhild.
 
-Ragnhild var sjuttionio år och kom från Bergen. Hon gick leden för åttonde gången. Hon var liten och **seg**, med en vandringsstav av trä och ett ansikte fullt av rynkor. Hon gick långsamt. Mycket långsammare än Lisa. Men hon kom alltid fram.
+Ragnhild var sjuttionio år och kom från Bergen. Hon gick leden för åttonde gången. Hon var liten och seg, med en vandringsstav av trä och ett ansikte fullt av rynkor. Hon gick långsamt. Mycket långsammare än Lisa. Men hon kom alltid fram.
 
 De möttes vid ett **vindskydd** vid en sjö i Jämtland. Ragnhild hade kokat kaffe på ett litet **stormkök** och erbjöd Lisa en kopp.
 
@@ -111,13 +108,13 @@ Lisa blev nästan arg. Sedan insåg hon att Ragnhild hade rätt.
 
 De bestämde sig för att gå tillsammans en dag. Det blev två. Det blev resten av leden.
 
-Ragnhild var en **märklig** kvinna. Hon var djupt troende, men hon pratade nästan aldrig om Gud. Hon pratade om fåglar, om växter och om vädret. Hon visste namnet på varje blomma längs vägen. Hon stannade och lyssnade efter **göken**. Hon kunde sitta i en halvtimme och titta på en bäck.
+Ragnhild var en märklig kvinna. Hon var djupt troende, men hon pratade nästan aldrig om Gud. Hon pratade om fåglar, om växter och om vädret. Hon visste namnet på varje blomma längs vägen. Hon stannade och lyssnade efter **göken**. Hon kunde sitta i en halvtimme och titta på en **bäck**.
 
 – Varför går du leden? frågade Lisa en kväll.
 
 Ragnhild tänkte efter.
 
-– Första gången gick jag för att min man hade dött, sa hon. Andra gången för att jag hade fått cancer och inte visste om jag skulle överleva. Tredje gången för att tacka för att jag gjorde det. Sedan dess går jag för att det är det enda sättet jag vet att vara helt **närvarande**.
+– Första gången gick jag för att min man hade dött, sa hon. Andra gången för att jag hade fått cancer och inte visste om jag skulle överleva. Tredje gången för att tacka för att jag gjorde det. Sedan dess går jag för att det är det enda sättet jag vet att vara helt närvarande.
 
 Hon tittade på Lisa.
 
@@ -131,13 +128,13 @@ Ragnhild lyssnade. Hon sa inte så mycket. Men när Lisa var klar sa hon:
 
 Dagarna gick. Lisa märkte att hon började förändras. Hon gick långsammare. Hon andades djupare. Hon slutade titta på sin telefon. Hon började lägga märke till saker: hur ljuset föll genom björkarna på morgonen, hur myrarna luktade efter regn, hur tystnaden var olika på olika platser.
 
-De gick över gränsen till Norge vid Skalstugan. Landskapet förändrades. Fjällen blev högre. Dalarna djupare. De gick längs älvar och genom små byar där folk vinkade och ibland bjöd på vatten.
+De gick över gränsen till Norge vid Skalstugan. Landskapet förändrades. **Fjällen** blev högre. Dalarna djupare. De gick längs älvar och genom små byar där folk vinkade och ibland bjöd på vatten.
 
 Den sista dagen gick de in i Trondheim. Nidarosdomen reste sig över staden, mörk och väldig. Lisa hade sett bilder av den. Men ingenting förberedde henne för känslan när hon stod framför den efter en månads vandring.
 
 Hon grät. Ragnhild höll hennes hand.
 
-De gick in i katedralen tillsammans. Lisa var inte troende och hade aldrig varit det. Men hon satte sig i en bänk och var tyst i en timme. Hon tänkte på sin pappa. Hon kände att något hade **släppt**.
+De gick in i katedralen tillsammans. Lisa var inte troende och hade aldrig varit det. Men hon satte sig i en bänk och var tyst i en timme. Hon tänkte på sin pappa. Hon kände att något hade släppt.
 
 De tog adjö på tågstationen. Ragnhild skulle hem till Bergen. Lisa skulle hem till Stockholm.
 
@@ -151,23 +148,22 @@ Ragnhild dog när hon var åttiofyra. Hennes dotter skickade ett brev till Lisa.
 
 Lisa gick leden igen sommaren därpå. Hon gick med Ragnhilds stav. Hon gick långsamt.
 ---
-märklig = remarkable, strange
-närvarande = present
-släppt > släppa = let go, loosen
 gått in i väggen > gå in i väggen = hit the wall, burn out
 prästgårdar > prästgård = vicarage, rectory
+ryggsäck = backpack, rucksack
 skavsår = blister (from chafing)
-seg = tough, wiry
 vindskydd = lean-to shelter
 stormkök = camping stove
 göken > gök = cuckoo
+bäck = brook, stream
+Fjällen > fjäll = mountain (in the Nordic fells)
 
 # 73
 title: Matematikern
 topic: Studier
 context: Sixty-two-year-old retired bus driver Kerstin enrols in a university mathematics course. Her young classmates are puzzled, and she has to prove, mostly to herself, that she belongs.
 ---
-Kerstin hade alltid älskat matematik. Det var hennes hemlighet. Som barn i Gällivare hade hon varit bäst i klassen. Hennes lärare hade sagt att hon borde läsa vidare. Men hennes föräldrar hade inte råd, och det fanns inget gymnasium i närheten med den **inriktning** hon behövde. Hon började jobba på ett kafé vid sexton, flyttade till Luleå vid tjugo och tog busskörkort vid tjugofem.
+Kerstin hade alltid älskat matematik. Det var hennes hemlighet. Som barn i Gällivare hade hon varit bäst i klassen. Hennes lärare hade sagt att hon borde läsa vidare. Men hennes föräldrar hade inte råd, och det fanns inget gymnasium i närheten med den inriktning hon behövde. Hon började jobba på ett **kafé** vid sexton, flyttade till Luleå vid tjugo och tog busskörkort vid tjugofem.
 
 Hon körde buss i trettiosju år.
 
@@ -181,11 +177,11 @@ Den första föreläsningen var en chock.
 
 Salen var full av tjugoåringar. De satt med sina datorer och sina energidrycker. När Kerstin kom in, med sitt grå hår och sin anteckningsbok av papper, tittade flera av dem på henne som om hon hade gått fel. En ung man frågade vänligt om hon letade efter någon.
 
-– Nej, sa Kerstin. Jag ska läsa linjär algebra.
+– Nej, sa Kerstin. Jag ska läsa **linjär** algebra.
 
 Det blev tyst.
 
-De första veckorna var svåra. Föreläsaren pratade fort. Han använde **begrepp** som hon aldrig hade hört. De andra studenterna verkade förstå allt omedelbart. Kerstin satt hemma på kvällarna och läste om varje föreläsning tre gånger. Hon kände sig dum. Hon kände sig gammal. Hon funderade på att ge upp.
+De första veckorna var svåra. Föreläsaren pratade fort. Han använde begrepp som hon aldrig hade hört. De andra studenterna verkade förstå allt omedelbart. Kerstin satt hemma på kvällarna och läste om varje föreläsning tre gånger. Hon kände sig dum. Hon kände sig gammal. Hon funderade på att ge upp.
 
 Hon tänkte på vad hennes mamma brukade säga. *Det är inte för sådana som oss.*
 
@@ -195,7 +191,7 @@ Det var en övning i gruppen. Studenterna skulle lösa ett problem tillsammans. 
 
 Kerstin hade suttit tyst. Hon var rädd för att säga något dumt. Men till slut kunde hon inte hålla sig.
 
-– Ni **angriper** det från fel håll, sa hon. Tänk på det som en busslinje. Varje hållplats är en **vektor**. Om vi vill veta var bussen hamnar…
+– Ni angriper det från fel håll, sa hon. Tänk på det som en busslinje. Varje hållplats är en **vektor**. Om vi vill veta var bussen hamnar…
 
 Hon förklarade. Det tog fem minuter. Killarna stirrade på henne.
 
@@ -225,13 +221,12 @@ Hon har en lapp på kylskåpet. Den är skriven med hennes egen handstil. *Det �
 
 Hon har strukit över ett ord med röd penna. Det står nu: *Det är för oss.*
 ---
-intuition = intuition
-inriktning = specialisation, programme
+kafé = café
 bränsleförbrukningen > bränsleförbrukning = fuel consumption
 synkroniserade > synkronisera = synchronise
-begrepp = concept, term
-angriper > angripa = attack, approach (a problem)
+linjär = linear
 vektor = vector
+intuition = intuition
 studiekamrat = study partner
 derivera = differentiate (calculus)
 kandidatexamen = bachelor's degree
@@ -241,11 +236,11 @@ title: Om krisen kommer
 topic: Samhälle
 context: When the government's crisis-preparedness brochure lands in every mailbox, two neighbours in a Västerås apartment building react very differently. A winter power cut puts their views to the test.
 ---
-Broschyren kom i brevlådan en dag i november. Den hette *Om krisen eller kriget kommer* och skickades ut av Myndigheten för samhällsskydd och beredskap till alla hushåll i Sverige. Den förklarade hur man skulle förbereda sig för olika sorters kriser: strömavbrott, naturkatastrofer, cyberattacker och i värsta fall krig. Man skulle ha vatten, mat, värme och en batteridriven radio hemma för att klara sig i minst en vecka.
+**Broschyren** kom i brevlådan en dag i november. Den hette *Om krisen eller kriget kommer* och skickades ut av Myndigheten för samhällsskydd och beredskap till alla hushåll i Sverige. Den förklarade hur man skulle förbereda sig för olika sorters kriser: strömavbrott, naturkatastrofer, cyberattacker och i värsta fall krig. Man skulle ha vatten, mat, värme och en batteridriven radio hemma för att klara sig i minst en vecka.
 
 I hyreshuset på Bäckby i Västerås reagerade grannarna olika.
 
-Per-Ola på tredje våningen tog den på största allvar. Han var femtiofem, ingenjör och hade länge varit intresserad av **beredskap**. Han läste broschyren från pärm till pärm och började samma kväll göra listor. Han köpte **vattendunkar**, konserver, ett gaskök, sovsäckar och en **vevradio**. Han förvarade allt i sitt förråd i källaren, prydligt sorterat på hyllor med etiketter.
+Per-Ola på tredje våningen tog den på största allvar. Han var femtiofem, ingenjör och hade länge varit intresserad av beredskap. Han läste broschyren från pärm till pärm och började samma kväll göra listor. Han köpte **vattendunkar**, konserver, ett gaskök, sovsäckar och en **vevradio**. Han förvarade allt i sitt förråd i källaren, prydligt sorterat på hyllor med etiketter.
 
 Grannen mittemot, Ronja, tyckte att det var överdrivet. Hon var trettiotvå, sjuksköterska och ensamstående mamma till en sexåring. Hon läste broschyren, kände ett obehag och lade den i en låda.
 
@@ -261,7 +256,7 @@ De hade båda en poäng. Ingen av dem ville riktigt erkänna det.
 
 I januari kom stormen.
 
-Den hette Ingrid och var den värsta på tjugo år. Den slet ner ledningar över hela Mälardalen. Hela Bäckby blev mörkt en fredagskväll. Det var tolv minusgrader ute. **Elementen** slutade värma. Mobilnätet blev **överbelastat**. Ingen visste hur länge det skulle vara.
+Den hette Ingrid och var den värsta på tjugo år. Den slet ner ledningar över hela Mälardalen. Hela Bäckby blev mörkt en fredagskväll. Det var tolv minusgrader ute. Elementen slutade värma. Mobilnätet blev **överbelastat**. Ingen visste hur länge det skulle vara.
 
 Första kvällen var det nästan spännande. Ronja och hennes son tände stearinljus och lekte att de var på äventyr. Men andra dagen var det inte roligt längre. Lägenheten blev kallare och kallare. Hon hade inte mycket mat hemma som inte behövde lagas. Hon hade inte vatten på flaskor, och när trycket i ledningarna sjönk kom det bara en tunn stråle ur kranen. Hennes mobil var nästan **urladdad**.
 
@@ -301,30 +296,28 @@ Hon hade inte läst så långt.
 
 Huset har nu en beredskapsgrupp. Per-Ola och Ronja leder den tillsammans. De har ett gemensamt förråd i källaren och en lista över vilka grannar som kan behöva extra hjälp. De är fortfarande inte överens om allt. Ronja tycker fortfarande att Per-Ola är lite överdriven. Per-Ola tycker fortfarande att Ronja är lite naiv. Men de har insett att de behöver varandra.
 
-– Beredskap är inte bara saker, säger Ronja. Det är **relationer**.
+– Beredskap är inte bara saker, säger Ronja. Det är relationer.
 
 – Och vattendunkar, säger Per-Ola.
 
 De skrattar båda.
 ---
-beredskap = preparedness, readiness
-motståndskraft = resilience
-relationer > relation = relationship
+broschyren > broschyr = brochure
 vattendunkar > vattendunk = water container
 vevradio = wind-up radio
 skrämselpropaganda = scaremongering
-elementen > element = radiator
 överbelastat > överbelastad = overloaded
 urladdad = (battery) flat, drained
 marknivå = ground level
 stökigt > stökig = messy, chaotic
+motståndskraft = resilience
 
 # 75
 title: Grannens hemlighet
 topic: Mysterium
 context: In a quiet suburb of Umeå, someone has been clearing the snow from everyone's driveways in the middle of the night all winter. Curious nurse Annika decides to find out who it is.
 ---
-Det började i december. En morgon när Annika skulle åka till jobbet upptäckte hon att hennes uppfart var skottad. Det hade snöat tjugo centimeter under natten, och hon hade förberett sig på att skotta i en halvtimme innan hon kunde köra. Men uppfarten var ren. Snön låg i prydliga högar längs kanten.
+Det började i december. En morgon när Annika skulle åka till jobbet upptäckte hon att hennes uppfart var skottad. Det hade **snöat** tjugo centimeter under natten, och hon hade förberett sig på att skotta i en halvtimme innan hon kunde köra. Men uppfarten var ren. Snön låg i prydliga högar längs kanten.
 
 Hon trodde först att det var hennes man som hade gjort det. Men han låg fortfarande och sov.
 
@@ -332,9 +325,9 @@ Det hände igen nästa gång det snöade. Och nästa. Och det var inte bara henn
 
 Ingen visste vem det var.
 
-Det blev ett **samtalsämne** på gatan. Grannar som knappt hade pratat med varandra förut stod nu vid brevlådorna och spekulerade. Var det kommunen? Nej, kommunen skottade bara gatan. Var det någon av grannarna? Alla förnekade det. Var det något slags hemligt **välgörenhetsprojekt**? Ingen hade hört talas om något sådant.
+Det blev ett **samtalsämne** på gatan. Grannar som knappt hade pratat med varandra förut stod nu vid **brevlådorna** och spekulerade. Var det kommunen? Nej, kommunen skottade bara gatan. Var det någon av grannarna? Alla förnekade det. Var det något slags hemligt **välgörenhetsprojekt**? Ingen hade hört talas om något sådant.
 
-Annika var sjuksköterska och arbetade ofta natt. Hon var en nyfiken människa. Hon bestämde sig för att lösa **gåtan**.
+Annika var sjuksköterska och arbetade ofta natt. Hon var en nyfiken människa. Hon bestämde sig för att lösa gåtan.
 
 En natt i januari, när det enligt prognosen skulle snöa kraftigt, stannade hon uppe. Hon satt vid köksfönstret i mörkret med en kopp te och tittade ut på gatan.
 
@@ -346,9 +339,9 @@ Längst bort på gatan, i ljuset från en gatlykta, gick en gestalt med en **sn�
 
 Annika tog på sig jackan och gick ut.
 
-När hon kom närmare såg hon vem det var. Det var Birger, den gamla mannen som bodde i det minsta huset på gatan. Han var åttiosju år. Han var **änkling** sedan många år och höll sig mest för sig själv. Annika hade hälsat på honom några gånger men aldrig riktigt pratat med honom. Hon hade trott att han var lite **tillbakadragen**, kanske lite sur.
+När hon kom närmare såg hon vem det var. Det var Birger, den gamla mannen som bodde i det minsta huset på gatan. Han var åttiosju år. Han var änkling sedan många år och höll sig mest för sig själv. Annika hade hälsat på honom några gånger men aldrig riktigt pratat med honom. Hon hade trott att han var lite **tillbakadragen**, kanske lite sur.
 
-Han stannade när han såg henne. Han såg nästan skamsen ut, som ett barn som blivit **påkommet**.
+Han stannade när han såg henne. Han såg nästan skamsen ut, som ett barn som blivit påkommet.
 
 – Birger, sa Annika. Är det du som har skottat hela vintern?
 
@@ -384,16 +377,14 @@ Och snöskottningen blev en gemensam sak. Nu **turas** grannarna om. Varje gång
 
 Birger är nittio nu. Han orkar inte skotta längre. Men han sitter vid sitt fönster med en kopp kaffe och tittar på dem. Och när de är klara kommer de in till honom och fikar.
 
-Han sover fortfarande dåligt. Men han säger att det inte gör något längre. Klockan tre på natten är inte en ensam tid. Det är den tid då **grannarna** kommer.
+Han sover fortfarande dåligt. Men han säger att det inte gör något längre. Klockan tre på natten är inte en ensam tid. Det är den tid då grannarna kommer.
 ---
-samtalsämne = topic of conversation
-gåtan > gåta = riddle, mystery
-tillbakadragen = withdrawn, reserved
-grannarna > granne = neighbour
+snöat > snöa = snow
 återvändsgata = cul-de-sac, dead end
+samtalsämne = topic of conversation
+brevlådorna > brevlåda = letterbox, mailbox
 välgörenhetsprojekt = charity project
 skrapande = scraping
 snöskyffel = snow shovel
-änkling = widower
-påkommet > påkommen = caught (in the act)
+tillbakadragen = withdrawn, reserved
 turas > turas om = take turns

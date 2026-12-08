@@ -5,7 +5,7 @@ context: In 1985, twelve-year-old Karin from Sundsvall got a pen pal in Japan. F
 ---
 När Karin var tolv år fick hela klassen en **brevvän** i ett annat land. Det var 1985. Karin fick en flicka i Japan som hette Yuki.
 
-De skrev brev till varandra. Långa brev, på dålig engelska, med teckningar och fotografier. Karin berättade om snön i Sundsvall, om sin hund och om sin jobbiga lillebror. Yuki berättade om körsbärsblommor, om sin skola i Osaka och om sin mormor som gjorde de bästa nudlarna i världen.
+De skrev brev till varandra. Långa brev, på dålig engelska, med **teckningar** och **fotografier**. Karin berättade om snön i Sundsvall, om sin hund och om sin jobbiga lillebror. Yuki berättade om körsbärsblommor, om sin skola i Osaka och om sin **mormor** som gjorde de bästa nudlarna i världen.
 
 Det tog tre veckor för ett brev att komma fram. Karin sprang till brevlådan varje dag.
 
@@ -19,7 +19,7 @@ Fyrtio år senare satt Karin vid köksbordet och läste sin mejl. Hon var femtio
 
 Karin satt helt stilla. Sedan gick hon upp på vinden och hämtade skokartongen.
 
-Hon svarade samma kväll. Ett långt mejl. Hon bad om **förlåtelse** för att hon aldrig svarade på det sista brevet.
+Hon svarade samma kväll. Ett långt mejl. Hon bad om förlåtelse för att hon aldrig svarade på det sista brevet.
 
 Yuki svarade nästa morgon.
 
@@ -31,7 +31,7 @@ Sedan skrev Yuki något som fick Karin att tappa andan.
 
 *Jag kommer till Europa i juni. Min dotter studerar i Köpenhamn. Kan vi ses?*
 
-I juni stod Karin på Köpenhamns centralstation. Hon var mer **nervös** än hon hade varit på många år. Hon hade en skylt i handen: YUKI.
+I juni stod Karin på Köpenhamns centralstation. Hon var mer nervös än hon hade varit på många år. Hon hade en **skylt** i handen: YUKI.
 
 Ett tåg kom in. Människor gick av. Sedan såg hon en liten kvinna med grått hår och glasögon. Hon hade också en skylt. KARIN.
 
@@ -41,29 +41,30 @@ De kramades länge mitt på perrongen. Båda grät. Folk gick förbi och tittade
 
 De tillbringade tre dagar tillsammans. De pratade om allt. Om breven, om livet, om vad som hade hänt. Det kändes som om de hade känt varandra hela livet. På ett sätt hade de det.
 
-Sista kvällen gav Yuki henne en **gåva**. Det var en liten **låda** av trä. I den låg alla Karins brev. Från 1985 till 1993. Yuki hade sparat dem allihop.
+Sista kvällen gav Yuki henne en gåva. Det var en liten **låda** av trä. I den låg alla Karins brev. Från 1985 till 1993. Yuki hade sparat dem allihop.
 
 – Nu har vi båda varandras **barndom**, sa Yuki.
 
 Nästa år åker Karin till Osaka. Hon ska äta mormors nudlar.
 ---
 brevvän = pen pal
-nervös = nervous
+teckningar > teckning = drawing
+fotografier > fotografi = photograph
+mormor = grandmother (mother's mother)
+skylt = sign
 låda = box
 barndom = childhood
-gåva = gift
-förlåtelse = forgiveness
 
 # 52
 title: Bokrean
 topic: Kultur
 context: Every February, Sweden has a big book sale. Seventy-year-old Gunnel and eight-year-old Theo go together, as they do every year.
 ---
-I februari varje år är det **bokrea** i Sverige. Alla bokhandlar säljer böcker billigt. För många svenskar är det en **högtid**, nästan som jul.
+I februari varje år är det **bokrea** i Sverige. Alla bokhandlar säljer böcker billigt. För många svenskar är det en högtid, nästan som jul.
 
-För Gunnel och hennes barnbarn Theo var det det viktigaste datumet på hela året.
+För Gunnel och hennes **barnbarn** Theo var det det viktigaste datumet på hela året.
 
-Det hade börjat när Theo var fyra. Gunnel hade tagit honom till bokhandeln i Gävle första dagen på bokrean. Han hade fått välja tre böcker. Han valde en bok om dinosaurier, en bok om rymden och en bok om en katt som kunde flyga.
+Det hade börjat när Theo var fyra. Gunnel hade tagit honom till bokhandeln i Gävle första dagen på bokrean. Han hade fått välja tre böcker. Han valde en bok om dinosaurier, en bok om **rymden** och en bok om en katt som kunde flyga.
 
 Nu var Theo åtta. Det var femte året.
 
@@ -73,17 +74,17 @@ I år var Theo extra **förväntansfull**. Han hade börjat läsa själv. Riktig
 
 Bokhandeln var full av folk. Det fanns **travar** med böcker överallt. Theo sprang runt och tittade på allt. Han tog upp böcker och lade tillbaka dem. Det var svårt att välja bara tre.
 
-Gunnel valde snabbt. En deckare, en roman om en kvinna i Norrland och en kokbok om bakning.
+Gunnel valde snabbt. En deckare, en roman om en kvinna i Norrland och en kokbok om **bakning**.
 
 Theo tog en timme. Till slut hade han valt. En bok om vikingar, en serietidning och en tjock bok med en drake på omslaget.
 
 – Den är för svår, sa Gunnel och tittade på drakboken. Den är för vuxna.
 
-– Jag vill **försöka**, sa Theo.
+– Jag vill försöka, sa Theo.
 
 På kaféet satt de vid sitt vanliga bord vid fönstret. Gunnel läste sin deckare. Theo började med vikingaboken. Sedan serietidningen. Sedan tog han fram drakboken.
 
-Han läste långsamt. Han frågade Gunnel om ord han inte förstod. Vad betyder ”**förbannelse**”? Vad betyder ”svärdsmed”? Gunnel förklarade.
+Han läste **långsamt**. Han frågade Gunnel om ord han inte förstod. Vad betyder ”förbannelse”? Vad betyder ”svärdsmed”? Gunnel förklarade.
 
 Efter två timmar hade han läst tjugo sidor. Han tittade upp.
 
@@ -101,29 +102,28 @@ Förra veckan läste de sista kapitlet. Theo var tyst länge efteråt.
 
 Gunnel log.
 
-– Då vet vi vad vi gör nästa **februari**, sa hon.
+– Då vet vi vad vi gör nästa februari, sa hon.
 
 Hon har redan skrivit det i kalendern. Med stora bokstäver. BOKREA MED THEO.
 
-Hon skriver det varje år. Hon har aldrig **glömt** det.
+Hon skriver det varje år. Hon har aldrig glömt det.
 ---
 bokrea = book sale
+barnbarn = grandchild
+rymden > rymd = space
 förväntansfull = full of anticipation, excited
-försöka = try
-februari = February
-glömt > glömma = forget
-högtid = festival, special occasion
 travar > trave = pile, stack
-förbannelse = curse
+bakning = baking
+långsamt = slowly
 
 # 53
 title: Grannens trädgård
 topic: Natur
 context: Elderly Ingvar can no longer look after his beautiful garden. His young neighbour Sara, who knows nothing about gardening, offers to help.
 ---
-Ingvar hade haft den vackraste **trädgården** på hela gatan i fyrtio år. Rosor, pioner, äppelträd, ett grönsaksland och en liten **damm** med guldfiskar. Folk stannade och tittade när de gick förbi.
+Ingvar hade haft den vackraste trädgården på hela gatan i fyrtio år. Rosor, pioner, äppelträd, ett **grönsaksland** och en liten damm med guldfiskar. Folk stannade och tittade när de gick förbi.
 
-Men Ingvar var åttiotvå nu. Han hade fått ont i ryggen och svårt att gå. Han kunde inte böja sig ner längre. Trädgården började växa igen. **Ogräset** tog över. Rosorna blev vilda.
+Men Ingvar var åttiotvå nu. Han hade fått ont i ryggen och svårt att gå. Han kunde inte böja sig ner längre. Trädgården började växa igen. **Ogräset** tog över. Rosorna blev **vilda**.
 
 Han satt vid köksfönstret och tittade ut. Han var ledsen.
 
@@ -141,7 +141,7 @@ Ingvar tittade på henne.
 
 Så började det. Varje lördag förmiddag gick Sara över till Ingvar. Han satt i en stol i trädgården och gav **instruktioner**. Hon gjorde jobbet.
 
-Han lärde henne att rensa ogräs. Att **beskära** rosor. Att så frön och sätta potatis. Att känna på jorden för att veta om den behövde vatten. Han visste namnen på varenda växt. Han visste när varje blomma skulle blomma.
+Han lärde henne att **rensa** ogräs. Att **beskära** rosor. Att så frön och sätta **potatis**. Att känna på jorden för att veta om den behövde vatten. Han visste namnen på varenda växt. Han visste när varje blomma skulle blomma.
 
 Sara skrev ner allt i en anteckningsbok. Hon tog bilder. Hon frågade om allt.
 
@@ -153,7 +153,7 @@ Under sommaren blev trädgården vacker igen. Rosorna blommade. Grönsakerna vä
 
 Men det var inte bara trädgården som förändrades. Ingvar började äta bättre. Han skrattade mer. Han såg fram emot lördagarna.
 
-Och Sara upptäckte att hon tyckte om att ha jord på händerna. Efter en vecka framför datorn var det skönt att göra något med kroppen. Hon blev **lugnare**.
+Och Sara upptäckte att hon tyckte om att ha jord på händerna. Efter en vecka framför datorn var det skönt att göra något med kroppen. Hon blev lugnare.
 
 I augusti bjöd Ingvar henne på middag. Han hade plockat grönsaker från landet. Potatis, morötter och sallad.
 
@@ -165,17 +165,17 @@ Ingvar dog två år senare. Han var åttiofyra.
 
 Hans barn sålde huset. Men de frågade Sara om hon ville ha något från trädgården. Hon valde en rosenbuske. Den gamla röda rosen som Ingvar hade planterat när han flyttade in 1972.
 
-Den står i hennes trädgård nu. Hon har grävt upp halva gräsmattan och gjort ett eget **grönsaksland**.
+Den står i hennes trädgård nu. Hon har grävt upp halva gräsmattan och gjort ett eget grönsaksland.
 
 Hennes grannar stannar och tittar när de går förbi.
 ---
-trädgården > trädgård = garden
-instruktioner > instruktion = instruction
-lugnare > lugn = calmer
 grönsaksland = vegetable patch
-beskära = prune
 ogräset > ogräs = weeds
-damm = pond
+vilda > vild = wild
+instruktioner > instruktion = instruction
+rensa = clean out, clear
+beskära = prune
+potatis = potato
 
 # 54
 title: Sömnlös
@@ -184,9 +184,9 @@ context: For months, Daniel has slept only three or four hours a night. He has t
 ---
 Daniel hade inte sovit ordentligt på sex månader.
 
-Han somnade klockan elva. Sedan vaknade han klockan två. Och sedan låg han vaken. Han tänkte på jobbet, på pengar, på allt han måste göra. Han tittade på klockan. Halv tre. Tre. Halv fyra. Klockan fem somnade han igen. Klockan sex ringde väckarklockan.
+Han somnade klockan elva. Sedan vaknade han klockan två. Och sedan låg han **vaken**. Han tänkte på jobbet, på pengar, på allt han måste göra. Han tittade på klockan. Halv tre. Tre. Halv fyra. Klockan fem somnade han igen. Klockan sex ringde väckarklockan.
 
-Han var trött hela tiden. Han drack sex koppar kaffe om dagen. Han glömde saker. Han blev arg på sina kollegor för småsaker.
+Han var trött hela tiden. Han drack sex **koppar** kaffe om dagen. Han glömde saker. Han blev arg på sina kollegor för småsaker.
 
 Han hade försökt allt. Han hade köpt **mörkläggningsgardiner**. Han hade köpt en ny **madrass**. Han hade druckit kamomillte och lyssnat på meditationsappar. Han hade tagit **sömntabletter** som han köpte på apoteket. Inget hjälpte.
 
@@ -212,7 +212,7 @@ Daniel blev lite röd.
 
 Läkaren log.
 
-– Jag tror att vi har hittat en del av **problemet**, sa hon.
+– Jag tror att vi har hittat en del av problemet, sa hon.
 
 Hon gav honom ett **experiment**. I två veckor skulle han göra några saker.
 
@@ -234,19 +234,20 @@ Nu ligger telefonen fortfarande i köket på natten. Daniel har läst tolv böck
 
 – Jag trodde att jag hade ett **sömnproblem**, säger han. Men jag hade ett telefonproblem.
 ---
-sömntabletter > sömntablett = sleeping pill
-problemet > problem = problem
-experiment = experiment
-sömnproblem = sleep problem
+vaken = awake
+koppar > kopp = cup
 mörkläggningsgardiner > mörkläggningsgardin = blackout curtain
 madrass = mattress
+sömntabletter > sömntablett = sleeping pill
+experiment = experiment
+sömnproblem = sleep problem
 
 # 55
 title: Jobbet i Norge
 topic: Jobb
 context: Twenty-year-old Hampus from a small town in Värmland gets a job at a hotel in Norway. His Norwegian colleagues think his Swedish is funny.
 ---
-Det fanns inga jobb i Hampus hemstad i Värmland. Hans kompisar flyttade en efter en. Till Stockholm, till Göteborg och till **Norge**.
+Det fanns inga jobb i Hampus hemstad i Värmland. Hans kompisar flyttade en efter en. Till Stockholm, till Göteborg och till Norge.
 
 Hampus var tjugo. Han sökte jobb på ett hotell i Oslo. Han fick det direkt. Han skulle jobba i receptionen och i restaurangen.
 
@@ -254,9 +255,9 @@ Hampus var tjugo. Han sökte jobb på ett hotell i Oslo. Han fick det direkt. Ha
 
 Det blev inte lätt.
 
-Första dagen kom en gäst till receptionen och frågade något. Hampus förstod hälften. Gästen pratade snabbt och med en **dialekt** från västra Norge. Hampus svarade på svenska. Gästen förstod nästan ingenting.
+Första dagen kom en gäst till receptionen och frågade något. Hampus förstod hälften. Gästen pratade snabbt och med en dialekt från västra Norge. Hampus svarade på svenska. Gästen förstod nästan ingenting.
 
-Hans kollegor skrattade. Inte elakt, men de skrattade.
+Hans kollegor skrattade. Inte **elakt**, men de skrattade.
 
 – Du låter som en svensk, sa hans kollega Ingrid.
 
@@ -276,9 +277,9 @@ Men Ingrid sa något som han inte glömde.
 
 Det var sant. Många gäster tyckte om honom. De frågade var han kom ifrån. De berättade om sina semestrar i Sverige. En gammal norsk man berättade att han hade varit kär i en svensk flicka 1965.
 
-Efter ett halvår förstod Hampus nästan allt. Han kunde byta mellan svenska och norska ord utan att tänka. Han förstod dialekterna. Han hade norska vänner.
+Efter ett **halvår** förstod Hampus nästan allt. Han kunde byta mellan svenska och norska ord utan att tänka. Han förstod dialekterna. Han hade norska vänner.
 
-Efter ett år blev han **befordrad** till chef för receptionen.
+Efter ett år blev han befordrad till chef för receptionen.
 
 Nu har han bott i Oslo i fem år. Han tänker inte flytta tillbaka till Värmland. När han ringer sin mamma säger hon alltid samma sak.
 
@@ -292,13 +293,12 @@ Han skrattar. Han vet att han inte riktigt låter som någon av dem längre. Han
 
 Och det, har han lärt sig, är helt okej.
 ---
-Norge = Norway
+elakt > elak = mean, nasty
 pinsamma > pinsam = embarrassing
-befordrad > befordra = promote
-blandning = mix, blend
 oanständigt > oanständig = indecent, rude
 charmigt > charmig = charming
-dialekt = dialect
+halvår = half a year, six months
+blandning = mix, blend
 
 # 56
 title: Konsten att säga nej
@@ -307,15 +307,15 @@ context: Kind-hearted Lena can never say no. She bakes for every school event, h
 ---
 Lena kunde inte säga nej. Det hade hon aldrig kunnat.
 
-När skolan frågade om någon kunde baka till julmarknaden, bakade Lena. Tre plåtar kanelbullar och en sockerkaka.
+När skolan frågade om någon kunde baka till julmarknaden, bakade Lena. Tre **plåtar** kanelbullar och en sockerkaka.
 
-När grannen frågade om någon kunde vattna hans blommor under semestern, vattnade Lena. I tre veckor.
+När grannen frågade om någon kunde **vattna** hans blommor under semestern, vattnade Lena. I tre veckor.
 
-När kollegan frågade om någon kunde ta hans **pass** på lördagen, tog Lena det. Igen.
+När kollegan frågade om någon kunde ta hans pass på lördagen, tog Lena det. Igen.
 
-När föreningen behövde en ny kassör, blev Lena kassör.
+När föreningen behövde en ny **kassör**, blev Lena kassör.
 
-Hon var snäll. Alla tyckte om henne. Alla visste att Lena alltid **ställde upp**.
+Hon var snäll. Alla tyckte om henne. Alla visste att Lena alltid ställde upp.
 
 Men Lena var **utmattad**. Hon hade inte haft en ledig helg på tre månader. Hon sov dåligt. Hon hade ingen tid för sig själv. Hon hade slutat träffa sina vänner, för hon hade aldrig tid.
 
@@ -323,7 +323,7 @@ En kväll satt hon i köket och grät. Hennes man Johan kom in.
 
 – Vad är det? frågade han.
 
-– Jag är så **trött**, sa Lena. Och i morgon har jag lovat att hjälpa Kerstin att flytta. Och på söndag ska jag baka till fotbollslagets lotteri. Och på måndag ska jag …
+– Jag är så trött, sa Lena. Och i morgon har jag lovat att hjälpa Kerstin att flytta. Och på söndag ska jag baka till fotbollslagets lotteri. Och på måndag ska jag …
 
 Johan satte sig bredvid henne.
 
@@ -341,7 +341,7 @@ Johan tog hennes hand.
 
 Lena ville tro på det. Men det var svårt.
 
-Hon bestämde sig för ett experiment. I en månad skulle hon säga nej till en sak varje vecka. Bara en.
+Hon bestämde sig för ett **experiment**. I en månad skulle hon säga nej till en sak varje vecka. Bara en.
 
 Första veckan frågade skolan om hon kunde baka till vårfesten. Hennes mage knöt sig. Hon skrev ett mejl. Hon **raderade** det. Hon skrev det igen.
 
@@ -361,11 +361,11 @@ Och folk tyckte fortfarande om henne. Kanske till och med mer. För nu när hon 
 
 Hon bakar fortfarande ibland. Men bara när hon har lust.
 
-– Det är en **konst** att säga nej, säger hon till sin dotter. Man måste öva. Precis som med allt annat.
+– Det är en konst att säga nej, säger hon till sin dotter. Man måste öva. Precis som med allt annat.
 ---
+plåtar > plåt = sheet metal; baking tray
+vattna = water
+kassör = cashier, treasurer
 utmattad = exhausted
-trött = tired
-konst = art
-ställde upp > ställa upp = help out, be there for someone
-pass = shift
+experiment = experiment
 raderade > radera = delete

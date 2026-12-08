@@ -3,17 +3,17 @@ title: Boken från loppisen
 topic: Mysterium
 context: Ella buys an old poetry book for ten kronor at a flea market in Uppsala. Inside it she finds something that wasn't meant for her.
 ---
-Det var en sån där loppis som bara finns på svenska landsbygden en lördag i augusti: en lada full av gamla möbler, porslin med blommönster, vinylskivor och lådor med böcker som luktade källare. Ella gick runt i en halvtimme utan att köpa något. Sen hittade hon den.
+Det var en sån där loppis som bara finns på svenska landsbygden en lördag i augusti: en lada full av gamla **möbler**, porslin med blommönster, vinylskivor och lådor med böcker som luktade **källare**. Ella gick runt i en halvtimme utan att köpa något. Sen hittade hon den.
 
-En liten diktbok med blått tygomslag. Karin Boye, ”Moln”, tryckt 1922. Priset stod skrivet med blyerts på första sidan: 10 kr.
+En liten diktbok med blått tygomslag. Karin Boye, ”Moln”, tryckt 1922. Priset stod skrivet med **blyerts** på första sidan: 10 kr.
 
 – Den har legat här i flera år, sa damen i kassan. Ingen läser poesi längre.
 
 – Jag gör det, sa Ella och betalade.
 
-Hon öppnade den inte förrän hon kommit hem. Då föll ett kuvert ut, gulnat och tunt, som hade legat mellan sidorna så länge att det lämnat ett avtryck i papperet. På framsidan stod det, med prydlig handstil: ”Till Birgit. Läs inte förrän jag är borta.”
+Hon öppnade den inte förrän hon kommit hem. Då föll ett kuvert ut, **gulnat** och tunt, som hade legat mellan sidorna så länge att det lämnat ett avtryck i papperet. På framsidan stod det, med prydlig handstil: ”Till Birgit. Läs inte förrän jag är borta.”
 
-Ella satt länge med kuvertet i handen. Det var inte hennes. Det kändes **fel** att öppna det. Men det kändes också fel att bara lägga tillbaka det i boken och ställa den i bokhyllan.
+Ella satt länge med kuvertet i handen. Det var inte hennes. Det kändes fel att öppna det. Men det kändes också fel att bara lägga tillbaka det i boken och ställa den i **bokhyllan**.
 
 Hon ringde sin bästa vän Tove.
 
@@ -23,15 +23,15 @@ Hon ringde sin bästa vän Tove.
 
 – Det är från typ sjuttiotalet. Alla inblandade är säkert döda.
 
-– Det är ju just därför det känns **heligt**.
+– Det är ju just därför det känns heligt.
 
-Till slut bestämde hon sig för att försöka hitta Birgit först. På insidan av bokens pärm fanns en exlibris-stämpel: ”Ur Gunnar Lindqvists boksamling, Knivsta”. Det var ett ställe att börja.
+Till slut bestämde hon sig för att försöka hitta Birgit först. På **insidan** av bokens pärm fanns en exlibris-stämpel: ”Ur Gunnar Lindqvists boksamling, Knivsta”. Det var ett ställe att börja.
 
-Hon googlade. Hon sökte i gamla dödsannonser på nätet. Hon ringde Knivsta kyrka, där en vänlig präst lovade att kolla i församlingens **register**. Två dagar senare ringde prästen tillbaka.
+Hon googlade. Hon sökte i gamla dödsannonser på nätet. Hon ringde Knivsta kyrka, där en vänlig präst lovade att kolla i församlingens register. Två dagar senare ringde prästen tillbaka.
 
 – Gunnar Lindqvist dog 1998, sa hon. Hans fru hette Birgit. Hon lever fortfarande. Hon bor på ett äldreboende i Uppsala och är nittiofyra år.
 
-Ella kände hur det pirrade i magen.
+Ella kände hur det **pirrade** i magen.
 
 Hon åkte dit en söndag med boken och kuvertet i en tygpåse. En personal visade henne in i ett ljust rum där en liten kvinna med vitt hår satt vid fönstret och löste korsord.
 
@@ -51,27 +51,29 @@ Birgit nickade. Hennes händer darrade när hon öppnade kuvertet. Inuti fanns e
 
 De satt tysta en stund. Sedan skrattade de båda.
 
-– Vi bråkade om den där bullen i femtio år, sa Birgit. Han **förnekade** det hela tiden. Den gamla skurken.
+– Vi bråkade om den där bullen i femtio år, sa Birgit. Han förnekade det hela tiden. Den gamla skurken.
 
 När Ella skulle gå tog Birgit hennes hand.
 
 – Behåll boken, sa hon. Läs Karin Boye. Och om du någon gång gifter dig – dela alltid den sista bullen.
 
-Ella har boken i sin bokhylla nu. Brevet behöll Birgit. Men varje gång Ella ser det blå tygomslaget tänker hon på att de viktigaste sakerna man säger ibland är de **minsta**.
+Ella har boken i sin bokhylla nu. Brevet behöll Birgit. Men varje gång Ella ser det blå tygomslaget tänker hon på att de viktigaste sakerna man säger ibland är de minsta.
 ---
-fel = wrong
-heligt > helig = sacred, holy
-register = register, records
+möbler > möbel = (piece of) furniture
+källare = basement, cellar
+blyerts = pencil lead; pencil
+gulnat > gulna = turn yellow
+bokhyllan > bokhylla = bookshelf
+insidan > insida = inside
+pirrade > pirra = tingle, have butterflies
 noggrant > noggrann = careful, meticulous
-förnekade > förneka = deny
-minsta > minst = smallest
 
 # 17
 title: Hemmakontoret
 topic: Jobb
 context: Ville has worked from home for two years. His flat, his cat and his video calls have slowly merged into one big mess.
 ---
-Ville öppnade datorn klockan 08.59 och var med i morgonmötet klockan 09.00. Det var den största fördelen med att jobba hemifrån: han kunde vakna klockan 08.45, borsta tänderna och fortfarande vara i tid. Nackdelen var att han aldrig riktigt slutade jobba heller. Köksbordet var hans skrivbord. Sängen var hans soffa. Och soffan var… ja, soffan var också ett skrivbord, ibland.
+Ville öppnade datorn klockan 08.59 och var med i morgonmötet klockan 09.00. Det var den största fördelen med att jobba **hemifrån**: han kunde vakna klockan 08.45, borsta tänderna och fortfarande vara i tid. **Nackdelen** var att han aldrig riktigt slutade jobba heller. Köksbordet var hans **skrivbord**. Sängen var hans soffa. Och soffan var… ja, soffan var också ett skrivbord, ibland.
 
 – God morgon allihop! sa chefen, Lotta, på skärmen. Vi tar en snabb runda. Ville, hur går det med rapporten?
 
@@ -81,17 +83,17 @@ Ville öppnade munnen för att svara, och i samma sekund hoppade katten Doris up
 
 Doris hade blivit en **kändis** på jobbet. Hon dök upp i nästan varje möte: hon gick framför kameran, satte sig på hans huvud och en gång tryckte hon på knappen som delade skärmen, så att hela avdelningen fick se Villes kundvagn på en nätbutik – fyra kilo kattmat och en badanka.
 
-Men det var inte bara Doris. Under de två åren hade Ville blivit en lite annorlunda person. Han pratade för sig själv. Han åt lunch stående vid diskbänken. Han hade bara på sig mjukisbyxor från midjan och nedåt, och en fin skjorta från midjan och uppåt, som en **kentaur** av professionalism.
+Men det var inte bara Doris. Under de två åren hade Ville blivit en lite annorlunda person. Han pratade för sig själv. Han åt lunch stående vid diskbänken. Han hade bara på sig mjukisbyxor från **midjan** och nedåt, och en fin skjorta från midjan och uppåt, som en **kentaur** av professionalism.
 
 En dag i oktober kom han på att han inte hade pratat med en annan människa öga mot öga på fem dagar. Kassören på ICA räknades inte, för han hade använt självscanning.
 
 Han ringde sin syster Lina.
 
-– Jag tror jag håller på att bli **konstig**, sa han.
+– Jag tror jag håller på att bli konstig, sa han.
 
 – Du har alltid varit konstig, sa hon. Men du har rätt. Du behöver komma ut.
 
-– Men jag gillar att jobba hemma. Jag slipper pendla. Jag slipper småprat vid kaffemaskinen.
+– Men jag gillar att jobba hemma. Jag slipper pendla. Jag slipper **småprat** vid kaffemaskinen.
 
 – Du behöver småpratet, sa Lina. Det är det som gör en till människa.
 
@@ -101,7 +103,7 @@ Han tänkte på det hela helgen. På måndagen skickade han ett mejl till Lotta 
 
 Första dagen på kontoret var konstig. Han hade glömt hur man hälsar på folk, om man kramar eller tar i hand. Han hade glömt var toaletten var. Han satte sig på någon annans plats och blev ivägskickad av en sur kvinna från ekonomi.
 
-Men vid lunch satt han i köket med fyra kollegor och pratade om ingenting. Om en serie de alla hade sett. Om hur dyr elen var. Om en kollegas nya hund. Det var helt **meningslöst** och helt underbart.
+Men vid lunch satt han i köket med fyra kollegor och pratade om ingenting. Om en serie de alla hade sett. Om hur dyr elen var. Om en kollegas nya hund. Det var helt meningslöst och helt underbart.
 
 – Du är ju rolig i verkligheten också, sa en av dem, Samira. Jag trodde du bara var rolig för att du hade en katt.
 
@@ -111,53 +113,55 @@ Nu jobbar han hemma tre dagar och på kontoret två. Han har köpt ett riktigt s
 
 Och på tisdagar och torsdagar tar han på sig riktiga byxor. Hela vägen.
 
-Det är en **seger**, säger Lina. Små steg.
+Det är en seger, säger Lina. Små steg.
 ---
+hemifrån = from home
+Nackdelen > nackdel = disadvantage
+skrivbord = desk
 kändis = celebrity
+midjan > midja = waist
 kentaur = centaur
-konstig = strange, weird
-meningslöst > meningslös = pointless
+småprat = small talk
 gästspel = guest appearance
-seger = victory
 
 # 18
 title: Läraren på SFI
 topic: Studier
 context: Marie has taught Swedish for immigrants (SFI) in Borås for twenty years. One student this term reminds her why she started.
 ---
-Marie hade sett tusentals elever komma och gå. Läkare från Syrien, snickare från Polen, ingenjörer från Iran, mammor från Somalia som aldrig hade gått i skolan. Vissa lärde sig svenska på sex månader. Andra tog flera år. Alla hade en **historia**.
+Marie hade sett tusentals elever komma och gå. Läkare från Syrien, snickare från Polen, **ingenjörer** från Iran, mammor från Somalia som aldrig hade gått i skolan. Vissa lärde sig svenska på sex månader. Andra tog flera år. Alla hade en historia.
 
-Den här terminen var det Hamid som fångade hennes uppmärksamhet. Han var sextiotvå år, satt alltid längst fram och hade en anteckningsbok där han skrev av varje ord hon skrev på tavlan, med noggrann, lite darrig handstil.
+Den här **terminen** var det Hamid som fångade hennes uppmärksamhet. Han var sextiotvå år, satt alltid längst fram och hade en anteckningsbok där han skrev av varje ord hon skrev på tavlan, med **noggrann**, lite darrig handstil.
 
 – Varför sitter du alltid längst fram? frågade hon honom en dag.
 
-– Jag hör inte så bra, sa han. Och jag har inte tid att sitta längst bak.
+– Jag hör inte så bra, sa han. Och jag har inte tid att sitta längst **bak**.
 
-Han hade varit lärare i Afghanistan i trettio år. Matematik. Nu städade han kontor på kvällarna och läste svenska på dagarna. Han hade två barnbarn som pratade svenska med varandra, snabbt och utan **brytning**, och han förstod inte vad de sa.
+Han hade varit lärare i Afghanistan i trettio år. Matematik. Nu städade han kontor på kvällarna och läste svenska på dagarna. Han hade två barnbarn som pratade svenska med varandra, snabbt och utan brytning, och han förstod inte vad de sa.
 
 – Jag vill prata med dem, sa han. På deras språk. Innan jag blir för gammal.
 
-Svenskan var svår för honom. Uttalet framför allt. Han kunde inte höra skillnad på ”full” och ”ful”, eller på ”glas” och ”glass”. Han blandade ihop en och ett hela tiden. Men han gav aldrig upp. Han lyssnade på svensk radio på bussen till jobbet och lånade barnböcker på biblioteket – Alfons Åberg, Pippi Långstrump – och läste dem högt för sig själv på kvällarna.
+Svenskan var svår för honom. Uttalet framför allt. Han kunde inte höra skillnad på ”full” och ”ful”, eller på ”glas” och ”**glass**”. Han blandade ihop en och ett hela tiden. Men han gav aldrig upp. Han lyssnade på svensk radio på bussen till jobbet och lånade barnböcker på biblioteket – Alfons Åberg, Pippi Långstrump – och läste dem högt för sig själv på kvällarna.
 
-En dag i mars bad Marie klassen att skriva en kort text om något som var viktigt för dem. De flesta skrev om sina familjer eller om mat. Hamid skrev om sitt **yrke**.
+En dag i mars bad Marie klassen att skriva en kort text om något som var viktigt för dem. De flesta skrev om sina familjer eller om mat. Hamid skrev om sitt yrke.
 
 ”Jag var lärare”, skrev han. ”Jag tyckte om när eleverna förstod. Jag såg det i deras ögon. Det lyser lite. Nu är jag elev. Jag förstår inte alltid. Men ibland lyser det i mina ögon också.”
 
 Marie läste texten på tåget hem och fick sätta på sig solglasögonen, fast det var mulet.
 
-I maj skulle klassen göra det **nationella** provet. Hamid var nervös i flera veckor innan. Han kom tidigt varje dag och stannade sent. Han bad Marie rätta extra uppgifter. Han övade på hörförståelsen tills han kunde den nästan utantill.
+I maj skulle klassen göra det nationella provet. Hamid var **nervös** i flera veckor innan. Han kom tidigt varje dag och stannade sent. Han bad Marie rätta extra uppgifter. Han övade på hörförståelsen tills han kunde den nästan utantill.
 
-Dagen för provet satt han längst fram, som vanligt, med pennan i handen och svetten i pannan. Marie fick inte hjälpa honom. Hon fick bara gå runt i rummet och se till att ingen fuskade. Hon såg hur han kämpade med texten, läste om meningarna, strök över och skrev igen.
+Dagen för provet satt han längst fram, som vanligt, med **pennan** i handen och svetten i pannan. Marie fick inte hjälpa honom. Hon fick bara gå runt i rummet och se till att ingen fuskade. Hon såg hur han kämpade med texten, läste om meningarna, strök över och skrev igen.
 
-Två veckor senare kom resultaten. Hamid hade fått **godkänt**. Med marginal.
+Två veckor senare kom resultaten. Hamid hade fått godkänt. Med marginal.
 
-När Marie berättade det för honom satt han tyst en lång stund. Sen tog han av sig glasögonen och torkade dem på tröjan.
+När Marie berättade det för honom satt han tyst en lång stund. Sen tog han av sig **glasögonen** och torkade dem på tröjan.
 
 – Tack, sa han. Du är en bra lärare.
 
 – Det var du som gjorde jobbet, sa Marie.
 
-– Ja, sa Hamid och log. Men en bra lärare vet när hon ska **tiga**. Det har jag också lärt mig. Efter trettio år.
+– Ja, sa Hamid och log. Men en bra lärare vet när hon ska tiga. Det har jag också lärt mig. Efter trettio år.
 
 På skolavslutningen kom han med sina två barnbarn. De sprang runt i klassrummet och skrattade. Plötsligt vände sig den yngsta, en flicka på kanske sju år, mot Hamid och sa något snabbt på svenska.
 
@@ -165,28 +169,29 @@ Hamid svarade. På svenska. Långsamt, med brytning, med fel på ”en” och �
 
 Marie såg det. Det lyste i hans ögon.
 
-Hon hade sett tusentals elever komma och gå. Men det var för sådana **ögonblick** som hon fortfarande stod kvar.
+Hon hade sett tusentals elever komma och gå. Men det var för sådana ögonblick som hon fortfarande stod kvar.
 ---
-historia = story; history
-brytning = (foreign) accent
-yrke = profession, job
-nationella > nationell = national
-godkänt > godkänd = passed, approved
-tiga = keep quiet
-ögonblick = moment
+ingenjörer > ingenjör = engineer
+terminen > termin = term, semester
+noggrann = careful, thorough
+bak = at the back, behind
+glass = ice cream
+nervös = nervous
+pennan > penna = pen
+glasögonen > glasögon = glasses
 
 # 19
 title: Kungsleden
 topic: Natur
 context: Two sisters walk a section of the King's Trail in Lapland. The weather forecast promised sun. Lapland didn't read it.
 ---
-Prognosen hade sagt sol. Sju dagar sol, högtryck över hela norra Skandinavien. Därför hade Johanna och Sara packat lätt: en tunn regnjacka var, inga regnbyxor, och bara en extra tröja.
+Prognosen hade sagt sol. Sju dagar sol, **högtryck** över hela norra Skandinavien. Därför hade Johanna och Sara packat lätt: en tunn regnjacka var, inga regnbyxor, och bara en extra tröja.
 
-Första dagen var magisk. De gick från Abisko genom björkskog och över blanka stenar, med fjällen runt omkring som gigantiska gröna och grå vågor. Solen sken. En ren stod och åt mossa några meter från stigen och brydde sig inte det minsta om dem.
+Första dagen var magisk. De gick från Abisko genom björkskog och över **blanka** stenar, med fjällen runt omkring som gigantiska gröna och grå vågor. Solen **sken**. En ren stod och åt mossa några meter från stigen och brydde sig inte det minsta om dem.
 
-– Det här är det **vackraste** jag sett, sa Sara.
+– Det här är det vackraste jag sett, sa Sara.
 
-Johanna nickade. Hon var äldst och hade planerat hela resan. Hon hade kartor, en app som fungerade utan täckning, och en lista över alla fjällstugor längs vägen. Hon kände sig som en riktig fjällvandrare.
+Johanna **nickade**. Hon var äldst och hade planerat hela resan. Hon hade kartor, en app som fungerade utan täckning, och en lista över alla fjällstugor längs vägen. Hon kände sig som en riktig fjällvandrare.
 
 Andra dagen började det blåsa.
 
@@ -200,7 +205,7 @@ Det började försiktigt, som ett lätt dugg, och övergick sedan till ett rikti
 
 – Prognosen är inte här! Prognosen sitter säkert hemma i en soffa i Stockholm!
 
-De gick tysta i två timmar. Johannas skor var genomblöta. Saras regnjacka hade visat sig vara mer en symbol för regnskydd än ett faktiskt **skydd**. Båda var kalla, hungriga och arga på varandra.
+De gick tysta i två timmar. Johannas skor var genomblöta. Saras regnjacka hade visat sig vara mer en symbol för regnskydd än ett faktiskt skydd. Båda var kalla, hungriga och arga på varandra.
 
 Sen halkade Sara på en sten och föll.
 
@@ -208,9 +213,9 @@ Det var inte farligt – hon slog i knät och fick ett skrapsår – men hon sat
 
 Johanna satte sig bredvid henne i leran. Hon sa ingenting. Hon tog bara fram en chokladkaka ur fickan, bröt den på mitten och gav ena halvan till sin syster.
 
-De satt där och åt choklad i regnet. Efter ett tag började Sara skratta.
+De satt där och åt **choklad** i regnet. Efter ett tag började Sara skratta.
 
-– Vi ser ut som två dränkta råttor, sa hon.
+– Vi ser ut som två dränkta **råttor**, sa hon.
 
 – Två dränkta, **envisa** råttor, sa Johanna.
 
@@ -222,7 +227,7 @@ Inne i stugan var det varmt. En stugvärd med grått skägg och yllesockor titta
 
 – Prognosen sa sol, sa Johanna svagt.
 
-Stugvärden skrattade. – På fjället finns det ingen prognos, sa han. Det finns bara **förberedelser**.
+Stugvärden skrattade. – På fjället finns det ingen prognos, sa han. Det finns bara förberedelser.
 
 Han gav dem varm blåbärssoppa och hängde deras kläder vid kaminen. Två tyska vandrare lånade ut torra sockor. En finsk familj delade med sig av knäckebröd och ost. Alla hade en historia om regn, kyla och dåliga beslut.
 
@@ -234,14 +239,16 @@ Nästa morgon sken solen igen, som om ingenting hade hänt. Johanna köpte regnb
 
 – Och mer choklad, sa Johanna.
 
-– Mycket mer choklad, sa Sara. Det var den som **räddade** oss.
+– Mycket mer choklad, sa Sara. Det var den som räddade oss.
 ---
-vackraste > vacker = beautiful
+högtryck = high pressure (weather)
+blanka > blank = shiny
+sken = light, glow
+nickade > nicka = nod
 ösregn = downpour
-skydd = protection, shelter
+choklad = chocolate
+råttor > råtta = rat
 envisa > envis = stubborn
-förberedelser > förberedelse = preparation
-räddade > rädda = save, rescue
 
 # 20
 title: Lördag på Systemet
@@ -270,9 +277,9 @@ Middagen hade planerats i veckor. Tove hade bjudit hem sin nya chef och hans fru
 
 Han körde snabbare än han borde. Han svor åt varje rött ljus. När han svängde in på parkeringen vid köpcentret var klockan 14.58.
 
-Han sprang. Tofflorna smällde mot asfalten. Folk tittade. En kvinna med barnvagn tog ett steg åt sidan som om hon trodde att han var en **flykting** från ett sjukhus.
+Han sprang. Tofflorna **smällde** mot asfalten. Folk tittade. En kvinna med barnvagn tog ett steg åt sidan som om hon trodde att han var en flykting från ett sjukhus.
 
-Klockan 14.59 kom han fram till Systembolagets glasdörrar. Det var redan en kö. Inte inne i butiken – utanför. En lång rad med svettiga, desperata människor, alla med samma blick i ögonen. Han kände genast en sorts **gemenskap** med dem.
+Klockan 14.59 kom han fram till Systembolagets glasdörrar. Det var redan en kö. Inte inne i butiken – utanför. En lång rad med svettiga, **desperata** människor, alla med samma blick i ögonen. Han kände genast en sorts gemenskap med dem.
 
 En vakt stod vid dörren. Han tittade på klockan, sen på kön.
 
@@ -280,7 +287,7 @@ En vakt stod vid dörren. Han tittade på klockan, sen på kön.
 
 Han stängde dörren precis bakom Erik.
 
-Inne i butiken rådde en sorts organiserad panik. Folk rusade mellan hyllorna utan att läsa på etiketterna. En man i träningsoverall stod framför whiskyhyllan och pratade högt för sig själv. En ung tjej tog sex flaskor rosé utan att titta på priset.
+Inne i butiken rådde en sorts organiserad panik. Folk rusade mellan hyllorna utan att läsa på etiketterna. En man i träningsoverall stod framför **whiskyhyllan** och pratade högt för sig själv. En ung tjej tog sex flaskor rosé utan att titta på priset.
 
 Erik stod framför vinhyllorna och insåg att han inte hade någon aning om vad man drack till lamm. Rött, antagligen. Men vilket? Det fanns hundratals. Han tog fram mobilen för att googla, men täckningen var dålig.
 
@@ -290,7 +297,7 @@ Det var en äldre man i tweedkavaj, som såg ut som om han aldrig i sitt liv had
 
 – Hur vet du det? frågade Erik.
 
-– Du luktar rosmarin, sa mannen och pekade på en flaska. Den här. Från Rhônedalen. Inte för dyr, inte för billig. Ingen kommer att **ifrågasätta** den.
+– Du luktar rosmarin, sa mannen och pekade på en flaska. Den här. Från Rhônedalen. Inte för dyr, inte för billig. Ingen kommer att ifrågasätta den.
 
 Erik tog två. Han tackade mannen tre gånger. Kassören, en ung kille med många piercingar, tittade på hans tofflor och sa ingenting, vilket Erik **uppskattade**.
 
@@ -300,18 +307,19 @@ Han kom hem klockan 15.21. Tove stod i dörren med armarna i kors.
 
 Han höll upp flaskorna som en jägare som har kommit hem med ett byte.
 
-Middagen blev en succé. Chefen älskade lammsteken. Hans fru älskade efterrätten. Och när de smakade på vinet lutade sig chefen bakåt och sa:
+Middagen blev en **succé**. Chefen älskade lammsteken. Hans fru älskade efterrätten. Och när de smakade på vinet lutade sig chefen bakåt och sa:
 
 – Det här är ett riktigt bra val. Du kan ditt vin, Erik.
 
-– Tack, sa Erik och undvek Toves blick. Jag **lägger ner** mycket tid på det.
+– Tack, sa Erik och **undvek** Toves blick. Jag **lägger ner** mycket tid på det.
 
-Under bordet kände han hur hans fru sparkade honom på smalbenet. Hårt. Men när han tittade på henne log hon. För hon visste, och han visste, att man inte riktigt är vuxen i Sverige förrän man har sprungit till **Systemet** i tofflor en lördag klockan fem i tre.
+Under bordet kände han hur hans fru sparkade honom på smalbenet. Hårt. Men när han tittade på henne log hon. För hon visste, och han visste, att man inte riktigt är vuxen i Sverige förrän man har sprungit till Systemet i tofflor en lördag klockan fem i tre.
 ---
 kultiverade > kultiverad = cultured, sophisticated
-flykting = fugitive; refugee
-gemenskap = fellowship, sense of community
-ifrågasätta = question, challenge
+smällde > smälla = slam
+desperata > desperat = desperate
+whiskyhyllan > whiskyhylla = whisky shelf
 uppskattade > uppskatta = appreciate
+succé = success, hit
+undvek > undvika = avoid
 lägger ner > lägga ner = put in (time, effort)
-Systemet = the state liquor shop (Systembolaget)

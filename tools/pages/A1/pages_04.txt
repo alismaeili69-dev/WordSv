@@ -3,9 +3,9 @@ title: Hos frisören
 topic: Vardag
 context: Nils has long hair. He goes to the hairdresser and asks for "a little shorter". It doesn't go as planned.
 ---
-Nils har långt hår. Det är för långt. Det hänger i ögonen. Hans mamma säger att han ser ut som en hund.
+Nils har långt hår. Det är för långt. Det hänger i **ögonen**. Hans mamma säger att han ser ut som en hund.
 
-På lördagen går han till en **frisör**. Det är en ny salong på hans gata. Frisören heter Dragan. Han är stor och glad och pratar mycket.
+På lördagen går han till en frisör. Det är en ny salong på hans gata. Frisören heter Dragan. Han är stor och glad och **pratar** mycket.
 
 – Hej! Sätt dig! Vad vill du ha?
 
@@ -15,13 +15,13 @@ På lördagen går han till en **frisör**. Det är en ny salong på hans gata. 
 
 Han tar fram saxen. Han börjar klippa. Och han börjar prata. Han pratar om fotboll. Han pratar om sin semester i Kroatien. Han pratar om sina barn.
 
-Nils lyssnar. Han blundar. Det är skönt. Han nästan somnar.
+Nils lyssnar. Han blundar. Det är skönt. Han **nästan** somnar.
 
 Dragan klipper och klipper och pratar och pratar.
 
 – **Klart**! säger han till slut.
 
-Nils öppnar ögonen. Han tittar i **spegeln**.
+Nils **öppnar** ögonen. Han tittar i spegeln.
 
 Han har nästan inget hår. Det är bara två centimeter kvar.
 
@@ -41,13 +41,14 @@ Nils går hem. Hans mamma öppnar dörren.
 
 – Ja! Jag ser dina ögon för första gången på ett år.
 
-Nils tittar i spegeln igen. Kanske är det inte så dåligt. Det är i alla fall **praktiskt**.
+Nils tittar i spegeln igen. Kanske är det inte så dåligt. Det är i alla fall praktiskt.
 ---
-frisör = hairdresser
+ögonen > öga = eye
+pratar > prata = talk
 kortare > kort = shorter
+nästan = almost
 klart > klar = finished, done
-spegeln > spegel = mirror
-praktiskt > praktisk = practical
+öppnar > öppna = open
 
 # 32
 title: Mitt rum
@@ -56,13 +57,13 @@ context: Yasmin is a student in Umeå. She describes her small room, and she wan
 ---
 Jag heter Yasmin. Jag är tjugo år och studerar i Umeå. Jag bor i ett **studentrum**. Det är inte stort. Det är tolv kvadratmeter.
 
-I rummet finns en säng, ett skrivbord, en stol och en **garderob**. Det finns ett fönster. Från fönstret ser jag en parkering och tre träd.
+I **rummet** finns en säng, ett skrivbord, en stol och en garderob. Det finns ett fönster. Från fönstret ser jag en parkering och tre träd.
 
-På väggen har jag bilder. En bild av min familj. En bild av mina kompisar. En stor **karta** över världen.
+På väggen har jag **bilder**. En bild av min familj. En bild av mina kompisar. En stor karta över världen.
 
 Rummet är okej. Men det är lite tråkigt. Allt är vitt och grått.
 
-Jag vill ha något grönt. Jag vill ha en **växt**.
+Jag vill ha något **grönt**. Jag vill ha en **växt**.
 
 På lördagen går jag till en affär med växter. Det finns stora och små. Några är dyra. En kostar tusen kronor!
 
@@ -78,35 +79,35 @@ Nu är mitt rum lite **finare**. Det är något grönt där.
 
 Jag ger kaktusen ett namn. Den heter Gustav. Jag pratar med honom när jag pluggar. Han lyssnar alltid. Han säger aldrig emot.
 
-Ibland tror jag att han är min bästa **kompis** i Umeå.
+Ibland tror jag att han är min bästa kompis i Umeå.
 ---
 studentrum = student room
-garderob = wardrobe
-karta = map
+rummet > rum = room
+bilder > bild = picture
+grönt > grön = green
 växt = plant
 finare > fin = nicer
-kompis = friend, mate
 
 # 33
 title: Systrarna
 topic: Familj
 context: Moa and Ida are twins. They look the same, but they are very different.
 ---
-Moa och Ida är **tvillingar**. De är fjorton år. De har samma bruna hår, samma blå ögon och samma näsa. Många människor ser inte **skillnaden**.
+Moa och Ida är tvillingar. De är fjorton år. De har samma bruna hår, samma blå ögon och samma näsa. Många människor ser inte **skillnaden**.
 
 Men de är mycket olika.
 
-Moa älskar sport. Hon spelar fotboll tre gånger i veckan. Hon springer, hon simmar, hon klättrar i träd. Hon är aldrig stilla.
+Moa älskar sport. Hon spelar fotboll tre gånger i veckan. Hon **springer**, hon simmar, hon klättrar i träd. Hon är aldrig stilla.
 
-Ida älskar böcker. Hon läser hela tiden. Hon läser på bussen, i sängen och vid middagen. Mamma säger att hon ska lägga bort boken. Ida läser ändå.
+Ida älskar böcker. Hon **läser** hela tiden. Hon läser på bussen, i sängen och vid middagen. Mamma säger att hon ska lägga bort boken. Ida läser ändå.
 
 Moa är **högljudd**. Hon skrattar högt och pratar högt. Ida är tyst. Hon tänker mycket.
 
-Moa har alltid **bråttom**. Ida har aldrig bråttom.
+Moa har alltid bråttom. Ida har aldrig bråttom.
 
 Ibland bråkar de. Moa tycker att Ida är tråkig. Ida tycker att Moa är jobbig.
 
-En dag i skolan har Moa ett **prov** i svenska. Hon är dålig på svenska. Hon är nervös. Ida är bra på svenska.
+En dag i skolan har Moa ett prov i **svenska**. Hon är dålig på svenska. Hon är nervös. Ida är bra på svenska.
 
 – Hjälp mig, säger Moa på kvällen.
 
@@ -122,11 +123,11 @@ Moa springer med henne varje kväll i en vecka. På provet springer Ida hela vä
 
 De är olika. Men tillsammans är de ett bra **lag**.
 ---
-tvillingar > tvilling = twin
 skillnaden > skillnad = difference
+springer > springa = run
+läser > läsa = read
 högljudd = loud
-bråttom = in a hurry (ha bråttom)
-prov = test, exam
+svenska > svensk = Swedish
 lag = team
 
 # 34
@@ -134,23 +135,23 @@ title: Ett paket
 topic: Vardag
 context: A parcel arrives at Felix's door. It is not for him. He tries to find the right person.
 ---
-Det ringer på dörren. Felix öppnar. Där står en man med ett stort **paket**.
+Det **ringer** på **dörren**. Felix **öppnar**. Där står en man med ett stort paket.
 
 – Felix Svensson? frågar mannen.
 
 – Ja.
 
-– Skriv här, tack.
+– **Skriv** här, tack.
 
 Felix skriver sitt namn. Mannen ger honom paketet och går.
 
-Felix tittar på paketet. Det är tungt. Han har inte beställt något. Han läser **adressen**.
+Felix tittar på paketet. Det är tungt. Han har inte beställt något. Han läser adressen.
 
 *Felicia Svensson, Storgatan 12, lägenhet 1104.*
 
 Felix bor på Storgatan 12. Men i lägenhet 1004. Inte 1104. Och han heter inte Felicia.
 
-Han går upp en **trappa**. Han knackar på dörren till 1104. Ingen öppnar. Han knackar igen. Ingen öppnar.
+Han går upp en trappa. Han knackar på dörren till 1104. Ingen öppnar. Han knackar igen. Ingen öppnar.
 
 Han skriver en lapp: *Hej! Jag har ditt paket. Felix, lägenhet 1004.* Han sätter lappen på dörren.
 
@@ -160,9 +161,9 @@ På kvällen knackar det på hans dörr. Där står en ung kvinna med lappen i h
 
 – Ja! säger Felix. Kom in.
 
-Felicia tar paketet. Hon öppnar det i hallen. Det är en ny **gitarr**.
+Felicia tar paketet. Hon öppnar det i hallen. Det är en ny gitarr.
 
-– Spelar du? frågar Felix.
+– **Spelar** du? frågar Felix.
 
 – Jag ska börja, säger Felicia. Spelar du?
 
@@ -174,10 +175,11 @@ Nu träffas de varje onsdag och spelar tillsammans. Felicia är bättre än Feli
 
 Felix tackar ofta postmannen. Tyst, för sig själv.
 ---
-paket = parcel, package
-adressen > adress = address
-trappa = staircase, flight of stairs
-gitarr = guitar
+ringer > ringa = call, ring
+dörren > dörr = door
+öppnar > öppna = open
+Skriv > skriva = write
+Spelar > spela = play
 ackord = chord
 
 # 35
@@ -185,13 +187,13 @@ title: Simhallen
 topic: Hälsa
 context: Fatima is 35 years old. She never learned to swim as a child. Now she wants to learn.
 ---
-Fatima är trettiofem år. Hon kan inte **simma**. Hon lärde sig aldrig när hon var barn.
+Fatima är trettiofem år. Hon kan inte simma. Hon lärde sig aldrig när hon var barn.
 
-Hennes två söner kan simma. De lärde sig i skolan. På sommaren badar de i sjön. Fatima sitter på stranden och tittar. Hon är lite **avundsjuk**.
+Hennes två **söner** kan simma. De lärde sig i skolan. På **sommaren** badar de i sjön. Fatima sitter på stranden och tittar. Hon är lite **avundsjuk**.
 
-En dag ser hon en lapp på biblioteket. *Simskola för vuxna. Måndagar klockan sju. Simhallen.*
+En dag ser hon en lapp på biblioteket. *Simskola för **vuxna**. **Måndagar** klockan sju. Simhallen.*
 
-Hon är nervös. Men hon **anmäler sig**.
+Hon är nervös. Men hon anmäler sig.
 
 Första måndagen går hon till simhallen. Hon har en ny baddräkt. Det luktar klor. Det är ljud överallt.
 
@@ -199,7 +201,7 @@ I gruppen finns sex vuxna. En man från Eritrea. Två kvinnor från Irak. En sve
 
 Läraren heter Kalle. Han är lugn och snäll.
 
-– Vi börjar **långsamt**, säger han. Först går vi bara i vattnet.
+– Vi börjar långsamt, säger han. Först går vi bara i **vattnet**.
 
 Vattnet är varmt. Det går till midjan. Fatima håller i kanten.
 
@@ -213,13 +215,14 @@ Hon skrattar. Hon får vatten i munnen. Hon hostar. Hon skrattar igen.
 
 I augusti går hon till sjön med sina söner. Hon går i vattnet. Hon simmar tio meter. Sedan tjugo.
 
-Sönerna **applåderar** från stranden.
+Sönerna applåderar från stranden.
 ---
-simma = swim
+söner > son = son
+sommaren > sommar = summer
 avundsjuk = jealous, envious
-anmäler sig > anmäla sig = sign up
-långsamt = slowly
-applåderar > applådera = clap, applaud
+vuxna > växa = grow
+Måndagar > måndag = Monday
+vattnet > vatten = water
 
 # 36
 title: Älgen
@@ -238,13 +241,13 @@ De tar på sig stövlar och går ut. Skogen är stor och mörk. Det luktar gran 
 
 De går och går. De ser en ekorre. De ser en hare. De ser många myror. Men de ser ingen älg.
 
-Efter en timme är Max trött. Han sätter sig på en sten.
+Efter en timme är Max **trött**. Han sätter sig på en sten.
 
-– Det finns inga älgar, säger han. Det är bara något som man säger till **turister**.
+– Det finns inga älgar, säger han. Det är bara något som man säger till turister.
 
 Pappa skrattar.
 
-– Det finns älgar, säger han. Men de vill inte träffa oss.
+– Det finns älgar, säger han. Men de vill inte **träffa** oss.
 
 De sitter tysta. De äter **smörgåsar** och dricker saft.
 
@@ -264,21 +267,21 @@ Max tittar på pappa. Pappa tittar på Max.
 
 – Ja, viskar pappa. Det var en älg.
 
-De pratar inte om något annat resten av **semestern**.
+De pratar inte om något annat resten av semestern.
 ---
 skogen > skog = forest
 blyga > blyg = shy
-turister > turist = tourist
+trött = tired
+träffa = meet, hit
 smörgåsar > smörgås = sandwich
 enorm = enormous, huge
-semestern > semester = holiday
 
 # 37
 title: Restaurangen
 topic: Mat
 context: Darius has learned Swedish for six months. Tonight he wants to order dinner in Swedish, not in English.
 ---
-Darius har läst svenska i sex månader. I kväll ska han äta på **restaurang** med sin kompis Jonas. Han har bestämt en sak: han ska beställa på svenska. Inte på engelska.
+Darius har **läst** **svenska** i sex månader. I kväll ska han äta på restaurang med sin kompis Jonas. Han har bestämt en sak: han ska beställa på svenska. Inte på engelska.
 
 De sätter sig vid ett bord vid fönstret. En **servitör** kommer med menyn.
 
@@ -292,7 +295,7 @@ Darius tittar på Jonas. Jonas tittar på Darius.
 
 Det gick bra! Darius är glad.
 
-Han läser menyn. Det är många ord som han inte förstår. *Pocherad. Rostad. Gratinerad.* Han förstår *kyckling*. Han förstår *potatis*. Han förstår *sås*.
+Han läser menyn. Det är många ord som han inte **förstår**. *Pocherad. Rostad. Gratinerad.* Han förstår *kyckling*. Han förstår *potatis*. Han förstår *sås*.
 
 Servitören kommer tillbaka.
 
@@ -300,7 +303,7 @@ Servitören kommer tillbaka.
 
 – Jag vill ha kycklingen, säger Darius. Med potatis.
 
-– Vill du ha **sallad** till?
+– Vill du ha sallad till?
 
 Darius förstår inte riktigt. Han säger ja. Det är oftast bra att säga ja.
 
@@ -322,9 +325,10 @@ När de betalar säger servitören:
 
 Darius ler hela vägen hem. Han har lärt sig ett nytt ord i dag. Efterrätt. Det är hans nya favoritord.
 ---
-restaurang = restaurant
+läst > läsa = read
+svenska > svensk = Swedish
 servitör = waiter
-sallad = salad
+förstår > förstå = understand
 mör = tender
 efterrätt = dessert
 
@@ -337,9 +341,9 @@ Det är januari i Kiruna. Det är minus femton **grader**. Snön ligger hög på
 
 Jakob är ny i klassen. Han har flyttat från Skåne. Där är vintern inte så kall. Han känner ingen i skolan än.
 
-I dag har klassen **friluftsdag**. De ska gå på skidor. Läraren säger att alla ska ha varma kläder.
+I dag har klassen **friluftsdag**. De ska gå på skidor. Läraren säger att alla ska ha **varma** kläder.
 
-Jakob har varm jacka. Han har varma byxor. Han har mössa. Men han har glömt sina **vantar**.
+Jakob har varm jacka. Han har varma byxor. Han har mössa. Men han har **glömt** sina **vantar**.
 
 Efter tio minuter är hans händer kalla. Efter tjugo minuter är de mycket kalla. Han kan inte hålla i stavarna. Fingrarna gör ont.
 
@@ -349,7 +353,7 @@ En flicka åker bredvid honom. Hon heter Elin. Hon har bott i Kiruna i hela sitt
 
 – Jag glömde dem, säger Jakob. Han skäms lite.
 
-Elin stannar. Hon tar av sig sina vantar. Under dem har hon ett par **tunna** handskar.
+Elin stannar. Hon tar av sig sina vantar. Under dem har hon ett par tunna handskar.
 
 – Här, säger hon. Ta mina vantar. Jag har alltid två par. Det är en regel i Kiruna.
 
@@ -365,14 +369,14 @@ Jakob tar vantarna. De är stora och röda och mycket varma. Efter fem minuter k
 
 Resten av dagen åker de tillsammans. Elin visar honom de bästa backarna.
 
-Jakob glömmer aldrig sina vantar igen. Och han har en **kompis** i Kiruna nu.
+Jakob glömmer aldrig sina vantar igen. Och han har en kompis i Kiruna nu.
 ---
 grader > grad = degree
 friluftsdag = outdoor day (at school)
+varma > varm = hot, warm
+glömt > glömma = forget
 vantar > vante = mitten
-tunna > tunn = thin
 tack = thanks
-kompis = friend
 
 # 39
 title: Hemma hos Lisa
@@ -381,13 +385,13 @@ context: Diego from Spain is invited to dinner at his Swedish colleague's home f
 ---
 Diego kommer från Spanien. Han har bott i Sverige i en månad. I dag är han **bjuden** på middag hos sin kollega Lisa.
 
-Han köper blommor. Han tar på sig sina finaste skor. Klockan sex och tjugo åker han.
+Han **köper** blommor. Han tar på sig sina finaste skor. **Klockan** sex och tjugo åker han.
 
 Han kommer fram klockan sju och femton. I Spanien är det normalt att komma lite sent.
 
-Lisa öppnar dörren. Hon ser lite **stressad** ut.
+Lisa öppnar dörren. Hon ser lite stressad ut.
 
-– Hej Diego! Välkommen! Vi väntade på dig. Maten är klar sedan sju.
+– Hej Diego! Välkommen! Vi väntade på dig. **Maten** är klar sedan sju.
 
 – Oj, säger Diego. Förlåt.
 
@@ -395,11 +399,11 @@ Han går in i hallen. Han ska gå in i vardagsrummet. Men Lisa tittar på hans f
 
 – Skorna, säger hon och ler. Vi har inte skor inne.
 
-Diego tittar ner. Det står många skor i hallen. Alla gäster har tagit av sig skorna. Han tar av sig sina fina skor. Han har en **strumpa** med ett hål i. Han skäms lite.
+Diego tittar ner. Det står många skor i hallen. Alla gäster har tagit av sig skorna. Han tar av sig sina fina skor. Han har en strumpa med ett hål i. Han skäms lite.
 
-Vid bordet sitter sex personer. De äter fisk och potatis. Alla pratar lugnt och tyst. Diego är van vid stora middagar där alla pratar samtidigt.
+Vid bordet sitter sex personer. De äter fisk och potatis. Alla **pratar** lugnt och tyst. Diego är van vid stora middagar där alla pratar samtidigt.
 
-Efter maten säger alla **tack för maten**. Diego säger det också. Lisa ler.
+Efter maten säger alla tack för maten. Diego säger det också. Lisa ler.
 
 Klockan tio går gästerna hem. I Spanien börjar festen klockan tio. Men Diego går också.
 
@@ -410,9 +414,10 @@ Han skriver det i sin telefon. En lista med **svenska** regler.
 Och han köper nya strumpor.
 ---
 bjuden > bjuda = invite
-stressad = stressed
-strumpa = sock
-tack för maten = thank you for the meal
+köper > köpa = buy
+Klockan > klocka = clock, watch (klockan sju = at seven o'clock)
+Maten > mat = food
+pratar > prata = talk
 svenska > svensk = Swedish
 
 # 40
@@ -420,13 +425,13 @@ title: Mjölken
 topic: Humor
 context: Mum sends ten-year-old Viggo to the shop to buy milk. It should take ten minutes.
 ---
-– Viggo, säger mamma. Kan du gå och köpa **mjölk**? Här är femtio kronor.
+– Viggo, säger mamma. Kan du gå och **köpa** mjölk? Här är femtio **kronor**.
 
 – Okej, säger Viggo.
 
-Han är tio år. Han får gå till affären själv nu. Det är bara tre hundra meter.
+Han är tio år. Han får gå till affären själv nu. Det är bara tre hundra **meter**.
 
-Han går till affären. Vid **ingången** står hans kompis Oliver.
+Han går till affären. Vid ingången står hans kompis Oliver.
 
 – Hej Viggo! Ska du handla?
 
@@ -448,7 +453,7 @@ Mamma öppnar dörren.
 
 – Förlåt, säger Viggo.
 
-Han ger henne påsen. Mamma tittar i den. Det finns en påse blått surt godis. En tidning om dinosaurier. Och sex kronor **växel**.
+Han ger henne påsen. Mamma tittar i den. Det finns en påse blått surt godis. En tidning om dinosaurier. Och sex kronor växel.
 
 – Viggo, säger mamma. Var är mjölken?
 
@@ -458,9 +463,9 @@ Viggo tittar i påsen. Han tittar på mamma.
 
 – Nej, säger mamma. Den här gången går jag. Du får **dela** godiset med din syster.
 ---
-mjölk = milk
-ingången > ingång = entrance
+köpa = buy
+kronor > krona = krona (Swedish currency); crown
+meter = metre
 tidningarna > tidning = newspaper, magazine
 timme = hour
-växel = change (money)
 dela = share

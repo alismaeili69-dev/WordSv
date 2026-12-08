@@ -3,19 +3,19 @@ title: Snöskottning
 topic: Vardag
 context: After a big snowfall in Sundsvall, everyone on Elias's street shovels their own driveway. Except the old woman at number 12.
 ---
-Det hade snöat i två dagar. Det låg en halv meter **snö** överallt. På lördag morgon gick alla på gatan ut med sina spadar. Det var en tradition. Man skottade sin egen uppfart och sin egen trottoar.
+Det hade snöat i två dagar. Det låg en halv meter **snö** **överallt**. På lördag morgon gick alla på gatan ut med sina **spadar**. Det var en tradition. Man skottade sin egen **uppfart** och sin egen trottoar.
 
 Elias var sjutton år. Hans pappa hade väckt honom klockan åtta.
 
 – Kom, sa pappa. Vi ska **skotta**.
 
-Elias klagade. Men han tog på sig jackan och gick ut.
+Elias **klagade**. Men han tog på sig jackan och gick ut.
 
 Det var tungt. Snön var blöt och tung. Efter en halvtimme hade Elias ont i armarna. Efter en timme var de klara.
 
 Elias tittade längs gatan. Alla hade skottat. Alla utom ett hus. Nummer tolv. Där bodde en gammal dam som hette Gerd. Hon var åttiofem år och gick med käpp.
 
-Snön låg orörd framför hennes dörr. Hennes **uppfart** var helt vit.
+Snön låg orörd framför hennes dörr. Hennes uppfart var helt vit.
 
 – Hur ska hon komma ut? frågade Elias.
 
@@ -31,13 +31,13 @@ Det tog en timme. När han var halvvägs kom grannkillen Ahmed ut och hjälpte t
 
 När de var klara öppnades dörren. Gerd stod där i sin morgonrock. Hon hade sett dem genom fönstret.
 
-– Kom in, sa hon. Alla. Jag har gjort **varm choklad**.
+– Kom in, sa hon. Alla. Jag har gjort varm choklad.
 
 Hennes kök var litet. Sex tonåringar satt på stolar och på golvet. Gerd gav dem varm choklad och bullar. Hon berättade om när hon var ung och skottade snö åt sin pappa. Det var på femtiotalet. Snön var högre då, sa hon. Mycket högre.
 
 Alla skrattade.
 
-Nu skottar ungdomarna på gatan Gerds uppfart varje gång det snöar. De har ett **schema**. Varje vecka är det någon annans tur.
+Nu skottar ungdomarna på gatan Gerds uppfart varje gång det snöar. De har ett schema. Varje vecka är det någon annans tur.
 
 Och varje gång väntar Gerd med varm choklad.
 
@@ -46,10 +46,11 @@ Och varje gång väntar Gerd med varm choklad.
 Ingen har någonsin klagat.
 ---
 snö = snow
-skotta = shovel (snow)
+överallt = everywhere
+spadar > spade = spade
 uppfart = driveway
-varm choklad = hot chocolate
-schema = schedule, rota
+skotta = shovel (snow)
+klagade > klaga = complain
 betalningen > betalning = payment
 
 # 71
@@ -57,11 +58,11 @@ title: Vårstädning
 topic: Vardag
 context: Every spring, Anneli cleans the whole house. This year she finds a box in the attic that she has never seen before.
 ---
-Det var april och solen sken in genom de smutsiga fönstren. Anneli bestämde sig. Det var dags för **vårstädning**.
+Det var april och solen sken in genom de smutsiga **fönstren**. Anneli bestämde sig. Det var dags för **vårstädning**.
 
-Hon tvättade fönster. Hon dammsög under sängarna. Hon tvättade gardiner. Hon rensade garderoberna och lade gamla kläder i en påse till second hand.
+Hon tvättade fönster. Hon **dammsög** under **sängarna**. Hon tvättade gardiner. Hon rensade garderoberna och lade gamla kläder i en påse till second hand.
 
-Sist gick hon upp på **vinden**. Det var mörkt och dammigt där. Hon och hennes man Göran hade bott i huset i tjugo år, men de gick nästan aldrig upp på vinden. Det fanns kartonger med julpynt, gamla skidor och en trasig barnvagn.
+Sist gick hon upp på **vinden**. Det var **mörkt** och dammigt där. Hon och hennes man Göran hade bott i huset i tjugo år, men de gick nästan aldrig upp på vinden. Det fanns kartonger med julpynt, gamla skidor och en trasig barnvagn.
 
 Längst in i ett hörn stod en liten trälåda. Anneli hade aldrig sett den förut. Den var gammal och hade ett **lås** som var rostigt.
 
@@ -79,7 +80,7 @@ Det sista brevet slutade så här: *Jag kommer hem i maj. Då ska jag fråga dig
 
 – Kom han hem? frågade Göran.
 
-De ville veta. Anneli ringde till kommunens **arkiv**. Hon letade på nätet. Efter två veckor hittade hon svaret.
+De ville veta. Anneli ringde till kommunens arkiv. Hon letade på nätet. Efter två veckor hittade hon svaret.
 
 Signe Holm hade gift sig med Erik Lund i juni 1958. De hade bott i huset i fyrtio år. De hade fått tre barn. Signe dog 2001, Erik 2003.
 
@@ -91,18 +92,19 @@ Karin grät i telefonen.
 
 En månad senare kom Karin till huset. Anneli gav henne lådan. Karin satt länge vid köksbordet och läste.
 
-– Tack, sa hon. Det här är det **finaste** någon har gett mig.
+– Tack, sa hon. Det här är det finaste någon har gett mig.
 
 Anneli har städat vinden varje vår sedan dess. Hon har inte hittat fler lådor.
 
-Men hon **letar** alltid lite extra.
+Men hon letar alltid lite extra.
 ---
+fönstren > fönster = window
 vårstädning = spring cleaning
+dammsög > dammsuga = vacuum, hoover
+sängarna > säng = bed
 vinden > vind = attic, loft
+mörkt > mörk = dark
 lås = lock
-arkiv = archive
-finaste > fin = finest, nicest
-letar > leta = look, search
 
 # 72
 title: Tvillingarna byter plats
@@ -111,17 +113,17 @@ context: Identical twins Max and Ludvig are sixteen. One has a maths test, the o
 ---
 Max och Ludvig var **enäggstvillingar**. De var sexton år. De såg exakt likadana ut. Samma bruna hår, samma blå ögon, samma lilla ärr på hakan. Bara deras mamma kunde se skillnad på dem.
 
-Men de var olika i skolan. Max var bra på matte. Ludvig var bra på svenska. Max hatade svenska. Ludvig hatade matte.
+Men de var olika i skolan. Max var bra på matte. Ludvig var bra på svenska. Max **hatade** svenska. Ludvig hatade matte.
 
-En tisdag hade Max ett prov i svenska. Samma dag hade Ludvig ett prov i matte. De gick i olika klasser.
+En tisdag hade Max ett **prov** i svenska. Samma dag hade Ludvig ett prov i matte. De gick i olika klasser.
 
 – Vi byter, sa Max på morgonen.
 
 – Byter vad?
 
-– Plats. Du gör mitt svenskprov. Jag gör ditt matteprov.
+– Plats. Du gör mitt **svenskprov**. Jag gör ditt matteprov.
 
-Ludvig tittade på honom. Det var en dum idé. Det var en **farlig** idé.
+Ludvig tittade på honom. Det var en dum idé. Det var en farlig idé.
 
 Det var också en mycket bra idé.
 
@@ -135,7 +137,7 @@ Allt gick perfekt. Tills läraren delade ut proven en vecka senare.
 
 Ludvigs mattelärare tittade på honom länge.
 
-– Ludvig, sa hon. Du har fått **högsta** betyg. Det har du aldrig fått förut.
+– Ludvig, sa hon. Du har fått högsta betyg. Det har du aldrig fått förut.
 
 – Jag har pluggat, sa Max.
 
@@ -160,8 +162,9 @@ Pappa var arg i en vecka. Mamma var arg i en dag. Sedan skrattade hon.
 – Jag gjorde samma sak med min **tvillingsyster**, sa hon. 1989. Vi blev också **påkomna**.
 ---
 enäggstvillingar > enäggstvilling = identical twin
-farlig = dangerous
-högsta > hög = highest
+hatade > hata = loathe, detest
+prov = test, exam
+svenskprov = Swedish test
 vänsterhänt = left-handed
 tvillingsyster = twin sister
 påkomna > påkommen = caught (in the act)
@@ -171,13 +174,13 @@ title: Femtio år tillsammans
 topic: Kärlek
 context: Gunnar and Margit have been married for fifty years. Their children plan a big party. Gunnar has his own plan.
 ---
-Gunnar och Margit hade varit gifta i femtio år. De hade träffats på en dans i Hudiksvall 1974. Gunnar hade **trampat** Margit på tårna tre gånger. Hon hade dansat med honom ändå.
+Gunnar och Margit hade varit gifta i femtio år. De hade träffats på en dans i Hudiksvall 1974. Gunnar hade trampat Margit på tårna tre gånger. Hon hade **dansat** med honom ändå.
 
-Nu skulle de fira **guldbröllop**. Deras tre barn planerade en stor fest. De bokade en lokal. De bjöd sextio gäster. De beställde tårta och mat.
+Nu skulle de fira **guldbröllop**. Deras tre barn planerade en stor **fest**. De bokade en lokal. De bjöd sextio **gäster**. De beställde tårta och mat.
 
 Gunnar var glad. Men han hade också en egen plan. Han berättade inte för någon.
 
-Festen var en lördag i juni. Det var tal och skålar. Barnbarnen sjöng en sång som de hade skrivit. Margit grät av glädje. Alla åt och drack och berättade historier om de femtio åren.
+Festen var en lördag i juni. Det var tal och skålar. Barnbarnen sjöng en sång som de hade skrivit. Margit **grät** av glädje. Alla åt och drack och berättade historier om de femtio åren.
 
 Sedan reste sig Gunnar. Han knackade på sitt glas. Det blev tyst.
 
@@ -193,7 +196,7 @@ Det var samma låt som de dansade till 1974. En gammal dansbandslåt.
 
 Gunnar gick fram till Margit. Han sträckte fram handen.
 
-– **Får jag lov**? sa han. Samma ord som för femtio år sedan.
+– Får jag lov? sa han. Samma ord som för femtio år sedan.
 
 Margit tittade på honom. Hennes ögon fylldes med tårar. Hon tog hans hand.
 
@@ -201,7 +204,7 @@ De dansade. Mitt på golvet, medan sextio gäster tittade på. De var långsamma
 
 Och Gunnar trampade henne inte på tårna en enda gång.
 
-– Du har **övat**, viskade Margit.
+– Du har övat, viskade Margit.
 
 – I tre månader, viskade Gunnar. Med en **danslärare**. I hemlighet.
 
@@ -221,25 +224,26 @@ Margit tänkte inte länge.
 
 Gunnar fortsätter att gå på danskurs. Varje torsdag. Nu går Margit med honom.
 ---
+dansat > dansa = dance
 guldbröllop = golden wedding (50 years)
-Får jag lov = May I have this dance?
-övat > öva = practise
+fest = party
+gäster > gäst = guest
+grät > gråta = cry, weep
 danslärare = dance teacher
 dansen > dans = dance
-trampat > trampa = step, tread
 
 # 74
 title: Tältet
 topic: Natur
 context: Three friends go camping for the first time. Their tent is new. They have not read the instructions. Then it starts to rain.
 ---
-Sara, Ahmed och Johanna hade aldrig **tältat**. De var tjugotvå år och hade bott i stan hela sitt liv. Men i år ville de prova. De köpte ett tält för tre personer och åkte till en sjö i Småland.
+Sara, Ahmed och Johanna hade aldrig **tältat**. De var tjugotvå år och hade bott i stan hela sitt liv. Men i år ville de **prova**. De köpte ett tält för tre personer och åkte till en **sjö** i Småland.
 
 De kom fram klockan sju på kvällen. Det var en vacker plats. En liten strand, granar och tyst vatten. De var mycket nöjda.
 
 – Nu sätter vi upp tältet, sa Ahmed.
 
-De öppnade påsen. Det fanns en tältduk, många stänger och en påse med små pinnar. Och en **instruktion**. Den var på tyska.
+De öppnade påsen. Det fanns en tältduk, många stänger och en påse med små pinnar. Och en instruktion. Den var på tyska.
 
 – Vi behöver ingen instruktion, sa Ahmed. Det är bara ett tält.
 
@@ -265,7 +269,7 @@ Sedan började Sara skratta. Hon kunde inte sluta. Ahmed började också. Sedan 
 
 – Vi är de sämsta campare i hela Sverige, sa Johanna.
 
-De sov i bilen resten av natten. På morgonen slutade regnet. Solen kom fram. De hängde upp allt på tork i träden.
+De sov i bilen resten av natten. På morgonen slutade **regnet**. Solen kom fram. De hängde upp allt på tork i träden.
 
 Ahmed tog fram instruktionen. Han läste den med hjälp av sin telefon.
 
@@ -275,25 +279,26 @@ De satte upp tältet igen. Rätt den här gången. Det tog tjugo minuter.
 
 Nästa natt regnade det igen. De låg torra i tältet och lyssnade på regnet.
 
-Det var det **mysigaste** de hade varit med om.
+Det var det mysigaste de hade varit med om.
 ---
 tältat > tälta = camp (in a tent)
-instruktion = instructions
+prova = try out, test
+sjö = lake
 snett > sned = crooked
-regnskyddet > regnskydd = rain cover (flysheet)
-mysigaste > mysig = cosiest
 sovsäck = sleeping bag
+regnskyddet > regnskydd = rain cover (flysheet)
+regnet > regn = rain
 
 # 75
 title: Pingisturneringen
 topic: Vänner
 context: At a youth centre in Malmö, quiet newcomer Tien beats everyone at table tennis. Then the champion of the youth centre challenges her.
 ---
-På **fritidsgården** i Rosengård fanns det ett pingisbord. Det var det mest populära i hela huset. Varje eftermiddag stod det tio ungdomar och väntade på sin tur.
+På **fritidsgården** i Rosengård fanns det ett **pingisbord**. Det var det mest populära i hela huset. Varje eftermiddag stod det tio ungdomar och väntade på sin tur.
 
 Den bästa var Kevin. Han var sexton år och hade inte förlorat en match på två år. Alla kallade honom ”Kungen”.
 
-En dag i september kom en ny tjej. Hon hette Tien och var fjorton år. Hon hade kommit från Vietnam för tre månader sedan. Hon pratade lite svenska. Hon satt mest i hörnet och tittade.
+En dag i september kom en ny tjej. Hon hette Tien och var fjorton år. Hon hade kommit från Vietnam för tre månader sedan. Hon pratade lite svenska. Hon satt mest i **hörnet** och tittade.
 
 Efter en vecka frågade fritidsledaren Ali om hon ville spela.
 
@@ -303,7 +308,7 @@ Hon spelade mot en kille som hette Elias. Hon vann med 11–2. Sedan spelade hon
 
 Alla slutade prata. De tittade på henne.
 
-Tien spelade fort. Bollen snurrade på ett sätt som ingen hade sett. Den studsade åt fel håll. Den kom tillbaka när man trodde att den skulle gå bort.
+Tien spelade fort. **Bollen** snurrade på ett sätt som ingen hade sett. Den studsade åt fel håll. Den kom tillbaka när man trodde att den skulle gå bort.
 
 Kevin stod längst bak och tittade. Han såg inte glad ut.
 
@@ -327,17 +332,18 @@ Det var helt tyst. Sedan räckte Kevin fram handen.
 
 Tien tänkte på svenska orden.
 
-– I Vietnam, sa hon. Min farfar. Han var **tränare**.
+– I Vietnam, sa hon. Min farfar. Han var tränare.
 
 Efter det var Tien inte ensam i hörnet längre. Alla ville spela mot henne. Alla ville lära sig hennes serve. Kevin blev hennes bästa kompis. De tränar tillsammans tre gånger i veckan.
 
-Nu har fritidsgården en **turnering** varje månad. Tien har vunnit fem gånger. Kevin har vunnit en gång.
+Nu har fritidsgården en turnering varje månad. Tien har vunnit fem gånger. Kevin har vunnit en gång.
 
 Han säger att det är **rättvist**. Han säger att han har en ny Kung nu. Eller en drottning.
 ---
 fritidsgården > fritidsgård = youth centre
+pingisbord = ping-pong table
+hörnet > hörn = corner
 racket = (table tennis) bat, racket
+Bollen > boll = ball
 set = set (in a game)
-tränare = coach, trainer
-turnering = tournament
 rättvist > rättvis = fair

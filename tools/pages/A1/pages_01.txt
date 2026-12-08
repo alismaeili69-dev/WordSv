@@ -3,37 +3,37 @@ title: Ny i Göteborg
 topic: Stad
 context: Sara has just moved to Göteborg. It is her first morning in the new flat.
 ---
-Sara bor i Göteborg nu. Hon har en liten **lägenhet** i Majorna. Den har ett rum och ett kök. Det är inte stort, men det är hennes.
+Sara bor i Göteborg nu. Hon har en liten lägenhet i Majorna. Den har ett **rum** och ett kök. Det är inte stort, men det är hennes.
 
-Det är måndag morgon. Sara vaknar klockan sju. Hon är **hungrig**, men kylskåpet är tomt. Det finns ingen mat.
+Det är **måndag** morgon. Sara vaknar **klockan** sju. Hon är hungrig, men kylskåpet är tomt. Det finns ingen **mat**.
 
 – Okej, säger hon. Jag går och handlar.
 
 Hon tar på sig jackan och går ut. Det blåser och det regnar lite. Sara ser inte en affär. Hon ser bara hus, bilar och en spårvagn.
 
-En gammal man står vid porten. Han har en hund.
+En gammal man står vid porten. Han har en **hund**.
 
-– Ursäkta, säger Sara. Var ligger **affären**?
+– Ursäkta, säger Sara. Var ligger affären?
 
 – Den ligger där borta, säger mannen och pekar. Hundra meter. Är du ny här?
 
 – Ja. Jag flyttade hit i går.
 
-– Välkommen! Jag heter Göran. Jag bor på andra **våningen**. Och det här är Kalle.
+– Välkommen! Jag heter Göran. Jag bor på andra våningen. Och det här är Kalle.
 
 Hunden tittar på Sara. Den viftar på svansen.
 
-Sara går till affären. Hon köper bröd, ost, mjölk och kaffe. Sedan går hon hem och äter **frukost** vid fönstret. Hon ser Göran och Kalle i parken.
+Sara går till affären. Hon köper bröd, ost, mjölk och kaffe. Sedan går hon hem och äter frukost vid fönstret. Hon ser Göran och Kalle i parken.
 
 Kaffet är varmt. Brödet är gott. Det regnar fortfarande.
 
 Sara ler. Hon känner ingen i Göteborg. Men hon känner Göran och Kalle. Det är en **början**.
 ---
-lägenhet = flat, apartment
-hungrig = hungry
-affären > affär = shop
-våningen > våning = floor (of a building)
-frukost = breakfast
+rum = room
+måndag = Monday
+klockan > klocka = clock, watch (klockan sju = at seven o'clock)
+mat = food
+hund = dog
 början = beginning
 
 # 2
@@ -47,17 +47,17 @@ Olle är tio år. Han vill ha **flingor** med mjölk. Ella är sex år. Hon vill
 
 Pappa öppnar kylskåpet. Han tittar. Han tittar igen.
 
-– Vi har ingen **mjölk**, säger han.
+– Vi har ingen mjölk, säger han.
 
 – Va? säger Olle.
 
 – Nej! säger Ella.
 
-Mamma dricker kaffe. Hon säger ingenting. Hon har inte mjölk i kaffet i dag.
+Mamma **dricker** kaffe. Hon säger ingenting. Hon har inte mjölk i kaffet i dag.
 
 – Vem drack upp mjölken? frågar pappa.
 
-Alla tittar på varandra. Sedan tittar alla på katten. Katten sitter på stolen och ser **nöjd** ut.
+Alla tittar på varandra. Sedan tittar alla på **katten**. Katten sitter på stolen och ser **nöjd** ut.
 
 – Inte katten, säger mamma. Katten kan inte öppna kylskåpet.
 
@@ -80,7 +80,8 @@ Pappa tänker. Sedan tar han fram ägg, bröd och smör. Han gör äggmackor til
 Katten säger ingenting. Den vill också ha mjölk.
 ---
 flingor > flinga = cereal, flakes
-mjölk = milk
+dricker > dricka = drink
+katten > katt = cat
 nöjd = satisfied, pleased
 törstig = thirsty
 varm = hot, warm
@@ -90,7 +91,7 @@ title: Fel buss
 topic: Stad
 context: Ali is on his way to his first Swedish class. He is in a hurry, and he takes the wrong bus.
 ---
-Ali ska till svenskakursen. Den börjar klockan nio. Han står vid **hållplatsen** och väntar. Klockan är tjugo i nio.
+Ali ska till svenskakursen. Den börjar **klockan** nio. Han står vid **hållplatsen** och väntar. Klockan är tjugo i nio.
 
 En buss kommer. Det är buss nummer sexton. Ali kliver på. Han **blippar** sitt kort och sätter sig vid fönstret.
 
@@ -112,7 +113,7 @@ Ali kliver av. Han väntar. Det är kallt. Bussen kommer efter tio minuter.
 
 Klockan är tjugo över nio när han kommer till skolan. Han springer upp för trappan. Han öppnar dörren till klassrummet.
 
-– **Förlåt**, säger han. Jag tog fel buss.
+– Förlåt, säger han. Jag tog fel buss.
 
 Läraren ler.
 
@@ -122,11 +123,11 @@ Hela klassen skrattar. Ali skrattar också. Han sätter sig och tar fram sin bok
 
 Det första ordet på tavlan är *buss*.
 ---
+klockan > klocka = clock, watch (klockan sju = at seven o'clock)
 hållplatsen > hållplats = (bus) stop
 blippar > blippa = tap (a travel card on a reader)
 fel = wrong
 snabbt = quickly, fast
-förlåt = sorry
 resor > resa = journey, travel
 
 # 4
@@ -134,25 +135,25 @@ title: Min katt
 topic: Djur
 context: Maja has a cat called Molly. Molly is very good at one thing: sleeping.
 ---
-Jag heter Maja och jag har en katt. Hon heter Molly. Hon är fem år och hon är **svart** och vit.
+Jag heter Maja och jag har en **katt**. Hon heter Molly. Hon är fem år och hon är **svart** och **vit**.
 
 Molly gör en sak mycket bra. Hon **sover**.
 
 Hon sover på morgonen. Hon sover på eftermiddagen. Hon sover på kvällen. Och på natten? Då är hon vaken. Då springer hon i hela lägenheten.
 
-Molly sover inte i sin säng. Hon har en fin säng med en röd **kudde**, men den vill hon inte ha. Hon sover på andra ställen.
+Molly sover inte i sin säng. Hon har en fin säng med en röd kudde, men den vill hon inte ha. Hon sover på andra ställen.
 
-Hon sover i tvättkorgen. Hon sover i en kartong. Hon sover på min dator när jag ska jobba. En gång sov hon i diskhon. Det var inte bra. Det var vatten i den.
+Hon sover i tvättkorgen. Hon sover i en kartong. Hon sover på min **dator** när jag ska jobba. En gång sov hon i diskhon. Det var inte bra. Det var vatten i den.
 
-I dag letar jag efter Molly. Hon är inte i tvättkorgen. Hon är inte i kartongen. Hon är inte på datorn.
+I dag **letar** jag efter Molly. Hon är inte i tvättkorgen. Hon är inte i kartongen. Hon är inte på datorn.
 
 – Molly? säger jag. Var är du?
 
 Jag letar i köket. I badrummet. Under sängen. Ingen katt.
 
-Jag blir **orolig**. Är dörren öppen? Har hon gått ut?
+Jag blir orolig. Är dörren öppen? Har hon gått ut?
 
-Sedan ska jag ta på mig mina **stövlar**. Jag ska gå ut och leta. Men stöveln är tung. Det är något i den.
+Sedan ska jag ta på mig mina stövlar. Jag ska gå ut och leta. Men stöveln är tung. Det är något i den.
 
 Det är Molly. Hon sover i min stövel.
 
@@ -160,34 +161,35 @@ Hon öppnar ett öga och tittar på mig. Sedan blundar hon igen.
 
 Jag tar på mig andra skor.
 ---
+katt = cat
 svart = black
+vit = white
 sover > sova = sleep
-kudde = pillow, cushion
-orolig = worried
-stövlar > stövel = boot
+dator = computer
+letar > leta = look, search
 
 # 5
 title: På ICA
 topic: Vardag
 context: Johan goes to the supermarket with a shopping list. It should be easy.
 ---
-Johan ska handla. Han har en **lista**. Det står:
+Johan ska **handla**. Han har en **lista**. Det står:
 
-*Mjölk, bröd, ost, bananer, kaffe, tvål.*
+*Mjölk, bröd, **ost**, bananer, kaffe, tvål.*
 
 Det är sex saker. Det är lätt, tänker han.
 
 Han går in i affären och tar en korg. Först tar han mjölk. Sedan tar han bröd. Sedan ost och bananer.
 
-Sedan ser han något. Det är **chips**. Det är billigt i dag. Två påsar för trettio kronor. Johan tar två påsar.
+Sedan ser han något. Det är chips. Det är **billigt** i dag. Två påsar för trettio **kronor**. Johan tar två påsar.
 
 Sedan ser han glass. Den är också billig. Han tar glass.
 
-Sedan ser han **godis**, läsk, kakor och en stor pizza. Han tar allt.
+Sedan ser han godis, läsk, kakor och en stor pizza. Han tar allt.
 
-Korgen är tung nu. Johan går till kassan. Han lägger allt på bandet.
+Korgen är **tung** nu. Johan går till kassan. Han lägger allt på bandet.
 
-– Det blir trehundrafyrtio kronor, säger kvinnan i **kassan**.
+– Det blir trehundrafyrtio kronor, säger kvinnan i kassan.
 
 Johan betalar. Han tar påsarna och går hem.
 
@@ -197,32 +199,33 @@ Han tittar på listan igen.
 
 Kaffe. Han har inget kaffe. Och tvål. Han har ingen tvål.
 
-Johan **suckar**. Han tar på sig jackan igen och går tillbaka till affären.
+Johan suckar. Han tar på sig jackan igen och går tillbaka till affären.
 
 Den här gången tar han bara kaffe och tvål. Han tittar inte på chipsen. Han tittar inte på glassen.
 
 Nästan inte.
 ---
+handla = shop; act
 lista = list
-chips = crisps, chips
-godis = sweets, candy
-kassan > kassa = checkout, till
-suckar > sucka = sigh
+ost = cheese
+billigt > billig = cheap
+kronor > krona = krona (Swedish currency); crown
+tung = heavy
 
 # 6
 title: Regn
 topic: Säsonger
 context: It rains all day in Borås. Two children are bored at home. Then their grandfather has an idea.
 ---
-Det regnar. Det regnar på morgonen. Det regnar på eftermiddagen. Det regnar hela dagen.
+Det regnar. Det regnar på morgonen. Det regnar på **eftermiddagen**. Det regnar hela dagen.
 
-Liv och Noah är hemma hos morfar. De sitter vid fönstret och tittar ut.
+**Liv** och Noah är hemma hos morfar. De sitter vid fönstret och tittar ut.
 
-– Jag har **tråkigt**, säger Liv.
+– Jag har tråkigt, säger Liv.
 
 – Jag också, säger Noah.
 
-De har spelat spel. De har ritat. De har tittat på tv. Nu vet de inte vad de ska göra.
+De har **spelat** spel. De har ritat. De har tittat på tv. Nu vet de inte vad de ska göra.
 
 Morfar kommer in i rummet. Han har en stor kopp kaffe.
 
@@ -234,13 +237,13 @@ Morfar tittar ut genom fönstret. Sedan tittar han på barnen.
 
 – Vem säger det? frågar han.
 
-Han går ut i **hallen**. Han tar fram regnkläder och **stövlar**. Gula regnjackor, gröna regnbyxor, blå stövlar.
+Han går ut i hallen. Han tar fram regnkläder och stövlar. Gula regnjackor, gröna regnbyxor, blå stövlar.
 
 – Kom, säger han.
 
 Barnen tar på sig regnkläderna. Morfar tar på sig sin gamla regnrock. Sedan går de ut.
 
-Det regnar mycket. Det finns stora **vattenpölar** överallt. Noah hoppar i en. Det blir vatten överallt. Liv hoppar i en ännu större. Morfar skrattar. Sedan hoppar han också.
+Det regnar mycket. Det finns stora **vattenpölar** överallt. Noah **hoppar** i en. Det blir vatten överallt. Liv hoppar i en ännu större. Morfar skrattar. Sedan hoppar han också.
 
 De går till skogen. De ser en snigel. De ser en groda. Allt luktar **gott**, som jord och gräs.
 
@@ -252,10 +255,11 @@ Liv tittar ut genom fönstret. Det regnar fortfarande.
 
 – Kan vi gå ut igen i morgon? frågar hon.
 ---
-tråkigt > tråkig = boring (ha tråkigt = be bored)
-hallen > hall = hall, entrance
-stövlar > stövel = boot
+eftermiddagen > eftermiddag = afternoon
+liv = life
+spelat > spela = play
 vattenpölar > vattenpöl = puddle
+hoppar > hoppa = jump, leap
 gott > god = good (taste, smell)
 
 # 7
@@ -263,17 +267,17 @@ title: Första dagen på jobbet
 topic: Jobb
 context: Amina starts her first job in Sweden, at a café in Uppsala. She is nervous.
 ---
-Amina är **nervös**. Det är hennes första dag på ett kafé i Uppsala. Hon har aldrig jobbat i Sverige förut.
+Amina är nervös. Det är hennes första dag på ett kafé i Uppsala. Hon har aldrig **jobbat** i Sverige förut.
 
-Chefen heter Petra. Hon är glad och pratar snabbt.
+Chefen heter Petra. Hon är glad och **pratar** snabbt.
 
 – Hej Amina! Välkommen! Här är ditt **förkläde**. Du ska jobba i kassan i dag.
 
 Amina tar på sig förklädet. Det är grönt. Hon ställer sig bakom disken.
 
-Den första kunden kommer. Det är en ung man.
+Den första **kunden** kommer. Det är en ung man.
 
-– Hej, en latte, tack.
+– Hej, en **latte**, tack.
 
 Amina trycker på kassan. Hon hittar inte knappen för latte. Hon blir röd i ansiktet. Petra kommer och visar henne.
 
@@ -281,11 +285,11 @@ Amina trycker på kassan. Hon hittar inte knappen för latte. Hon blir röd i an
 
 Nästa kund vill ha en kanelbulle och ett te. Det går bättre. Nästa kund vill ha en macka och en juice. Det går bra.
 
-Sedan kommer en gammal dam. Hon pratar mycket **tyst**. Amina förstår inte.
+Sedan kommer en gammal dam. Hon pratar mycket tyst. Amina förstår inte.
 
 – Förlåt, säger Amina. Kan du säga det igen?
 
-Damen säger det igen, lite högre. Hon vill ha en kopp kaffe och en bit **kaka**. Amina förstår. Hon ler.
+Damen säger det igen, lite högre. Hon vill ha en kopp kaffe och en bit kaka. Amina förstår. Hon ler.
 
 På eftermiddagen är det mycket folk. Amina gör kaffe, värmer mackor och tar betalt. Hon har inte tid att vara nervös.
 
@@ -295,21 +299,21 @@ Klockan fem är dagen **slut**. Amina är trött i fötterna.
 
 – Ja, säger Amina. Ses i morgon.
 
-På väg hem köper hon en kanelbulle. Hon har **förtjänat** den.
+På väg hem köper hon en kanelbulle. Hon har förtjänat den.
 ---
-nervös = nervous
+jobbat > jobba = work
+pratar > prata = talk
 förkläde = apron
-tyst = quiet, quietly
-kaka = cake, biscuit
+kunden > kund = customer, client
+latte = latte
 slut = over, finished
-förtjänat > förtjäna = earn, deserve
 
 # 8
 title: Mormor ringer
 topic: Familj
 context: Every Sunday at six o'clock, Elias's grandmother calls him. Always at six. Always the same questions.
 ---
-Varje söndag klockan sex ringer mormor. Alltid klockan sex. Aldrig fem i sex. Aldrig fem över sex.
+Varje **söndag** **klockan** sex **ringer** mormor. Alltid klockan sex. Aldrig fem i sex. Aldrig fem över sex.
 
 Elias är tjugo år. Han bor i Lund och studerar. Mormor bor i Luleå. Det är långt.
 
@@ -317,7 +321,7 @@ Elias är tjugo år. Han bor i Lund och studerar. Mormor bor i Luleå. Det är l
 
 – Bra, mormor. Och du?
 
-– Jo, det är bra. Lite ont i knät. Har du ätit?
+– Jo, det är bra. Lite ont i knät. Har du **ätit**?
 
 Mormor frågar alltid om han har ätit. Alltid.
 
@@ -327,11 +331,11 @@ Mormor frågar alltid om han har ätit. Alltid.
 
 – Pasta.
 
-– Bara pasta? Du måste äta **grönsaker**.
+– Bara pasta? Du måste äta grönsaker.
 
 – Jag vet, mormor.
 
-Sedan frågar hon om skolan. Sedan om vädret. Sedan om han har en **flickvän**. Han har ingen flickvän. Mormor tycker att det är synd.
+Sedan frågar hon om skolan. Sedan om vädret. Sedan om han har en flickvän. Han har ingen flickvän. Mormor tycker att det är synd.
 
 Ibland tycker Elias att det är lite tråkigt. Samma frågor varje vecka.
 
@@ -339,7 +343,7 @@ En söndag ringer mormor inte. Klockan blir sex. Sedan kvart över sex. Sedan ha
 
 Elias blir orolig. Han ringer mormor. Hon svarar inte. Han ringer mamma.
 
-– Mormor är hos doktorn, säger mamma. Hon har **ramlat**. Men det är inte farligt. Hon ringer i morgon.
+– Mormor är hos doktorn, säger mamma. Hon har ramlat. Men det är inte farligt. Hon ringer i morgon.
 
 På måndagen ringer mormor. Klockan sex.
 
@@ -349,10 +353,11 @@ Elias ler. Han är så glad att höra hennes **röst**.
 
 – Ja, mormor. Jag har ätit. Pasta. Och grönsaker.
 ---
+söndag = Sunday
+klockan > klocka = clock, watch (klockan sju = at seven o'clock)
+ringer > ringa = call, ring
 vän = friend
-grönsaker > grönsak = vegetable
-flickvän = girlfriend
-ramlat > ramla = fall (over)
+ätit > äta = eat
 röst = voice
 
 # 9
@@ -360,15 +365,15 @@ title: Fredagsmys
 topic: Familj
 context: In Sweden, many families have "fredagsmys" (cosy Friday): tacos and TV on the sofa. The Berg family has a problem.
 ---
-Det är fredag. I Sverige är fredag en speciell dag. Det är **fredagsmys**.
+Det är **fredag**. I Sverige är fredag en speciell dag. Det är fredagsmys.
 
-Familjen Berg har fredagsmys varje vecka. De äter tacos. Sedan sitter de i soffan och tittar på film och äter chips.
+Familjen Berg har fredagsmys varje vecka. De **äter** **tacos**. Sedan sitter de i soffan och tittar på **film** och äter chips.
 
 I dag handlar pappa. Han köper tortillas, köttfärs, ost, tomater, gurka och majs. Han köper också chips och **dipp**.
 
 Hemma lagar mamma mat. Hon steker köttfärsen. Barnen skär tomater och gurka. Hela köket luktar gott.
 
-Sedan sitter alla vid **bordet**. De gör sina tacos. Leo vill bara ha ost. Alva vill ha allt.
+Sedan sitter alla vid bordet. De gör sina tacos. Leo vill bara ha ost. Alva vill ha allt.
 
 – Mmm, säger alla.
 
@@ -376,7 +381,7 @@ Efter maten går de till soffan. Nu ska de titta på film. Det är det bästa me
 
 Men de kan inte bestämma vilken film.
 
-Leo vill se en film om bilar. Alva vill se en film om hästar. Mamma vill se en **komedi**. Pappa vill se nyheterna.
+Leo vill se en film om bilar. Alva vill se en film om hästar. Mamma vill se en komedi. Pappa vill se nyheterna.
 
 – Inte nyheterna! säger alla.
 
@@ -388,37 +393,37 @@ Till slut säger mamma:
 
 Det finns ingen sådan film. Alla skrattar. Sedan tittar de på gamla **familjevideor** i stället. Leo när han var en bebis. Alva när hon lärde sig gå. Pappa med långt hår.
 
-De skrattar hela kvällen. Det är det **mysigaste** fredagsmyset på länge.
+De skrattar hela kvällen. Det är det mysigaste fredagsmyset på länge.
 ---
-fredagsmys = cosy Friday (night in with the family)
+fredag = Friday
+äter > äta = eat
+tacos = tacos
+film = film
 dipp = dip (sauce)
-bordet > bord = table
-komedi = comedy
 familjevideor > familjevideo = home video
-mysigaste > mysig = cosy, nice
 
 # 10
 title: Jag är sjuk
 topic: Hälsa
 context: Karin wakes up with a cold. She has to stay home from work, and she doesn't like it.
 ---
-Karin vaknar. Hon har ont i **halsen**. Hon har ont i huvudet. Näsan är full.
+Karin vaknar. Hon har ont i halsen. Hon har ont i **huvudet**. Näsan är full.
 
 – Nej, säger hon. Inte i dag.
 
-Hon har mycket att göra på jobbet i dag. Hon har ett möte klockan tio. Hon tar **temperaturen**. Den är trettioåtta och fem. Hon har **feber**.
+Hon har mycket att göra på **jobbet** i dag. Hon har ett **möte** klockan tio. Hon tar temperaturen. Den är trettioåtta och fem. Hon har feber.
 
-Karin ringer sin chef.
+Karin **ringer** sin chef.
 
 – Hej, det är Karin. Jag är sjuk. Jag kan inte komma i dag.
 
 – Stanna hemma, säger chefen. Vila. Mötet kan vänta.
 
-Karin lägger sig i sängen igen. Men hon kan inte sova. Hon tänker på jobbet. Hon tar datorn och läser mejl. Sedan skriver hon mejl. Sedan läser hon mer mejl.
+Karin lägger sig i sängen igen. Men hon kan inte sova. Hon tänker på jobbet. Hon tar **datorn** och läser mejl. Sedan skriver hon mejl. Sedan läser hon mer mejl.
 
 Huvudet gör mer ont nu.
 
-Telefonen ringer. Det är hennes **granne** Ingrid.
+Telefonen ringer. Det är hennes granne Ingrid.
 
 – Hej Karin. Jag såg att du inte gick till jobbet. Är du sjuk?
 
@@ -426,7 +431,7 @@ Telefonen ringer. Det är hennes **granne** Ingrid.
 
 – Jag kommer över, säger Ingrid.
 
-Tio minuter senare knackar det på dörren. Ingrid har en kastrull med **soppa**, en citron och honung.
+Tio minuter senare knackar det på dörren. Ingrid har en kastrull med soppa, en citron och honung.
 
 – Varm soppa och te med honung, säger hon. Och ingen dator.
 
@@ -444,9 +449,9 @@ På kvällen mår hon lite **bättre**. Hon ringer Ingrid.
 
 – Jag vet, säger Ingrid.
 ---
-halsen > hals = throat
-temperaturen > temperatur = temperature
-feber = fever
-granne = neighbour
-soppa = soup
+huvudet > huvud = head
+jobbet > jobb = job
+möte = meeting
+ringer > ringa = call, ring
+datorn > dator = computer
 bättre > bra = better

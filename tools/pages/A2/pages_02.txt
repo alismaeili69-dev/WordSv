@@ -3,13 +3,13 @@ title: Bagaget
 topic: Resor
 context: Hanna flies from Stockholm to Rome for her best friend's wedding. Her suitcase, with the dress inside, does not arrive.
 ---
-Hanna stod vid **bagagebandet** på flygplatsen i Rom. Väskor kom och gick. Svarta, blå, röda. Folk tog sina väskor och gick. Till slut var bandet tomt.
+Hanna stod vid **bagagebandet** på **flygplatsen** i Rom. Väskor kom och gick. Svarta, **blå**, röda. Folk tog sina väskor och gick. Till slut var bandet **tomt**.
 
 Hennes väska hade inte kommit.
 
-I väskan fanns allt. Kläder, skor, smink. Och den viktigaste saken: klänningen. Den blå klänningen som hon hade köpt för att gå på sin bästa väninnas **bröllop**. Bröllopet var i morgon klockan tolv.
+I väskan fanns allt. Kläder, **skor**, smink. Och den viktigaste saken: klänningen. Den blå klänningen som hon hade köpt för att gå på sin bästa väninnas bröllop. Bröllopet var i morgon klockan tolv.
 
-Hanna gick till ett kontor där det stod *Lost Luggage*. En trött man gav henne ett formulär.
+Hanna gick till ett **kontor** där det stod *Lost Luggage*. En trött man gav henne ett formulär.
 
 – Din väska är kanske i München, sa han. Eller i Stockholm. Vi hittar den. Kanske i morgon. Kanske i övermorgon.
 
@@ -17,15 +17,15 @@ Hanna gick till ett kontor där det stod *Lost Luggage*. En trött man gav henne
 
 Mannen ryckte på axlarna.
 
-Hanna tog en taxi till hotellet. Hon ringde sin väninna Sofia.
+Hanna tog en taxi till **hotellet**. Hon ringde sin väninna Sofia.
 
 – Min väska är borta, sa hon. Och klänningen.
 
 Sofia var tyst en sekund. Sedan skrattade hon.
 
-– Ingen **panik**, sa hon. Jag har en kusin. Hon har tusen klänningar.
+– Ingen panik, sa hon. Jag har en kusin. Hon har tusen klänningar.
 
-Kusinen hette Giulia. Hon kom till hotellet en timme senare med tre stora påsar. Hon pratade bara italienska och lite engelska. Hanna pratade svenska och lite engelska. Men det gick bra. Kläder är ett **internationellt** språk.
+Kusinen hette Giulia. Hon kom till hotellet en timme senare med tre stora påsar. Hon pratade bara italienska och lite engelska. Hanna pratade svenska och lite engelska. Men det gick bra. Kläder är ett internationellt språk.
 
 Hanna provade klänning efter klänning. En var för lång. En var för grön. Den tredje var röd och hade små vita blommor. Den passade perfekt.
 
@@ -33,35 +33,36 @@ Hanna provade klänning efter klänning. En var för lång. En var för grön. D
 
 Nästa dag gick Hanna på bröllopet i den röda klänningen. Hon hade på sig lånade skor som var en storlek för stora. Hon stoppade papper i dem.
 
-Bröllopet var vackert. Hanna höll ett **tal** för Sofia, först på svenska och sedan på engelska. Alla grät, även de som inte förstod.
+Bröllopet var vackert. Hanna höll ett tal för Sofia, först på svenska och sedan på engelska. Alla grät, även de som inte förstod.
 
 Klockan tio på kvällen ringde flygplatsen. Väskan hade kommit. Från Helsingfors.
 
 Hanna hämtade den nästa dag. Hon packade upp den blå klänningen. Den var fin. Men hon tittade på bilderna från bröllopet och log.
 
-Den röda var **finare**.
+Den röda var finare.
 ---
 bagagebandet > bagageband = baggage carousel
-bröllop = wedding
-panik = panic
-internationellt > internationell = international
-tal = speech
-finare > fin = nicer, prettier
+flygplatsen > flygplats = airport
+blå = blue
+tomt > tom = empty
+skor > sko = shoe
+kontor = office
+hotellet > hotell = hotel
 
 # 7
 title: Bröllopet
 topic: Familj
 context: Ahmad's Swedish brother-in-law is getting married. Ahmad has been asked to give a speech — in Swedish.
 ---
-Ahmads svåger Fredrik skulle gifta sig. Fredrik var bror till Ahmads fru Elin. En kväll ringde han.
+Ahmads svåger Fredrik skulle gifta sig. Fredrik var **bror** till Ahmads fru Elin. En kväll ringde han.
 
 – Ahmad, sa han. Vill du hålla ett tal på bröllopet?
 
-Ahmad blev **stolt**. Sedan blev han nervös. Han hade bott i Sverige i sju år. Han pratade svenska varje dag på jobbet. Men att stå framför hundra personer och prata? Det var något annat.
+Ahmad blev **stolt**. Sedan blev han nervös. Han hade bott i Sverige i sju år. Han pratade svenska varje dag på jobbet. Men att stå **framför** hundra personer och prata? Det var något annat.
 
 – Okej, sa han. Jag gör det.
 
-Han skrev talet på arabiska först. Det var lätt. Sedan **översatte** han det till svenska. Det var svårt. Vissa saker lät konstiga på svenska. Ett skämt som var roligt på arabiska var inte roligt alls.
+Han skrev talet på **arabiska** först. Det var lätt. Sedan **översatte** han det till svenska. Det var svårt. Vissa saker lät konstiga på svenska. Ett skämt som var roligt på arabiska var inte roligt alls.
 
 Elin hjälpte honom. De satt vid köksbordet i flera kvällar.
 
@@ -73,7 +74,7 @@ Elin hjälpte honom. De satt vid köksbordet i flera kvällar.
 
 Ahmad övade varje dag. I bilen. I duschen. Framför spegeln. Han kunde talet utantill.
 
-Bröllopet var i en gammal **lada** i Halland. Det var fint, med blommor och ljus överallt. Efter middagen sa **toastmastern** hans namn.
+Bröllopet var i en gammal lada i Halland. Det var fint, med blommor och ljus överallt. Efter middagen sa **toastmastern** hans namn.
 
 Ahmad reste sig. Hundra ansikten tittade på honom. Han öppnade munnen.
 
@@ -95,37 +96,38 @@ Efteråt kom många fram till Ahmad.
 
 Ahmad tittade på papperet i fickan. Fyra sidor. Han hade glömt allt.
 
-Det var det bästa som kunde **hända**.
+Det var det bästa som kunde hända.
 ---
+bror = brother
 stolt = proud
+framför > framföra = present, give
+arabiska > arabisk = Arabic, Arab
 översatte > översätta = translate
-lada = barn
 toastmastern > toastmaster = master of ceremonies
 gäst = guest
-hända = happen
 
 # 8
 title: Vinterkräksjukan
 topic: Hälsa
 context: The winter vomiting bug spreads through the Johansson family in Örebro, one person at a time.
 ---
-Det började med lillasyster Nellie. En natt i januari vaknade hon och kräktes i sängen. Mamma Karin hjälpte henne. Hon bytte lakan och gav henne vatten.
+Det började med lillasyster Nellie. En natt i januari **vaknade** hon och kräktes i **sängen**. Mamma Karin hjälpte henne. Hon bytte **lakan** och gav henne vatten.
 
-– Det är **vinterkräksjukan**, sa Karin till sin man Patrik på morgonen. Den går på förskolan.
+– Det är **vinterkräksjukan**, sa Karin till sin man Patrik på morgonen. Den går på **förskolan**.
 
 Patrik blev blek. Alla i Sverige vet vad vinterkräksjukan är. Den sprider sig snabbt. Mycket snabbt.
 
-– Vi måste **tvätta händerna**, sa han. Hela tiden.
+– Vi måste tvätta händerna, sa han. Hela tiden.
 
 De tvättade händerna. De sprejade sprit på dörrhandtagen. De använde olika handdukar. De sov i olika rum.
 
 Det hjälpte inte.
 
-Två dagar senare var det storebror Albin. Han kräktes på bussen på väg hem från skolan. Det var den **pinsammaste** dagen i hans liv, sa han.
+Två dagar senare var det storebror Albin. Han kräktes på bussen på väg hem från skolan. Det var den pinsammaste dagen i hans liv, sa han.
 
 Sedan var det Patrik. Han låg på badrumsgolvet i en hel natt.
 
-Karin var den enda som var frisk. Hon tog hand om alla. Hon gav dem vatten och **vätskeersättning**. Hon tvättade lakan. Hon tvättade golv. Hon tvättade händerna så mycket att huden blev torr.
+Karin var den enda som var **frisk**. Hon tog hand om alla. Hon gav dem vatten och **vätskeersättning**. Hon tvättade lakan. Hon tvättade golv. Hon tvättade händerna så mycket att huden blev torr.
 
 – Hur kan du vara frisk? frågade Patrik med svag röst från badrummet.
 
@@ -147,20 +149,22 @@ Patrik tog hand om henne. Han tog med vatten och hjälpte henne. Han höll henne
 
 På morgonen kom barnen in med te och torra skorpor. De hade gjort ett kort. *Krya på dig, mamma! Du är bäst.*
 
-Karin låg i sängen hela dagen. Det var faktiskt ganska **skönt**. Någon annan fick tvätta lakan för en gångs skull.
+Karin låg i sängen hela dagen. Det var faktiskt ganska skönt. Någon annan fick tvätta lakan för en gångs skull.
 ---
+vaknade > vakna = wake up
+sängen > säng = bed
+lakan = sheet (on a bed)
 vinterkräksjukan > vinterkräksjuka = winter vomiting bug (norovirus)
-tvätta händerna = wash your hands
-pinsammaste > pinsam = embarrassing
+förskolan > förskola = preschool
+frisk = healthy
 vätskeersättning = oral rehydration solution
-skönt > skön = nice, pleasant
 
 # 9
 title: Loppisfyndet
 topic: Vardag
 context: Every Saturday, Lotta goes to flea markets in Uppsala. Today she finds an old painting for twenty kronor.
 ---
-Lotta älskade **loppis**. Varje lördag morgon tog hon cykeln och åkte till loppisar i Uppsala och runt omkring. Hon köpte gamla koppar, böcker, lampor och möbler. Hennes lägenhet var full av saker som hade haft ett annat liv förut.
+Lotta älskade **loppis**. Varje lördag morgon tog hon **cykeln** och åkte till loppisar i Uppsala och runt omkring. Hon köpte gamla koppar, böcker, lampor och möbler. Hennes **lägenhet** var full av saker som hade haft ett annat liv **förut**.
 
 – Du har för många saker, sa hennes pojkvän Johan.
 
@@ -168,13 +172,13 @@ Lotta älskade **loppis**. Varje lördag morgon tog hon cykeln och åkte till lo
 
 En lördag i september var hon på en loppis i en gammal ladugård utanför stan. Det var en dödsbo-loppis. En gammal man hade dött och familjen sålde allt han hade ägt.
 
-I ett hörn stod en låda med tavlor. De flesta var fula. Blommor och hästar i billiga ramar. Men längst ner låg en liten **tavla** med en båt på en sjö. Färgerna var mörka och det var damm på den.
+I ett **hörn** stod en låda med tavlor. De flesta var fula. Blommor och hästar i billiga ramar. Men längst ner låg en liten tavla med en båt på en sjö. Färgerna var mörka och det var damm på den.
 
 Det stod 20 kr på en lapp.
 
 Lotta tyckte om båten. Hon köpte tavlan.
 
-Hemma torkade hon bort dammet. Då såg hon en **signatur** i hörnet. Det var svårt att läsa. Hon tog fram ett förstoringsglas.
+Hemma torkade hon bort dammet. Då såg hon en signatur i hörnet. Det var svårt att läsa. Hon tog fram ett förstoringsglas.
 
 Det stod *A. Zorn* och ett årtal.
 
@@ -184,11 +188,11 @@ Lotta satte sig ner. Anders Zorn var en av Sveriges mest kända konstnärer. Han
 
 De tittade på tavlan länge. Den kunde vara äkta. Den kunde vara falsk.
 
-På måndagen tog Lotta tavlan till ett **auktionshus** i Stockholm. En expert tittade på den med lampor och glas i en timme.
+På måndagen tog Lotta tavlan till ett **auktionshus** i Stockholm. En **expert** tittade på den med lampor och glas i en timme.
 
 – Det är tyvärr inte Zorn, sa han till slut. Det är en kopia. Någon har målat den för att den ska se ut som en Zorn. Den är värd kanske femhundra kronor.
 
-Lotta blev lite **besviken**. Men bara lite.
+Lotta blev lite besviken. Men bara lite.
 
 – Den är fin ändå, sa hon.
 
@@ -198,14 +202,15 @@ Tavlan hänger nu i Lottas vardagsrum. Johan tycker att den är den bästa saken
 
 – Nästa lördag, säger Lotta, hittar jag den riktiga.
 
-Hon har inte hittat den än. Men hon **letar**.
+Hon har inte hittat den än. Men hon letar.
 ---
 loppis = flea market
-tavla = painting, picture
-signatur = signature
+cykeln > cykel = bicycle, cycle
+lägenhet = flat, apartment
+förut = before
+hörn = corner
 auktionshus = auction house
-besviken = disappointed
-letar > leta = look, search
+expert = expert
 
 # 10
 title: Körkortet
@@ -214,17 +219,17 @@ context: Twenty-five-year-old Alva has failed her driving test twice. Today is h
 ---
 Alva hade gjort uppkörningen två gånger. Båda gångerna hade hon **kuggat**.
 
-Första gången glömde hon att titta åt höger i en korsning. Andra gången körde hon för fort i ett **bostadsområde**. Det var trettio och hon körde fyrtio. Hon märkte det inte ens.
+Första gången glömde hon att titta åt **höger** i en korsning. Andra gången körde hon för fort i ett bostadsområde. Det var trettio och hon körde fyrtio. Hon märkte det inte ens.
 
-Nu var det tredje gången. Hon hade sovit dåligt. Hon hade ont i magen.
+Nu var det tredje gången. Hon hade sovit dåligt. Hon hade ont i **magen**.
 
 Hennes trafiklärare hette Bengt. Han var sextio år och hade lärt tusentals personer att köra.
 
-– Vet du vad ditt problem är? sa han i bilen innan provet.
+– Vet du vad ditt problem är? sa han i bilen innan **provet**.
 
 – Att jag är en dålig förare?
 
-– Nej. Du är en bra förare. Ditt problem är att du tänker för mycket på **inspektören**. Du ska inte köra för honom. Du ska köra som om du kör din mormor till affären.
+– Nej. Du är en bra förare. Ditt problem är att du tänker för mycket på **inspektören**. Du ska inte köra för honom. Du ska köra som om du kör din mormor till **affären**.
 
 Alva tänkte på mormor. Mormor som alltid satt i passagerarsätet och höll i handtaget och sa ”inte så fort, lilla vän”.
 
@@ -232,7 +237,7 @@ Inspektören var en kvinna med glasögon och ett block. Hon sa nästan ingenting
 
 – Kör ut från parkeringen och sväng höger, sa hon.
 
-Alva körde. Hon tänkte på mormor. Hon körde lugnt. Hon tittade åt alla håll. Hon stannade vid övergångsställen och släppte fram en man med hund. Hon höll **hastigheten**. Hon parkerade på en liten gata. Det tog två försök, men hon gjorde det.
+Alva körde. Hon tänkte på mormor. Hon körde lugnt. Hon tittade åt alla håll. Hon stannade vid övergångsställen och släppte fram en man med hund. Hon höll hastigheten. Hon parkerade på en liten gata. Det tog två försök, men hon gjorde det.
 
 Efter fyrtio minuter var de tillbaka. Inspektören skrev något i blocket. Alva höll andan.
 
@@ -246,18 +251,19 @@ Alva gick ut ur bilen. Hennes ben skakade. Bengt stod där och väntade. Han så
 
 Samma kväll ringde hon sin mormor.
 
-– Jag har fått **körkort**! sa hon. Ska vi åka och handla i morgon?
+– Jag har fått körkort! sa hon. Ska vi åka och handla i morgon?
 
 Mormor var tyst en sekund.
 
 – Gärna, sa hon. Men inte så fort, lilla vän.
 ---
 kuggat > kugga = fail (a test, informal)
-bostadsområde = residential area
+höger = right
+magen > mage = stomach
+provet > prov = test, exam
 inspektören > inspektör = (driving) examiner
-hastigheten > hastighet = speed
+affären > affär = shop
 godkänd = passed
-körkort = driving licence
 
 # 11
 title: Föräldramötet
@@ -266,9 +272,9 @@ context: Dad goes to his first parents' meeting at his son's school. He doesn't 
 ---
 Robin hade aldrig varit på ett **föräldramöte**. Det var alltid hans fru Jenny som gick. Men den här gången var Jenny i Göteborg på jobbet, så Robin fick gå.
 
-Mötet var klockan sju i klassrummet. Det fanns små stolar och små bord. Robin satt på en stol som var för låg. Hans knän var nästan vid hakan.
+Mötet var klockan sju i klassrummet. Det fanns små stolar och små **bord**. Robin satt på en stol som var för låg. Hans **knän** var nästan vid hakan.
 
-Det kom kanske femton föräldrar. Läraren Maria började prata om **schemat**, om läxor och om en utflykt i maj. Robin lyssnade och nickade.
+Det kom kanske femton föräldrar. Läraren Maria började prata om schemat, om läxor och om en utflykt i maj. Robin lyssnade och nickade.
 
 Sedan sa Maria:
 
@@ -290,7 +296,7 @@ Det hade han inte. Han hade bara rört sig lite. Men alla tittade på honom nu, 
 
 En mamma som hette Fatima räckte upp handen också. Hon var den andra klassföräldern.
 
-På vägen hem skrev Robin till Jenny: *Jag är klassförälder nu.* Jenny svarade med tolv skrattande ansikten.
+På vägen hem skrev Robin till Jenny: *Jag är klassförälder nu.* Jenny svarade med tolv **skrattande** ansikten.
 
 Det blev mer jobb än han trodde. Han och Fatima planerade en **julfest**. De bakade, de köpte saft och de pyntade klassrummet. På våren planerade de utflykten till en bondgård.
 
@@ -304,21 +310,22 @@ När det var nytt föräldramöte på hösten gick Robin igen. Den här gången 
 
 – Jag kan fortsätta, sa han.
 
-Fatima skrattade. Hon räckte också upp **handen**.
+Fatima skrattade. Hon räckte också upp handen.
 ---
 föräldramöte = parents' meeting
-schemat > schema = timetable, schedule
+bord = table
+knän > knä = knee, lap (i knät = on one's lap)
 klassföräldrar > klassförälder = class parent (parent helper)
 lättade > lättad = relieved
+skrattande > skratta = laugh
 julfest = Christmas party
-handen > hand = hand
 
 # 12
 title: Studenten
 topic: Säsonger
 context: In June, Swedish students finish upper secondary school with a big celebration called "studenten". Emir's family has a surprise.
 ---
-I juni är det **studenten** i Sverige. Alla som slutar gymnasiet springer ut från skolan och sjunger. De har vita mössor på huvudet. Familjen står utanför och väntar med skyltar, blommor och ballonger.
+I juni är det studenten i Sverige. Alla som slutar **gymnasiet** springer ut från skolan och **sjunger**. De har vita mössor på huvudet. Familjen står utanför och väntar med skyltar, **blommor** och **ballonger**.
 
 Emir skulle ta studenten på fredagen. Han var arton år. Han hade kommit till Sverige från Bosnien när han var tre. Han hade gått i svensk skola hela livet.
 
@@ -330,11 +337,11 @@ Men hans familj hade aldrig varit på en student. Hans mamma och pappa visste in
 
 – En babybild? Varför?
 
-– Jag vet inte. Det är en **tradition**.
+– Jag vet inte. Det är en tradition.
 
 Pappa nickade och sa ingenting mer.
 
-På fredagen stod Emir i korridoren med sin klass. De hade fått champagne och sjöng och skrek. Klockan ett öppnades dörrarna och de sprang ut i solen.
+På fredagen stod Emir i korridoren med sin klass. De hade fått champagne och sjöng och **skrek**. Klockan ett öppnades dörrarna och de sprang ut i solen.
 
 Utanför stod hundratals föräldrar. Det var skyltar överallt. Babybilder, barnbilder, bilder med glasögon och utan tänder.
 
@@ -342,7 +349,7 @@ Emir letade efter sin familj. Han såg dem inte.
 
 Sedan såg han dem. Och han stannade.
 
-Hans pappa, mamma och lillasyster stod längst fram. De hade inte en skylt. De hade **fyra**. Den största var två meter hög. Det var en bild av Emir som baby, i Sarajevo, med ett stort leende och inget hår. Under stod det med stora bokstäver: VI ÄR SÅ STOLTA ÖVER DIG!
+Hans pappa, mamma och lillasyster stod längst fram. De hade inte en skylt. De hade fyra. Den största var två meter hög. Det var en bild av Emir som baby, i Sarajevo, med ett stort leende och inget hår. Under stod det med stora bokstäver: VI ÄR SÅ STOLTA ÖVER DIG!
 
 Hans mormor och morfar var där också. De hade flugit från Bosnien. Han visste inte att de skulle komma.
 
@@ -352,32 +359,32 @@ Emir sprang till dem. Mormor grät. Morfar hängde en **krans** av blommor runt 
 
 Emir tittade på skyltarna. På familjen. På alla blommor.
 
-– Ni har gjort det **bästa**, sa han.
+– Ni har gjort det bästa, sa han.
 
-På kvällen hade de fest i trädgården. Mamma lagade bosnisk mat och svenska smörgåstårtor. Det var en perfekt **blandning**.
+På kvällen hade de fest i trädgården. Mamma lagade bosnisk mat och svenska smörgåstårtor. Det var en perfekt blandning.
 
 Som Emir.
 ---
-studenten = graduation celebration (upper secondary school)
+gymnasiet > gymnasium = upper secondary school, high school
+sjunger > sjunga = sing
+blommor > blomma = flower
+ballonger > ballong = balloon
 babybild = baby photo
-tradition = tradition
-fyra = four
+skrek > skrika = scream, shout
 krans = wreath, garland
-bästa > bäst = best
-blandning = mix
 
 # 13
 title: Skidresan
 topic: Resor
 context: Thirty-year-old Ravi from India goes skiing for the first time in Sälen with his Swedish colleagues.
 ---
-Ravi hade aldrig stått på **skidor**. Han kom från Chennai i södra Indien. Där var det trettio grader varmt på vintern.
+Ravi hade aldrig stått på skidor. Han kom från Chennai i **södra** Indien. Där var det trettio grader varmt på **vintern**.
 
-Men hans kollegor på jobbet i Stockholm åkte till Sälen varje år i februari. I år bjöd de med honom.
+Men hans **kollegor** på jobbet i Stockholm åkte till Sälen varje år i februari. I år bjöd de med honom.
 
 – Det är lätt, sa hans kollega Linnea. Du lär dig på en dag.
 
-Ravi hyrde skidor, pjäxor och en hjälm. Pjäxorna var tunga och hårda. Han gick som en robot.
+Ravi **hyrde** skidor, pjäxor och en hjälm. Pjäxorna var tunga och hårda. Han gick som en robot.
 
 Första dagen tog han en **skidlektion** i en grupp. Alla andra i gruppen var fem eller sex år gamla. Ravi var en meter längre än alla.
 
@@ -387,9 +394,9 @@ Läraren var en ung kvinna som hette Moa.
 
 Barnen gjorde pizza. Ravi gjorde något som såg ut som ett X. Han ramlade.
 
-Han ramlade många gånger den dagen. Han ramlade framåt, bakåt och åt sidan. En gång ramlade han in i en sexåring. Sexåringen skrattade.
+Han ramlade många gånger den dagen. Han ramlade framåt, bakåt och åt sidan. En gång ramlade han in i en **sexåring**. Sexåringen skrattade.
 
-På kvällen hade han ont överallt. Han satt i stugan med en kopp **varm choklad** och var lite ledsen.
+På kvällen hade han ont överallt. Han satt i stugan med en kopp varm choklad och var lite ledsen.
 
 – Det går bättre i morgon, sa Linnea.
 
@@ -401,31 +408,32 @@ Han åkte. Långsamt. Pizza, pizza, pizza. Han svängde åt vänster och åt hö
 
 Han kom ner till botten. Han stod still. Han hade klarat det.
 
-Han skrek högt av glädje. Barnen i hans grupp applåderade. Moa gav honom en **medalj** av plast. Det var samma medalj som alla barnen fick.
+Han skrek högt av glädje. Barnen i hans grupp applåderade. Moa gav honom en medalj av plast. Det var samma medalj som alla barnen fick.
 
 Ravi har den på kylskåpet i sin lägenhet. Han har åkt till Sälen tre gånger sedan dess. Han åker de röda backarna nu.
 
-Men han gör fortfarande pizza ibland. Bara för **säkerhets** skull.
+Men han gör fortfarande pizza ibland. Bara för säkerhets skull.
 ---
-skidor > skida = ski
+södra = southern
+vintern > vinter = winter
+kollegor > kollega = colleague
+hyrde > hyra = rent
 skidlektion = skiing lesson
-varm choklad = hot chocolate
+sexåring = six-year-old
 liften > lift = ski lift
-medalj = medal
-säkerhets > säkerhet = safety (för säkerhets skull = just to be safe)
 
 # 14
 title: Grannens katt
 topic: Djur
 context: Jenny promises to look after her neighbour's cat for a week. The cat has other plans.
 ---
-Jennys granne Bertil skulle åka till Spanien i en vecka. Han hade en katt som hette Prinsessan. Hon var vit, fluffig och mycket **bortskämd**.
+Jennys **granne** Bertil skulle åka till Spanien i en vecka. Han hade en katt som hette Prinsessan. Hon var vit, fluffig och mycket **bortskämd**.
 
 – Kan du ta hand om henne? frågade Bertil. Bara mata henne två gånger om dagen. Hon är så lätt.
 
 – Visst, sa Jenny.
 
-Bertil gav henne en nyckel och en lista. Listan var tre sidor lång. Prinsessan åt bara en viss sorts mat. Hon drack bara vatten från en glasskål. Hon ville ha musik på, gärna klassisk. Hon tyckte inte om dammsugare, män med skägg eller **regn**.
+Bertil gav henne en **nyckel** och en lista. Listan var tre sidor lång. Prinsessan åt bara en viss sorts mat. Hon drack bara vatten från en **glasskål**. Hon ville ha musik på, gärna klassisk. Hon tyckte inte om dammsugare, män med skägg eller **regn**.
 
 Första dagen gick Jenny in i Bertils lägenhet. Prinsessan satt på soffan och tittade på henne med kalla ögon.
 
@@ -461,40 +469,42 @@ Bertil var tyst länge.
 
 Nu är Prinsessan hos Bertil igen. Men varje kväll klockan sju sitter hon vid Bertils dörr och väntar. Då går Jenny över och klappar henne en stund.
 
-Bertil säger att det är okej. Han är lite **avundsjuk**.
+Bertil säger att det är okej. Han är lite avundsjuk.
 ---
+granne = neighbour
 bortskämd = spoiled
+nyckel = key
+glasskål = bowl of ice cream
 regn = rain
 knä = knee, lap (i knät = on one's lap)
 arg = angry
-avundsjuk = jealous
 
 # 15
 title: Lägenhetsjakten
 topic: Stad
 context: Students Amanda and Yusuf need a flat in Stockholm. They have seen fourteen. Today is number fifteen.
 ---
-Amanda och Yusuf hade letat efter en lägenhet i fyra månader. De var studenter i Stockholm. De hade stått i **bostadskön** i två år, men det tog ofta tio år att få en lägenhet den vägen.
+Amanda och Yusuf hade letat efter en **lägenhet** i fyra månader. De var studenter i Stockholm. De hade stått i **bostadskön** i två år, men det tog ofta tio år att få en lägenhet den vägen.
 
 Så de letade på nätet. Varje dag. De hade sett fjorton lägenheter.
 
-Den första var för dyr. Den andra var för liten, bara femton kvadratmeter. Den tredje hade möss. Den fjärde var bra, men femtio andra personer ville också ha den. Den femte låg i en källare utan fönster.
+Den första var för dyr. Den andra var för liten, bara femton kvadratmeter. Den tredje hade möss. Den fjärde var bra, men femtio andra personer ville också ha den. Den femte låg i en källare utan **fönster**.
 
 – Vi kommer aldrig att hitta något, sa Amanda.
 
-– Vi hittar, sa Yusuf. Han var alltid **optimistisk**. Ibland var det jobbigt.
+– Vi hittar, sa Yusuf. Han var alltid optimistisk. Ibland var det **jobbigt**.
 
 Lägenhet nummer femton låg i Hägersten. Det var en tvåa på tredje våningen. Hyran var okej. De åkte dit en tisdag kväll.
 
-Det var en gammal dam som öppnade. Hon hette Birgit. Hon skulle flytta till sin dotter i Kalmar och ville **hyra ut** lägenheten i andra hand.
+Det var en gammal **dam** som öppnade. Hon hette Birgit. Hon skulle flytta till sin dotter i Kalmar och ville hyra ut lägenheten i andra hand.
 
 Lägenheten var fin. Den hade stora fönster, ett gammalt kök och en liten balkong mot gården. Det luktade kaffe och kanel.
 
-Det var åtta andra personer där och tittade. Amanda och Yusuf tittade på varandra. Det kändes **hopplöst**.
+Det var åtta andra personer där och tittade. Amanda och Yusuf tittade på varandra. Det kändes hopplöst.
 
 Men Yusuf såg något. På balkongen stod det många blomkrukor med döda växter.
 
-– Vem ska ta hand om dina blommor? frågade han Birgit.
+– Vem ska ta hand om dina **blommor**? frågade han Birgit.
 
 Birgit tittade på honom. Hon blev lite ledsen.
 
@@ -510,13 +520,14 @@ Nästa dag ringde hon.
 
 – Ni får lägenheten, sa hon. Men ni måste skicka bilder på blommorna.
 
-Nu bor de där. Balkongen är full av gröna växter. Några av de döda har vaknat igen. Varje månad skickar Yusuf **bilder** till Birgit i Kalmar.
+Nu bor de där. Balkongen är full av gröna växter. Några av de döda har vaknat igen. Varje månad skickar Yusuf bilder till Birgit i Kalmar.
 
 Hon svarar alltid med ett hjärta. Och ibland med råd om **vattning**.
 ---
+lägenhet = flat, apartment
 bostadskön > bostadskö = housing queue
-optimistisk = optimistic
-hyra ut = rent out, let
-hopplöst > hopplös = hopeless
-bilder > bild = picture
+fönster = window
+jobbigt > jobbig = annoying, tiresome
+dam = lady
+blommor > blomma = flower
 vattning = watering

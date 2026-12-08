@@ -3,7 +3,7 @@ title: Vattenläckan
 topic: Byråkrati
 context: Water is dripping from Rebecka's ceiling in Västerås. The landlord's customer service has a system for everything. Including ignoring her.
 ---
-Det började med en liten fläck i taket ovanför badkaret. Rebecka lade märke till den en söndagskväll och tänkte inte mer på det. På onsdagen var fläcken lika stor som en tallrik. På fredagen droppade det.
+Det började med en liten **fläck** i taket ovanför badkaret. Rebecka lade märke till den en söndagskväll och tänkte inte mer på det. På onsdagen var fläcken lika stor som en tallrik. På fredagen droppade det.
 
 Hon ringde hyresvärdens kundtjänst.
 
@@ -21,7 +21,7 @@ Efter fyrtiofem minuter svarade en vänlig man som hette Kevin.
 
 – Tyvärr. Det måste göras av hyresgästen själv.
 
-Rebecka gjorde en felanmälan på hemsidan. Hon fick ett automatiskt mejl med ett ärendenummer och texten: ”Vi hanterar ditt ärende inom 5–10 arbetsdagar.”
+Rebecka gjorde en felanmälan på hemsidan. Hon fick ett automatiskt **mejl** med ett ärendenummer och texten: ”Vi hanterar ditt ärende inom 5–10 **arbetsdagar**.”
 
 Fem till tio arbetsdagar. Taket droppade.
 
@@ -37,7 +37,7 @@ Killen såg förvirrad ut. Sedan blev han blek.
 
 De gick in i hans kök tillsammans. Under diskmaskinen var golvet blött, och skåpet bredvid hade börjat svälla. Han hette Viggo, var tjugotre år och hade aldrig haft en egen lägenhet förut.
 
-– Jag trodde att det var normalt, sa han **förtvivlat**. Att diskmaskiner läcker lite.
+– Jag trodde att det var normalt, sa han förtvivlat. Att diskmaskiner läcker lite.
 
 – Det är inte normalt, sa Rebecka.
 
@@ -59,7 +59,7 @@ Den här gången hade Rebecka fått nog. Hon letade upp namnet på bostadsbolage
 
 Det tog två timmar.
 
-En hantverkare ringde på dörren på måndagsmorgonen klockan sju. En annan kom på eftermiddagen. Inom en vecka var diskmaskinen utbytt, skåpet lagat och taket målat. En kvinna från bostadsbolaget ringde och bad om ursäkt **personligen**.
+En hantverkare ringde på dörren på måndagsmorgonen klockan sju. En annan kom på eftermiddagen. Inom en vecka var diskmaskinen utbytt, skåpet lagat och taket målat. En kvinna från bostadsbolaget ringde och bad om ursäkt personligen.
 
 – Vi förstår att det har varit **frustrerande**, sa hon.
 
@@ -71,11 +71,12 @@ Och varje gång diskmaskinen låter det minsta konstigt ringer han henne direkt.
 
 – Det är bättre att **dubbelkolla**, säger han. Jag har lärt mig.
 ---
+fläck = spot
 felanmälan = fault report
-förtvivlat > förtvivlad = despairing, desperate
+mejl = email
+arbetsdagar > arbetsdag = work day, working day
 ventil = valve
 vattenskada = water damage
-personligen = personally
 frustrerande = frustrating
 dubbelkolla = double-check
 
@@ -94,9 +95,9 @@ Linus tänkte efter. – Har du någon gång luktat på en soptunna i trettio gr
 
 – Det är ungefär som det. Fast sämre.
 
-Giulia skrattade, för hon trodde att han skämtade. Hon var från Bologna och hade vuxit upp med mat som var en religion. Hon hade ätit rå fisk, gammal ost med levande larver i, och en gång en hel grillad sparv. Hon var inte rädd för en sill.
+Giulia skrattade, för hon trodde att han **skämtade**. Hon var från Bologna och hade vuxit upp med mat som var en religion. Hon hade ätit rå fisk, gammal ost med levande larver i, och en gång en hel grillad sparv. Hon var inte rädd för en sill.
 
-Familjen samlades utomhus, i trädgården vid huset vid havet. Det var alltid utomhus. Bordet var dukat med tunnbröd, mandelpotatis, rödlök, gräddfil och mjölk i stora kannor. Och mitt på bordet stod burkarna. De var buktiga, som om något därinne försökte ta sig ut.
+Familjen samlades **utomhus**, i trädgården vid huset vid havet. Det var alltid utomhus. Bordet var dukat med **tunnbröd**, **mandelpotatis**, rödlök, gräddfil och mjölk i stora kannor. Och mitt på bordet stod **burkarna**. De var buktiga, som om något därinne försökte ta sig ut.
 
 – Ser du hur de buktar? sa Linus pappa Bosse stolt. Det är **jäsningen**. Det betyder att de är perfekta.
 
@@ -108,7 +109,7 @@ Det hördes ett litet pyssande ljud.
 
 Sen kom lukten.
 
-Giulia hade aldrig upplevt något liknande. Det var inte en lukt man luktade. Det var en lukt man **drabbades** av. Den kröp in i näsan, ner i halsen och upp i hjärnan, där den slog sig ner och vägrade gå. Det luktade ruttna ägg, kloak, gammal ost och något hon inte kunde identifiera men som kändes förhistoriskt.
+Giulia hade aldrig upplevt något liknande. Det var inte en lukt man luktade. Det var en lukt man drabbades av. Den kröp in i näsan, ner i halsen och upp i hjärnan, där den slog sig ner och vägrade gå. Det luktade ruttna ägg, kloak, gammal ost och något hon inte kunde identifiera men som kändes **förhistoriskt**.
 
 Hon backade två steg. Sedan tre. En hund i grannens trädgård började yla.
 
@@ -124,7 +125,7 @@ Men hon var från Bologna. Hon hade sin stolthet.
 
 Hon satte sig vid bordet. Hon gjorde en liten rulle precis som de andra, med mycket lök och mycket gräddfil och en mycket liten bit fisk. Hon blundade. Hon tog en tugga.
 
-Det var salt. Väldigt salt. Och syrligt, och starkt, och – till hennes enorma förvåning – inte fullt så hemskt som lukten. Smaken var intensiv men nästan **komplex**. Som en extrem version av ansjovis.
+Det var salt. Väldigt salt. Och syrligt, och starkt, och – till hennes enorma förvåning – inte fullt så hemskt som lukten. Smaken var intensiv men nästan komplex. Som en extrem version av ansjovis.
 
 Hon tuggade, svalde och drack ett helt glas mjölk.
 
@@ -142,44 +143,47 @@ Senare på kvällen, när de satt på bryggan och tittade på solnedgången, luk
 
 – Varför gör ni det här? frågade hon Linus. På riktigt.
 
-Linus tänkte efter. – Det handlar inte om fisken, sa han. Det handlar om att sitta tillsammans en gång om året och göra något dumt och svårt. Tillsammans. Det är en **gemenskap**.
+Linus tänkte efter. – Det handlar inte om fisken, sa han. Det handlar om att sitta tillsammans en gång om året och göra något dumt och svårt. Tillsammans. Det är en gemenskap.
 
 Giulia nickade långsamt. Det förstod hon. I Bologna hade de också sina ritualer.
 
 Fast de luktade bättre.
 ---
+skämtade > skämta = joke, jest
+utomhus = outdoors
+tunnbröd = thin flatbread
+mandelpotatis = almond potato (northern Swedish variety)
+burkarna > burk = tin, jar
 jäsningen > jäsning = fermentation
-drabbades > drabbas = be hit by, be struck by
+förhistoriskt > förhistorisk = prehistoric
 förtjusning = delight
-komplex = complex
-gemenskap = community, togetherness
 
 # 33
 title: Valborg i regn
 topic: Säsonger
 context: Walpurgis Night in Uppsala is famous for huge student parties. Elsa has looked forward to her first one all year. Then it rains.
 ---
-Elsa hade hört om Valborg i Uppsala innan hon ens hade sökt till universitetet. Om **forsränningen** på Fyrisån, där studenter paddlade i hemmabyggda flottar. Om champagnegaloppen på nationerna, där folk sprayade champagne på varandra mitt på dagen. Om picknicken i Ekonomikumparken, där trettiotusen människor satt på filtar och sjöng i solen.
+Elsa hade hört om Valborg i Uppsala innan hon ens hade sökt till universitetet. Om **forsränningen** på Fyrisån, där studenter paddlade i **hemmabyggda** flottar. Om champagnegaloppen på nationerna, där folk sprayade champagne på varandra mitt på dagen. Om picknicken i Ekonomikumparken, där trettiotusen människor satt på filtar och sjöng i solen.
 
 Det var den sista april, och det regnade.
 
-Inte lite. Det öste. Himlen var grå som betong, och temperaturen var sju grader. På morgonen kom ett meddelande från studentkåren: ”Forsränningen genomförs som planerat. Ta med regnkläder och gott humör!”
+Inte lite. Det öste. Himlen var grå som betong, och temperaturen var sju grader. På morgonen kom ett meddelande från **studentkåren**: ”Forsränningen **genomförs** som planerat. Ta med regnkläder och gott humör!”
 
 – Gott humör, sa Elsas rumskompis Wilma. I det här vädret. De skämtar.
 
-Men de gick ändå. Hela Uppsala gick ändå. Det var som om stadens studenter hade fattat ett kollektivt **beslut** att strunta i vädret. Längs ån stod folk i regnponchos och genomblöta overaller, med ölburkar och paraplyer, och hejade på flottarna som kom flytande nedför forsen. En flotte var byggd som ett piratskepp. En annan såg ut som en gigantisk badanka. En tredje sjönk efter tio meter, och publiken jublade som om den hade vunnit.
+Men de gick ändå. Hela Uppsala gick ändå. Det var som om stadens studenter hade fattat ett kollektivt beslut att strunta i vädret. Längs ån stod folk i regnponchos och genomblöta overaller, med ölburkar och paraplyer, och hejade på flottarna som kom flytande nedför forsen. En flotte var byggd som ett piratskepp. En annan såg ut som en gigantisk badanka. En tredje sjönk efter tio meter, och publiken jublade som om den hade vunnit.
 
 Elsa var våt till benen efter en halvtimme. Hon frös. Men hon skrattade mer än hon hade gjort på hela terminen.
 
-Vid lunch gick de till sin nation. Champagnegaloppen var inomhus på grund av vädret, i en stor sal med gamla porträtt på väggarna. Det var trångt, varmt och högljutt. När klockan slog ett sprutade hundratals studenter champagne i luften samtidigt, och det regnade inomhus också, fast det luktade bättre.
+Vid lunch gick de till sin nation. Champagnegaloppen var **inomhus** på grund av vädret, i en stor sal med gamla porträtt på väggarna. Det var trångt, varmt och högljutt. När klockan slog ett sprutade hundratals studenter champagne i luften samtidigt, och det regnade inomhus också, fast det luktade bättre.
 
-– Är det här **värt** det? skrek Wilma i Elsas öra.
+– Är det här värt det? skrek Wilma i Elsas öra.
 
 – Det är det bästa jag har varit med om! skrek Elsa tillbaka.
 
-På eftermiddagen klarnade det lite upp. Inte sol, men åtminstone uppehåll. Folk strömmade ut i parkerna med filtar och plastpåsar att sitta på. Någon spelade gitarr. Någon grillade korv på en engångsgrill trots att det var förbjudet. Någon tog fram en högtalare och spelade ABBA, och hela parken sjöng ”Dancing Queen” så högt att det ekade mellan husen.
+På eftermiddagen klarnade det lite upp. Inte sol, men åtminstone uppehåll. Folk strömmade ut i parkerna med filtar och plastpåsar att sitta på. Någon spelade gitarr. Någon grillade korv på en engångsgrill **trots** att det var förbjudet. Någon tog fram en högtalare och spelade ABBA, och hela parken sjöng ”Dancing Queen” så högt att det ekade mellan husen.
 
-Klockan tre var det dags för det mest **högtidliga** ögonblicket. Vid Carolina Rediviva, det gamla universitetsbiblioteket, samlades tusentals människor. Rektorn stod på trappan. Klockan slog tre, och alla tog av sig sina vita studentmössor och viftade med dem i luften samtidigt.
+Klockan tre var det dags för det mest högtidliga ögonblicket. Vid Carolina Rediviva, det gamla universitetsbiblioteket, samlades tusentals människor. Rektorn stod på trappan. Klockan slog tre, och alla tog av sig sina vita studentmössor och viftade med dem i luften samtidigt.
 
 Det kallas mösspåtagningen, förklarade en äldre student bredvid Elsa. En tradition sedan artonhundratalet. Från och med nu var det officiellt vår.
 
@@ -189,33 +193,35 @@ Elsa tittade upp mot himlen. Det började regna igen.
 
 – Det är ett **statement**, sa den äldre studenten. Inte en väderleksrapport.
 
-På kvällen tändes valborgsbrasan vid Gamla Uppsala, en jättelik eld som brann i regnet. Kören sjöng vårsånger, ”Vintern rasat” och andra gamla visor som Elsa inte kunde, men nynnade med i ändå. Hon stod med Wilma och en grupp nya vänner från nationen, alla blöta och trötta, och värmde händerna vid elden.
+På kvällen tändes valborgsbrasan vid Gamla Uppsala, en jättelik eld som brann i regnet. Kören sjöng vårsånger, ”Vintern rasat” och andra gamla visor som Elsa inte kunde, men nynnade med i ändå. Hon stod med Wilma och en grupp nya vänner från nationen, alla **blöta** och trötta, och värmde händerna vid elden.
 
 – Nästa år blir det sol, sa någon.
 
 – Det säger alla varje år, sa någon annan.
 
-Elsa tänkte att det inte spelade någon roll. Det som gjorde Valborg speciellt var inte vädret. Det var att trettiotusen människor bestämde sig för att vara glada **trots** allt.
+Elsa tänkte att det inte spelade någon roll. Det som gjorde Valborg speciellt var inte vädret. Det var att trettiotusen människor bestämde sig för att vara glada trots allt.
 
 Hon kom hem klockan två på natten, la sig i sängen med blött hår och somnade med ett leende. På morgonen hade hon förkylning.
 
-Det var helt **värt** det.
+Det var helt värt det.
 ---
 forsränningen > forsränning = rafting race (on homemade rafts)
-beslut = decision
-värt = worth
-högtidliga > högtidlig = solemn, ceremonial
-statement = statement (English loan)
+hemmabyggda > hemmabyggd = home-built
+studentkåren > studentkår = student union
+genomförs > genomföra = carry out
+inomhus = indoors
 trots = despite, in spite of
+statement = statement (English loan)
+blöta > blöt = wet
 
 # 34
 title: Språkcafét
 topic: Studier
 context: Every Wednesday the library in Jönköping holds a language café where newcomers practise Swedish with volunteers. Retired engineer Torbjörn volunteers for the first time.
 ---
-Torbjörn hade jobbat som ingenjör på Husqvarna i trettioåtta år. Han kunde allt om motorsågar, gräsklippare och symaskiner. Han kunde inget om att prata med människor han inte kände.
+Torbjörn hade jobbat som **ingenjör** på Husqvarna i trettioåtta år. Han kunde allt om **motorsågar**, gräsklippare och symaskiner. Han kunde inget om att prata med människor han inte kände.
 
-Det var hans dotter som tyckte att han skulle bli **volontär** på språkcafét.
+Det var hans dotter som tyckte att han skulle bli volontär på språkcafét.
 
 – Du sitter bara hemma sedan mamma dog, sa hon. Du behöver träffa folk.
 
@@ -223,7 +229,7 @@ Det var hans dotter som tyckte att han skulle bli **volontär** på språkcafét
 
 – Pappa.
 
-Så en onsdag i februari satt han vid ett runt bord i bibliotekets källare, med en kopp kaffe och en namnlapp där det stod ”Torbjörn – volontär”. Runt bordet satt fyra personer: en ung kvinna från Eritrea som hette Saba, en man från Ukraina som hette Oleksandr, en äldre kvinna från Iran som hette Parvin, och en tonåring från Colombia som hette Mateo.
+Så en onsdag i februari satt han vid ett runt bord i bibliotekets **källare**, med en kopp kaffe och en namnlapp där det stod ”Torbjörn – volontär”. Runt bordet satt fyra personer: en ung kvinna från Eritrea som hette Saba, en man från Ukraina som hette Oleksandr, en äldre kvinna från Iran som hette Parvin, och en tonåring från Colombia som hette Mateo.
 
 Alla tittade på honom. De väntade på att han skulle säga något.
 
@@ -235,19 +241,19 @@ Då sa Saba: – Kan du förklara varför det heter ”en stol” men ”ett bor
 
 Torbjörn tänkte efter. Han hade sagt ”en stol” och ”ett bord” i sextiosju år utan att fundera över varför.
 
-– Ingen aning, sa han **uppriktigt**. Det är bara så.
+– Ingen aning, sa han uppriktigt. Det är bara så.
 
 Alla skrattade. Det var ett lättat skratt, som om han hade erkänt något viktigt. Svenskan var inte logisk. Den var inte ens logisk för svenskar.
 
-Efter det gick det lättare. De pratade om väder, förstås, för det gör alla i Sverige. Om mat – Parvin berättade om saffransris och Torbjörn berättade om sin mammas pölsa, som ingen vid bordet ville smaka efter att han förklarat vad det var. Om jobb. Oleksandr hade varit elektriker i Charkiv. Saba ville bli sjuksköterska. Mateo ville bli fotbollsproffs, eller möjligen tandläkare.
+Efter det gick det lättare. De pratade om väder, förstås, för det gör alla i Sverige. Om mat – Parvin berättade om saffransris och Torbjörn berättade om sin mammas pölsa, som ingen vid bordet ville smaka efter att han förklarat vad det var. Om jobb. Oleksandr hade varit elektriker i Charkiv. Saba ville bli sjuksköterska. Mateo ville bli fotbollsproffs, eller möjligen **tandläkare**.
 
 – Vad gjorde du? frågade Mateo.
 
-– Jag konstruerade motorsågar, sa Torbjörn.
+– Jag **konstruerade** motorsågar, sa Torbjörn.
 
-Det visade sig vara det mest intressanta som hänt på språkcafét på flera månader. Oleksandr ville veta allt om tekniken. Mateo ville veta om man kunde såga ner ett träd på en minut. Parvin berättade att hennes pappa hade haft en Husqvarna-symaskin i Teheran, en gammal svart med guldmönster, och att hon fortfarande mindes ljudet.
+Det visade sig vara det mest intressanta som hänt på språkcafét på flera månader. Oleksandr ville veta allt om tekniken. Mateo ville veta om man kunde **såga** ner ett träd på en minut. Parvin berättade att hennes pappa hade haft en Husqvarna-symaskin i Teheran, en gammal svart med **guldmönster**, och att hon fortfarande mindes ljudet.
 
-Torbjörn gick hem den kvällen och kände sig **märkligt** lätt.
+Torbjörn gick hem den kvällen och kände sig märkligt lätt.
 
 Han kom tillbaka nästa onsdag. Och nästa. Han började förbereda sig: han tog med gamla broschyrer från Husqvarna, bilder från Jönköping förr, en bok med svenska ordspråk. Han lärde sig att prata långsamt och tydligt, att vänta när någon letade efter ett ord, att inte rätta varje fel.
 
@@ -257,7 +263,7 @@ En dag i maj kom Oleksandr in med ett stort leende.
 
 – Jag har fått jobb, sa han. Elektriker. I Huskvarna.
 
-Alla applåderade. Torbjörn kände något som liknade **stolthet**, fast han inte hade gjort någonting.
+Alla applåderade. Torbjörn kände något som liknade stolthet, fast han inte hade gjort någonting.
 
 – Tack, sa Oleksandr till honom. Du hjälpte mig med intervjun. Du förklarade alla tekniska ord.
 
@@ -269,10 +275,13 @@ Nu har Torbjörn varit volontär i två år. Han har lärt känna fler än hundr
 
 Han vet fortfarande inte varför det heter ”ett bord”. Men han har slutat bry sig om det.
 ---
-volontär = volunteer
-uppriktigt > uppriktig = sincere, honest
-märkligt > märklig = strange, remarkable
-stolthet = pride
+ingenjör = engineer
+motorsågar > motorsåg = chainsaw
+källare = basement, cellar
+tandläkare = dentist
+konstruerade > konstruera = design
+såga = saw
+guldmönster = gold pattern
 sammanhang = context; place where one belongs
 
 # 35
@@ -282,7 +291,7 @@ context: After ten years in Stockholm, Petra moves to Malmö for a new job. She 
 ---
 Petra trodde att det skulle vara som att flytta till en annan stadsdel. Malmö var ju också Sverige. Samma språk, samma butiker, samma Systembolag. Hon hade fel.
 
-Det första hon märkte var språket. Hon kom in på ett bageri på Möllevången första morgonen och beställde en kanelbulle. Kvinnan bakom disken sa något som lät som ”Va ska du ha mer, lilla vän?” men med ett ljud i halsen som Petra aldrig hade hört i Stockholm. Det skånska r-et rullade inte på tungan. Det gurglade längst bak i halsen, som hos en fransman.
+Det första hon märkte var språket. Hon kom in på ett bageri på Möllevången första morgonen och beställde en kanelbulle. Kvinnan bakom **disken** sa något som lät som ”Va ska du ha mer, lilla vän?” men med ett ljud i halsen som Petra aldrig hade hört i Stockholm. Det skånska r-et rullade inte på **tungan**. Det gurglade längst **bak** i halsen, som hos en fransman.
 
 – Förlåt? sa Petra.
 
@@ -290,17 +299,17 @@ Kvinnan upprepade sig, långsammare och med ett tålmodigt leende. – Vill du h
 
 – Nej tack, sa Petra, rodnande.
 
-Det andra hon märkte var att alla pratade med henne. I kön på apoteket. På bussen. I parken. En äldre man på en bänk vid Pildammsparken berättade hela sin livshistoria när hon bara hade frågat vad klockan var. I Stockholm hade hon kunnat bo i samma hus i tio år utan att veta vad grannen hette. Här visste grannen vad hon hette efter två dagar, och vad hon jobbade med, och att hon var **singel**, och kände en trevlig kille som kanske kunde passa.
+Det andra hon märkte var att alla pratade med henne. I kön på **apoteket**. På bussen. I parken. En äldre man på en **bänk** vid Pildammsparken berättade hela sin **livshistoria** när hon bara hade frågat vad klockan var. I Stockholm hade hon kunnat bo i samma hus i tio år utan att veta vad grannen hette. Här visste grannen vad hon hette efter två dagar, och vad hon jobbade med, och att hon var **singel**, och kände en trevlig kille som kanske kunde passa.
 
 – Är folk alltid så här? frågade hon sin nya kollega Ida, som var född i Lund.
 
 – Så här hur?
 
-– Så… **öppna**.
+– Så… öppna.
 
 Ida skrattade. – Vi är inte öppna. Vi är bara inte stockholmare.
 
-Det tredje var vinden. Den blåste hela tiden, från alla håll, och den var aldrig varm. Petra köpte tre nya paraplyer den första månaden. Alla gick sönder. Till slut köpte hon en ordentlig regnjacka och lärde sig att Skåne inte har väder. Skåne har **blåst**, med inslag av regn.
+Det tredje var vinden. Den blåste hela tiden, från alla håll, och den var aldrig varm. Petra köpte tre nya paraplyer den första månaden. Alla gick sönder. Till slut köpte hon en ordentlig regnjacka och lärde sig att Skåne inte har väder. Skåne har blåst, med inslag av regn.
 
 Det fjärde var maten. Ingen hade berättat för henne att falafel var en nationalrätt i Malmö. Hon åt det fyra gånger första veckan, från fyra olika ställen, och varje gång var det någon som förklarade att just deras falafel var den bästa i stan. Hon lärde sig också om äggakaka, spettekaka och ålagille, saker som lät som påhittade ord men som tydligen var heliga.
 
@@ -314,7 +323,7 @@ Petra tänkte efter. Hon saknade vissa saker. Tunnelbanan. Skärgården. Att kun
 
 – Ibland, sa hon. Men vet du vad? Jag har fler vänner här efter tre månader än jag hade där efter tio år.
 
-– Det är för att du inte har någon **integritet** kvar, sa Karin.
+– Det är för att du inte har någon integritet kvar, sa Karin.
 
 – Kanske det, sa Petra. Det är rätt skönt, faktiskt.
 
@@ -332,8 +341,11 @@ Petra la på och stod en stund i köket och tittade ut genom fönstret, där vin
 
 Det fanns säkert ett ord för det på skånska. Hon skulle fråga grannen.
 ---
+disken > disk = washing-up; counter
+tungan > tunga = tongue
+bak = at the back, behind
+apoteket > apotek = pharmacy, chemist's
+bänk = bench
+livshistoria = life story
 singel = single (not in a relationship)
-öppna > öppen = open
-blåst = wind (windy weather)
-integritet = privacy, integrity
 skånsk = from Skåne (southern Sweden)

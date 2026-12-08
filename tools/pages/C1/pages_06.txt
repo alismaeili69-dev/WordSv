@@ -3,11 +3,11 @@ title: Omorganisationen
 topic: Humor
 context: A government agency announces its fourth reorganisation in six years. Veteran civil servant Kjell has seen it all before and has a system for surviving.
 ---
-Kjell hade arbetat på myndigheten i trettioett år. Han hade överlevt fem generaldirektörer, tre flyttar, två namnbyten och, enligt hans egen räkning, elva omorganisationer. Han hade en grå kofta som han hade haft sedan nittiotalet och en kaffemugg med texten *Världens bästa handläggare*, som han hade fått av sig själv.
+Kjell hade arbetat på myndigheten i trettioett år. Han hade överlevt fem generaldirektörer, tre flyttar, två namnbyten och, enligt hans egen räkning, elva **omorganisationer**. Han hade en grå kofta som han hade haft sedan nittiotalet och en kaffemugg med texten *Världens bästa handläggare*, som han hade fått av sig själv.
 
 När ledningen kallade till informationsmöte en tisdag i september visste Kjell exakt vad som skulle hända. Han tog med sig sin kaffemugg och satte sig längst bak.
 
-Den nya **generaldirektören**, en energisk kvinna i fyrtioårsåldern som hade kommit från **näringslivet**, klev upp på scenen. Bakom henne visades en bild med ordet *TRANSFORMATION* i stora bokstäver.
+Den nya **generaldirektören**, en energisk kvinna i fyrtioårsåldern som hade kommit från näringslivet, klev upp på scenen. Bakom henne visades en bild med ordet *TRANSFORMATION* i stora bokstäver.
 
 – Vi står inför en spännande resa, började hon.
 
@@ -51,11 +51,11 @@ Tove skrattade, men hon såg också lite bekymrad ut.
 
 Kjell tänkte efter. Han var inte en elak man. Han tyckte faktiskt om sitt jobb.
 
-– Det är inte cyniskt, sa han. Det är **erfarenhet**. Men jag ska säga dig en sak till. Varje gång har det funnits något litet som faktiskt blev bättre. 2004 fick vi ett nytt ärendesystem som verkligen fungerade. 2016 började vi äntligen prata med andra avdelningar. Man ska inte tro på hela resan. Men man ska leta efter de små förbättringarna och se till att de överlever.
+– Det är inte cyniskt, sa han. Det är erfarenhet. Men jag ska säga dig en sak till. Varje gång har det funnits något litet som faktiskt blev bättre. 2004 fick vi ett nytt ärendesystem som verkligen fungerade. 2016 började vi äntligen prata med andra avdelningar. Man ska inte tro på hela resan. Men man ska leta efter de små förbättringarna och se till att de överlever.
 
 Omorganisationen genomfördes under våren. Det blev precis som Kjell hade förutsett. Workshoppar. Post-it-lappar. Förvirring. Ärenden som blev liggande. En konsultfirma tjänade fyra miljoner kronor på att ta fram nya organisationsscheman.
 
-Men Tove kom ihåg vad Kjell hade sagt. Hon letade efter de små sakerna. Och hon hittade en. I den nya organisationen skulle man ha korta möten varje morgon där alla i teamet berättade vad de jobbade med. Det lät **fånigt**. Men det ledde till att **handläggare** upptäckte att de satt med samma ärenden, och handläggningstiderna minskade med tjugo procent.
+Men Tove kom ihåg vad Kjell hade sagt. Hon letade efter de små sakerna. Och hon hittade en. I den nya organisationen skulle man ha korta möten varje morgon där alla i teamet berättade vad de jobbade med. Det lät **fånigt**. Men det ledde till att handläggare upptäckte att de satt med samma ärenden, och handläggningstiderna minskade med tjugo procent.
 
 Tove skrev ett kort PM om det och såg till att det kom till ledningen. Det blev en av få saker som behölls när nästa generaldirektör kom tre år senare och införde en ny organisation.
 
@@ -67,15 +67,13 @@ Kjell skrattade så att han fick tårar i ögonen. Sedan gav han pärmen tillbak
 
 – Den är din nu, sa han. Lycka till med resan.
 ---
+omorganisationer > omorganisation = reorganisation
+generaldirektören > generaldirektör = director-general (head of an agency)
 stuprörsorganisation = siloed organisation
+ansvarsförhållanden > ansvarsförhållande = lines of responsibility
 entusiasmfasen > entusiasmfas = enthusiasm phase
 förvirringsfasen > förvirringsfas = confusion phase
 cyniskt > cynisk = cynical
-erfarenhet = experience
-handläggare = case officer, administrator
-generaldirektören > generaldirektör = director-general (head of an agency)
-näringslivet > näringsliv = business sector, private sector
-ansvarsförhållanden > ansvarsförhållande = lines of responsibility
 fånigt > fånig = silly
 avtackning = farewell (ceremony for someone leaving)
 
@@ -86,7 +84,7 @@ context: In 1942, five-year-old Aino was sent from Finland to a farm in Småland
 ---
 Hon hade en lapp runt halsen. Det var det första Aino mindes. En brun papperslapp med ett snöre, där det stod hennes namn, hennes födelsedatum och ett nummer. Hon var fem år och satt på ett tåg fullt av andra barn med lappar runt halsen. Ingen av dem förstod vart de skulle.
 
-Det var 1942. Finland var i krig med Sovjetunionen. Städerna bombades, maten var **ransonerad** och många familjer hade förlorat sina män vid **fronten**. Ainos pappa var en av dem. Hennes mamma, ensam med fyra barn i Viborg, hade fattat det svåraste beslut en förälder kan fatta. Hon hade skickat sin yngsta dotter till Sverige för att hon skulle överleva.
+Det var 1942. Finland var i krig med Sovjetunionen. Städerna bombades, maten var **ransonerad** och många familjer hade förlorat sina män vid fronten. Ainos pappa var en av dem. Hennes mamma, ensam med fyra barn i Viborg, hade fattat det svåraste beslut en förälder kan fatta. Hon hade skickat sin yngsta dotter till Sverige för att hon skulle överleva.
 
 Aino var ett av ungefär sjuttiotusen finska **krigsbarn** som skickades till Sverige under kriget.
 
@@ -96,7 +94,7 @@ Någon gång under den andra månaden slutade hon gråta. Någon gång under den
 
 Hon stannade i fyra år. När kriget var över och det var dags att åka hem till Finland, kunde hon knappt längre finska. Hon mindes inte hur hennes mamma såg ut. Hon grät när hon lämnade Gustafssons, precis som hon hade gråtit när hon kom.
 
-Tillbaka i Finland var det svårt. Hennes mamma var en **främling**. Hennes syskon retade henne för att hon pratade som en svensk. Hon kände sig hemma ingenstans. Det var en upplevelse som många krigsbarn delade, men som det sällan talades om. Det var en sorts **tystnad** som låg över en hel generation.
+Tillbaka i Finland var det svårt. Hennes mamma var en främling. Hennes syskon retade henne för att hon pratade som en svensk. Hon kände sig hemma ingenstans. Det var en upplevelse som många krigsbarn delade, men som det sällan talades om. Det var en sorts tystnad som låg över en hel generation.
 
 Hon flyttade så småningom tillbaka till Sverige som vuxen, gifte sig och fick barn. Hon pratade aldrig om sin tid på gården. Inte för att hon hade glömt den, utan för att hon inte visste hur.
 
@@ -118,7 +116,7 @@ Emma skrev ett brev. Svaret kom efter en vecka, med darrig handstil.
 
 *Kära Aino. Vi har aldrig glömt dig. Mamma pratade om dig ända till sin död. Hon sa att du var hennes fjärde barn.*
 
-I maj åkte Emma och Aino till Växjö. Det var en lång resa för en åttiofemåring, men Aino insisterade.
+I maj åkte Emma och Aino till Växjö. Det var en lång resa för en åttiofemåring, men Aino **insisterade**.
 
 De två gamla kvinnorna möttes i ett soligt **dagrum** på äldreboendet. De hade inte setts sedan 1946. Ingen av dem sa någonting först. Sedan tog Ingrid fram ett gammalt fotografi. Det var två små flickor som satt på en häst. Den ena var mörkhårig och allvarlig. Den andra var ljus och skrattade.
 
@@ -128,9 +126,9 @@ De två gamla kvinnorna möttes i ett soligt **dagrum** på äldreboendet. De ha
 
 Sedan grät de båda.
 
-De pratade i fyra timmar. Om gården, om fru Gustafsson, om vinterkvällarna när de hade delat säng och viskat i mörkret. Ingrid berättade att hennes mamma hade sparat alla Ainos brev i en ask. Hon hade tagit med sig asken.
+De pratade i fyra timmar. Om gården, om fru Gustafsson, om vinterkvällarna när de hade delat säng och **viskat** i mörkret. Ingrid berättade att hennes mamma hade sparat alla Ainos brev i en ask. Hon hade tagit med sig asken.
 
-Emma satt i ett hörn och lyssnade. Hon förstod att hon **bevittnade** något som var större än en uppsats.
+Emma satt i ett hörn och lyssnade. Hon förstod att hon bevittnade något som var större än en uppsats.
 
 Aino och Ingrid ringde varandra varje söndag efter det, i nästan tre år, tills Ingrid dog. Aino var på begravningen. Hon satt längst fram, bland familjen, där Ingrids barn hade bett henne sitta.
 
@@ -138,37 +136,33 @@ Emmas uppsats fick högsta betyg. Men det hon minns mest är något som mormor s
 
 – Jag trodde i hela mitt liv att jag hade två familjer och att jag hörde till ingen av dem, sa Aino. Nu förstår jag att jag hörde till båda. Det var bara ingen som hade sagt det till mig.
 
-Emma har en kopia av den bruna lappen inramad hemma. Originalet finns nu på ett **museum** om krigsbarnens historia. Det var Aino som bestämde det. Hon tyckte att den hade burits **tillräckligt** länge av en enda person.
+Emma har en kopia av den bruna lappen inramad hemma. Originalet finns nu på ett museum om krigsbarnens historia. Det var Aino som bestämde det. Hon tyckte att den hade burits tillräckligt länge av en enda person.
 ---
-krigsbarn = war child
-tystnad = silence
-museum = museum
-tillräckligt > tillräcklig = enough, sufficient
 ransonerad = rationed
-fronten > front = (battle) front
+krigsbarn = war child
 nynnade > nynna = hum
-främling = stranger
 kyrkböcker > kyrkbok = parish register
 folkbokföringsregister = population register
+insisterade > insistera = insist
 dagrum = day room, lounge
-bevittnade > bevittna = witness
+viskat > viska = whisper
 
 # 28
 title: Försöksperson nummer sju
 topic: Hälsa
 context: Twenty-four-year-old Oskar signs up for a paid clinical trial to earn extra money. When he experiences side effects, he faces a choice about whether to stay in the study.
 ---
-Annonsen satt på en anslagstavla på universitetet. *Friska **frivilliga** sökes för klinisk studie. Ersättning: 18 000 kr.* Oskar läste den två gånger. Han var tjugofyra år, pluggade till **civilingenjör** och hade ett studielån som växte snabbare än han ville tänka på. Artontusen kronor var mer än han tjänade på tre månader som extrajobbare på ett lager.
+Annonsen satt på en anslagstavla på universitetet. *Friska frivilliga sökes för **klinisk** studie. Ersättning: 18 000 kr.* Oskar läste den två gånger. Han var tjugofyra år, pluggade till **civilingenjör** och hade ett studielån som växte snabbare än han ville tänka på. Artontusen kronor var mer än han tjänade på tre månader som extrajobbare på ett lager.
 
 Han ringde numret samma dag.
 
-Studien gällde ett nytt läkemedel mot migrän. Den var i det som kallades fas ett, vilket innebar att man testade läkemedlet på människor för första gången efter att det hade testats i laboratorier. Syftet var inte att se om det fungerade mot migrän, utan att se om det var säkert, och hur kroppen tog upp och bröt ner det.
+Studien gällde ett nytt läkemedel mot migrän. Den var i det som kallades fas ett, vilket innebar att man testade läkemedlet på människor för första gången efter att det hade testats i **laboratorier**. Syftet var inte att se om det fungerade mot migrän, utan att se om det var säkert, och hur kroppen tog upp och bröt ner det.
 
 Han fick komma på ett informationsmöte. En sjuksköterska och en läkare gick igenom allt. Hur länge studien skulle pågå, vilka prover som skulle tas, vilka **biverkningar** man kunde förvänta sig och vilka risker som fanns. Läkaren var noggrann. Hon betonade upprepade gånger att deltagandet var frivilligt och att man kunde avbryta när som helst, utan att behöva förklara varför, och att man ändå skulle få ersättning för den tid man hade deltagit.
 
-Oskar skrev under på **samtycket**. Han fick ett nummer. Han blev försöksperson nummer sju.
+Oskar skrev under på samtycket. Han fick ett nummer. Han blev försöksperson nummer sju.
 
-Studien pågick i tre veckor. De första dagarna bodde han på en klinik i Uppsala tillsammans med elva andra frivilliga. De fick tabletter på bestämda tider, och blodprover togs varannan timme. Det var tråkigt men lätt. Han spelade kort med de andra, pluggade till en tenta och sov mer än han hade gjort på flera år.
+Studien pågick i tre veckor. De första dagarna bodde han på en klinik i Uppsala tillsammans med elva andra frivilliga. De fick **tabletter** på bestämda tider, och blodprover togs varannan timme. Det var tråkigt men lätt. Han spelade kort med de andra, pluggade till en tenta och sov mer än han hade gjort på flera år.
 
 På den femte dagen började han må konstigt.
 
@@ -176,7 +170,7 @@ Det började med en lätt **yrsel**. Sedan kom en huvudvärk som satt bakom ögo
 
 Men på natten blev det värre. Han vaknade av att hjärtat rusade. Han tryckte på larmknappen.
 
-Personalen var där inom en minut. De tog EKG och blodtryck. Läkaren kom. Det visade sig att hans hjärtrytm var **förhöjd**, men inte farligt. De **övervakade** honom resten av natten. På morgonen var det mesta över.
+Personalen var där inom en minut. De tog EKG och blodtryck. Läkaren kom. Det visade sig att hans hjärtrytm var **förhöjd**, men inte farligt. De övervakade honom resten av natten. På morgonen var det mesta över.
 
 Läkaren satte sig vid hans säng.
 
@@ -196,22 +190,21 @@ Han fick betalt för de fem dagar han hade varit med. Det blev ungefär sextusen
 
 Det var först flera månader senare som han förstod vilken betydelse hans beslut hade haft. Han fick ett brev från forskargruppen. Det stod att två andra deltagare hade fått liknande hjärtsymptom. Studien hade pausats, och läkemedlets **dosering** hade justerats inför nästa fas. Brevet tackade honom för att han hade rapporterat sina symptom tydligt och snabbt.
 
-*Försökspersoner som du är **avgörande** för att nya läkemedel ska kunna utvecklas på ett säkert sätt*, stod det. *Varje rapporterad reaktion gör nästa patient tryggare.*
+*Försökspersoner som du är avgörande för att nya läkemedel ska kunna utvecklas på ett säkert sätt*, stod det. *Varje rapporterad reaktion gör nästa patient tryggare.*
 
 Oskar har tänkt mycket på det. Han deltog i studien för pengarnas skull. Det skäms han inte för. Men det han tar med sig är något annat. Han har förstått att alla mediciner han någonsin har tagit, varje värktablett och varje penicillinkur, har testats på någon. På människor som han, som tog en risk för att andra skulle slippa.
 
 Han har sedan dess aldrig ätit en tablett utan att, åtminstone för ett ögonblick, tänka på dem. Det är en sorts **tacksamhet** han inte visste att han hade.
 ---
-biverkningar > biverkning = side effect
-samtycket > samtycke = (informed) consent
-dosering = dosage
-tacksamhet = gratitude
-frivilliga > frivillig = volunteer
+klinisk = clinical
 civilingenjör = Master of Engineering
+laboratorier > laboratorium = laboratory
+biverkningar > biverkning = side effect
+tabletter > tablett = tablet, pill
 yrsel = dizziness
 förhöjd = elevated, raised
-övervakade > övervaka = monitor
-avgörande = crucial, decisive
+dosering = dosage
+tacksamhet = gratitude
 
 # 29
 title: Tolkningsföreträde
@@ -250,7 +243,7 @@ Hon ringde en kollega på ett museum i Umeå som hade arbetat med liknande fråg
 
 – Försök inte skapa en berättelse som alla är nöjda med, sa hon. Det går inte. Försök i stället skapa ett rum där flera berättelser får finnas samtidigt.
 
-Det blev en lång process. Lena höll enskilda samtal med alla grupper. Hon lyssnade mer än hon pratade. Hon bad Lars-Erik berätta om sina kamrater som hade dött i gruvan. Hon bad Anna-Karin berätta om de **flyttleder** som hade skurits av när gruvan och järnvägen byggdes. Hon bad gruvbolaget visa sina arkiv, även de delar som inte var så **smickrande**.
+Det blev en lång process. Lena höll enskilda samtal med alla grupper. Hon lyssnade mer än hon pratade. Hon bad Lars-Erik berätta om sina kamrater som hade dött i gruvan. Hon bad Anna-Karin berätta om de **flyttleder** som hade skurits av när gruvan och järnvägen byggdes. Hon bad gruvbolaget visa sina arkiv, även de delar som inte var så smickrande.
 
 Det fanns stunder då det kändes omöjligt. Gruvbolaget var nervöst för hur det skulle framställas. Några av de gamla gruvarbetarna tyckte att samerna ”tog över” deras museum. Några i samebyn tyckte att museet bara var ett sätt för kommunen att putsa sin fasad.
 
@@ -258,7 +251,7 @@ Men långsamt började något hända. Lars-Erik och Anna-Karin fick i uppdrag at
 
 Museet öppnade två år senare. Det hette inte *Berget som byggde staden*. Det hette *Berget har många namn*.
 
-Den första salen visade berget innan gruvan, med samiska namn, renvägar och berättelser. Den andra visade gruvans historia, med arbetarnas röster, strejken och olyckorna. Den tredje visade det **gemensamma**: hur människor med olika liv hade delat samma plats, ibland i konflikt, ibland i samarbete. Den sista salen var tom, så när som på en skylt: *Vad händer när malmen är slut? Vi vet inte än. Men vi måste svara tillsammans.*
+Den första salen visade berget innan gruvan, med samiska namn, renvägar och berättelser. Den andra visade gruvans historia, med arbetarnas röster, strejken och olyckorna. Den tredje visade det gemensamma: hur människor med olika liv hade delat samma plats, ibland i konflikt, ibland i samarbete. Den sista salen var tom, så när som på en skylt: *Vad händer när malmen är slut? Vi vet inte än. Men vi måste svara tillsammans.*
 
 Alla var inte nöjda. Gruvbolaget tyckte att utställningen var för **självkritisk**. Några i samebyn tyckte att den inte gick tillräckligt långt. Men museet fick mycket besökare, och det blev en plats där människor faktiskt pratade med varandra.
 
@@ -266,17 +259,15 @@ Vid invigningen höll både Lars-Erik och Anna-Karin tal. Lars-Erik avslutade me
 
 – Jag trodde att det fanns en historia om det här berget, sa han. Min. Nu vet jag att det finns minst två. Och att man inte blir mindre av att lyssna på den andra.
 ---
-tolkningsföreträdet > tolkningsföreträde = the right to define the narrative
-gemensamma > gemensam = common, shared
-självkritisk = self-critical
-etnolog = ethnologist
 malmfynden > malmfynd = ore discovery
+etnolog = ethnologist
 samebyn > sameby = Sami reindeer-herding community
 renskötare = reindeer herder
 harklade > harkla sig = clear one's throat
 betesmarker > betesmark = pasture, grazing land
+tolkningsföreträdet > tolkningsföreträde = the right to define the narrative
 flyttleder > flyttled = (reindeer) migration route
-smickrande = flattering
+självkritisk = self-critical
 
 # 30
 title: Partsförhandlingen
@@ -285,7 +276,7 @@ context: At a paper mill in Västernorrland, the company wants to introduce new 
 ---
 Pappersbruket var ortens största arbetsgivare. Det hade funnits där i hundrafemtio år och sysselsatte fyrahundra personer. Nästan alla i orten kände någon som jobbade där, och de flesta hade någon gång gjort det själva.
 
-När ledningen meddelade att de ville införa ett nytt **skiftschema** blev det oro. Det nya schemat innebar att man skulle gå från fem skiftlag till fyra. Det skulle spara pengar, enligt ledningen, och göra bruket mer **konkurrenskraftigt** mot fabriker i Finland och Brasilien. Men det innebar också längre pass, fler nätter och färre lediga helger.
+När ledningen meddelade att de ville införa ett nytt **skiftschema** blev det oro. Det nya schemat innebar att man skulle gå från fem **skiftlag** till fyra. Det skulle spara pengar, enligt ledningen, och göra bruket mer konkurrenskraftigt mot fabriker i Finland och Brasilien. Men det innebar också längre pass, fler nätter och färre lediga helger.
 
 Sanna var **förtroendevald** för facket på bruket. Hon var fyrtiosex år, hade jobbat vid pappersmaskinen i tjugo år och var känd för att vara lugn, envis och svår att lura. Göran var HR-chef. Han var femtiofem, hade jobbat inom skogsindustrin i hela sitt liv och var känd för att vara lugn, envis och svår att lura.
 
@@ -293,7 +284,7 @@ De hade förhandlat mot varandra många gånger förut. De respekterade varandra
 
 Enligt den svenska modellen skulle sådana frågor lösas genom förhandling mellan parterna, inte genom lagstiftning. Det fanns en lag, **medbestämmandelagen**, som sa att arbetsgivaren var skyldig att förhandla innan man fattade större beslut. Men det var arbetsgivaren som hade sista ordet om man inte kunde enas. Facket kunde inte stoppa schemat. Men det kunde göra livet mycket svårt för ledningen om förhandlingarna gick dåligt.
 
-Det första mötet var formellt. Göran presenterade ledningens förslag med siffror och diagram. Sanna lyssnade och ställde frågor. Hon bad om att få se de ekonomiska underlagen. Hon bad om att få veta hur ledningen hade räknat på **sjukfrånvaro** och olyckor med längre pass.
+Det första mötet var formellt. Göran presenterade ledningens förslag med siffror och diagram. Sanna lyssnade och ställde frågor. Hon bad om att få se de ekonomiska **underlagen**. Hon bad om att få veta hur ledningen hade räknat på **sjukfrånvaro** och olyckor med längre pass.
 
 – Vi har tittat på det, sa Göran.
 
@@ -327,23 +318,21 @@ Sanna var tyst.
 
 Det var på den promenaden som de för första gången började prata om samma problem.
 
-Lösningen blev en **kompromiss** som ingen hade tänkt på från början. Bruket skulle gå över till fyra skiftlag, som ledningen ville. Men det skulle införas stegvis under två år. Det skulle finnas möjlighet för småbarnsföräldrar och arbetare över sextio att välja ett särskilt schema med färre nätter. Och en del av besparingarna skulle investeras i ny teknik som gjorde jobbet vid maskinerna mindre **slitsamt**.
+Lösningen blev en kompromiss som ingen hade tänkt på från början. Bruket skulle gå över till fyra skiftlag, som ledningen ville. Men det skulle införas stegvis under två år. Det skulle finnas möjlighet för småbarnsföräldrar och arbetare över sextio att välja ett särskilt schema med färre nätter. Och en del av besparingarna skulle investeras i ny teknik som gjorde jobbet vid maskinerna mindre **slitsamt**.
 
 Avtalet godkändes av medlemmarna med sextiotvå procent av rösterna. Det var inte en **förkrossande** majoritet, men det räckte. Koncernledningen godkände det också, om än med viss tvekan.
 
 Bruket finns kvar. Det har gått bättre än många trodde.
 
-Sanna och Göran förhandlar fortfarande mot varandra. De är fortfarande oense om mycket. Men de har en **tradition** nu. Varje gång en förhandling kör fast går de en promenad längs älven.
+Sanna och Göran förhandlar fortfarande mot varandra. De är fortfarande oense om mycket. Men de har en tradition nu. Varje gång en förhandling kör fast går de en promenad längs älven.
 
-– Det är svårt att vara **motpart** när man går bredvid varandra, säger Sanna. Det är något med att titta åt samma håll.
+– Det är svårt att vara motpart när man går bredvid varandra, säger Sanna. Det är något med att titta åt samma håll.
 ---
 skiftschema = shift schedule
+skiftlag = shift team
 förtroendevald = elected (union) representative
-kompromiss = compromise
-tradition = tradition
-motpart = counterpart, opposing party
-konkurrenskraftigt > konkurrenskraftig = competitive
 medbestämmandelagen = the Co-Determination Act
+underlagen > underlag = supporting data, basis
 sjukfrånvaro = sickness absence
 koncernledningen > koncernledning = group management
 slitsamt > slitsam = wearing, strenuous

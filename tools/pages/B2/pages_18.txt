@@ -3,7 +3,7 @@ title: Ridlägret
 topic: Djur
 context: Twelve-year-old Ines from Stockholm goes to horse riding camp in Skåne. She has only ridden twice. She is given the oldest, laziest horse on the farm.
 ---
-Alla andra på ridlägret hade ridit i flera år. Det märkte Ines redan första dagen. De andra tjejerna pratade om galopp och hinderhoppning och dressyr med ord som hon inte förstod. De hade egna ridhjälmar med glitter och ridbyxor i matchande färger. Ines hade lånat sin kusins gamla hjälm och hade vanliga jeans.
+Alla andra på ridlägret hade ridit i flera år. Det märkte Ines redan första dagen. De andra tjejerna pratade om **galopp** och hinderhoppning och dressyr med ord som hon inte förstod. De hade egna ridhjälmar med glitter och ridbyxor i **matchande** färger. Ines hade lånat sin kusins gamla hjälm och hade vanliga **jeans**.
 
 Hon hade ridit två gånger. Båda gångerna på en ponny i Hagaparken, som hade letts av en tant med en lina.
 
@@ -11,15 +11,15 @@ Ridlägret låg på en gård utanför Ystad, med vita stallbyggnader och stora *
 
 Hon fick Gubben.
 
-Gubben var tjugoåtta år gammal. Han var brun med grått i ansiktet, hade en hängande underläpp och rörde sig ungefär lika snabbt som en sköldpadda. När de andra hästarna travade runt i paddocken stod Gubben stilla och åt gräs genom staketet.
+Gubben var tjugoåtta år gammal. Han var brun med grått i ansiktet, hade en hängande underläpp och rörde sig ungefär lika snabbt som en sköldpadda. När de andra hästarna **travade** runt i paddocken stod Gubben stilla och åt gräs genom staketet.
 
-– Han är lite **lat**, sa ridläraren Hanna. Men han är snäll. Han gör dig aldrig illa.
+– Han är lite lat, sa ridläraren Hanna. Men han är snäll. Han gör dig aldrig illa.
 
 De andra tjejerna fnissade. Ines kände sig dum.
 
 Första dagen vägrade Gubben gå. Ines satt i sadeln och tryckte med hälarna, som hon hade lärt sig. Gubben stod kvar. Hon tryckte hårdare. Gubben suckade djupt, så att hela kroppen skakade, och tog ett enda steg. Sedan stannade han igen.
 
-– Du måste bestämma dig, ropade Hanna. Han känner om du är **osäker**.
+– Du måste bestämma dig, ropade Hanna. Han känner om du är osäker.
 
 Ines var osäker. Det var hela problemet.
 
@@ -41,9 +41,9 @@ På sista dagen hade lägret en uppvisning för föräldrarna. Alla skulle visa 
 
 Sedan var det Ines och Gubbens tur.
 
-De red in på banan i skritt. Ines satt rak i ryggen. Hon tryckte med hälarna, bara lite. Gubben travade. De red runt banan en gång, i perfekta **cirklar**. Sedan, när de kom till långsidan, gjorde Gubben något som ingen hade sett honom göra på flera år.
+De red in på banan i skritt. Ines satt rak i ryggen. Hon tryckte med hälarna, bara lite. Gubben travade. De red runt banan en gång, i perfekta cirklar. Sedan, när de kom till långsidan, gjorde Gubben något som ingen hade sett honom göra på flera år.
 
-Han galopperade.
+Han **galopperade**.
 
 Det var bara några meter. Han var långsam och tung och andades som ett ånglok. Men han galopperade, med Ines på ryggen, som skrek av glädje och höll sig fast i manen.
 
@@ -57,28 +57,29 @@ Hon har varit på ridlägret varje sommar sedan dess. Hon rider bra nu. Hon kan 
 
 Men hon börjar alltid lägret med att gå ut i hagen och borsta Gubben. Han är trettiotvå år nu. Han rids inte längre. Han står mest och äter gräs genom staketet.
 
-När hon kommer **gnäggar** han. Det gör han inte för någon annan.
+När hon kommer gnäggar han. Det gör han inte för någon annan.
 ---
-lat = lazy
-osäker = unsure, insecure
-cirklar > cirkel = circle
+galopp = gallop
+matchande > matcha = match
+jeans = jeans
 hagar > hage = paddock, pasture
+travade > trava = trot
 mulen > mule = muzzle (of a horse)
 skumpig = bumpy
-gnäggar > gnägga = neigh
+galopperade > galoppera = gallop
 
 # 87
 title: Varslet
 topic: Jobb
 context: The factory in Olofström announces that 400 people will lose their jobs. Production worker Pernilla is on the list. So is her husband.
 ---
-Beskedet kom på ett personalmöte en torsdag i september. Hela fabriken samlades i den stora monteringshallen. Platschefen stod på en lastpall med en mikrofon. Han såg ut som om han inte hade sovit.
+Beskedet kom på ett personalmöte en torsdag i september. Hela fabriken samlades i den stora monteringshallen. Platschefen stod på en **lastpall** med en mikrofon. Han såg ut som om han inte hade sovit.
 
-– Ledningen har tyvärr fattat beslut om ett **varsel**, sa han. Fyrahundra tjänster kommer att försvinna.
+– Ledningen har tyvärr fattat beslut om ett varsel, sa han. Fyrahundra tjänster kommer att försvinna.
 
 Det blev alldeles tyst i hallen. Fyrahundra av tolvhundra. En tredjedel.
 
-Pernilla stod bredvid sin man Tomas. De hade båda jobbat på fabriken i över tjugo år. De hade träffats där, vid samma löpande band, när de var tjugo. Halva Olofström jobbade där. Deras föräldrar hade jobbat där. Fabriken var inte bara ett jobb. Den var anledningen till att **orten** fanns.
+Pernilla stod bredvid sin man Tomas. De hade båda jobbat på fabriken i över tjugo år. De hade träffats där, vid samma löpande band, när de var tjugo. Halva Olofström jobbade där. Deras föräldrar hade jobbat där. Fabriken var inte bara ett jobb. Den var anledningen till att orten fanns.
 
 En vecka senare kom listorna. Pernilla stod på den. Tomas också.
 
@@ -86,21 +87,21 @@ De satt vid köksbordet den kvällen och tittade på varandra. Barnen hade gått
 
 – Vad gör vi nu? frågade Tomas.
 
-Pernilla visste inte. De hade huslån. De hade två tonåringar. De var fyrtiotvå och fyrtiofyra år gamla och hade inte sökt ett jobb sedan nittiotalet.
+Pernilla visste inte. De hade **huslån**. De hade två tonåringar. De var fyrtiotvå och fyrtiofyra år gamla och hade inte sökt ett jobb sedan nittiotalet.
 
-Första veckorna var värst. Pernilla kunde inte sova. Hon låg och räknade på pengar mitt i natten. Hon blev arg på allt: på ledningen, på ägarna i utlandet, på politikerna, på sig själv för att hon aldrig hade utbildat sig till något annat. Tomas blev tyst. Han satt i garaget och mekade med bilen. Han pratade inte om det.
+Första veckorna var värst. Pernilla kunde inte sova. Hon låg och räknade på pengar mitt i natten. Hon blev arg på allt: på ledningen, på ägarna i utlandet, på politikerna, på sig själv för att hon aldrig hade utbildat sig till något annat. Tomas blev tyst. Han satt i garaget och **mekade** med bilen. Han pratade inte om det.
 
 Men det fanns något som hände också. Något som hon inte hade väntat sig.
 
 Folk började hjälpa varandra.
 
-**Facket** ordnade möten varje vecka. Det kom folk från **Arbetsförmedlingen** och från ett omställningsföretag som skulle hjälpa dem att hitta nya jobb. Det var mycket papper och mycket väntan. Men det var också en känsla av att man inte var ensam.
+Facket ordnade möten varje vecka. Det kom folk från Arbetsförmedlingen och från ett omställningsföretag som skulle hjälpa dem att hitta nya jobb. Det var mycket papper och mycket väntan. Men det var också en känsla av att man inte var ensam.
 
-Grannarna som inte hade blivit uppsagda kom med mat. Frisören i centrum erbjöd gratis klippning till alla som skulle på anställningsintervju. Pizzerian hade ett ”varselerbjudande”: två pizzor för priset av en, för alla med fabrikens passerkort.
+Grannarna som inte hade blivit **uppsagda** kom med mat. Frisören i centrum erbjöd gratis klippning till alla som skulle på anställningsintervju. Pizzerian hade ett ”varselerbjudande”: två **pizzor** för priset av en, för alla med fabrikens **passerkort**.
 
-Pernilla började gå på omställningsföretagets kurser. Hon lärde sig skriva ett CV. Hon lärde sig att hennes tjugotvå år på fabriken inte bara handlade om att sätta ihop delar. Hon hade varit **skyddsombud** i tio år. Hon hade lärt upp nyanställda. Hon hade lett ett förbättringsarbete som sparat företaget miljoner. Det hade hon aldrig tänkt på som **kompetens**. Det hade bara varit jobbet.
+Pernilla började gå på omställningsföretagets kurser. Hon lärde sig skriva ett CV. Hon lärde sig att hennes tjugotvå år på fabriken inte bara handlade om att sätta ihop delar. Hon hade varit **skyddsombud** i tio år. Hon hade lärt upp nyanställda. Hon hade lett ett förbättringsarbete som sparat företaget miljoner. Det hade hon aldrig tänkt på som kompetens. Det hade bara varit jobbet.
 
-– Du är en ledare, sa hennes coach på omställningsföretaget. Har du aldrig tänkt på det?
+– Du är en ledare, sa hennes **coach** på omställningsföretaget. Har du aldrig tänkt på det?
 
 Det hade hon inte.
 
@@ -128,23 +129,25 @@ Hon har förstått att en ort inte bara är en fabrik. Det är människorna som 
 
 Och de var fortfarande kvar.
 ---
-varsel = notice of redundancies
-arbetsförmedlingen > Arbetsförmedlingen = the Public Employment Service
-kompetens = competence, skills
-facket > fack = trade union
+lastpall = pallet
+huslån = mortgage
+mekade > meka = tinker (with engines)
+uppsagda > uppsagd = laid off, dismissed
+pizzor > pizza = pizza
+passerkort = key card
 skyddsombud = safety representative
-orten > ort = town, locality
+coach = coach
 
 # 88
 title: Fika på bygget
 topic: Jobb
 context: Construction worker Dragan has worked on building sites in Stockholm for thirty years. A new young site manager wants to cut the sacred 9 o'clock coffee break.
 ---
-Klockan nio varje morgon, på varenda byggarbetsplats i Sverige, händer samma sak. Borrmaskinerna tystnar. Kranarna stannar. Snickare, elektriker, rörmokare och betongarbetare lägger ner sina verktyg och går till **boden**. Där finns kaffe, mackor och en halvtimme av helig vila.
+Klockan nio varje morgon, på varenda byggarbetsplats i Sverige, händer samma sak. Borrmaskinerna tystnar. Kranarna stannar. Snickare, elektriker, rörmokare och **betongarbetare** lägger ner sina verktyg och går till **boden**. Där finns kaffe, mackor och en halvtimme av helig vila.
 
-Det heter fika. Och på bygget är det **heligt**.
+Det heter **fika**. Och på bygget är det heligt.
 
-Dragan hade jobbat som snickare i trettio år. Han hade kommit från Bosnien som ung, under kriget, och fått sitt första jobb på ett bygge i Tensta. Han kunde knappt svenska då. Det var i fikaboden han hade lärt sig. Där hade han lärt sig svära, skämta, prata om hockey och klaga på chefen. Där hade han fått sina första svenska vänner.
+Dragan hade jobbat som snickare i trettio år. Han hade kommit från Bosnien som ung, under kriget, och fått sitt första jobb på ett bygge i Tensta. Han kunde knappt svenska då. Det var i fikaboden han hade lärt sig. Där hade han lärt sig svära, **skämta**, prata om hockey och klaga på chefen. Där hade han fått sina första svenska vänner.
 
 Nu byggde de ett nytt bostadsområde i Hagastaden. Det var ett stort projekt med hundratals arbetare. Och i mars fick de en ny platschef.
 
@@ -166,9 +169,9 @@ Viktor försökte förklara. Han visade diagram. Han pratade om deadlines och bu
 
 På måndagen började fikarasterna bli femton minuter. Viktor stod i dörren till boden med sitt stoppur.
 
-Det gick dåligt. Inte på det sätt som Viktor hade väntat sig. Ingen strejkade. Ingen protesterade högt. Men något hände med **stämningen**. Folk slutade prata med varandra. Snickarna och elektrikerna, som brukade samarbeta, började göra sina egna saker. Misstag började hända. En vägg sattes upp på fel ställe och fick rivas. En leverans hamnade på fel våning. Två killar från olika firmor bråkade om en sax och det blev nästan slagsmål.
+Det gick dåligt. Inte på det sätt som Viktor hade väntat sig. Ingen strejkade. Ingen protesterade högt. Men något hände med stämningen. Folk slutade prata med varandra. Snickarna och elektrikerna, som brukade samarbeta, började göra sina egna saker. Misstag började hända. En vägg sattes upp på fel ställe och fick rivas. En leverans hamnade på fel våning. Två killar från olika firmor bråkade om en sax och det blev nästan slagsmål.
 
-Efter tre veckor låg projektet efter tidsplanen. Mer efter än innan.
+Efter tre veckor låg projektet efter **tidsplanen**. Mer efter än innan.
 
 Viktor förstod inte. Han satt i sin bod och tittade på sina Excel-filer. Siffrorna stämde inte.
 
@@ -200,12 +203,14 @@ Viktor är platschef på ett nytt bygge nu. Han har slängt sitt stoppur. Han s�
 
 – Gå på fikat. Det är där du lär dig jobbet.
 ---
-heligt > helig = sacred, holy
+betongarbetare = concrete worker
+boden > bod = site hut, shed
+fika = coffee break
+skämta = joke, jest
 arbetsflöden > arbetsflöde = workflow
 krigsförklaring = declaration of war
+tidsplanen > tidsplan = schedule
 underskatta = underestimate
-boden > bod = site hut, shed
-stämningen > stämning = atmosphere, mood
 
 # 89
 title: Snöstormen
@@ -214,7 +219,7 @@ context: A snowstorm cuts power to a small village in Hälsingland for three day
 ---
 Strömmen gick klockan tre på eftermiddagen. Först flimrade lamporna. Sedan blev allt svart. Kylskåpet tystnade. Elementen började kallna.
 
-Det var den värsta snöstormen i Hälsingland på trettio år. Snön hade fallit i två dygn. Vägarna var **oframkomliga**. Träd hade fallit över elledningarna i hela regionen. På radion, som Lisa lyssnade på via en gammal batteriradio hon hittat i förrådet, sa de att det kunde ta flera dagar innan strömmen kom tillbaka.
+Det var den värsta snöstormen i Hälsingland på trettio år. Snön hade fallit i två dygn. Vägarna var **oframkomliga**. Träd hade fallit över **elledningarna** i hela regionen. På radion, som Lisa lyssnade på via en gammal batteriradio hon hittat i förrådet, sa de att det kunde ta flera dagar innan strömmen kom tillbaka.
 
 Byn hette Norrbo och hade fjorton hus. De flesta var moderna, med bergvärme eller elpanna. Utan el fanns ingen värme. Det var minus tjugotvå grader ute.
 
@@ -242,7 +247,7 @@ Elvy tittade på henne länge. Sedan öppnade hon dörren **på vid gavel**.
 
 – Hämta alla, sa hon.
 
-Inom en timme var Elvys kök fullt av människor. Hela byn, nästan. Tjugoåtta personer, varav nio barn och tre hundar. Elvy hade en gammal vedspis i köket och en **kakelugn** i vardagsrummet. Hon hade ved för en hel vinter i vedboden. Hon hade alltid haft det. Hon litade inte på el, sa hon.
+Inom en timme var Elvys kök fullt av människor. Hela byn, nästan. Tjugoåtta personer, varav nio barn och tre hundar. Elvy hade en gammal vedspis i köket och en **kakelugn** i **vardagsrummet**. Hon hade **ved** för en hel vinter i vedboden. Hon hade alltid haft det. Hon litade inte på el, sa hon.
 
 – Den där elen, sa hon och fnös. Den har aldrig varit **pålitlig**.
 
@@ -270,14 +275,16 @@ Hon klagar på att det är för mycket folk som springer i huset.
 
 Men hon har börjat baka mer bullar.
 
-Och alla i Norrbo har köpt **vedspisar**.
+Och alla i Norrbo har köpt vedspisar.
 ---
-läskig = scary, creepy
-pålitlig = reliable
-vedspisar > vedspis = wood-burning stove
 oframkomliga > oframkomlig = impassable
+elledningarna > elledning = power line
+läskig = scary, creepy
 på vid gavel = wide open
 kakelugn = tiled stove
+vardagsrummet > vardagsrum = living room
+ved = firewood, wood
+pålitlig = reliable
 
 # 90
 title: Föreningsstämman
@@ -288,9 +295,9 @@ Bostadsrättsföreningen Lönnen hade sin årsstämma en tisdag i maj klockan sj
 
 Punkt nio hette ”Färg på nytt cykelförråd”.
 
-Det var där det gick snett.
+Det var där det gick **snett**.
 
-Styrelsens ordförande, Karl-Erik, var en noggrann pensionerad revisor som älskade ordning. Han hade förberett ett förslag: cykelförrådet skulle målas i samma gråa färg som resten av gården. Det var praktiskt. Det var neutralt. Det var redan inköpt.
+Styrelsens ordförande, Karl-Erik, var en **noggrann** **pensionerad** revisor som älskade ordning. Han hade förberett ett förslag: cykelförrådet skulle målas i samma gråa färg som resten av gården. Det var praktiskt. Det var neutralt. Det var redan inköpt.
 
 – Några synpunkter? frågade han och tittade ut över församlingen i föreningslokalen.
 
@@ -298,19 +305,19 @@ Det fanns trettiotvå personer där. De flesta satt och tittade på telefonen el
 
 Då räckte Helena i trappuppgång C upp handen.
 
-– Jag tycker att det är **trist**, sa hon. Grått. Allt här är grått.
+– Jag tycker att det är trist, sa hon. Grått. Allt här är grått.
 
 – Det är en neutral färg, sa Karl-Erik.
 
 – Det är en deprimerande färg.
 
-En viskning gick genom rummet. Någon lade ner telefonen.
+En **viskning** gick genom rummet. Någon lade ner telefonen.
 
-– Vad föreslår du då? frågade Karl-Erik.
+– Vad **föreslår** du då? frågade Karl-Erik.
 
 – Grönt, sa Helena. Ett varmt, skogsgrönt. Det skulle passa med träden.
 
-– Jag **yrkar** på rött, sa plötsligt Bengt från bottenvåningen. Falurött. Som en riktig svensk lada.
+– Jag yrkar på rött, sa plötsligt Bengt från bottenvåningen. Falurött. Som en riktig svensk lada.
 
 – Ett cykelförråd är inte en lada, sa Helena.
 
@@ -322,15 +329,15 @@ Det kom förslag på gult (”glatt”), på blått (”lugnt”), på vitt (”
 
 Klockan nio hade punkt nio pågått i två timmar. Kakorna var slut. Karl-Erik svettades.
 
-– Vi måste ha en **omröstning**, sa han.
+– Vi måste ha en omröstning, sa han.
 
-Men det gick inte så lätt. Först måste man rösta om vilka färger som skulle vara med i omröstningen. Sedan blev det oenighet om huruvida man skulle rösta med handuppräckning eller slutna sedlar. Sedan visade det sig att två personer hade **fullmakter** från grannar som inte var där, och att den ena fullmakten var skriven på en servett.
+Men det gick inte så lätt. Först måste man rösta om vilka färger som skulle vara med i omröstningen. Sedan blev det oenighet om huruvida man skulle rösta med handuppräckning eller slutna sedlar. Sedan visade det sig att två personer hade fullmakter från grannar som inte var där, och att den ena fullmakten var skriven på en servett.
 
 – Är en servett giltig? frågade Bengt.
 
-Karl-Erik tittade i **stadgarna**. Det stod ingenting om servetter.
+Karl-Erik tittade i stadgarna. Det stod ingenting om servetter.
 
-Klockan tio var det fortfarande inte avgjort. Folk hade börjat ringa hem till sina familjer. Någon hade beställt pizza till lokalen. Det var inte längre en stämma. Det var en folkfest.
+Klockan tio var det fortfarande inte avgjort. Folk hade börjat ringa hem till sina familjer. Någon hade beställt **pizza** till lokalen. Det var inte längre en stämma. Det var en folkfest.
 
 Och någonstans där, mellan pizza nummer två och tre, hände något oväntat. Folk började prata med varandra. Inte om cykelförrådet. Om allt möjligt. Helena och Bengt, som hade varit de värsta motståndarna, upptäckte att de båda kom från Arboga och hade gått i samma skola. Den unge mannen från trappuppgång A, som hette Samir, visade sig vara konstnär. Karl-Erik berättade en historia från sin tid som revisor som fick hela rummet att skratta.
 
@@ -338,11 +345,11 @@ Klockan halv elva sa Samir: – Jag har ett förslag.
 
 Alla tittade på honom.
 
-– Vi målar förrådet grått. Som styrelsen föreslog. Sen målar jag en målning på långsidan. En skog. Med gröna träd och en röd lada. Och lite gult och blått i himlen.
+– Vi målar förrådet grått. Som styrelsen föreslog. Sen målar jag en målning på **långsidan**. En skog. Med gröna träd och en röd lada. Och lite gult och blått i himlen.
 
 Det blev tyst.
 
-– Det är en **kompromiss**, sa Karl-Erik långsamt.
+– Det är en kompromiss, sa Karl-Erik långsamt.
 
 – Det är ett konstverk, sa Helena.
 
@@ -354,13 +361,13 @@ Cykelförrådet är färdigt nu. Det är grått. På långsidan finns en stor m�
 
 Och varje maj har föreningen numera en fest i stället för en stämma. Det serveras pizza. Dagordningen har en enda punkt.
 
-Den heter ”Övriga **frågor**”.
+Den heter ”Övriga frågor”.
 ---
-trist = dreary, dull
-yrkar > yrka = move, propose (at a meeting)
-omröstning = vote
-kompromiss = compromise
-frågor > fråga = question, matter
 dagordningen > dagordning = agenda
-fullmakter > fullmakt = proxy, power of attorney
-stadgarna > stadgar = statutes, by-laws
+snett = crooked, askew
+noggrann = careful, thorough
+pensionerad > pensionera = retire, pension off
+viskning = whisper
+föreslår > föreslå = suggest, propose
+pizza = pizza
+långsidan > långsida = long side

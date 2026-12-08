@@ -3,11 +3,11 @@ title: Förändringsallergi
 topic: Humor
 context: Retired engineer Sven-Erik resists every change in his housing cooperative. When the board proposes replacing the old laundry booking board with an app, it becomes a war.
 ---
-Sven-Erik hade bott i samma **bostadsrättsförening** i Uppsala i fyrtiotvå år. Han hade suttit i styrelsen i tjugo av dem, varit kassör i tolv och **revisor** i åtta. Han kände varje rör i huset, varje paragraf i **stadgarna** och varje granne som någonsin hade glömt att städa efter sig i tvättstugan.
+Sven-Erik hade bott i samma **bostadsrättsförening** i Uppsala i fyrtiotvå år. Han hade suttit i styrelsen i tjugo av dem, varit kassör i tolv och **revisor** i åtta. Han kände varje rör i huset, varje paragraf i stadgarna och varje granne som någonsin hade glömt att städa efter sig i tvättstugan.
 
-Han var också, enligt grannarna, allergisk mot **förändring**.
+Han var också, enligt grannarna, allergisk mot förändring.
 
-Det hade börjat på åttiotalet, när styrelsen föreslog att man skulle byta ut de gamla ytterdörrarna. Sven-Erik hade skrivit ett åttasidigt PM om varför de gamla dörrarna var bättre. Han hade förlorat omröstningen. Han hade sedan dess påpekat, varje gång det drog från dörrarna, att han hade haft rätt.
+Det hade börjat på åttiotalet, när styrelsen föreslog att man skulle byta ut de gamla ytterdörrarna. Sven-Erik hade skrivit ett **åttasidigt** PM om varför de gamla dörrarna var bättre. Han hade förlorat omröstningen. Han hade sedan dess påpekat, varje gång det drog från dörrarna, att han hade haft rätt.
 
 Nu var det dags igen.
 
@@ -19,29 +19,29 @@ Det blev tyst i lokalen. Alla tittade på Sven-Erik.
 
 Han reste sig långsamt.
 
-– Jag har bara några korta **invändningar**, sa han.
+– Jag har bara några korta invändningar, sa han.
 
 Han pratade i fyrtio minuter.
 
-Han tog upp säkerhetsaspekter. Vad hände om någon hackade appen och bokade alla tider? Han tog upp den digitala **klyftan**. Vad skulle fru Holmberg på tredje våningen, som var nittiotvå år och inte hade någon smartphone, göra? Han tog upp det sociala. Bokningstavlan var en mötesplats. Det var där man träffade sina grannar. Han tog upp strömavbrott, batteritid och något han kallade ”teknikens **inneboende** opålitlighet”.
+Han tog upp **säkerhetsaspekter**. Vad hände om någon hackade appen och bokade alla tider? Han tog upp den digitala klyftan. Vad skulle fru Holmberg på tredje våningen, som var nittiotvå år och inte hade någon smartphone, göra? Han tog upp det sociala. Bokningstavlan var en mötesplats. Det var där man träffade sina grannar. Han tog upp strömavbrott, batteritid och något han kallade ”teknikens inneboende **opålitlighet**”.
 
 Han avslutade med ett citat från en grekisk filosof om att det enda som var konstant var förändring, vilket han menade bevisade att man borde vara skeptisk till den.
 
 Ingen förstod riktigt logiken. Men ingen vågade fråga.
 
-Petra lyssnade tålmodigt. Sedan föreslog hon en kompromiss. Man skulle prova appen i sex månader, men behålla bokningstavlan parallellt. Efter halvåret skulle man **utvärdera**.
+Petra lyssnade tålmodigt. Sedan föreslog hon en kompromiss. Man skulle prova appen i sex månader, men behålla bokningstavlan parallellt. Efter halvåret skulle man utvärdera.
 
 Sven-Erik gick motvilligt med på det. Han sa att han skulle ”följa försöket med stort intresse”. Alla visste vad det betydde.
 
-Under de följande sex månaderna förde Sven-Erik noggrann statistik. Han satt i tvättstugan och räknade hur många som bokade med appen och hur många som använde tavlan. Han dokumenterade varje gång appen inte fungerade. Han intervjuade grannar. Han skrev veckorapporter och lade dem i allas brevlådor.
+Under de följande sex månaderna förde Sven-Erik noggrann statistik. Han satt i tvättstugan och räknade hur många som bokade med appen och hur många som använde tavlan. Han dokumenterade varje gång appen inte fungerade. Han intervjuade grannar. Han skrev veckorapporter och lade dem i allas **brevlådor**.
 
-Grannarna började skämta om att han var föreningens egen **underrättelsetjänst**.
+Grannarna började skämta om att han var föreningens egen underrättelsetjänst.
 
 Problemet var att appen fungerade ganska bra. Den krånglade två gånger på sex månader. De flesta grannarna älskade den. Men det fanns en sak som Sven-Erik hade haft rätt om. Fru Holmberg kunde inte använda den. Och när de unga började boka alla tider via appen, även de tider som tidigare hade varit lediga på tavlan, kom hon inte längre åt tvättstugan.
 
 Sven-Erik upptäckte det när han såg henne stå i källaren med en tvättkorg och gråta.
 
-Han blev, för första gången på länge, inte triumferande. Han blev arg på riktigt.
+Han blev, för första gången på länge, inte **triumferande**. Han blev arg på riktigt.
 
 På utvärderingsmötet presenterade han inte sitt åttasidiga PM. Han berättade bara om fru Holmberg. Det blev tyst i lokalen igen, men den här gången var det en annan sorts tystnad.
 
@@ -59,26 +59,24 @@ Bokningstavlan sitter kvar i tvättstugan. Ingen använder den längre. Men styr
 
 Sven-Erik säger att han tycker att skylten är **fånig**. Men grannarna har sett honom putsa den.
 ---
-förändring = change
-invändningar > invändning = objection
-underrättelsetjänst = intelligence service
-fånig = silly
 bostadsrättsförening = housing cooperative
 revisor = auditor
-stadgarna > stadgar = statutes, bylaws
+åttasidigt > åttasidig = eight-page
 årsstämman > årsstämma = annual general meeting
-klyftan > klyfta = gap, divide
-inneboende = inherent
-utvärdera = evaluate
+säkerhetsaspekter > säkerhetsaspekt = safety aspect
+opålitlighet = unreliability
+brevlådor > brevlåda = letterbox, mailbox
+triumferande = triumphant
+fånig = silly
 
 # 47
 title: Arkitektens sista hus
 topic: Kultur
 context: A renowned eighty-year-old architect agrees to design one last house, for a young family with a small budget. The young project manager assigned to him learns what architecture is really about.
 ---
-Ingegerd Falk var en av Sveriges mest kända arkitekter. Hon hade ritat konserthus, bibliotek och universitetsbyggnader. Hennes verk fanns i läroböcker. Hon hade fått pris i både Sverige och utomlands. Hon var åttio år och hade sagt att hon var klar.
+Ingegerd Falk var en av Sveriges mest kända arkitekter. Hon hade ritat konserthus, bibliotek och universitetsbyggnader. Hennes verk fanns i **läroböcker**. Hon hade fått pris i både Sverige och utomlands. Hon var åttio år och hade sagt att hon var klar.
 
-Därför blev alla förvånade när hon tackade ja till ett sista uppdrag. Det var inget **prestigeprojekt**. Det var ett litet hus åt en ung familj i en by utanför Sundsvall. Familjen hade en liten budget och en **tomt** vid en sjö. De hade skrivit ett brev till henne, utan att tro att hon skulle svara.
+Därför blev alla förvånade när hon tackade ja till ett sista uppdrag. Det var inget **prestigeprojekt**. Det var ett litet hus åt en ung familj i en by utanför Sundsvall. Familjen hade en liten budget och en tomt vid en sjö. De hade skrivit ett brev till henne, utan att tro att hon skulle svara.
 
 Hon svarade.
 
@@ -90,9 +88,9 @@ Ingegerd tittade ut genom fönstret.
 
 – Jag har ritat många hus för institutioner, sa hon. Jag vill rita ett hus för en familj innan jag dör.
 
-Familjen bestod av två föräldrar i trettioårsåldern, Jenny och Kalle, och två små barn. Jenny var undersköterska. Kalle var skogsmaskinförare. De hade sparat i tio år för att kunna bygga.
+Familjen bestod av två föräldrar i trettioårsåldern, Jenny och Kalle, och två små barn. Jenny var undersköterska. Kalle var **skogsmaskinförare**. De hade sparat i tio år för att kunna bygga.
 
-Det första mötet var inte som Simon hade förväntat sig. Han hade förberett **skisser**, referensbilder och en presentation om materialval. Ingegerd sa åt honom att lägga undan allt.
+Det första mötet var inte som Simon hade förväntat sig. Han hade förberett **skisser**, **referensbilder** och en presentation om materialval. Ingegerd sa åt honom att lägga undan allt.
 
 I stället satt hon vid deras köksbord i den hyrda lägenheten i tre timmar och ställde frågor. Inte om kvadratmeter eller antal rum. Hon frågade var de drack morgonkaffet. Var barnen lekte när det regnade. Vilket fönster de stod vid när de var ledsna. Hur ljuset föll i köket en vintereftermiddag. Vad Kalle gjorde när han kom hem trött från skogen.
 
@@ -102,7 +100,7 @@ Sedan gick hon runt på tomten. Hon gick i flera timmar. Hon stod på olika plat
 
 Det tog tre månader innan hon gjorde den första skissen. Simon blev otålig. Andra projekt väntade. Men när han såg skissen förstod han.
 
-Huset var enkelt. Det var inte stort, nästan **blygsamt**. Det låg lågt i **terrängen**, med ryggen mot den kalla nordanvinden. Köket hade ett stort fönster mot öster, där morgonsolen kom in. Det fanns en liten hall med en bänk och krokar där Kalle kunde sätta sig och ta av sig sina blöta kläder innan han gick in. Det fanns en glasveranda mot sjön där barnen kunde leka när det regnade. Och det fanns en **nisch** vid ett fönster mot skogen, med en bred fönsterbänk, där man kunde sitta ensam en stund.
+Huset var enkelt. Det var inte stort, nästan **blygsamt**. Det låg lågt i terrängen, med ryggen mot den kalla nordanvinden. Köket hade ett stort fönster mot öster, där morgonsolen kom in. Det fanns en liten hall med en bänk och krokar där Kalle kunde sätta sig och ta av sig sina blöta kläder innan han gick in. Det fanns en glasveranda mot sjön där barnen kunde leka när det regnade. Och det fanns en **nisch** vid ett fönster mot skogen, med en bred fönsterbänk, där man kunde sitta ensam en stund.
 
 – Vad är det där? frågade Simon.
 
@@ -112,28 +110,27 @@ Simon var tyst länge.
 
 – Jag har aldrig tänkt på arkitektur så, sa han.
 
-– De flesta gör inte det, sa Ingegerd. Vi ritar byggnader som ser bra ut på bild. Men man bor inte i en bild. Man bor i en **vardag**.
+– De flesta gör inte det, sa Ingegerd. Vi ritar byggnader som ser bra ut på bild. Men man bor inte i en bild. Man bor i en vardag.
 
 Hon lärde honom mycket under det året. Hur man använde billiga material på ett genomtänkt sätt. Hur man placerade fönster så att man sparade energi. Hur man byggde så att huset kunde växa med familjen. Men framför allt lärde hon honom att lyssna.
 
 Huset stod klart efter två år. Det kostade mindre än familjen hade budgeterat. Ingegerd var med på inflyttningen. Hon satt i nischen vid skogsfönstret och drack kaffe medan barnen sprang runt och skrek av glädje.
 
-Hon dog ett halvår senare. I hennes **dödsruna** skrev en arkitekturkritiker att hennes sista verk var hennes minsta, och kanske hennes **främsta**.
+Hon dog ett halvår senare. I hennes **dödsruna** skrev en arkitekturkritiker att hennes sista verk var hennes minsta, och kanske hennes främsta.
 
 Simon har fortsatt att arbeta som arkitekt. Han ritar fortfarande stora projekt. Men han har en ny vana. Innan han gör en enda skiss träffar han människorna som ska använda byggnaden. Han frågar var de dricker sitt morgonkaffe. Och han frågar alltid vilket fönster de står vid när de är ledsna.
 
 Hans kollegor tycker att han är lite **excentrisk**. Han tar det som en komplimang.
 ---
-vardag = everyday life
-främsta > främst = foremost, finest
-excentrisk = eccentric
+läroböcker > lärobok = textbook
 prestigeprojekt = prestige project
-tomt = plot (of land)
+skogsmaskinförare = forest-machine operator
 skisser > skiss = sketch
+referensbilder > referensbild = reference picture
 blygsamt > blygsam = modest
-terrängen > terräng = terrain
 nisch = niche, alcove
 dödsruna = obituary
+excentrisk = eccentric
 
 # 48
 title: Nyförälskad vid femtiofem
@@ -142,15 +139,15 @@ context: Divorced at fifty-two, Marianne never expected to fall in love again. W
 ---
 Marianne hade varit gift i tjugoåtta år när hennes man en dag sa att han ville skiljas. Det kom inte helt oväntat. De hade glidit ifrån varandra under flera år, som två båtar som långsamt **driver isär**. Men det var ändå en chock. Hon var femtiotvå år. Hon hade aldrig bott ensam.
 
-De första åren efter **skilsmässan** var svåra. Hon flyttade till en lägenhet i Västerås. Hon lärde sig att laga mat för en person. Hon lärde sig att tycka om tystnaden. Hon gick med i en bokcirkel och en vandringsgrupp och började resa med väninnor. Hon blev, till sin egen förvåning, ganska nöjd.
+De första åren efter skilsmässan var svåra. Hon flyttade till en lägenhet i Västerås. Hon lärde sig att laga mat för en person. Hon lärde sig att tycka om tystnaden. Hon gick med i en bokcirkel och en vandringsgrupp och började resa med **väninnor**. Hon blev, till sin egen förvåning, ganska nöjd.
 
 Hon hade bestämt sig för att hon inte behövde någon man. Hon hade haft kärlek. Det räckte.
 
 Det var i vandringsgruppen som hon träffade Göran.
 
-Han var femtioåtta, **änkeman** sedan fyra år och pensionerad brandman. Han hade ett skratt som hördes över hela skogen och en **ovana** att stanna och fotografera varje svamp han såg. Marianne tyckte först att han var lite **påfrestande**. Sedan började hon se fram emot hans skratt.
+Han var femtioåtta, änkeman sedan fyra år och pensionerad **brandman**. Han hade ett skratt som hördes över hela skogen och en **ovana** att stanna och fotografera varje svamp han såg. Marianne tyckte först att han var lite **påfrestande**. Sedan började hon se fram emot hans skratt.
 
-Det tog ett halvår innan de förstod vad som höll på att hända. Det började med att de gick bredvid varandra på vandringarna. Sedan med fika efteråt. Sedan med middagar. En kväll i oktober, när han följde henne hem, kysste han henne i porten.
+Det tog ett halvår innan de förstod vad som höll på att hända. Det började med att de gick bredvid varandra på vandringarna. Sedan med fika efteråt. Sedan med middagar. En kväll i oktober, när han följde henne hem, **kysste** han henne i porten.
 
 Hon kände sig som sexton. Det var både underbart och **genant**.
 
@@ -172,7 +169,7 @@ Det tog två veckor innan Johan hörde av sig. Han föreslog att de skulle ses, 
 
 – Jag är inte arg, sa han till slut. Jag vet inte riktigt vad jag är.
 
-Han berättade att han hade haft svårt att se sina föräldrar som separata människor. Att skilsmässan hade varit som att något **grundläggande** gick sönder. Att han, kanske barnsligt, hade hoppats att de skulle hitta tillbaka till varandra. Nu förstod han att det inte skulle hända.
+Han berättade att han hade haft svårt att se sina föräldrar som separata människor. Att skilsmässan hade varit som att något grundläggande gick sönder. Att han, kanske barnsligt, hade hoppats att de skulle hitta tillbaka till varandra. Nu förstod han att det inte skulle hända.
 
 – Och det känns konstigt att du är kär, sa han. Jag vet att det är dumt. Men du är min mamma.
 
@@ -198,19 +195,17 @@ Marianne och Göran har varit tillsammans i sex år nu. De bor inte ihop. Det ha
 
 Marianne har lärt sig något som hon önskar att hon hade vetat tidigare. Att kärlek inte bara är för unga. Att den kanske är ännu finare när man är äldre, när man vet vem man är och vad man vill ha. När man inte längre behöver en annan människa för att bli hel, utan väljer att dela sitt liv ändå.
 
-– Det är som att få en **bonus**, brukar hon säga. Man trodde att matchen var slut. Så får man spela **förlängning**.
+– Det är som att få en bonus, brukar hon säga. Man trodde att matchen var slut. Så får man spela förlängning.
 ---
-påfrestande = trying, exhausting
-genant = embarrassing
-särbos > särbo = partner living apart (LAT relationship)
-bonus = bonus
-förlängning = extra time (in sport)
-skilsmässan > skilsmässa = divorce
 driver isär > driva isär = drift apart
-änkeman = widower
+väninnor > väninna = (female) friend
+brandman = firefighter
 ovana = bad habit
-grundläggande = fundamental
+påfrestande = trying, exhausting
+kysste > kyssa = kiss
+genant = embarrassing
 stelt > stel = stiff, awkward
+särbos > särbo = partner living apart (LAT relationship)
 
 # 49
 title: Klassresan
@@ -227,7 +222,7 @@ Det var menat som ett skämt. Det skulle visa sig vara mer än det.
 
 Uppsala var en annan värld. Andreas märkte det första veckan. De andra studenterna verkade veta saker som han inte visste. Hur man pratade på seminarier. Vilka böcker man skulle ha läst. Vad en nation var och hur man betedde sig på en **sittning**. Många av dem hade föräldrar som var jurister eller läkare. De pratade om semester i Provence och om sina föräldrars sommarhus i skärgården.
 
-Andreas pratade om ingenting. Han var rädd att säga fel saker. Han kände sig som en **bluff**, som om någon när som helst skulle upptäcka att han inte hörde hemma där.
+Andreas pratade om ingenting. Han var rädd att säga fel saker. Han kände sig som en bluff, som om någon när som helst skulle upptäcka att han inte hörde hemma där.
 
 Det fanns ett ord för det, lärde han sig senare. **Klassresenär**. Någon som rör sig från en samhällsklass till en annan. Och det fanns ett annat ord för känslan han hade: bluffsyndromet.
 
@@ -251,7 +246,7 @@ Hon berättade att hon själv hade vuxit upp på en bondgård i Västergötland.
 
 Hon sa något som han aldrig glömde.
 
-– Din bakgrund är inte något du måste dölja. Den är en **tillgång**. Du förstår saker som de andra inte förstår. Du vet hur det är att jobba skift. Du vet vad det betyder när en fabrik **varslar**. Det är kunskap som de flesta jurister saknar.
+– Din bakgrund är inte något du måste dölja. Den är en tillgång. Du förstår saker som de andra inte förstår. Du vet hur det är att jobba skift. Du vet vad det betyder när en fabrik **varslar**. Det är kunskap som de flesta jurister saknar.
 
 Det förändrade något. Andreas började prata på seminarierna. Han började använda sina erfarenheter i stället för att gömma dem. När de diskuterade arbetsrätt kunde han berätta om sin pappas arbetsvillkor. När de diskuterade socialrätt kunde han berätta om familjer i sitt bostadsområde.
 
@@ -263,17 +258,15 @@ Hans bror är fortfarande lite spydig ibland. Men när Andreas vann sitt första
 
 – Jäklar vad bra, sa han. Du är fortfarande en av oss. Bara med **slips**.
 ---
-bluff = fraud, impostor
-klassresenär = person who has changed social class
-tillgång = asset
-slips = tie (necktie)
 radhuslänga = row of terraced houses
 dagbarnvårdare = childminder
 antagningsbeskedet > antagningsbesked = letter of admission
 sittning = formal student dinner
+klassresenär = person who has changed social class
 varslar > varsla = give notice of redundancies
 spydighet = sarcasm, snideness
 Arbetsdomstolen = the Labour Court
+slips = tie (necktie)
 
 # 50
 title: Familjehemmet
@@ -290,7 +283,7 @@ Mats hade tänkt att det viktigaste var tydliga regler. Det var så de hade gjor
 
 Det var Carina som först förstod.
 
-En kväll i oktober kom hon in i köket och såg Isak stå vid kylskåpet. Han hade öppnat dörren och stod bara och tittade in. Han tog ingenting. Han stod bara där.
+En kväll i oktober kom hon in i köket och såg Isak stå vid **kylskåpet**. Han hade öppnat dörren och stod bara och tittade in. Han tog ingenting. Han stod bara där.
 
 – Är du hungrig? frågade hon.
 
@@ -304,13 +297,13 @@ Han tittade på henne med en blick som hon aldrig skulle glömma. Det var som om
 
 Senare den kvällen pratade hon med socialsekreteraren. Hon fick veta mer om Isaks bakgrund. Det fanns perioder i hans liv då det inte alltid hade funnits mat hemma. Han hade lärt sig att inte be om något. Att vara osynlig. Att inte ta plats.
 
-Carina och Mats bestämde sig för att ändra **strategi**.
+Carina och Mats bestämde sig för att ändra strategi.
 
 De slutade fokusera så mycket på regler. I stället fokuserade de på **förutsägbarhet**. Middagen var alltid klockan sex. Det fanns alltid mat i kylen. Det fanns en hylla i skafferiet som var Isaks egen, och de fyllde den varje vecka med saker han tyckte om. De sa godnatt varje kväll, även när han inte svarade.
 
-Mats, som var snickare, frågade om Isak ville hjälpa till i verkstaden en lördag. Isak ryckte på axlarna men följde med. De byggde en fågelholk. Isak sa nästan ingenting. Men han kom tillbaka nästa lördag. Och lördagen efter det.
+Mats, som var **snickare**, frågade om Isak ville hjälpa till i verkstaden en lördag. Isak ryckte på axlarna men följde med. De byggde en fågelholk. Isak sa nästan ingenting. Men han kom tillbaka nästa lördag. Och lördagen efter det.
 
-Det var i verkstaden som det första riktiga samtalet ägde rum. De höll på att slipa en bräda. Utan förvarning sa Isak:
+Det var i verkstaden som det första riktiga samtalet ägde rum. De höll på att slipa en **bräda**. Utan förvarning sa Isak:
 
 – Hur länge får jag stanna?
 
@@ -326,7 +319,7 @@ Mats förstod att det inte fanns något han kunde säga som skulle övertyga hon
 
 Så de gav honom tid.
 
-Det tog nästan ett år. Det fanns **bakslag**. Det fanns kvällar då Isak **smällde** i dörrar och skrek att de inte brydde sig om honom. Det fanns en period då han **skolkade**. Det fanns en natt då han inte kom hem, och Carina satt uppe till fem på morgonen innan han dök upp. De blev inte arga. De sa att de hade varit oroliga och att de var glada att han var hemma.
+Det tog nästan ett år. Det fanns **bakslag**. Det fanns kvällar då Isak smällde i dörrar och skrek att de inte brydde sig om honom. Det fanns en period då han skolkade. Det fanns en natt då han inte kom hem, och Carina satt uppe till fem på morgonen innan han dök upp. De blev inte arga. De sa att de hade varit oroliga och att de var glada att han var hemma.
 
 Han tittade på dem som om han inte förstod.
 
@@ -346,12 +339,12 @@ Han tittade upp.
 
 Carina har sagt att det var det finaste ögonblicket i hennes liv. Mats säger ingenting om det. Men han har behållit den första fågelholken de byggde. Den hänger i trädgården. Det bor **blåmesar** i den varje vår.
 ---
-familjehem = foster home, foster family
-strategi = strategy
-blåmesar > blåmes = blue tit
 socialsekreteraren > socialsekreterare = social worker
+familjehem = foster home, foster family
 axelryckning = shrug
+kylskåpet > kylskåp = fridge
 förutsägbarhet = predictability
+snickare = carpenter
+bräda = board, plank
 bakslag = setback
-skolkade > skolka = skip school, play truant
-smällde > smälla = slam
+blåmesar > blåmes = blue tit

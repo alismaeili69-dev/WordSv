@@ -31,7 +31,7 @@ Viktor blev röd. Han såg ut att vilja **sjunka genom jorden**.
 
 – Det vet jag, sa Ali. Det är därför det är så svårt.
 
-De blev stående och pratade i tjugo minuter. Viktor berättade att han hade vuxit upp i en **bruksort** i Bergslagen där alla butiker hade lagts ner när fabriken stängde. Han hade sett vad **stagnation** gjorde med en ort. Ali berättade om fru Lindgren och om alla som kom in sent på kvällen för att de jobbade skift och inte hade någon annanstans att handla.
+De blev stående och pratade i tjugo minuter. Viktor berättade att han hade vuxit upp i en **bruksort** i Bergslagen där alla butiker hade lagts ner när fabriken stängde. Han hade sett vad stagnation gjorde med en ort. Ali berättade om fru Lindgren och om alla som kom in sent på kvällen för att de jobbade skift och inte hade någon annanstans att handla.
 
 När Viktor gick sa han:
 
@@ -43,33 +43,32 @@ I slutändan blev det varken en seger eller en förlust. Ali förhandlade med fa
 
 Ali har insett att man inte kan stoppa en stad från att förändras. Men han har också insett att det spelar roll vem som får vara med när den gör det.
 ---
+nyanlända > nyanländ = newly arrived (immigrant)
 oigenkännligt > oigenkännlig = unrecognisable
 bestörtning = dismay, consternation
-gentrifiering = gentrification
-sjunka genom jorden = wish the ground would swallow you up
-övergångsperiod = transition period
-nyanlända > nyanländ = newly arrived (immigrant)
 subventionera = subsidise
 hetsig = heated
+gentrifiering = gentrification
+sjunka genom jorden = wish the ground would swallow you up
 bruksort = mill town, industrial town
-stagnation = stagnation
+övergångsperiod = transition period
 
 # 7
 title: Översättarens dilemma
 topic: Kultur
 context: Literary translator Elin is translating a celebrated foreign novel into Swedish. She discovers that one key passage cannot be translated without either losing its meaning or changing it.
 ---
-Elin hade översatt romaner från spanska till svenska i femton år. Hon älskade sitt yrke, även om det var ensamt, dåligt betalt och för det mesta osynligt. En god **översättning**, brukade hon säga, märks inte. Läsaren ska tro att boken alltid har varit skriven på svenska.
+Elin hade översatt romaner från spanska till svenska i femton år. Hon älskade sitt yrke, även om det var ensamt, dåligt betalt och för det mesta osynligt. En god översättning, brukade hon säga, märks inte. Läsaren ska tro att boken alltid har varit skriven på svenska.
 
 Hennes senaste uppdrag var hennes mest **prestigefyllda** hittills. En roman av en ung argentinsk författare som hade vunnit stora priser i hela den spansktalande världen. Ett svenskt förlag hade köpt rättigheterna och gett Elin ett halvår.
 
 Boken var lysande. Den var också **djävulskt** svår att översätta.
 
-Problemet låg i det sista kapitlet. Huvudpersonen, en gammal kvinna i Buenos Aires, säger farväl till sin döende syster. Hela scenen vilar på ett enda ord, ett lokalt slanguttryck som betyder ungefär ”vi ses” men som också, i en viss dialekt, används när man pratar om döden. Det är på en gång vardagligt och djupt sorgligt. Hela romanens känslomässiga **klimax** hänger på den **dubbelheten**.
+Problemet låg i det sista kapitlet. Huvudpersonen, en gammal kvinna i Buenos Aires, säger **farväl** till sin döende syster. Hela scenen vilar på ett enda ord, ett lokalt slanguttryck som betyder ungefär ”vi ses” men som också, i en viss dialekt, används när man pratar om döden. Det är på en gång vardagligt och djupt sorgligt. Hela romanens känslomässiga **klimax** hänger på den **dubbelheten**.
 
 Det fanns inget svenskt ord som gjorde samma sak.
 
-Elin provade allt. ”Vi ses.” För platt. ”Hej då.” För lätt. ”Farväl.” För högtidligt, och dessutom tappade det vardagligheten. Hon provade omskrivningar, fotnoter, att lämna ordet på spanska. Inget fungerade. Varje lösning förlorade antingen sorgen eller enkelheten.
+Elin provade allt. ”Vi ses.” För platt. ”Hej då.” För lätt. ”Farväl.” För **högtidligt**, och dessutom tappade det **vardagligheten**. Hon provade omskrivningar, fotnoter, att lämna ordet på spanska. Inget fungerade. Varje lösning förlorade antingen sorgen eller enkelheten.
 
 Hon låg sömnlös i flera nätter. Hon pratade med kollegor. En av dem, en äldre översättare som hette Lars, sa något som stannade hos henne.
 
@@ -91,41 +90,40 @@ Elin satt länge med brevet. Sedan tänkte hon på sin egen mormor i Hälsinglan
 
 *Ta vara på dig.*
 
-Det var inte samma sak. Det hade aldrig någon dubbelbetydelse om döden. Men det bar samma blandning av vardag och **ömhet**, av omsorg och avsked. Det var något man sa vid en bil i en grusig uppfart, och det var något man kunde säga vid en dödsbädd.
+Det var inte samma sak. Det hade aldrig någon dubbelbetydelse om döden. Men det bar samma blandning av vardag och ömhet, av omsorg och avsked. Det var något man sa vid en bil i en grusig uppfart, och det var något man kunde säga vid en dödsbädd.
 
 Hon skrev in det i den svenska texten. Hon läste scenen högt för sig själv. Hon grät.
 
-När boken kom ut skrev en recensent att översättningen var ”så naturlig att man glömmer att den är en översättning”. Det var den största **komplimang** Elin kunde tänka sig. Men det var inte recensionen hon sparade.
+När boken kom ut skrev en recensent att översättningen var ”så naturlig att man glömmer att den är en översättning”. Det var den största komplimang Elin kunde tänka sig. Men det var inte recensionen hon sparade.
 
-Hon sparade ett kort mejl från författaren, som hade fått ett exemplar av den svenska **utgåvan** och låtit en svensk vän läsa sista kapitlet högt.
+Hon sparade ett kort mejl från författaren, som hade fått ett exemplar av den svenska utgåvan och låtit en svensk vän läsa sista kapitlet högt.
 
 *Jag förstår inte ett ord svenska*, skrev hon. *Men min vän grät. Så jag vet att du hittade det.*
 ---
-översättning = translation
-djävulskt > djävulsk = devilishly, fiendishly
-klimax = climax
-ömhet = tenderness
-komplimang = compliment
 prestigefyllda > prestigefylld = prestigious
+djävulskt > djävulsk = devilishly, fiendishly
+farväl = farewell, goodbye
+klimax = climax
 dubbelheten > dubbelhet = ambiguity, double meaning
+högtidligt > högtidlig = solemn, ceremonial
+vardagligheten > vardaglighet = ordinariness, everydayness
 förräderi = betrayal
 utförligt > utförlig = detailed, thorough
-utgåvan > utgåva = edition
 
 # 8
 title: Algoritmen
 topic: Teknik
 context: An HR manager at a large Swedish company introduces an AI tool to screen job applications. A junior colleague notices something odd about who gets rejected.
 ---
-När företaget köpte in det nya rekryteringsverktyget presenterades det som en revolution. Algoritmen skulle läsa igenom tusentals ansökningar på några minuter, sortera fram de mest lovande kandidaterna och spara HR-avdelningen hundratals arbetstimmar. Den var dessutom, enligt säljaren, helt **objektiv**. Den såg bara till kompetens, inte till kön, ålder eller ursprung.
+När företaget köpte in det nya **rekryteringsverktyget** presenterades det som en revolution. Algoritmen skulle läsa igenom tusentals ansökningar på några minuter, sortera fram de mest lovande kandidaterna och spara HR-avdelningen hundratals arbetstimmar. Den var dessutom, enligt säljaren, helt objektiv. Den såg bara till kompetens, inte till kön, ålder eller ursprung.
 
-HR-chefen Monica var entusiastisk. Hon hade länge velat effektivisera rekryteringen, och nu fick hon chansen. Hennes avdelning jublade inte, men den protesterade inte heller.
+HR-chefen Monica var **entusiastisk**. Hon hade länge velat **effektivisera** rekryteringen, och nu fick hon chansen. Hennes avdelning **jublade** inte, men den protesterade inte heller.
 
 Det var Amir, en ung statistiker som nyligen hade anställts, som först märkte att något var fel.
 
 Han hade fått i uppdrag att följa upp verktygets resultat under det första halvåret. Siffrorna såg bra ut på ytan. Tiden från ansökan till intervju hade halverats. Cheferna var nöjda med kandidaterna de fick träffa.
 
-Men när Amir började bryta ner datan såg han ett **mönster**. Sökande som hade tagit ett uppehåll i sin karriär, till exempel för föräldraledighet, sjukdom eller vård av **anhöriga**, sorterades nästan alltid bort. Det gällde även när deras meriter i övrigt var utmärkta. Och eftersom det framför allt var kvinnor som hade sådana luckor i sina cv:n, **sållades** kvinnor bort i **oproportionerligt** hög grad.
+Men när Amir började bryta ner datan såg han ett mönster. Sökande som hade tagit ett uppehåll i sin karriär, till exempel för föräldraledighet, sjukdom eller vård av anhöriga, sorterades nästan alltid bort. Det gällde även när deras meriter i övrigt var utmärkta. Och eftersom det framför allt var kvinnor som hade sådana luckor i sina cv:n, **sållades** kvinnor bort i **oproportionerligt** hög grad.
 
 Algoritmen hade aldrig fått veta någons kön. Men den hade lärt sig av företagets tidigare anställningar, och där hade de som anställts sällan haft några luckor. Den hade alltså lärt sig att efterlikna gamla mönster, inklusive deras **skevheter**.
 
@@ -147,7 +145,7 @@ Hon tittade på diagrammen. Han såg att hon kämpade med något.
 
 Det blev tyst igen.
 
-Monica hade två val. Hon kunde tona ner problemet, finjustera verktyget i tysthet och hoppas att ingen märkte något. Eller så kunde hon gå till ledningen och erkänna att den revolution hon själv hade lovat hade en allvarlig **brist**.
+Monica hade två val. Hon kunde tona ner problemet, finjustera verktyget i tysthet och hoppas att ingen märkte något. Eller så kunde hon gå till ledningen och erkänna att den revolution hon själv hade lovat hade en allvarlig brist.
 
 Hon valde det senare. Det kostade henne. Vd:n var irriterad, och ett par chefer ifrågasatte i efterhand hennes omdöme. Men det fick också konsekvenser som hon inte hade räknat med.
 
@@ -157,7 +155,7 @@ Ett halvår senare var könsfördelningen bland dem som kallades till intervju j
 
 Monica höll en dragning för hela HR-avdelningen om vad som hade hänt. Hon var ärlig om sina egna misstag.
 
-– Vi trodde att en maskin skulle befria oss från våra **fördomar**, sa hon. I stället visade den oss dem. Det var nog det mest värdefulla den kunde göra.
+– Vi trodde att en maskin skulle befria oss från våra fördomar, sa hon. I stället visade den oss dem. Det var nog det mest värdefulla den kunde göra.
 
 Efteråt kom hon fram till Amir.
 
@@ -165,16 +163,15 @@ Efteråt kom hon fram till Amir.
 
 Amir har sedan dess fått en ny roll. Han är ansvarig för att granska alla verktyg som bygger på **artificiell intelligens** innan företaget börjar använda dem. Han kallar sig själv, halvt på skämt, för ”algoritmernas samvete”.
 ---
-objektiv = objective
-mönster = pattern
-skevheter > skevhet = bias, skew
-brist = flaw, shortcoming
-artificiell intelligens = artificial intelligence
-anhöriga > anhörig = relative, next of kin
+rekryteringsverktyget > rekryteringsverktyg = recruitment tool
+entusiastisk = enthusiastic
+effektivisera = make more efficient, streamline
+jublade > jubla = celebrate, cheer
 sållades > sållas bort = be filtered out
 oproportionerligt > oproportionerlig = disproportionate
+skevheter > skevhet = bias, skew
 besserwisser = know-it-all
-fördomar > fördom = prejudice
+artificiell intelligens = artificial intelligence
 
 # 9
 title: Det nästan perfekta brottet
@@ -189,7 +186,7 @@ Mitt på bordet stod familjens stolthet: en silverkanna från 1760, tillverkad a
 
 Vid kaffet i biblioteket upptäcktes att den var borta.
 
-Det blev kaos. Carl-Gustaf blev blek, hans fru grät och en av gästerna, en försäkringsmäklare, började genast prata om försäkringsbelopp. Någon ville ringa polisen. Carl-Gustaf tvekade. Han ville inte ha en skandal.
+Det blev kaos. Carl-Gustaf blev blek, hans fru grät och en av gästerna, en **försäkringsmäklare**, började genast prata om försäkringsbelopp. Någon ville ringa polisen. Carl-Gustaf tvekade. Han ville inte ha en skandal.
 
 Barbro satt tyst och observerade. Hon kunde inte hjälpa det. Trettiofem års vana satt i **ryggmärgen**.
 
@@ -223,9 +220,9 @@ Han blev för ett ögonblick stel. Sedan log han.
 
 Hon sa ingenting mer. Men hon tittade länge och **ihärdigt** på väskan, och efter en stund började mannen svettas.
 
-Det visade sig att han hade allvarliga ekonomiska problem. Han hade tänkt sälja kannan till en samlare i Tyskland. Han hade tömt ut isvattnet i en blomkruka i hallen innan han stoppade ner kannan i väskan, men några isbitar hade fallit ur. Det var en **slarvig** detalj i en annars genomtänkt plan.
+Det visade sig att han hade allvarliga ekonomiska problem. Han hade tänkt sälja kannan till en samlare i Tyskland. Han hade tömt ut isvattnet i en blomkruka i hallen innan han stoppade ner kannan i väskan, men några isbitar hade fallit ur. Det var en slarvig detalj i en annars genomtänkt plan.
 
-Carl-Gustaf fick tillbaka sin kanna. Försäkringsmäklaren fick en polisanmälan, trots att värden helst hade velat undvika skandal. Barbro insisterade. Det fanns, menade hon, två unga kvinnor från byn som annars för alltid skulle ha haft ett moln av **misstanke** över sig.
+Carl-Gustaf fick tillbaka sin kanna. Försäkringsmäklaren fick en polisanmälan, trots att värden helst hade velat undvika skandal. Barbro insisterade. Det fanns, menade hon, två unga kvinnor från byn som annars för alltid skulle ha haft ett moln av misstanke över sig.
 
 När Barbro åkte hem den kvällen tackade de båda servitriserna henne vid dörren. Den ena hade tårar i ögonen.
 
@@ -233,14 +230,13 @@ När Barbro åkte hem den kvällen tackade de båda servitriserna henne vid dör
 
 Barbro nickade. Det var det hon hade sett också. Och det var just därför hon inte hade kunnat låta bli.
 ---
-silversmed = silversmith
-premier > premie = (insurance) premium
-slarvig = careless, sloppy
-misstanke = suspicion
 malplacerad = out of place
 godsägare = landowner (of an estate)
+silversmed = silversmith
+försäkringsmäklare = insurance broker
 ryggmärgen > ryggmärg = spinal cord (sitta i ryggmärgen = be second nature)
 avec = after-dinner drink (cognac, liqueur)
+premier > premie = (insurance) premium
 självrisker > självrisk = (insurance) excess, deductible
 ihärdigt > ihärdig = persistent, intently
 
@@ -251,7 +247,7 @@ context: On a busy night in an emergency department in Norrland, doctor Hanna ha
 ---
 Klockan var tjugo i tre på natten när Hanna fick samtalet. Hon var **jourhavande** läkare på akutmottagningen i ett sjukhus i Norrland, ensam ansvarig för allt som kom in genom dörrarna fram till klockan åtta. Hon hade arbetat i fjorton timmar och druckit sju koppar kaffe.
 
-Det var sjuksköterskan Peter som ringde från ambulansintaget.
+Det var sjuksköterskan Peter som ringde från **ambulansintaget**.
 
 – Två patienter på väg in samtidigt, sa han. En trafikolycka på E4:an och en äldre man med **andningssvikt** från ett äldreboende. Båda är kritiska.
 
@@ -263,7 +259,7 @@ Den första som rullades in var en kvinna i trettioårsåldern. Hon hade allvarl
 
 Den andre var en man på åttiosju år. Han hade lunginflammation och hjärtsvikt sedan tidigare. Han var vaken men hade svårt att andas. Hans dotter hade följt med i ambulansen. Hon höll hans hand och tittade på Hanna med en blick som Hanna skulle minnas länge.
 
-Under utbildningen hade Hanna läst om **prioriteringar** i vården. Den svenska riksdagen hade slagit fast principer för hur sådana beslut skulle fattas. **Människovärdesprincipen**: alla har lika värde, oavsett ålder eller social ställning. Behovs- och solidaritetsprincipen: resurserna ska gå till dem som har störst behov. Kostnadseffektivitetsprincipen: vården ska vara effektiv, men den principen ska vägas lägst.
+Under utbildningen hade Hanna läst om prioriteringar i vården. Den svenska riksdagen hade slagit fast principer för hur sådana beslut skulle fattas. **Människovärdesprincipen**: alla har lika värde, oavsett ålder eller social ställning. Behovs- och solidaritetsprincipen: resurserna ska gå till dem som har störst behov. Kostnadseffektivitetsprincipen: vården ska vara effektiv, men den principen ska vägas lägst.
 
 På papperet var det klart. I verkligheten, klockan tre på natten, med två människor framför sig, var ingenting klart.
 
@@ -289,15 +285,14 @@ Hanna tog emot blommorna. Hon log. Men när kvinnan hade gått satt hon länge e
 
 Hon tänkte på mannen och hans dotter. Hon visste att beslutet hade varit rätt, både medicinskt och etiskt. Hon visste att det hade stämt överens med hans egen vilja. Och ändå bar hon det med sig.
 
-Det är något som läkarutbildningen aldrig riktigt förbereder en för, har hon sagt till yngre kollegor. Att göra rätt och ändå känna **tyngden** av det. Att det inte går över, och att det kanske inte heller ska göra det. Tyngden är en del av ansvaret. Den påminner en om att varje beslut handlar om en människa.
+Det är något som läkarutbildningen aldrig riktigt förbereder en för, har hon sagt till yngre kollegor. Att göra rätt och ändå känna tyngden av det. Att det inte går över, och att det kanske inte heller ska göra det. Tyngden är en del av ansvaret. Den påminner en om att varje beslut handlar om en människa.
 ---
-beläggningen > beläggning = occupancy (of beds)
-prioriteringar > prioritering = prioritisation
-palliativ = palliative
-tyngden > tyngd = weight
 jourhavande = on call, on duty
+ambulansintaget > ambulansintag = ambulance entrance
 andningssvikt = respiratory failure
+beläggningen > beläggning = occupancy (of beds)
 människovärdesprincipen = the principle of human dignity
 bakjouren > bakjour = senior doctor on call (back-up)
 respirator = ventilator
+palliativ = palliative
 smärtlindring = pain relief

@@ -3,9 +3,9 @@ title: Sista båten
 topic: Resor
 context: Three friends take a day trip to an island in the Stockholm archipelago in July. They have the timetable on their phones. They don't check it.
 ---
-– Sista båten går halv sju, sa Felicia på morgonen när de klev av vid bryggan på Grinda. Vi har massor av tid.
+– Sista båten går halv sju, sa Felicia på morgonen när de klev av vid **bryggan** på Grinda. Vi har massor av tid.
 
-Ön var som en vykortsbild: släta klippor som stupade ner i havet, tallar som lutade sig mot vinden, små röda stugor och ett kafé med glass och våfflor. Felicia, Oliver och Zainab badade, solade och åt mer glass än de borde. De gick runt hela ön på en stig genom skogen och hittade en liten vik där de var helt ensamma.
+Ön var som en vykortsbild: släta **klippor** som stupade ner i havet, tallar som lutade sig mot vinden, små röda stugor och ett kafé med **glass** och våfflor. Felicia, Oliver och Zainab badade, solade och åt mer glass än de borde. De gick runt hela ön på en stig genom skogen och hittade en liten vik där de var helt ensamma.
 
 – Jag stannar här för alltid, sa Zainab och låg utsträckt på en varm klippa med ögonen stängda.
 
@@ -29,11 +29,11 @@ Felicia tittade på mobilen igen. Hon scrollade. Sedan blev hon blek.
 
 – Halv sju är på vardagar, sa hon tyst. På lördagar går sista båten kvart över.
 
-Det blev tyst. En mås skrattade någonstans, vilket kändes **onödigt**.
+Det blev tyst. En mås skrattade någonstans, vilket kändes onödigt.
 
 De hade inga sovsäckar. De hade ingen mat utom en halv påse chips. De hade tre procent batteri på en av mobilerna och ingen laddare. Vandrarhemmet på ön var fullbokat, för det var mitt i juli och alla i Stockholm hade samma idé.
 
-– Vi kan ringa en taxibåt, föreslog Oliver.
+– Vi kan ringa en **taxibåt**, föreslog Oliver.
 
 De ringde. En taxibåt kostade 3 400 kronor och kunde komma tidigast klockan elva.
 
@@ -51,7 +51,7 @@ Då kom en man ut från en segelbåt som låg **förtöjd** vid bryggan. Han var
 
 De tittade på varandra. Sedan sa de ja i kör.
 
-Resan tog tre timmar. Mannen hette Lars och hans fru hette Ulla, och de hade seglat i skärgården i fyrtio år. Ulla bjöd på räksmörgåsar och kaffe. Lars lät Oliver styra en stund och skrek ”**babord**!” när han höll på att köra in i en boj. Solen gick ner långsamt, och himlen blev rosa och orange och sen djupt blå. Vattnet var blankt som en spegel.
+Resan tog tre timmar. Mannen hette Lars och hans fru hette Ulla, och de hade seglat i **skärgården** i fyrtio år. Ulla bjöd på räksmörgåsar och kaffe. Lars lät Oliver styra en stund och skrek ”**babord**!” när han höll på att köra in i en boj. Solen gick ner långsamt, och himlen blev rosa och orange och sen djupt blå. Vattnet var blankt som en spegel.
 
 – Det här är bättre än vilken färja som helst, viskade Zainab.
 
@@ -59,51 +59,53 @@ När de kom fram till Strandvägen strax före midnatt ville de betala. Lars vä
 
 – En gång missade jag också en båt, sa han. 1979. En man med en motorbåt körde hem mig. Det är så det fungerar här ute. Man hjälper till, och sen hjälper någon annan dig.
 
-Det var en sorts **kedja**, tänkte Felicia, som gick genom hela skärgården och genom hela tiden.
+Det var en sorts kedja, tänkte Felicia, som gick genom hela skärgården och genom hela tiden.
 
 Nästa sommar seglade de inte, för de hade ingen båt. Men de kollade tidtabellen. Två gånger. Och när de såg två förvirrade tyska turister som just hade missat sista båten från Sandhamn delade de sin taxibåt med dem, utan att ta betalt.
 
-**Kedjan** höll.
+Kedjan höll.
 ---
+bryggan > brygga = jetty, pier
+klippor > klippa = cut
+glass = ice cream
 eremit = hermit
-onödigt > onödig = unnecessary
-babord = port (left side of a boat)
-kedja = chain
-kedjan > kedja = chain
+taxibåt = water taxi
 förtöjd = moored
+skärgården > skärgård = archipelago
+babord = port (left side of a boat)
 
 # 27
 title: Morfars båt
 topic: Familj
 context: After her grandfather dies, Tilda inherits his old wooden boat. It hasn't been in the water for eight years.
 ---
-Båten hette Elsa, efter mormor. Den var sex meter lång, byggd av mahogny 1958 och stod på bockar under en presenning i morfars trädgård på Orust. När morfar dog i maj stod det i **testamentet** att den skulle gå till Tilda. Bara till henne. Inte till hennes mamma, inte till hennes kusiner. Till henne.
+Båten hette Elsa, efter mormor. Den var sex meter lång, byggd av mahogny 1958 och stod på bockar under en **presenning** i **morfars** trädgård på Orust. När morfar dog i maj stod det i testamentet att den skulle gå till Tilda. Bara till henne. Inte till hennes mamma, inte till hennes kusiner. Till henne.
 
 – Du var den enda som brydde sig om den, sa mamma. Han kom ihåg det.
 
-Det var sant. När Tilda var liten hade hon tillbringat varje sommar med morfar i båten. De fiskade makrill, åkte ut till små skär och åt mackor och drack saft ur termos. Han lärde henne knopar och hur man läser vinden. Men när hon blev tonåring slutade hon komma, och morfar blev för gammal för att sköta båten själv. Elsa hade inte varit i vattnet på åtta år.
+Det var sant. När Tilda var liten hade hon tillbringat varje sommar med morfar i båten. De **fiskade** makrill, åkte ut till små skär och åt mackor och drack saft ur termos. Han lärde henne knopar och hur man läser vinden. Men när hon blev tonåring slutade hon komma, och morfar blev för gammal för att sköta båten själv. Elsa hade inte varit i vattnet på åtta år.
 
 Tilda åkte till Orust i juni och lyfte av presenningen.
 
-Det var värre än hon hade trott. Lacken flagnade. Träet var grått och sprucket på flera ställen. Motorn var rostig, och det bodde en fågelfamilj i förpiken.
+Det var värre än hon hade trott. Lacken flagnade. Träet var grått och **sprucket** på flera ställen. Motorn var rostig, och det bodde en fågelfamilj i förpiken.
 
-– Den är **förstörd**, sa hennes kille Arvid, som hade följt med. Du kan inte göra något åt det här.
+– Den är förstörd, sa hennes kille Arvid, som hade följt med. Du kan inte göra något åt det här.
 
 – Morfar hade gjort något åt det, sa Tilda.
 
 Hon stannade på Orust hela sommaren. Hon bodde i morfars hus, som luktade pipa och gamla böcker. Hon pratade med grannarna, som alla hade känt morfar och alla hade åsikter om båtar. En av dem, en pensionerad båtbyggare som hette Holger, kom förbi varje dag och tittade på hennes arbete med armarna i kors.
 
-– Du slipar för hårt, sa han första dagen. Träet är gammalt. Det ska behandlas med **respekt**. Som en gammal människa.
+– Du **slipar** för hårt, sa han första dagen. Träet är gammalt. Det ska behandlas med respekt. Som en gammal människa.
 
 Så Tilda slipade mjukare. Hon lärde sig av Holger hur man fyller sprickor, hur man lackar i tunna lager, hur man väntar mellan varje lager utan att bli otålig. Det var den svåraste delen. Hon var inte en **tålmodig** person.
 
-Hon hittade saker i båten. En gammal tändsticksask med tre fiskekrokar. En karta över Bohusläns skärgård med morfars anteckningar i blyerts – ”bra makrill här”, ”akta grund!”, ”Elsas favoritvik”. Ett fotografi av mormor, ung och skrattande, med håret som flög i vinden.
+Hon hittade saker i båten. En gammal tändsticksask med tre fiskekrokar. En karta över Bohusläns skärgård med morfars anteckningar i **blyerts** – ”bra makrill här”, ”akta grund!”, ”Elsas favoritvik”. Ett fotografi av mormor, ung och skrattande, med håret som flög i vinden.
 
 Tilda satt med fotografiet länge. Hon hade aldrig träffat mormor; hon dog innan Tilda föddes. Men på bilden såg hon ut precis som Tilda.
 
 I augusti var båten klar. Holger hjälpte henne att få motorn att starta, efter två dagar av svordomar och olja på händerna. Hela byn kom ner till hamnen när de sjösatte henne. Elsa gled ner i vattnet, gungade en stund, och låg sedan där, blank och stolt, som om de senaste åtta åren aldrig hade hänt.
 
-– Hon flyter, sa Holger. Det är det **viktigaste**.
+– Hon flyter, sa Holger. Det är det viktigaste.
 
 Tilda tog ut båten själv den kvällen. Hon körde ut till Elsas favoritvik, enligt morfars karta, och stängde av motorn. Det var helt tyst, förutom vågorna som kluckade mot skrovet. Solen gick ner bakom ett skär.
 
@@ -113,28 +115,29 @@ Hon tog fram fotografiet av mormor och lade det på bänken bredvid sig. Sen tog
 
 Hon visste inte om hon trodde på något efter döden. Men just där, i vikens **stillhet**, kändes det som att hon inte var ensam i båten.
 
-Nu kör hon ut med Elsa varje sommar. Hon har lärt sig fiska makrill igen. Och på kartan har hon lagt till en egen **anteckning**, i blyerts, under morfars: ”Här sitter vi alla tre.”
+Nu kör hon ut med Elsa varje sommar. Hon har lärt sig fiska makrill igen. Och på kartan har hon lagt till en egen anteckning, i blyerts, under morfars: ”Här sitter vi alla tre.”
 ---
-testamentet > testamente = will (legal document)
-förstörd = ruined, destroyed
-respekt = respect
+presenning = tarpaulin
+morfars > morfar = grandfather
+fiskade > fiska = fish
+sprucket > spricka = crack
+slipar > slipa = sand, sharpen
 tålmodig = patient
-viktigaste > viktig = important
+blyerts = pencil lead; pencil
 stillhet = stillness, calm
-anteckning = note
 
 # 28
 title: Plånboken
 topic: Mysterium
 context: Kasper loses his wallet on a Friday night in Gothenburg. On Monday, it comes back by post. Something has been added.
 ---
-Kasper upptäckte det först på lördagsmorgonen, när han letade efter sitt kort för att betala en kaffe. Plånboken var borta. Han letade i jackfickorna, i byxorna, under sängen, i kylskåpet – man vet aldrig – men den fanns ingenstans.
+Kasper upptäckte det först på lördagsmorgonen, när han letade efter sitt kort för att betala en kaffe. Plånboken var borta. Han letade i jackfickorna, i **byxorna**, under sängen, i kylskåpet – man vet aldrig – men den fanns ingenstans.
 
-Han försökte minnas fredagskvällen. Middag med kompisar på Linnégatan. Sedan en bar. Sedan en annan bar. Sedan spårvagn hem. Någonstans däremellan hade plånboken försvunnit.
+Han försökte minnas fredagskvällen. Middag med kompisar på Linnégatan. Sedan en bar. Sedan en annan bar. Sedan **spårvagn** hem. Någonstans däremellan hade plånboken försvunnit.
 
 Han spärrade korten och gjorde en **polisanmälan** på nätet. Inte för att han trodde att det skulle hjälpa, men för att det var vad man skulle göra. Sedan ringde han till sin mamma, som sa ”jag sa ju att du skulle ha den i innerfickan”, vilket hon visserligen hade sagt, flera gånger, sedan 2011.
 
-Det som störde honom mest var inte pengarna – det var bara tvåhundra kronor – eller korten. Det var fotografiet. I plånboken hade det legat ett gammalt foto av honom och hans pappa, taget på en fiskeresa när Kasper var tio. Pappa dog när Kasper var femton. Det var det enda **exemplaret**.
+Det som störde honom mest var inte pengarna – det var bara tvåhundra kronor – eller korten. Det var fotografiet. I plånboken hade det legat ett gammalt foto av honom och hans pappa, taget på en fiskeresa när Kasper var tio. Pappa dog när Kasper var femton. Det var det enda exemplaret.
 
 På måndagen låg ett vadderat kuvert i brevlådan. Ingen avsändare. Hans namn och adress var skrivna med versaler, med en blå kulspetspenna. Han öppnade det i trapphuset.
 
@@ -142,11 +145,11 @@ Där låg plånboken. Allt fanns kvar: korten, legitimationen, de tvåhundra kro
 
 Men det låg något mer där. En liten lapp, vikt på mitten. Kasper vecklade upp den.
 
-”Jag hittade den här på sätet på 6:an vid Järntorget. Jag tog inga pengar. Men jag lade märke till fotot. Min pappa tog också med mig och fiskade. Det var de bästa dagarna i mitt liv. Jag hoppas att ni fortfarande fiskar tillsammans. /En främling”
+”Jag hittade den här på sätet på 6:an vid Järntorget. Jag tog inga pengar. Men jag lade märke till fotot. Min pappa tog också med mig och **fiskade**. Det var de bästa dagarna i mitt liv. Jag hoppas att ni fortfarande fiskar tillsammans. /En **främling**”
 
 Kasper satte sig på trappan och läste lappen fem gånger.
 
-Han visste inte varför, men han ville **hitta** främlingen. Kanske för att tacka. Kanske för att säga att nej, de fiskar inte tillsammans längre, men att det betydde mycket att någon såg.
+Han visste inte varför, men han ville hitta främlingen. Kanske för att tacka. Kanske för att säga att nej, de fiskar inte tillsammans längre, men att det betydde mycket att någon såg.
 
 Han postade en bild av lappen på en Facebookgrupp för Göteborg, med texten: ”Till dig som hittade min plånbok på spårvagnen i fredags: tack. Jag skulle gärna vilja bjuda dig på en fika.”
 
@@ -154,13 +157,13 @@ Inlägget delades över tvåtusen gånger. Folk kommenterade med egna historier 
 
 Efter en vecka gav Kasper upp. Men en morgon låg ett nytt kuvert i brevlådan. Samma blå versaler.
 
-Inuti fanns ett fotografi. Ett gammalt, lite blekt foto av en pojke på kanske åtta år och en man med mustasch, på en brygga, med varsitt metspö. På baksidan stod det: ”Hornborgasjön 1987. Pappa dog i fjol. Vi fiskade aldrig igen efter jag blev vuxen. Gör det du kan, medan du kan.”
+Inuti fanns ett fotografi. Ett gammalt, lite blekt foto av en pojke på kanske åtta år och en man med mustasch, på en brygga, med varsitt **metspö**. På baksidan stod det: ”Hornborgasjön 1987. Pappa dog i fjol. Vi fiskade aldrig igen efter jag blev vuxen. Gör det du kan, medan du kan.”
 
 Ingen signatur. Ingen adress.
 
 Kasper satte fotot bredvid sitt eget på kylskåpet. Två pojkar, två pappor, två fiskeresor, trettio år ifrån varandra.
 
-Han tänkte på sin farbror, pappas bror, som han inte hade pratat med på flera år. Som också hade varit med på den där fiskeresan. Som ofta hade bjudit med honom på saker, och som Kasper alltid tackat nej till.
+Han tänkte på sin **farbror**, pappas bror, som han inte hade pratat med på flera år. Som också hade varit med på den där fiskeresan. Som ofta hade bjudit med honom på saker, och som Kasper alltid tackat nej till.
 
 Han ringde honom samma kväll.
 
@@ -170,46 +173,49 @@ Det var tyst i luren. Sedan hörde han farbror Peter **harkla** sig.
 
 – Jag har väntat på att du skulle fråga, sa han.
 
-Kasper hittade aldrig främlingen. Men han tänker på hen varje gång han kastar ut ett **metspö**.
+Kasper hittade aldrig främlingen. Men han tänker på hen varje gång han kastar ut ett metspö.
 ---
+byxorna > byxa = trousers
+spårvagn = tram
 polisanmälan = police report
-exemplaret > exemplar = copy
-hitta = find
-harkla > harkla sig = clear one's throat
+fiskade > fiska = fish
+främling = stranger
 metspö = fishing rod
+farbror = uncle
+harkla > harkla sig = clear one's throat
 
 # 29
 title: Kakan på jobbet
 topic: Jobb
 context: At an office in Örebro, it's tradition to bring cake on your birthday. Jens has worked there for two years and has never brought any.
 ---
-På Fakturakonsult AB i Örebro fanns det många oskrivna regler. Man diskade sin egen kopp. Man tog inte den sista kanelbullen utan att fråga. Man pratade inte om lön i fikarummet. Och viktigast av allt: när man fyllde år bjöd man på tårta.
+På Fakturakonsult AB i Örebro fanns det många **oskrivna** regler. Man diskade sin egen kopp. Man tog inte den sista kanelbullen utan att fråga. Man pratade inte om lön i fikarummet. Och viktigast av allt: när man fyllde år bjöd man på **tårta**.
 
 Jens hade jobbat där i två år och aldrig bjudit på någonting.
 
-Det var inte för att han var snål. Det var bara det att han hade **glömt**. Första året fyllde han år på en lördag och tänkte att det inte räknades. Andra året var han sjuk. Men han märkte att kollegorna hade börjat titta på honom på ett speciellt sätt. Det var en blick som sa: vi vet.
+Det var inte för att han var snål. Det var bara det att han hade glömt. Första året fyllde han år på en lördag och tänkte att det inte räknades. Andra året var han sjuk. Men han märkte att kollegorna hade börjat titta på honom på ett speciellt sätt. Det var en blick som sa: vi vet.
 
-– Det är lugnt, sa hans kollega Anette en dag när han frågade om det. Ingen bryr sig.
+– Det är lugnt, sa hans kollega Anette en dag när han frågade om det. Ingen **bryr sig**.
 
 Alla brydde sig.
 
-Det fanns till och med en lista, visade det sig. En Excel-fil som ekonomiavdelningen hade gjort för att ”hålla koll på fikat”. Där stod alla anställdas namn, födelsedagar och vad de hade bjudit på. Bredvid Jens namn stod det två gånger ”—”. Någon hade lagt till en ledsen smiley.
+Det fanns till och med en lista, visade det sig. En Excel-fil som **ekonomiavdelningen** hade gjort för att ”hålla koll på fikat”. Där stod alla anställdas namn, födelsedagar och vad de hade bjudit på. Bredvid Jens namn stod det två gånger ”—”. Någon hade lagt till en ledsen smiley.
 
-Jens hittade filen av en slump när han letade efter en faktura. Han kände hur han blev röd i ansiktet. Han hade ingen aning om att han var känd som Kakfuskaren.
+Jens hittade filen av en slump när han letade efter en **faktura**. Han kände hur han blev röd i ansiktet. Han hade ingen aning om att han var känd som Kakfuskaren.
 
-Han bestämde sig för att göra något åt saken. Hans födelsedag var om tre veckor. Det här skulle bli det bästa kalaset kontoret någonsin hade sett.
+Han bestämde sig för att göra något åt saken. Hans födelsedag var om tre veckor. Det här skulle bli det bästa **kalaset** kontoret någonsin hade sett.
 
-Han planerade som en general. Han ringde sin moster, som var en **legendarisk** bakare i Kumla. Han googlade ”bästa tårtorna i världen”. Han kollade vilka kollegor som var allergiska mot nötter, laktos och gluten – det visade sig vara fyra stycken, vilket komplicerade saker.
+Han planerade som en general. Han ringde sin moster, som var en legendarisk bakare i Kumla. Han googlade ”bästa tårtorna i världen”. Han kollade vilka kollegor som var allergiska mot nötter, laktos och gluten – det visade sig vara fyra stycken, vilket komplicerade saker.
 
-På morgonen på födelsedagen kom han till jobbet klockan sex med bilen full. En prinsesstårta. En glutenfri chokladtårta. En laktosfri morotskaka. En nötfri kladdkaka. Tre plåtar med kanelbullar. En korg med frukt för den som bantade. Och en termos med äkta varm choklad med grädde.
+På morgonen på födelsedagen kom han till jobbet klockan sex med bilen full. En prinsesstårta. En glutenfri chokladtårta. En laktosfri morotskaka. En nötfri kladdkaka. Tre plåtar med kanelbullar. En korg med frukt för den som bantade. Och en termos med äkta varm **choklad** med grädde.
 
 Han dukade upp allt i fikarummet och satte en liten skylt bredvid: ”Ursäkta för 2023 och 2024. /Jens”
 
 Klockan nio kom de första kollegorna. Det blev tyst när de såg bordet. Sedan började någon skratta. Sedan klappade någon. Inom tio minuter var hela kontoret där, inklusive chefen, som sällan visade sig utanför sitt rum.
 
-– Du vet att det här är lite **överdrivet**, sa Anette med munnen full av prinsesstårta.
+– Du vet att det här är lite överdrivet, sa Anette med munnen full av prinsesstårta.
 
-– Jag hade ett **rykte** att reparera, sa Jens.
+– Jag hade ett rykte att **reparera**, sa Jens.
 
 – Det har du definitivt gjort.
 
@@ -225,27 +231,29 @@ På eftermiddagen kom chefen fram till honom.
 
 Jens log. – Jag kan ge dig min mosters nummer.
 
-Från den dagen var Jens inte längre Kakfuskaren. Han var Tårtkungen. Och den viktigaste **lärdomen** var inte om tårta. Det var att oskrivna regler är de som alla följer – och att man aldrig, aldrig ska tro att ingen **bryr sig**.
+Från den dagen var Jens inte längre Kakfuskaren. Han var Tårtkungen. Och den viktigaste lärdomen var inte om tårta. Det var att oskrivna regler är de som alla följer – och att man aldrig, aldrig ska tro att ingen bryr sig.
 ---
-glömt > glömma = forget
-legendarisk = legendary
-överdrivet > överdriven = over the top, excessive
-rykte = reputation; rumour
-lärdomen > lärdom = lesson
+oskrivna > oskriven = unwritten
+tårta = cake, gateau
 bryr sig > bry sig = care
+ekonomiavdelningen > ekonomiavdelning = finance department
+faktura = invoice
+kalaset > kalas = party
+choklad = chocolate
+reparera = repair, mend
 
 # 30
 title: Vabb
 topic: Familj
 context: Linnea has an important presentation at work. At 6:30 a.m. her son wakes up with a fever. In Sweden, there's a word for what happens next.
 ---
-Klockan halv sju på tisdagsmorgonen kände Linnea på sonen Theos panna och visste direkt att dagen var förstörd. Han var varm som en kamin. Han hade rosiga kinder, glansiga ögon och den speciella trötta rösten som barn bara har när de är riktigt sjuka.
+Klockan halv sju på tisdagsmorgonen kände Linnea på sonen Theos panna och visste direkt att dagen var förstörd. Han var varm som en kamin. Han hade **rosiga** kinder, **glansiga** ögon och den speciella trötta rösten som barn bara har när de är riktigt sjuka.
 
 – Mamma, sa han. Jag vill inte gå till förskolan.
 
 – Nej, gubben, sa Linnea. Det ska du inte heller.
 
-Hon satte sig på sängkanten och stirrade på väggen. Klockan tio skulle hon presentera hela kvartalets resultat för ledningsgruppen. Hon hade förberett sig i tre veckor. Hon hade köpt en ny kavaj. Hon hade övat framför spegeln och framför katten.
+Hon satte sig på sängkanten och stirrade på väggen. Klockan tio skulle hon presentera hela kvartalets resultat för **ledningsgruppen**. Hon hade förberett sig i tre veckor. Hon hade köpt en ny kavaj. Hon hade övat framför spegeln och framför katten.
 
 Hon ringde sin man Daniel, som var på tjänsteresa i Sundsvall.
 
@@ -263,15 +271,15 @@ De var tysta en stund. Det fanns bara en lösning.
 
 – Du får **vabba**, sa Daniel.
 
-Vabb. Ett ord som alla svenska föräldrar kände till och som inte fanns på något annat språk. Vård av barn. Rätten att stanna hemma med ett sjukt barn och få ersättning från **Försäkringskassan**. En **rättighet** som Linnea var tacksam för – men som just idag kändes som ett straff.
+Vabb. Ett ord som alla svenska föräldrar kände till och som inte fanns på något annat språk. Vård av barn. Rätten att stanna hemma med ett sjukt barn och få ersättning från **Försäkringskassan**. En rättighet som Linnea var tacksam för – men som just idag kändes som ett straff.
 
-Hon skickade ett mejl till sin chef, Bodil, och väntade på svaret med klump i magen.
+Hon skickade ett **mejl** till sin chef, Bodil, och väntade på svaret med klump i magen.
 
 Svaret kom efter fem minuter: ”Självklart! Krya på Theo. Kan du ta mötet via länk istället? Vi flyttar det till kl 11 så hinner du fixa allt.”
 
 Linnea tittade på skärmen. Via länk. Med ett sjukt barn i huset. Det var ingen **optimal** lösning. Men det var en lösning.
 
-Hon gav Theo febernedsättande och satte honom i soffan med en filt och hans favoritserie. Hon byggde ett **provisoriskt** kontor vid köksbordet, med datorn på en hög med kokböcker så att kameran inte visade disken.
+Hon gav Theo febernedsättande och satte honom i soffan med en filt och hans favoritserie. Hon byggde ett provisoriskt kontor vid köksbordet, med datorn på en hög med kokböcker så att kameran inte visade disken.
 
 Klockan elva loggade hon in. Ledningsgruppen satt i konferensrummet och vinkade. Linnea började presentera. Siffrorna såg bra ut. Allt gick bra.
 
@@ -289,7 +297,7 @@ Theo tittade på skärmen, förvånad. – Rex.
 
 – Det är ett bra namn, sa Göran. Jag hade också en dinosaurie när jag var liten. Han hette Kurt.
 
-Hela ledningsgruppen skrattade. Linnea hämtade ett glas vatten åt Theo, som satte sig i hennes knä, och resten av presentationen höll hon med en febrig femåring som tittade på alla diagrammen med stort **allvar**.
+Hela ledningsgruppen skrattade. Linnea hämtade ett glas vatten åt Theo, som satte sig i hennes knä, och resten av presentationen höll hon med en febrig femåring som tittade på alla diagrammen med stort allvar.
 
 När mötet var slut fick hon ett mejl från Göran: ”Bästa presentationen i år. Och Rex var ett trevligt tillskott. Krya på er.”
 
@@ -299,10 +307,11 @@ Det fanns mycket man kunde klaga på i Sverige. Men vabben, tänkte Linnea, och 
 
 Theo hade somnat i hennes knä. Hon satt kvar och lät honom sova.
 ---
+rosiga > rosig = rosy
+glansiga > glansig = glossy, shiny
+ledningsgruppen > ledningsgrupp = management team
 vabba = stay home to care for a sick child
 Försäkringskassan = the Swedish Social Insurance Agency
-rättighet = right
+mejl = email
 optimal = optimal, ideal
-provisoriskt > provisorisk = temporary, makeshift
-allvar = seriousness
 dåligt samvete = guilty conscience

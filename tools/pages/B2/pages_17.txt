@@ -3,15 +3,15 @@ title: Krogrecensenten
 topic: Mat
 context: Feared restaurant critic Margareta has destroyed many restaurants in Stockholm with a single review. Tonight she visits a tiny family-run place in Hägersten by mistake.
 ---
-Margareta Ek hade varit krogrecensent på en stor morgontidning i tjugo år. Hon var **fruktad** i hela Stockholm. **Krögare** kände igen henne på hennes korta grå hår och hennes svarta kappa, och när hon kom in genom dörren blev kökspersonalen bleka. Hon hade skrivit recensioner som hade fått restauranger att stänga. En gång hade hon beskrivit en hummersoppa som ”diskvatten med ambitioner”. Den restaurangen fanns inte längre.
+Margareta Ek hade varit krogrecensent på en stor morgontidning i tjugo år. Hon var fruktad i hela Stockholm. **Krögare** kände igen henne på hennes korta grå hår och hennes svarta kappa, och när hon kom in genom dörren blev kökspersonalen **bleka**. Hon hade skrivit recensioner som hade fått restauranger att stänga. En gång hade hon beskrivit en **hummersoppa** som ”diskvatten med ambitioner”. Den restaurangen fanns inte längre.
 
-En regnig tisdag i oktober skulle hon recensera en ny, **hyllad** restaurang i Hägersten. Den hette Fjord och serverade ”nordisk fusion” med en avsmakningsmeny på tolv rätter. Hon hade bokat under falskt namn, som alltid.
+En regnig tisdag i oktober skulle hon **recensera** en ny, hyllad restaurang i Hägersten. Den hette Fjord och serverade ”nordisk fusion” med en avsmakningsmeny på tolv rätter. Hon hade bokat under falskt namn, som alltid.
 
-Hon gick av tunnelbanan, följde kartan på telefonen och kom fram till en liten lokal med immiga fönster. Hon gick in.
+Hon gick av tunnelbanan, följde kartan på telefonen och kom fram till en liten lokal med **immiga** fönster. Hon gick in.
 
 Det var fel ställe.
 
-Det var en liten restaurang med åtta bord, rutiga dukar och en meny på en svart tavla. Det luktade vitlök och nybakat bröd. Bakom disken stod en kvinna i sextioårsåldern med förkläde. Restaurangen hette ”Hos Fatma”. Fjord låg tydligen tre hus bort.
+Det var en liten restaurang med åtta bord, rutiga dukar och en meny på en svart tavla. Det luktade vitlök och nybakat bröd. Bakom **disken** stod en kvinna i sextioårsåldern med förkläde. Restaurangen hette ”Hos Fatma”. Fjord låg tydligen tre hus bort.
 
 Margareta skulle just vända och gå när kvinnan bakom disken log mot henne.
 
@@ -35,7 +35,7 @@ Medan hon åt kom Fatma och satte sig vid hennes bord en stund, som hon tydligen
 
 Margareta åt upp allt. Hon tog två bitar baklava.
 
-**Notan** var på hundraåttiofem kronor. På Fjord skulle hon ha betalat tvåtusen.
+Notan var på hundraåttiofem kronor. På Fjord skulle hon ha betalat tvåtusen.
 
 Hon gick ut i regnet och stod en stund på trottoaren. Hon kunde se Fjord tre hus bort, med designerlampor och en dörrvakt i svart. Hon hade ingen lust att gå dit.
 
@@ -47,7 +47,7 @@ Nästa morgon ringde hon sin redaktör.
 
 – En restaurang som heter Hos Fatma.
 
-Det blev tyst i telefonen. – Margareta. Du har aldrig skrivit om ett ställe som inte har fått en **stjärna** i Guide Michelin.
+Det blev tyst i telefonen. – Margareta. Du har aldrig skrivit om ett ställe som inte har fått en stjärna i Guide Michelin.
 
 – Då är det dags, sa hon.
 
@@ -61,13 +61,14 @@ Hon sätter sig bara en stund vid bordet, som hon gör med alla gäster, och fr�
 
 Det är det enda stället i Stockholm där Margareta Ek är bara en **stamgäst**.
 ---
-fruktad = feared
-pretentiöst > pretentiös = pretentious
-stjärna = star
-stamgäst = regular (customer)
 krögare = restaurateur
-hyllad = acclaimed, praised
-notan > nota = the bill
+bleka > blek = pale
+hummersoppa = lobster soup
+recensera = review
+immiga > immig = steamed up
+disken > disk = washing-up; counter
+pretentiöst > pretentiös = pretentious
+stamgäst = regular (customer)
 
 # 82
 title: Influencern
@@ -80,21 +81,21 @@ Hon tryckte på alla knappar. Hon laddade den. Ingenting. Skärmen var svart. Ho
 
 Hon fick panik.
 
-Alicia hade trehundratusen **följare** på Instagram. Hon postade tre gånger om dagen: frukostar, outfits, träningspass, solnedgångar. Hon hade avtal med fyra företag som betalade henne för att visa deras produkter. Hennes liv såg perfekt ut. Hennes lägenhet på Södermalm var vit och ren och full av växter. Hennes kaffe hade alltid ett hjärta i mjölkskummet.
+Alicia hade trehundratusen **följare** på Instagram. Hon postade tre gånger om dagen: frukostar, outfits, träningspass, **solnedgångar**. Hon hade avtal med fyra företag som betalade henne för att visa deras produkter. Hennes liv såg perfekt ut. Hennes lägenhet på Södermalm var vit och ren och full av växter. Hennes kaffe hade alltid ett hjärta i mjölkskummet.
 
 Det var hennes jobb. Och nu hade hon ingen telefon.
 
-Hon gick till en reparationsbutik. De sa att det skulle ta en vecka. Det behövdes en ny del från Tyskland. Hon kunde köpa en ny telefon, förstås, men den hon ville ha var slut i lager överallt. Och hennes gamla telefon hade alla hennes bilder, alla hennes kontakter, alla hennes lösenord.
+Hon gick till en **reparationsbutik**. De sa att det skulle ta en vecka. Det behövdes en ny del från Tyskland. Hon kunde köpa en ny telefon, förstås, men den hon ville ha var slut i lager överallt. Och hennes gamla telefon hade alla hennes bilder, alla hennes kontakter, alla hennes **lösenord**.
 
 – En vecka, sa Alicia. Utan telefon.
 
 Mannen i butiken tittade på henne med något som liknade **medlidande**.
 
-Första dagen var hemsk. Hon visste inte vad klockan var. Hon visste inte hur man tog sig till ett möte utan karta. Hon hade ingen aning om vad som hände i världen. Hon satt i sin vita lägenhet och kände sig som om hon hade blivit **avskuren** från resten av mänskligheten.
+Första dagen var hemsk. Hon visste inte vad klockan var. Hon visste inte hur man tog sig till ett möte utan karta. Hon hade ingen aning om vad som hände i världen. Hon satt i sin vita lägenhet och kände sig som om hon hade blivit avskuren från resten av mänskligheten.
 
 Andra dagen gick hon ut på en promenad. Det var första gången på flera år hon hade gått ut utan att fotografera något. Hon gick längs Söder Mälarstrand och tittade på vattnet. Det var vackert. Hon kunde inte visa det för någon. Det kändes konstigt. Nästan som om det inte riktigt hade hänt.
 
-Tredje dagen gick hon till ett kafé och beställde kaffe. Det kom utan hjärta i mjölkskummet. Hon drack det ändå. Det smakade likadant.
+Tredje dagen gick hon till ett **kafé** och beställde kaffe. Det kom utan hjärta i mjölkskummet. Hon drack det ändå. Det smakade likadant.
 
 Fjärde dagen ringde det på dörren. Det var hennes gamla bästa kompis från gymnasiet, Petra. De hade inte setts på ett år.
 
@@ -104,7 +105,7 @@ De satt i Alicias kök och pratade i fyra timmar. Om gymnasiet, om Petras nya jo
 
 – Varför har vi inte setts på så länge? frågade Petra.
 
-Alicia visste svaret. Hon hade haft för mycket att posta. För många events. För mycket att **upprätthålla**.
+Alicia visste svaret. Hon hade haft för mycket att posta. För många **events**. För mycket att upprätthålla.
 
 Femte dagen började hon skriva i en anteckningsbok. Bara tankar. Saker hon lade märke till. Hon hade inte skrivit för hand sedan skolan.
 
@@ -112,43 +113,45 @@ Sjätte dagen åkte hon hem till sina föräldrar i Norrtälje och åt middag. H
 
 Sjunde dagen var telefonen klar.
 
-Hon stod i butiken och höll den i handen. Den vibrerade utan uppehåll. Tusentals notiser. Hundratals meddelanden. Hon hade tappat fyratusen följare.
+Hon stod i butiken och höll den i handen. Den vibrerade utan uppehåll. Tusentals **notiser**. Hundratals meddelanden. Hon hade tappat fyratusen följare.
 
 Hon stängde av ljudet och lade den i väskan.
 
 På kvällen postade hon en bild. Det var inte en perfekt frukost eller en snygg outfit. Det var en suddig bild av en sida i hennes anteckningsbok. Där stod det, med hennes egen handstil: ”Sju dagar utan telefon. Det här lärde jag mig.” Och sedan en lista.
 
-Det blev hennes mest gillade **inlägg** någonsin.
+Det blev hennes mest gillade inlägg någonsin.
 
 Hon postar fortfarande. Det är fortfarande hennes jobb. Men hon postar mindre nu. Bara en gång om dagen. Och hon har en regel: telefonen ligger i en låda efter klockan åtta på kvällen.
 
 Petra och hon ses varje vecka. De tar inga bilder.
 
-Det är det **enda** i Alicias liv som inte finns på internet.
+Det är det enda i Alicias liv som inte finns på internet.
 ---
 följare = follower
+solnedgångar > solnedgång = sunset
+reparationsbutik = repair shop
+lösenord = password
 medlidande = pity, sympathy
-upprätthålla = maintain, keep up
-enda = only
-inlägg = post (on social media)
-avskuren = cut off
+kafé = café
+events > event = event
+notiser > notis = notification
 
 # 83
 title: Brevet i väggen
 topic: Mysterium
 context: While renovating an old wooden house in Norrtälje, Kim finds a letter hidden inside a wall. It was written in 1952 and never sent.
 ---
-Kim och hennes sambo Ali hade köpt huset i Norrtälje för att det var billigt. Det fanns en anledning till att det var billigt. Det var ett gammalt trähus från 1890-talet som inte hade renoverats sedan sjuttiotalet. Taket läckte. Golven sluttade. Elen var livsfarlig.
+Kim och hennes sambo Ali hade köpt huset i Norrtälje för att det var billigt. Det fanns en anledning till att det var billigt. Det var ett gammalt trähus från 1890-talet som inte hade **renoverats** sedan sjuttiotalet. Taket **läckte**. Golven sluttade. Elen var livsfarlig.
 
-– Det har **potential**, sa **mäklaren**.
+– Det har potential, sa mäklaren.
 
 – Det har möss, sa Ali.
 
 De köpte det ändå. De hade drömt om ett hus nära havet.
 
-De började med köket. En lördag i mars rev Kim ner en gammal masonitskiva från väggen bakom diskbänken. Bakom den fanns den ursprungliga träpanelen. Och mellan två brädor, **instucken** i en springa, satt ett gulnat kuvert.
+De började med köket. En lördag i mars rev Kim ner en gammal masonitskiva från väggen bakom diskbänken. Bakom den fanns den ursprungliga **träpanelen**. Och mellan två brädor, **instucken** i en springa, satt ett **gulnat** kuvert.
 
-Det var adresserat med blyerts till ”Fröken Ruth Lindgren, Storgatan 14, Uppsala”. Det fanns ett frimärke på det, men ingen stämpel. Det hade aldrig skickats.
+Det var **adresserat** med blyerts till ”Fröken Ruth Lindgren, Storgatan 14, Uppsala”. Det fanns ett frimärke på det, men ingen stämpel. Det hade aldrig skickats.
 
 Kim satt på golvet i det halvrivna köket och vände på kuvertet länge. Det kändes fel att öppna det. Men det kändes också fel att låta bli.
 
@@ -180,7 +183,7 @@ De hade båda levt ensamma hela livet. Hundra kilometer från varandra.
 
 Kim kunde inte sova den natten.
 
-– Det är så **onödigt**, sa hon till Ali. Om han bara hade skickat brevet.
+– Det är så onödigt, sa hon till Ali. Om han bara hade skickat brevet.
 
 – Vi vet inte vad hon hade svarat, sa Ali.
 
@@ -206,10 +209,12 @@ Köket är klart nu. Väggen bakom diskbänken är vitmålad. Men innan de satte
 
 Det står bara: *Skicka breven. Säg det du vill säga. Det finns alltid mindre tid än man tror.*
 ---
-potential = potential
-onödigt > onödig = unnecessary
-mäklaren > mäklare = estate agent
+renoverats > renovera = renovate
+läckte > läcka = leak
+träpanelen > träpanel = wood panelling
 instucken = tucked in
+gulnat > gulna = turn yellow
+adresserat > adressera = address (a letter)
 dödsannons = death notice, obituary
 lektor = senior lecturer
 
@@ -218,11 +223,11 @@ title: Dansbandet
 topic: Kultur
 context: Hipster music student Felix from Stockholm thinks dansband music is a joke. Then he needs money and takes a summer job as keyboard player in a dansband touring Småland.
 ---
-Felix pluggade jazz på Musikhögskolan i Stockholm. Han lyssnade på experimentell elektronika och obskyr japansk pop från åttiotalet. Han hade en mustasch som han trodde var ironisk. Och han tyckte att dansband var det **pinsammaste** som fanns i hela svensk musikhistoria.
+Felix pluggade jazz på Musikhögskolan i Stockholm. Han lyssnade på experimentell **elektronika** och obskyr japansk **pop** från åttiotalet. Han hade en mustasch som han trodde var ironisk. Och han tyckte att dansband var det pinsammaste som fanns i hela svensk **musikhistoria**.
 
 Sedan behövde han pengar.
 
-Hans hyra hade höjts. Hans studiemedel räckte inte. En kurskamrat tipsade om ett jobb: ett dansband från Värnamo sökte **klaviaturspelare** för sommarens **turné**. Det betalade bra.
+Hans hyra hade höjts. Hans **studiemedel** räckte inte. En kurskamrat tipsade om ett jobb: ett dansband från Värnamo sökte **klaviaturspelare** för sommarens **turné**. Det betalade bra.
 
 – Ett dansband, sa Felix. Typ… Vikingarna?
 
@@ -266,14 +271,16 @@ Och varje sommar åker han till Småland och spelar med Lennarts. Han säger til
 
 Det är det inte. Det är för den där känslan när Lennart räknar in, och fyrahundra människor på en dansbana i en skog börjar röra sig samtidigt.
 
-Det finns ingen jazz i världen som slår det. Det har han aldrig sagt högt i Stockholm. Det skulle förstöra hans **rykte** för alltid.
+Det finns ingen jazz i världen som slår det. Det har han aldrig sagt högt i Stockholm. Det skulle förstöra hans rykte för alltid.
 ---
-pinsammaste > pinsam = embarrassing
-koreograferat > koreograferad = choreographed
-hantverksskicklighet = craftsmanship
-rykte = reputation
+elektronika = electronica (music)
+pop = pop
+musikhistoria = music history
+studiemedel = student finance
 klaviaturspelare = keyboard player
 turné = tour
+koreograferat > koreograferad = choreographed
+hantverksskicklighet = craftsmanship
 
 # 85
 title: Tidningsförsäljaren
@@ -284,9 +291,9 @@ Det var samma man varje morgon. Han stod utanför Centralstationen i Göteborg, 
 
 Jamal svarade inte heller.
 
-Han hade gått förbi mannen i två år, på väg till sitt jobb på ett **revisionsbolag** vid Lilla Bommen. Varje morgon. Han hade aldrig köpt en tidning. Det var inte för att han inte hade råd. Det var för att han alltid var stressad, alltid sent ute, alltid med hörlurar i öronen och telefonen i handen. Och kanske, om han var ärlig, för att det var obekvämt. Han visste inte vad man skulle säga.
+Han hade gått förbi mannen i två år, på väg till sitt jobb på ett **revisionsbolag** vid Lilla Bommen. Varje morgon. Han hade aldrig köpt en tidning. Det var inte för att han inte hade råd. Det var för att han alltid var stressad, alltid sent ute, alltid med hörlurar i öronen och telefonen i handen. Och kanske, om han var ärlig, för att det var **obekvämt**. Han visste inte vad man skulle säga.
 
-Så han gick förbi. Varje dag. Mannen sa god morgon. Jamal nickade **kort** och tittade bort.
+Så han gick förbi. Varje dag. Mannen sa god morgon. Jamal **nickade** kort och tittade bort.
 
 En tisdag i februari stod mannen inte där.
 
@@ -304,7 +311,7 @@ Kvinnan tittade på honom misstänksamt. – Varför undrar du?
 
 Jamal visste inte vad han skulle svara. – Jag har gått förbi honom i två år, sa han. Han säger alltid god morgon.
 
-Kvinnan mjuknade. – Du menar Stefan. Han ligger på sjukhus. **Lunginflammation**. Det var kallt förra veckan. Han sov ute.
+Kvinnan **mjuknade**. – Du menar Stefan. Han ligger på sjukhus. Lunginflammation. Det var kallt förra veckan. Han sov ute.
 
 Jamal stod tyst. Han hade inte vetat att mannen hette Stefan. Han hade inte vetat att han sov ute.
 
@@ -312,13 +319,13 @@ Jamal stod tyst. Han hade inte vetat att mannen hette Stefan. Han hade inte veta
 
 – Det hoppas vi, sa kvinnan.
 
-Jamal köpte en tidning av henne. Han läste den på spårvagnen hem. Den var bättre än han hade trott. Det fanns reportage om Göteborg, intervjuer, texter skrivna av försäljarna själva. Det fanns en kort text i slutet av tidningen, skriven av en försäljare som hette Stefan. Den handlade om att säga god morgon.
+Jamal köpte en tidning av henne. Han läste den på **spårvagnen** hem. Den var bättre än han hade trott. Det fanns reportage om Göteborg, intervjuer, texter skrivna av försäljarna själva. Det fanns en kort text i slutet av tidningen, skriven av en försäljare som hette Stefan. Den handlade om att säga god morgon.
 
 Han skrev att det var det viktigaste han gjorde på dagarna. Att han sa god morgon till kanske tvåtusen människor varje dag, och att kanske tjugo svarade. Att det inte gjorde något. Att han fortsatte säga det ändå. För en dag, skrev han, kommer någon som behöver höra det.
 
 Jamal läste den tre gånger.
 
-Tre veckor senare stod Stefan på sin plats igen. Han var magrare och blekare, och han hostade. Men han hade sin röda väst och sin bunt tidningar.
+Tre veckor senare stod Stefan på sin plats igen. Han var magrare och **blekare**, och han hostade. Men han hade sin röda väst och sin bunt tidningar.
 
 – God morgon! sa han.
 
@@ -334,7 +341,7 @@ Stefan tittade på honom med förvåning. Sedan log han. Han hade ett leende som
 
 Han köpte en tidning. De pratade i fem minuter. Jamal kom sent till jobbet. Det var första gången han inte brydde sig om det.
 
-Nu köper han Faktum varje månad. Han och Stefan pratar några minuter nästan varje morgon. Om vädret, om IFK Göteborg, om Stefans **ansökan** om en egen lägenhet, som till slut blev **beviljad** i höstas.
+Nu köper han Faktum varje månad. Han och Stefan pratar några minuter nästan varje morgon. Om vädret, om IFK Göteborg, om Stefans ansökan om en egen lägenhet, som till slut blev beviljad i höstas.
 
 Det är ingen stor vänskap. Det är bara några minuter om dagen.
 
@@ -344,10 +351,11 @@ De flesta svarar inte.
 
 Det gör ingenting. Han fortsätter ändå. En dag kommer någon som behöver höra det.
 ---
-revisionsbolag = auditing firm
-kort = briefly
-ansökan = application
 gatutidningen > gatutidning = street newspaper
 hemlösa > hemlös = homeless
-lunginflammation = pneumonia
-beviljad = granted, approved
+revisionsbolag = auditing firm
+obekvämt > obekväm = uncomfortable, awkward
+nickade > nicka = nod
+mjuknade > mjukna = soften
+spårvagnen > spårvagn = tram
+blekare > blek = pale

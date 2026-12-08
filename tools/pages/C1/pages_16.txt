@@ -5,7 +5,7 @@ context: A cloudburst floods a small town in Gävleborg overnight. Retired plumb
 ---
 Regnet började klockan sju på kvällen. Klockan nio hade det fallit mer vatten än det brukade falla under en hel månad. Klockan elva rann bäcken genom villaområdet över sina **bräddar**. Klockan tolv stod vattnet en halvmeter djupt på gatan.
 
-Det kallades ett **skyfall**. Meteorologerna skulle senare säga att det var ett av de kraftigaste som någonsin uppmätts i Sverige. Det var den sortens väder som forskare länge hade varnat för skulle bli vanligare i ett varmare klimat.
+Det kallades ett skyfall. Meteorologerna skulle senare säga att det var ett av de kraftigaste som någonsin uppmätts i Sverige. Det var den sortens väder som forskare länge hade varnat för skulle bli vanligare i ett varmare klimat.
 
 Kent var sjuttiotvå och pensionerad rörmokare. Han hade bott i samma villa i fyrtio år. Han hade aldrig sett något liknande. När han tittade ut genom fönstret såg han bilar som flöt, soptunnor som drev nerför gatan och vatten som forsade in genom källarfönstren i grannhusen.
 
@@ -49,7 +49,7 @@ Chattgruppen som Leila hade startat fortsatte. Folk använde den för att låna 
 
 Kommunen kallade till ett möte om **klimatanpassning**. Det hade aldrig kommit så mycket folk till ett kommunalt möte. Grannarna krävde bättre dagvattensystem och planer för nästa gång. Några ifrågasatte varför kommunen hade tillåtit nybyggen nära bäcken. Kommunens tekniska chef var ärlig.
 
-– Våra system är **dimensionerade** för det klimat vi hade för femtio år sedan, sa hon. Inte för det klimat vi har nu. Det kommer att kosta mycket att bygga om. Men det kommer att kosta mer att låta bli.
+– Våra system är dimensionerade för det klimat vi hade för femtio år sedan, sa hon. Inte för det klimat vi har nu. Det kommer att kosta mycket att bygga om. Men det kommer att kosta mer att låta bli.
 
 Leila är nitton nu. Hon studerar till samhällsplanerare. Hon säger att det var den natten hon bestämde sig.
 
@@ -57,17 +57,15 @@ Leila är nitton nu. Hon studerar till samhällsplanerare. Hon säger att det va
 
 Kent är fortfarande pensionerad. Men han har lagt in Leilas nummer som favorit i telefonen. Och han har alltid en backventil i bilen.
 ---
-skyfall = cloudburst
-backventil = non-return valve
 bräddar > brädd = brim, edge
 dagvattensystemet > dagvattensystem = stormwater system
 golvbrunnarna > golvbrunn = floor drain
 elcentralen > elcentral = fuse box
 kortslutning = short circuit
+backventil = non-return valve
 evakuerade > evakuera = evacuate
 sanering = clean-up, remediation
 klimatanpassning = climate adaptation
-dimensionerade > dimensionerad = designed (for a capacity)
 
 # 77
 title: Den långa natten
@@ -94,7 +92,7 @@ En sjuksköterska gjorde en snabb bedömning. Hon lyssnade på Nours lungor och 
 
 Moa kände hur hela kroppen blev kall.
 
-De fick ett eget rum. En läkare kom, en ung kvinna med glasögon och lugna händer. Hon undersökte Nour noggrant. Hon förklarade att det med största sannolikhet var RS-virus. Att Nour hade en **bronkiolit**, en inflammation i de minsta luftvägarna. Att det inte fanns någon medicin som botade viruset, men att man kunde hjälpa kroppen medan den **bekämpade** det.
+De fick ett eget rum. En läkare kom, en ung kvinna med glasögon och lugna händer. Hon undersökte Nour noggrant. Hon förklarade att det med största sannolikhet var RS-virus. Att Nour hade en **bronkiolit**, en inflammation i de minsta luftvägarna. Att det inte fanns någon medicin som botade viruset, men att man kunde hjälpa kroppen medan den bekämpade det.
 
 – Hon kommer att få syrgas genom en liten slang i näsan, sa läkaren. Vi kommer att hålla koll på henne hela natten. De flesta barn blir bättre efter några dagar.
 
@@ -144,14 +142,13 @@ Varje jul skickar de ett kort till barnakuten. Det står samma sak varje år. *T
 
 De vet inte om läkaren fortfarande jobbar där. Men de hoppas att någon läser korten.
 ---
-RS-virus = RSV (respiratory syncytial virus)
-bronkiolit = bronchiolitis
 revbenen > revben = rib
 slö = listless, drowsy
 barnakuten > barnakut = children's emergency department
+RS-virus = RSV (respiratory syncytial virus)
 luftvägsvirus = respiratory virus
 syremättnaden > syremättnad = oxygen saturation
-bekämpade > bekämpa = fight, combat
+bronkiolit = bronchiolitis
 slem = mucus
 stabiliserades > stabiliseras = stabilise
 
@@ -160,7 +157,7 @@ title: Biografen
 topic: Kultur
 context: The last cinema in a small town in Hälsingland is closing. A group of film-loving pensioners and teenagers decide to run it themselves as volunteers.
 ---
-Biografen Saga hade öppnat 1938. Den hade en röd fasad med en neonskylt, en salong med tvåhundra **sammetsstolar** och en liten kiosk där man sålde godis i **strutar**. Under femtiotalet hade det varit fullsatt varje kväll. Nu kom det sällan fler än tjugo personer.
+**Biografen** Saga hade öppnat 1938. Den hade en röd fasad med en neonskylt, en salong med tvåhundra **sammetsstolar** och en liten kiosk där man sålde godis i strutar. Under femtiotalet hade det varit fullsatt varje kväll. Nu kom det sällan fler än tjugo personer.
 
 Ägaren, en biografkedja i Stockholm, hade bestämt sig för att stänga. Det lönade sig inte. Folk såg på film hemma via streamingtjänster. Den närmaste stora biografen låg i Hudiksvall, fyra mil bort.
 
@@ -178,7 +175,7 @@ Det kom trettio personer. De flesta var pensionärer som hon. Men det kom också
 
 De diskuterade länge. Vad kunde man göra?
 
-Det var tonåringarna som hittade svaret. En av dem, en flicka som hette Tilde, hade läst om **Folkets Bio**, en riksorganisation som drev **ideella** biografer på mindre orter i hela Sverige. Biograferna sköttes av frivilliga. De visade ofta kvalitetsfilm, dokumentärer och filmer från andra länder, men också vanliga storfilmer.
+Det var tonåringarna som hittade svaret. En av dem, en flicka som hette Tilde, hade läst om **Folkets Bio**, en riksorganisation som drev ideella biografer på mindre orter i hela Sverige. Biograferna sköttes av frivilliga. De visade ofta kvalitetsfilm, dokumentärer och filmer från andra länder, men också vanliga storfilmer.
 
 – Vi kan driva den själva, sa Tilde.
 
@@ -196,7 +193,7 @@ Sedan dess är Saga öppen tre kvällar i veckan. Det är alltid frivilliga som 
 
 Det går ungefär jämnt ut. Det kommer aldrig att bli lönsamt. Men det var aldrig poängen.
 
-– En biograf är inte bara ett ställe där man ser film, säger Ulla. Det är ett ställe där man ser film **tillsammans**. Där man skrattar och gråter i samma mörker som sina grannar. Det kan man inte göra framför tv:n.
+– En biograf är inte bara ett ställe där man ser film, säger Ulla. Det är ett ställe där man ser film tillsammans. Där man skrattar och gråter i samma mörker som sina grannar. Det kan man inte göra framför tv:n.
 
 Tilde läser nu film på högskolan. Hon har gjort en kortfilm om biografen. Den heter *Rad sju, plats tolv*. Den har visats på flera filmfestivaler.
 
@@ -204,12 +201,10 @@ Ulla sitter fortfarande på sin plats varje tisdag. Hon har fått en liten mäss
 
 Ulla säger att hon tycker att det är lite överdrivet. Men hon putsar den varje gång hon kommer.
 ---
-tillsammans = together
-Folkets Bio = Swedish non-profit cinema association
+biografen > biograf = cinema
 sammetsstolar > sammetsstol = velvet seat
-strutar > strut = paper cone
 oundviklig = inevitable
-ideella > ideell = non-profit, voluntary
+Folkets Bio = Swedish non-profit cinema association
 bakluckeförsäljningar > bakluckeförsäljning = car-boot sale
 projektorn > projektor = projector
 gammalmodiga > gammalmodig = old-fashioned
@@ -227,9 +222,9 @@ Han trodde att det skulle ta ett år eller två innan han kunde arbeta som läka
 
 Det första steget var att lära sig svenska. Han gick på SFI, svenska för invandrare, och sedan på en särskild kurs för vårdpersonal. Han lärde sig snabbt. Han läste svenska läroböcker i medicin på kvällarna med ett lexikon bredvid sig.
 
-Det andra steget var att få sin utbildning bedömd av **Socialstyrelsen**, den myndighet som ger ut **legitimationer** till läkare. Det var där labyrinten började.
+Det andra steget var att få sin utbildning bedömd av **Socialstyrelsen**, den myndighet som ger ut legitimationer till läkare. Det var där labyrinten började.
 
-Han skickade in sina dokument. Efter fyra månader fick han ett brev. Det saknades ett **intyg** från hans universitet i Syrien. Han skrev till universitetet. Det var krig i landet. Universitetet svarade inte. Han försökte igen. Efter ett halvår fick han ett intyg, men det var inte **vidimerat** på rätt sätt. Han fick börja om.
+Han skickade in sina dokument. Efter fyra månader fick han ett brev. Det saknades ett intyg från hans universitet i Syrien. Han skrev till universitetet. Det var krig i landet. Universitetet svarade inte. Han försökte igen. Efter ett halvår fick han ett intyg, men det var inte **vidimerat** på rätt sätt. Han fick börja om.
 
 Under tiden arbetade han som städare på ett sjukhus i Örebro. Han städade operationssalar. Han såg kirurgerna arbeta genom glasrutorna. Ibland såg han dem göra saker han skulle ha gjort annorlunda.
 
@@ -253,11 +248,11 @@ Karin följde hans ärende hela vägen. Hon kunde inte göra något åt reglerna
 
 – Du gör mer än du måste, sa Rami. Det märker jag.
 
-Det fanns en annan sida också. Karin såg varje dag hur systemet fungerade. Hon såg läkare och sjuksköterskor från hela världen som fastnade i labyrinten i åratal. Hon såg hur Sverige samtidigt hade brist på läkare. Hon skrev internt flera rapporter om hur processen kunde effektiviseras utan att patientsäkerheten blev lidande. Några av hennes förslag genomfördes. Andra fastnade i sin egen labyrint.
+Det fanns en annan sida också. Karin såg varje dag hur systemet fungerade. Hon såg läkare och sjuksköterskor från hela världen som fastnade i labyrinten i åratal. Hon såg hur Sverige samtidigt hade brist på läkare. Hon skrev internt flera rapporter om hur processen kunde effektiviseras utan att patientsäkerheten blev lidande. Några av hennes förslag genomfördes. Andra fastnade i sin egen **labyrint**.
 
 Rami fick sin svenska läkarlegitimation en tisdag i april, fem år efter att han kom till Sverige. Han var fyrtiosju. Han fick ett brev med posten. Han satt länge med det i köket. Hans fru grät. Hans barn, som nu var tonåringar och pratade bättre svenska än han, förstod inte riktigt varför det var så viktigt.
 
-Han började arbeta som **underläkare** på kirurgen i Örebro. Samma sjukhus där han hade städat operationssalar. Några av de kirurger som han hade sett genom glasrutorna blev nu hans kollegor. En av dem kände igen honom.
+Han började arbeta som underläkare på kirurgen i Örebro. Samma sjukhus där han hade städat operationssalar. Några av de kirurger som han hade sett genom glasrutorna blev nu hans kollegor. En av dem kände igen honom.
 
 – Var det inte du som städade här? frågade han.
 
@@ -267,47 +262,44 @@ Han är specialist i kirurgi nu. Han handleder själv yngre läkare. Han säger 
 
 Han skickade ett brev till Karin när han fick sin specialistkompetens. Han tackade henne för att hon hade varit en människa i ett system som ibland kändes omänskligt.
 
-Hon har brevet i sin skrivbordslåda. Hon tar fram det ibland, när det känns som om hennes jobb bara består av regler och papper. Det påminner henne om att det finns en människa bakom varje ärendenummer. Och att även inne i en **labyrint** kan man hjälpa någon att hitta vägen.
+Hon har brevet i sin skrivbordslåda. Hon tar fram det ibland, när det känns som om hennes jobb bara består av regler och papper. Det påminner henne om att det finns en människa bakom varje ärendenummer. Och att även inne i en labyrint kan man hjälpa någon att hitta vägen.
 ---
+examensbevis = degree certificate
 Socialstyrelsen = the National Board of Health and Welfare
 vidimerat > vidimera = certify (a copy)
-labyrint = labyrinth, maze
-examensbevis = degree certificate
-legitimationer > legitimation = (professional) licence; ID
-intyg = certificate
 förödmjukelse = humiliation
 patientsäkerheten > patientsäkerhet = patient safety
 kunskapsprov = knowledge test
 provtjänstgöring = trial period of service
 tidsfrister > tidsfrist = deadline
-underläkare = junior doctor
+labyrint = labyrinth, maze
 
 # 80
 title: Ordet som saknades
 topic: Studier
 context: Lexicographer Ingrid works on a new edition of the official Swedish word list. A letter from a ten-year-old boy, asking why his favourite word isn't in it, sends her down an unexpected path.
 ---
-Ingrid hade arbetat med ordböcker i tjugofem år. Hon var **lexikograf**, en person som samlar, beskriver och förklarar ord. Hennes arbetsplats var en redaktion som arbetade med en av Sveriges viktigaste ordlistor. Varje ny **upplaga** innehöll några tusen nya ord. Varje ord var resultatet av noggrant arbete.
+Ingrid hade arbetat med **ordböcker** i tjugofem år. Hon var **lexikograf**, en person som samlar, beskriver och förklarar ord. Hennes arbetsplats var en redaktion som arbetade med en av Sveriges viktigaste ordlistor. Varje ny upplaga innehöll några tusen nya ord. Varje ord var resultatet av noggrant arbete.
 
-Folk trodde ofta att lexikografer bestämde vilka ord som fanns i språket. Det var ett **missförstånd**. Ingrid och hennes kollegor bestämde ingenting. De observerade. De läste tidningar, böcker, bloggar och protokoll. De sökte i stora databaser med miljontals texter, så kallade **korpusar**. När ett nytt ord började användas tillräckligt ofta och tillräckligt länge, av tillräckligt många olika människor, tog de med det i ordlistan.
+Folk trodde ofta att lexikografer bestämde vilka ord som fanns i språket. Det var ett missförstånd. Ingrid och hennes kollegor bestämde ingenting. De observerade. De läste tidningar, böcker, bloggar och protokoll. De sökte i stora databaser med miljontals texter, så kallade **korpusar**. När ett nytt ord började användas tillräckligt ofta och tillräckligt länge, av tillräckligt många olika människor, tog de med det i ordlistan.
 
-Det var ett långsamt och **ödmjukt** arbete. Språket förändrades hela tiden, och lexikograferna sprang alltid lite efter.
+Det var ett långsamt och ödmjukt arbete. Språket förändrades hela tiden, och lexikograferna sprang alltid lite efter.
 
 En dag i februari fick Ingrid ett brev. Det var handskrivet, med stora, lite slarviga bokstäver. Det var från en pojke som hette Vincent och var tio år gammal.
 
-*Hej. Jag har letat i er ordlista efter mitt favoritord men det finns inte. Ordet är ”snöblind” men inte som när man inte ser något för att det är för ljust. Det är när man har lekt så länge i snön att man glömmer att man fryser. Alla i min klass använder det. Varför finns det inte med? Hälsningar Vincent, Kiruna.*
+*Hej. Jag har letat i er ordlista efter mitt favoritord men det finns inte. Ordet är ”**snöblind**” men inte som när man inte ser något för att det är för ljust. Det är när man har lekt så länge i snön att man glömmer att man fryser. Alla i min klass använder det. Varför finns det inte med? Hälsningar Vincent, Kiruna.*
 
 Ingrid läste brevet två gånger. Hon log. Sedan började hon fundera.
 
-Hon visste att ordet ”snöblind” redan fanns i ordlistan, med den vanliga betydelsen. Men Vincents betydelse var ny. Den var lekfull och poetisk. Var den bara hans egen, eller fanns den i fler sammanhang?
+Hon visste att ordet ”snöblind” redan fanns i ordlistan, med den vanliga betydelsen. Men Vincents betydelse var ny. Den var lekfull och **poetisk**. Var den bara hans egen, eller fanns den i fler sammanhang?
 
-Hon sökte i korpusarna. Hon hittade ingenting. Det var inte konstigt. Barns språk syns sällan i de texter som korpusarna byggs på. Barn skriver inte tidningsartiklar eller debattinlägg.
+Hon sökte i korpusarna. Hon hittade ingenting. Det var inte konstigt. Barns språk syns sällan i de texter som korpusarna byggs på. Barn skriver inte tidningsartiklar eller **debattinlägg**.
 
 Hon skrev tillbaka till Vincent. Hon förklarade, så enkelt hon kunde, hur ord kommer med i ordlistan. Att ett ord måste användas av många människor under lång tid. Hon frågade om han kunde berätta mer om var han hade hört ordet.
 
 Svaret kom efter två veckor. Det var långt. Vincent hade gjort en undersökning. Han hade frågat alla i sin klass, i **parallellklassen** och i sin storasysters klass. Han hade frågat sin mormor, som hade bott i Kiruna i hela sitt liv. Det visade sig att mormor också använde ordet på det sättet. Hennes mamma hade gjort det också. Det var ett ord som hade funnits i trakten i minst tre generationer.
 
-Ingrid blev fascinerad. Hon förstod att hon hade hittat något som var vanligt men osynligt: ett **regionalt** ord som levde i **talspråket** men nästan aldrig skrevs ner.
+Ingrid blev fascinerad. Hon förstod att hon hade hittat något som var vanligt men osynligt: ett regionalt ord som levde i **talspråket** men nästan aldrig skrevs ner.
 
 Hon tog upp det med sina kollegor. Det blev en intressant diskussion. Några tyckte att det var för lokalt för att tas med. Ordlistan skulle beskriva standardspråket, menade de, inte varje dialekt. Andra tyckte att just sådana ord borde dokumenteras innan de försvann. En kollega påpekade att det här var en svaghet i deras metod: att de byggde på skrivna texter och därför missade stora delar av det talade språket.
 
@@ -317,7 +309,7 @@ Hon kontaktade en forskare i språkvetenskap vid Umeå universitet som arbetade 
 
 Det blev en rapport. Det blev en utställning på ett bibliotek. Och det blev ett nytt sätt att tänka på redaktionen. De började samla in talspråk på ett mer systematiskt sätt. De började samarbeta med dialektforskare.
 
-Några år senare kom en ny upplaga av ordlistan. Den hade ett nytt **avsnitt** om regionala ord, med en förklaring om att språket är rikare än det som skrivs ner. Ett av orden i avsnittet var ”snöblind”, med Vincents betydelse, markerat som norrländskt.
+Några år senare kom en ny upplaga av ordlistan. Den hade ett nytt avsnitt om regionala ord, med en förklaring om att språket är rikare än det som skrivs ner. Ett av orden i avsnittet var ”snöblind”, med Vincents betydelse, markerat som norrländskt.
 
 Ingrid skickade ett exemplar till Vincent. Han var fjorton nu. Hon **bifogade** ett brev.
 
@@ -325,16 +317,14 @@ Ingrid skickade ett exemplar till Vincent. Han var fjorton nu. Hon **bifogade** 
 
 Vincent svarade med ett kort mejl. Han skrev att han hade visat boken för hela klassen. Och att hans mormor hade gråtit.
 
-Ingrid har brevet från den tioårige Vincent uppsatt på väggen på sitt kontor. Hon säger att det är den viktigaste **källan** hon någonsin har haft.
+Ingrid har brevet från den tioårige Vincent uppsatt på väggen på sitt kontor. Hon säger att det är den viktigaste källan hon någonsin har haft.
 ---
+ordböcker > ordbok = dictionary
 lexikograf = lexicographer
 korpusar > korpus = corpus (collection of texts)
-regionalt > regional = regional
-källan > källa = source
-upplaga = edition
-missförstånd = misunderstanding
-ödmjukt > ödmjuk = humble
+snöblind = snow-blind (in a northern dialect: playing so long in the snow you forget the cold)
+poetisk = poetic
+debattinlägg = contribution to a debate
 parallellklassen > parallellklass = parallel class (same year)
 talspråket > talspråk = spoken language
-avsnitt = section
 bifogade > bifoga = enclose, attach

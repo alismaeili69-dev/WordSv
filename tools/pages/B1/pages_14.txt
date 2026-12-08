@@ -9,11 +9,11 @@ Hon förberedde sig noga. Hon läste allt om företaget. Hon övade på svar til
 
 Hon bodde med sin familj. Hennes mamma, hennes lillebror Ali som var åtta, och katten Simba.
 
-– Klockan tio har jag intervju, sa hon vid frukosten. Ni måste vara **tysta**. Helt tysta. I en halvtimme.
+– Klockan tio har jag intervju, sa hon vid frukosten. Ni måste vara tysta. Helt tysta. I en **halvtimme**.
 
 Mamma nickade. Ali nickade. Simba sa ingenting.
 
-Klockan tio loggade hon in. Två personer syntes på skärmen. En kvinna som hette Karin och en man som hette Peter. De var trevliga.
+Klockan tio loggade hon in. Två personer syntes på **skärmen**. En kvinna som hette Karin och en man som hette Peter. De var trevliga.
 
 Intervjun började bra. Fatima berättade om sin utbildning och sin erfarenhet. Hon svarade lugnt på frågorna. Hon kände sig säker.
 
@@ -33,23 +33,23 @@ Hon pekade på dörren. Ali gick. Men han hade lämnat dörren öppen.
 
 Fatima vände sig mot skärmen igen.
 
-– Förlåt, sa hon. Min lillebror.
+– **Förlåt**, sa hon. Min lillebror.
 
 – Ingen fara, sa Karin och log.
 
-Fem minuter senare hoppade Simba upp på skrivbordet. Han gick rakt framför kameran. Hans svans täckte hela skärmen. Sedan lade han sig på **tangentbordet**. Fatimas mikrofon stängdes av.
+Fem minuter senare hoppade Simba upp på skrivbordet. Han gick rakt framför kameran. Hans svans täckte hela skärmen. Sedan lade han sig på tangentbordet. Fatimas mikrofon stängdes av.
 
 Fatima lyfte bort katten. Hon slog på mikrofonen igen.
 
-– Förlåt, sa hon igen. Hon var nära att gråta. Det här var en **katastrof**.
+– Förlåt, sa hon igen. Hon var nära att gråta. Det här var en katastrof.
 
-Men Peter skrattade. Inte åt henne. Det var ett varmt skratt.
+Men Peter skrattade. Inte åt henne. Det var ett varmt **skratt**.
 
-– Vet du vad, sa han. Igår hade jag en intervju där min hund skällde i tio minuter. Och förra veckan kom min dotter in naken efter badet. Det här är livet.
+– Vet du vad, sa han. Igår hade jag en intervju där min hund skällde i tio minuter. Och förra veckan kom min dotter in **naken** efter badet. Det här är livet.
 
 Karin nickade.
 
-– Det viktiga är hur du **hanterar** det, sa hon. Och du hanterade det lugnt. Det säger något om dig.
+– Det viktiga är hur du hanterar det, sa hon. Och du hanterade det lugnt. Det säger något om dig.
 
 Resten av intervjun gick bra. Fatima slappnade av. Hon skämtade till och med lite.
 
@@ -61,23 +61,24 @@ Fatima fick jobbet. Hon har jobbat där i ett år nu. Varje gång hon har ett vi
 
 Men Simba hittar alltid ett sätt att komma in. Hennes kollegor säger att han är kontorets **maskot**.
 ---
-tysta > tyst = quiet
-katastrof = disaster
-maskot = mascot
 ekonomiassistent = accounting assistant
-tangentbordet > tangentbord = keyboard
-hanterar > hantera = handle, deal with
+halvtimme = half-hour, half an hour
+skärmen > skärm = screen
+Förlåt > förlåta = forgive
+skratt = laugh, laughter
+naken = naked
+maskot = mascot
 
 # 72
 title: Mormor fyller nittio
 topic: Familj
 context: The whole family gathers for Grandma Ingrid's ninetieth birthday. She has a surprise announcement.
 ---
-Mormor Ingrid fyllde nittio år i maj. Hela familjen samlades i hennes lilla hus i Kalmar. Det var tre barn, åtta barnbarn och fyra barnbarnsbarn. Huset var fullt.
+**Mormor** Ingrid fyllde nittio år i maj. Hela familjen samlades i hennes lilla hus i Kalmar. Det var tre barn, åtta **barnbarn** och fyra **barnbarnsbarn**. Huset var fullt.
 
-Det fanns tårta, blommor och presenter. Barnbarnsbarnen sprang runt i trädgården. De vuxna satt på verandan och drack kaffe.
+Det fanns tårta, blommor och **presenter**. Barnbarnsbarnen sprang runt i trädgården. De vuxna satt på verandan och drack kaffe.
 
-Mormor satt i sin stol i mitten. Hon var liten och **vithårig** men **pigg**. Hon hade fortfarande ett gott minne och en **vass** tunga.
+Mormor satt i sin stol i mitten. Hon var liten och **vithårig** men pigg. Hon hade fortfarande ett gott minne och en vass tunga.
 
 Efter kaffet knackade hon på sitt glas.
 
@@ -89,7 +90,7 @@ Alla blev tysta.
 
 Det blev ännu tystare. Hennes äldsta son Lars tittade på henne.
 
-– Flytta? Vart då? Till ett **äldreboende**?
+– Flytta? Vart då? Till ett äldreboende?
 
 – Nej, sa mormor. Till Spanien.
 
@@ -103,7 +104,7 @@ Barnbarnen började fnissa.
 
 Mormor förklarade. Hennes väninna Gun hade flyttat till en liten stad vid havet i Spanien för fem år sedan. Där fanns ett hus för svenska pensionärer. Det var varmt hela året. Det fanns sol och hav och god mat. Gun hade skrivit och frågat om Ingrid ville komma.
 
-– Jag har frusit i nittio vintrar, sa mormor. Jag vill inte frysa mer.
+– Jag har **frusit** i nittio vintrar, sa mormor. Jag vill inte frysa mer.
 
 Hennes barn var chockade. De pratade alla på en gång. Det var för långt bort. Det var farligt. Hon kunde inte spanska. Vad skulle hända om hon blev sjuk?
 
@@ -113,7 +114,7 @@ Mormor lyssnade lugnt. Sedan sa hon:
 
 Det var barnbarnet Elsa, tjugotvå, som sa något först.
 
-– Jag tycker att det är **fantastiskt**, mormor.
+– Jag tycker att det är fantastiskt, mormor.
 
 Sedan sa barnbarnet Hugo:
 
@@ -137,12 +138,13 @@ Varje söndag ringer hon familjen på video. Hon sitter alltid på sin balkong. 
 
 Mormor ler och vänder kameran mot solen.
 ---
-vass = sharp
-äldreboende = care home
-fantastiskt > fantastisk = fantastic
-regnigt > regnig = rainy
+mormor = grandmother (mother's mother)
+barnbarn = grandchild
+barnbarnsbarn = great-grandchild
+presenter > present = present
 vithårig = white-haired
-pigg = lively, alert
+frusit > frysa = freeze
+regnigt > regnig = rainy
 
 # 73
 title: Husbytet
@@ -155,7 +157,7 @@ Idén var enkel. Under tre veckor i juli skulle familjerna byta hem. Lind skulle
 
 De mejlade i flera månader innan. De skickade bilder och listor. Hur fungerar duschen? Var finns nycklarna? Vem vattnar blommorna?
 
-Familjen Lind kom till Barcelona en varm kväll i juli. Det var trettiofem grader. Lägenheten låg på fjärde våningen i ett gammalt hus. Det fanns ingen hiss. Det fanns ingen luftkonditionering. Det fanns en liten balkong mot en smal gata där det var ljud hela natten. Motorcyklar, musik, människor som pratade högt klockan två.
+Familjen Lind kom till Barcelona en varm kväll i juli. Det var trettiofem grader. Lägenheten låg på fjärde **våningen** i ett gammalt hus. Det fanns ingen hiss. Det fanns ingen luftkonditionering. Det fanns en liten balkong mot en smal gata där det var ljud hela natten. Motorcyklar, musik, människor som pratade högt klockan två.
 
 – Hur kan de sova? frågade pappa Johan.
 
@@ -165,23 +167,23 @@ Barnen älskade det. Det fanns glass på varje gata. Stranden var tio minuter bo
 
 Familjen García kom till Umeå samma dag. Det var sexton grader och regn. Huset låg i skogen. Det fanns inga grannar närmare än tvåhundra meter.
 
-Den första natten kunde de inte sova. Det var för **tyst**. Och för ljust. Solen gick ner klockan elva och kom upp igen klockan tre.
+Den första natten kunde de inte sova. Det var för tyst. Och för ljust. Solen gick ner klockan elva och kom upp igen klockan tre.
 
 – Var är alla människor? frågade sonen Pablo.
 
 – De bor i skogen, sa pappa Jordi. Med älgarna.
 
-Men efter några dagar började de förstå. De badade i sjön, fast vattnet var kallt. De plockade blåbär i skogen. De såg en älg en kväll. Barnen skrek av glädje. De lärde sig att bastu var något **heligt**.
+Men efter några dagar började de förstå. De **badade** i sjön, fast vattnet var kallt. De plockade blåbär i skogen. De såg en älg en kväll. Barnen skrek av glädje. De lärde sig att bastu var något heligt.
 
 Grannen, en äldre man som hette Bertil, kom förbi med **nyrökt** fisk. Han pratade ingen spanska och lite engelska. Men han tog med dem ut i sin båt och visade dem hur man fiskade.
 
 Efter tre veckor åkte båda familjerna hem.
 
-Familjen Lind kom hem till sitt röda hus. Det var tyst. Det var svalt. Det luktade skog.
+Familjen Lind kom hem till sitt röda hus. Det var tyst. Det var svalt. Det **luktade** skog.
 
 – Jag saknar ljudet, sa dottern Wilma.
 
-Familjen García kom hem till Barcelona. Det var varmt och högljutt.
+Familjen García kom hem till Barcelona. Det var varmt och **högljutt**.
 
 – Jag saknar tystnaden, sa Pablo.
 
@@ -189,29 +191,30 @@ De fortsätter att mejla. Varje år byter de hem igen. Barnen är vänner nu. De
 
 Och Bertil har fått ett vykort från Barcelona varje jul. Det står alltid samma sak.
 
-*Gracias por el pescado.* Tack för **fisken**.
+*Gracias por el pescado.* Tack för fisken.
 ---
 husbyte = home exchange
+våningen > våning = floor (of a building)
 siesta = siesta, afternoon nap
-tyst = quiet
-fisken > fisk = fish
+badade > bada = swim, bathe
 nyrökt = freshly smoked
-heligt > helig = sacred
+luktade > lukta = smell
+högljutt > högljudd = loud
 
 # 74
 title: Bandet
 topic: Kultur
 context: Four friends started a band in high school. Twenty years later, they are invited to play at their old school's anniversary. They haven't played together since.
 ---
-Johan, Petra, Daniel och Hamid hade haft ett band på gymnasiet. Det hette Kaffekoppen. De hade spelat på skolfester och en gång på en festival i Hultsfred. De hade varit säkra på att de skulle bli berömda.
+Johan, Petra, Daniel och Hamid hade haft ett band på gymnasiet. Det hette Kaffekoppen. De hade spelat på skolfester och en gång på en **festival** i Hultsfred. De hade varit säkra på att de skulle bli berömda.
 
 Det blev de inte. Efter gymnasiet flyttade de till olika städer. Johan blev ingenjör. Petra blev läkare. Daniel blev lärare. Hamid öppnade en restaurang. De slutade spela.
 
-Tjugo år senare fick de alla samma mejl. Det var från skolans rektor. Skolan skulle fira femtio år. Det skulle bli en stor fest. Skulle Kaffekoppen kunna spela? Bara tre låtar.
+Tjugo år senare fick de alla samma mejl. Det var från skolans **rektor**. Skolan skulle fira femtio år. Det skulle bli en stor fest. Skulle Kaffekoppen kunna spela? Bara tre låtar.
 
 Johan ringde Petra. Petra ringde Daniel. Daniel ringde Hamid.
 
-– Vi kan inte, sa Hamid. Jag har inte rört en gitarr på femton år.
+– Vi kan inte, sa Hamid. Jag har inte rört en **gitarr** på femton år.
 
 – Jag har inte ens kvar mina trummor, sa Petra.
 
@@ -219,7 +222,7 @@ Men de ville. Alla ville. De bestämde sig för att försöka.
 
 De träffades i Johans garage i Örebro en lördag i april. Det var konstigt att se varandra igen. De hade blivit äldre. Johan hade blivit skallig. Daniel hade skägg. Petra hade glasögon. Hamid hade tre barn.
 
-Första **repetitionen** var en katastrof. Ingen kom ihåg ackorden. Petra spelade i fel takt. Hamids gitarr var **ostämd**. Daniels röst **sprack** på de höga tonerna.
+Första repetitionen var en katastrof. Ingen kom ihåg ackorden. Petra spelade i fel takt. Hamids gitarr var **ostämd**. Daniels röst sprack på de höga tonerna.
 
 De skrattade så mycket att de fick sätta sig ner.
 
@@ -249,35 +252,36 @@ De har fortsatt att spela. En gång i månaden träffas de i Johans garage. De h
 
 Men de har ett nytt namn. Det heter Kaffekoppen **Reunion**. Hamids barn tycker att det är det **pinsammaste** de har hört.
 ---
-repetitionen > repetition = rehearsal
+festival = festival
+rektor = head teacher
+gitarr = guitar
+ostämd = out of tune
+omklädningsrummet > omklädningsrum = changing room
 reunion = reunion
 pinsammaste > pinsam = most embarrassing
-ostämd = out of tune
-sprack > spricka = crack, break
-omklädningsrummet > omklädningsrum = changing room
 
 # 75
 title: Sparmålet
 topic: Vardag
 context: Twenty-five-year-old Lucas has never saved any money. He decides to save 50,000 kronor in one year for a trip to Japan.
 ---
-Lucas hade aldrig sparat pengar. När han fick lön spenderade han den. Restauranger, kläder, nya prylar, resor till Stockholm på helgerna. Den tjugofemte varje månad var han rik. Den tjugonde var han fattig.
+Lucas hade aldrig sparat pengar. När han fick lön spenderade han den. Restauranger, kläder, nya **prylar**, resor till Stockholm på helgerna. Den tjugofemte varje månad var han rik. Den tjugonde var han fattig.
 
-Hans dröm var att åka till Japan. Han hade drömt om det sedan han var tio och såg sin första anime. Men en resa till Japan kostade mycket. Flyg, hotell, mat, tåg. Han räknade på det. Kanske femtiotusen kronor för tre veckor.
+Hans dröm var att åka till Japan. Han hade drömt om det sedan han var tio och såg sin första **anime**. Men en resa till Japan kostade mycket. Flyg, hotell, mat, tåg. Han räknade på det. Kanske femtiotusen kronor för tre veckor.
 
 Han hade fyrahundra kronor på sitt konto.
 
 En kväll i januari satt han med sin kompis Sara. Hon jobbade på en bank.
 
-– Du kan **spara** femtiotusen på ett år, sa hon. Det är fyratusen i månaden. Det är inte omöjligt.
+– Du kan spara femtiotusen på ett år, sa hon. Det är fyratusen i månaden. Det är inte omöjligt.
 
 – Fyratusen? Det är omöjligt.
 
-– Låt mig se din **budget**.
+– Låt mig se din budget.
 
 Lucas hade ingen budget. Sara hjälpte honom att göra en. De gick igenom hans **kontoutdrag** från de senaste tre månaderna.
 
-Det var chockerande. Han spenderade tvåtusen i månaden på takeaway. Femtonhundra på kaffe och snacks. Tusen på **strömningstjänster** som han nästan aldrig använde. Tvåtusen på kläder.
+Det var **chockerande**. Han spenderade tvåtusen i månaden på takeaway. Femtonhundra på kaffe och snacks. Tusen på **strömningstjänster** som han nästan aldrig använde. Tvåtusen på kläder.
 
 – Du har pengarna, sa Sara. Du använder dem bara till fel saker.
 
@@ -299,16 +303,16 @@ I april flög han till Tokyo. Han stod under körsbärsträden i Kyoto, precis s
 
 När han kom hem fortsatte han spara. Inte lika mycket. Men lite varje månad.
 
-– Det var inte pengarna som var det svåra, säger han. Det var **vanorna**.
+– Det var inte pengarna som var det svåra, säger han. Det var vanorna.
 
 Hans nästa **sparmål** är en lägenhet. Han räknar med att det tar fem år.
 
 Bilden på kylskåpet är nu en planritning.
 ---
-spara = save (money)
-budget = budget
-sparkonto = savings account
-vanorna > vana = habit
-sparmål = savings goal
+prylar > pryl = thing, gadget
+anime = anime (Japanese animation)
 kontoutdrag = bank statement
+chockerande = shocking
 strömningstjänster > strömningstjänst = streaming service
+sparkonto = savings account
+sparmål = savings goal

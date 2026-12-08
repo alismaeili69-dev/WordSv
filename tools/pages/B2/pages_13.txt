@@ -3,11 +3,11 @@ title: Bilen från Blocket
 topic: Vardag
 context: Newly licensed Isak buys his first car, a 1998 Saab, from an old man in Trollhättan. The seller has a few conditions.
 ---
-Isak hade haft körkort i tre veckor och hade sparat i två år. Han hade fyrtiotvåtusen kronor. Det räckte till en bil, om man inte var **kräsen**.
+Isak hade haft **körkort** i tre veckor och hade sparat i två år. Han hade fyrtiotvåtusen kronor. Det räckte till en bil, om man inte var **kräsen**.
 
 Han letade på Blocket varje kväll. De flesta bilarna var antingen för dyra eller såg ut som om de hade varit med i en krock. Sedan hittade han annonsen.
 
-”Saab 9-3, 1998. Svart. 31 000 mil. Välskött. En ägare. Säljs endast till rätt person. 35 000 kr.”
+”Saab 9-3, 1998. Svart. 31 000 mil. **Välskött**. En ägare. Säljs endast till rätt person. 35 000 kr.”
 
 *Endast till rätt person.* Isak ringde.
 
@@ -17,7 +17,7 @@ Bilen stod bakom honom. Den glänste. Det fanns inte en repa på den.
 
 – Varför vill du ha en Saab? frågade Sture innan Isak ens hade hunnit säga hej.
 
-Isak hade inte förberett sig på ett **förhör**. – Den är… snygg? sa han.
+Isak hade inte förberett sig på ett förhör. – Den är… snygg? sa han.
 
 Sture såg inte imponerad ut.
 
@@ -27,7 +27,7 @@ Något förändrades i Stures ansikte.
 
 – Det var för säkerhetens skull, sa han. Så att man inte skulle slå knäna i nyckeln vid en krock. Det var flygplansteknik. Vi byggde flygplan också, vet du.
 
-Han öppnade dörren och lät Isak sätta sig bakom ratten. Det luktade läder och gammalt kaffe. Allt var perfekt. Instrumentbrädan lyste grönt.
+Han öppnade dörren och lät Isak sätta sig bakom **ratten**. Det luktade läder och gammalt kaffe. Allt var perfekt. **Instrumentbrädan** lyste grönt.
 
 De tog en provtur. Sture satt bredvid och pratade hela tiden. Om fabriken. Om när de byggde den första 900:an. Om när kungen kom på besök. Om när fabriken gick i konkurs 2011 och hur han hade stått utanför grindarna och gråtit, sjuttioåtta år gammal, fast han hade varit pensionär i tretton år.
 
@@ -35,7 +35,7 @@ De tog en provtur. Sture satt bredvid och pratade hela tiden. Om fabriken. Om n�
 
 När de kom tillbaka till uppfarten sa Sture:
 
-– Jag har tre **villkor**.
+– Jag har tre villkor.
 
 Isak väntade.
 
@@ -49,7 +49,7 @@ Isak väntade.
 
 – Tre. Du kommer hit en gång om året och visar mig den.
 
-Isak tittade på honom. Sture tittade tillbaka med ett **allvar** som inte gick att missförstå.
+Isak tittade på honom. Sture tittade tillbaka med ett allvar som inte gick att missförstå.
 
 – Det lovar jag, sa Isak.
 
@@ -57,9 +57,9 @@ Sture sänkte priset till trettiotusen. – Resten kan du använda till vinterd�
 
 Isak körde bilen hem till Uddevalla. Han körde långsamt och försiktigt och kollade backspegeln hela tiden. Det kändes som om han hade fått ansvar för något mycket större än en bil.
 
-Han höll sitt löfte. Han bytte olja var tusende mil. Han tvättade bilen varje månad, även när det var minus femton och vattnet frös på lacken. Och varje år i maj körde han till Trollhättan och parkerade på Stures uppfart.
+Han höll sitt löfte. Han bytte olja var tusende mil. Han tvättade bilen varje månad, även när det var minus femton och vattnet frös på **lacken**. Och varje år i maj körde han till Trollhättan och parkerade på Stures uppfart.
 
-Sture kom alltid ut och gick runt bilen långsamt. Han kände på lacken. Han lyssnade på motorn. Han kollade däcken. Sedan nickade han **kort**, och de gick in och drack kaffe.
+Sture kom alltid ut och gick runt bilen långsamt. Han kände på lacken. Han lyssnade på motorn. Han kollade däcken. Sedan nickade han kort, och de gick in och drack kaffe.
 
 Det blev fem besök. Vid det sista satt Sture i rullstol och såg nästan ingenting. Han bad Isak starta motorn. Han satt på uppfarten med ögonen stängda och lyssnade.
 
@@ -73,31 +73,31 @@ Isak har fortfarande Saaben. Den har gått fyrtiofem tusen mil. Folk frågar hon
 
 Han säger att han har lovat någon något.
 
-Det är **sant**.
+Det är sant.
 ---
-inspektera = inspect
-villkor = condition, term
-allvar = seriousness
-barskt > barsk = gruff, brusque
-kort = briefly, curtly
-sant > sann = true
+körkort = driving licence
 kräsen = fussy, picky
-förhör = interrogation
+välskött = well-kept
+inspektera = inspect
+ratten > ratt = steering wheel
+Instrumentbrädan > instrumentbräda = dashboard
+barskt > barsk = gruff, brusque
+lacken > lack = paint (of a car)
 
 # 62
 title: Tandläkarskräck
 topic: Hälsa
 context: Rasmus is thirty-five and hasn't been to the dentist in eleven years. His tooth hurts. He has run out of excuses.
 ---
-Rasmus hade inte varit hos tandläkaren på elva år. Det var inte för att han inte hade tid. Det var inte för att det var för dyrt, även om det var dyrt. Det var för att han var livrädd.
+Rasmus hade inte varit hos **tandläkaren** på elva år. Det var inte för att han inte hade tid. Det var inte för att det var för dyrt, även om det var dyrt. Det var för att han var livrädd.
 
 Det hade börjat när han var nio och en skoltandläkare hade lagat ett hål utan att **bedöva** ordentligt. Han kom fortfarande ihåg ljudet av borren. Lukten. Känslan av att inte kunna röra sig.
 
-Efter det hade han gått dit så sällan som möjligt. När han flyttade hemifrån slutade han helt. **Kallelserna** kom på posten varje år. Han slängde dem.
+Efter det hade han gått dit så sällan som möjligt. När han flyttade **hemifrån** slutade han helt. **Kallelserna** kom på posten varje år. Han slängde dem.
 
 Sedan fick han ont.
 
-Det började som en liten **ilning** när han drack kallt vatten. Sedan blev det värre. Efter en vecka kunde han inte tugga på vänster sida. Efter två veckor vaknade han mitt i natten av en dunkande smärta som strålade upp mot örat.
+Det började som en liten **ilning** när han drack kallt vatten. Sedan blev det värre. Efter en vecka kunde han inte tugga på vänster sida. Efter två veckor vaknade han mitt i natten av en **dunkande** smärta som strålade upp mot örat.
 
 – Du måste gå, sa hans sambo Johanna.
 
@@ -113,9 +113,9 @@ Han sov ingenting natten innan. På morgonen hade han ont i magen. Han satt i v�
 
 – Rasmus? sa en röst.
 
-Tandläkaren var en kvinna i femtioårsåldern med glasögon och vänliga ögon. Hon hette Agneta. Hon tittade på honom och såg tydligen precis hur han mådde.
+Tandläkaren var en kvinna i femtioårsåldern med **glasögon** och vänliga ögon. Hon hette Agneta. Hon tittade på honom och såg tydligen precis hur han mådde.
 
-– Är du nervös? frågade hon.
+– Är du **nervös**? frågade hon.
 
 – Ja, sa Rasmus. Väldigt.
 
@@ -125,7 +125,7 @@ Ingen tandläkare hade frågat honom det förut. Han berättade om skoltandläka
 
 Agneta lyssnade utan att avbryta. Sedan sa hon:
 
-– Okej. Det här gör vi. Jag berättar allt jag gör innan jag gör det. Om du vill att jag ska sluta, lyfter du vänster hand. Då slutar jag direkt. Inga frågor. Du **bestämmer**.
+– Okej. Det här gör vi. Jag berättar allt jag gör innan jag gör det. Om du vill att jag ska sluta, lyfter du vänster hand. Då slutar jag direkt. Inga frågor. Du bestämmer.
 
 Rasmus nickade. Han trodde inte riktigt på henne.
 
@@ -139,7 +139,7 @@ Agneta slutade direkt. Hon tog bort borren och väntade. Hon sa ingenting. Hon b
 
 – Okej, sa han efter en minut. Fortsätt.
 
-Han lyfte handen tre gånger till. Varje gång slutade hon. Varje gång väntade hon. Och det märkliga var att det hjälpte. Det var inte att det gjorde mindre ont – det gjorde inte ont alls, bedövningen fungerade. Det var att han hade **kontroll**. Han var inte nio år och fastspänd längre.
+Han lyfte handen tre gånger till. Varje gång slutade hon. Varje gång väntade hon. Och det märkliga var att det hjälpte. Det var inte att det gjorde mindre ont – det gjorde inte ont alls, bedövningen fungerade. Det var att han hade kontroll. Han var inte nio år och fastspänd längre.
 
 Efter fyrtio minuter var det klart.
 
@@ -155,29 +155,31 @@ Agneta log. – Vi ses om två veckor för de andra hålen. Och sedan en gång o
 
 Han har gått dit varje år sedan dess. Han är fortfarande nervös. Han lyfter fortfarande handen ibland.
 
-Men han slänger inte kallelserna längre. Han har dem på kylskåpet, som ett **bevis** på att han är vuxen.
+Men han slänger inte kallelserna längre. Han har dem på kylskåpet, som ett bevis på att han är vuxen.
 ---
-ilning = twinge, sharp shooting pain
-bestämmer > bestämma = decide, be in charge
-kontroll = control
-bevis = proof
+tandläkaren > tandläkare = dentist
 bedöva = anaesthetise, numb
+hemifrån = from home
 kallelserna > kallelse = appointment letter, summons
+ilning = twinge, sharp shooting pain
+dunkande > dunka = thump, pound
+glasögon = glasses
+nervös = nervous
 
 # 63
 title: Medeltidsveckan
 topic: Resor
 context: Every August, Visby on Gotland travels back to the Middle Ages for a week. Office worker Kristoffer is dragged along by his medieval-obsessed wife.
 ---
-– Du måste ha en **tunika**, sa Hanna. Annars kommer folk att stirra.
+– Du måste ha en **tunika**, sa Hanna. Annars kommer folk att **stirra**.
 
 – Folk kommer att stirra om jag har en tunika, sa Kristoffer.
 
 – Nej. Där är det tvärtom.
 
-Kristoffer var redovisningsekonom i Västerås och trivdes bäst med kalkylblad och ordning. Hans fru Hanna var en annan sorts människa. Hon hade varit med i en medeltidsförening sedan tonåren. Hon kunde sy, smida och dansa gamla danser. Hon hade åkt till Medeltidsveckan i Visby varje år i femton år. I år hade hon äntligen övertalat honom att följa med.
+Kristoffer var redovisningsekonom i Västerås och trivdes bäst med kalkylblad och ordning. Hans fru Hanna var en annan sorts människa. Hon hade varit med i en medeltidsförening sedan tonåren. Hon kunde **sy**, smida och dansa gamla danser. Hon hade åkt till Medeltidsveckan i Visby varje år i femton år. I år hade hon äntligen **övertalat** honom att följa med.
 
-Han fick en tunika. Den var brun och kliade. Han fick ett par läderskor som var obekväma och en hätta som han vägrade ta på sig.
+Han fick en tunika. Den var brun och kliade. Han fick ett par läderskor som var obekväma och en **hätta** som han vägrade ta på sig.
 
 – Du ser ut som en bonde, sa Hanna förtjust.
 
@@ -201,7 +203,7 @@ Ingeborg tänkte efter. – För att ingen frågar vad jag jobbar med, sa hon. H
 
 Kristoffer tänkte på det.
 
-Resten av veckan gick han på allt. Han lärde sig dansa en gammal ringdans på torget. Han såg ett **skådespel** om när den danske kungen Valdemar Atterdag brandskattade Visby 1361, där hela publiken fick spela borgare och samla ihop silver i stora tunnor. Han gick på en kurs i bågskytte och upptäckte att han var förvånansvärt bra på det. Han lärde sig hur man tände eld med flinta och stål.
+Resten av veckan gick han på allt. Han lärde sig dansa en gammal ringdans på torget. Han såg ett skådespel om när den danske kungen Valdemar Atterdag brandskattade Visby 1361, där hela publiken fick spela borgare och samla ihop silver i stora tunnor. Han gick på en kurs i bågskytte och upptäckte att han var förvånansvärt bra på det. Han lärde sig hur man tände eld med flinta och stål.
 
 Han slutade kolla mejlen. Han glömde nästan att telefonen fanns.
 
@@ -215,7 +217,7 @@ Kristoffer tittade ut över staden. Över de gamla kyrkoruinerna och de smala gr
 
 – Ja?
 
-– Hur får man gå med i er **förening**?
+– Hur får man gå med i er förening?
 
 Hanna skrattade så högt att en munk bredvid dem vände sig om.
 
@@ -228,11 +230,13 @@ Han har inte rättat dem. Det är hans hemlighet.
 Det, och att han numera kan skjuta pilbåge bättre än sin fru.
 ---
 tunika = tunic
-tandhygienist = dental hygienist
-skådespel = play, spectacle
-förening = association, club
-broderi = embroidery
+stirra = stare
+sy = sew, stitch
+övertalat > övertala = persuade
+hätta = hood
 gycklare = jester, juggler
+tandhygienist = dental hygienist
+broderi = embroidery
 
 # 64
 title: Två hem
@@ -247,15 +251,15 @@ Hon hade ett system. Det hade tagit henne fyra år att **fullända** det.
 
 Saker som fanns i båda hemmen: tandborste, kläder för en vecka, laddare, schampo. Saker som skulle flyttas: skolväskan, gympapåsen, telefonen, hennes gosedjur Bobo som hon var för gammal för men ändå inte kunde sova utan, och hennes dagbok. Dagboken var viktigast. Den visste allt.
 
-Folk frågade ibland hur det var att ha två hem. Vuxna frågade med sorgsna röster, som om det var en tragedi. Leia tyckte inte att det var det. Det var bara **annorlunda**.
+Folk frågade ibland hur det var att ha två hem. Vuxna frågade med **sorgsna** röster, som om det var en **tragedi**. Leia tyckte inte att det var det. Det var bara annorlunda.
 
-Hos mamma var det lugnt. Mamma bodde ensam, jobbade som bibliotekarie och läste mycket. De åt soppa och lagade mat tillsammans och pratade länge vid middagsbordet. På helgerna gick de på museum eller satt i soffan under samma filt och tittade på gamla filmer. Mamma hade regler för allt. Läggdags halv nio. Ingen telefon vid matbordet. Grönsaker till varje middag.
+Hos mamma var det lugnt. Mamma bodde ensam, jobbade som bibliotekarie och läste mycket. De åt soppa och lagade mat tillsammans och pratade länge vid middagsbordet. På helgerna gick de på museum eller satt i soffan under samma filt och tittade på gamla filmer. Mamma hade regler för allt. Läggdags halv nio. Ingen telefon vid matbordet. **Grönsaker** till varje middag.
 
-Hos pappa var det kaos. Pappa hade en ny fru, Maria, och Maria hade två söner, Elton och Max, som var fem och åtta. De hade en hund, en katt och ett marsvin som hette Herr Jansson. Det var alltid ljud. Någon skrek, någon grät, någon spelade tv-spel för högt. Läggdags fanns inte riktigt. Middagen var ofta pizza.
+Hos pappa var det kaos. Pappa hade en ny fru, Maria, och Maria hade två söner, Elton och Max, som var fem och åtta. De hade en hund, en katt och ett marsvin som hette Herr Jansson. Det var alltid ljud. Någon skrek, någon grät, någon spelade tv-spel för högt. Läggdags fanns inte riktigt. Middagen var ofta **pizza**.
 
 Leia älskade båda.
 
-Det svåra var inte att flytta. Det svåra var allt som inte passade ihop. Att hon berättade saker för mamma som pappa aldrig fick höra, och tvärtom. Att hon fick ett skämt om Herr Jansson som mamma inte förstod. Att hon kände sig **skyldig** när hon hade roligt hos den ena, som om det var ett **svek** mot den andra.
+Det svåra var inte att flytta. Det svåra var allt som inte passade ihop. Att hon berättade saker för mamma som pappa aldrig fick höra, och tvärtom. Att hon fick ett skämt om Herr Jansson som mamma inte förstod. Att hon kände sig skyldig när hon hade roligt hos den ena, som om det var ett svek mot den andra.
 
 Värst var hennes födelsedag. Den **inföll** på en mammavecka i år. Pappa ville också fira. Mamma sa att det var hennes tur. Det blev ett bråk i telefonen som Leia hörde genom väggen.
 
@@ -267,7 +271,7 @@ Hon ringde pappa. Sedan ringde hon mamma. Hon sa samma sak till båda: att det e
 
 Det blev tyst i båda telefonerna. Sedan sa båda, nästan samma ord: – Om det är vad du vill.
 
-Det blev på ett kafé vid Fyrisån. Det var obekvämt i början. Mamma och pappa satt i varsin ände av bordet. Maria var nervös och pratade för mycket. Elton spillde saft. Max frågade mamma om hon hade någon hund. Hon sa nej. Max sa att det var synd.
+Det blev på ett kafé vid Fyrisån. Det var **obekvämt** i början. Mamma och pappa satt i varsin **ände** av bordet. Maria var nervös och pratade för mycket. Elton spillde saft. Max frågade mamma om hon hade någon hund. Hon sa nej. Max sa att det var synd.
 
 Men sedan berättade Leia skämtet om Herr Jansson, och mamma skrattade, för nu förstod hon. Och pappa berättade om när Leia var liten och hade ätit en hel tub tandkräm. Mamma kom ihåg det också. De skrattade åt samma sak för första gången på fyra år.
 
@@ -283,19 +287,20 @@ I bilen hem till pappa satt Leia tyst och tittade ut genom fönstret.
 
 – Den bästa, sa Leia.
 
-Det var inte för att de hade blivit **vänner**. Det hade de inte. Men för en timme hade hennes två världar suttit vid samma bord.
+Det var inte för att de hade blivit vänner. Det hade de inte. Men för en timme hade hennes två världar suttit vid samma bord.
 
 Det räckte.
 
-Det var faktiskt mer än **tillräckligt**.
+Det var faktiskt mer än tillräckligt.
 ---
 fullända = perfect (make perfect)
-annorlunda = different
-skyldig = guilty
-vänner > vän = friend
-tillräckligt > tillräcklig = enough, sufficient
-svek = betrayal
+sorgsna > sorgsen = sad, sorrowful
+tragedi = tragedy
+Grönsaker > grönsak = vegetable
+pizza = pizza
 inföll > infalla = fall on (a date)
+obekvämt > obekväm = uncomfortable, awkward
+ände = end
 
 # 65
 title: Städdagen
@@ -306,19 +311,19 @@ Det var Amir som tog initiativet.
 
 ”Johan har inte svarat på tre veckor”, skrev han i gruppchatten. ”Jag är orolig.”
 
-Gruppchatten hette ”Gamla gänget” och bestod av fyra personer som hade känt varandra sedan lågstadiet i Kortedala: Amir, Johan, Lina och Tobbe. De var trettiotvå år nu. De bodde i olika delar av stan, hade olika jobb och olika liv, men chatten hade aldrig dött. Det skickades memes, bilder på mat och ibland, när någon hade det svårt, långa meddelanden mitt i natten.
+Gruppchatten hette ”Gamla gänget” och bestod av fyra personer som hade känt varandra sedan lågstadiet i Kortedala: Amir, Johan, **Lina** och Tobbe. De var trettiotvå år nu. De bodde i olika delar av stan, hade olika jobb och olika liv, men chatten hade aldrig dött. Det skickades memes, bilder på mat och ibland, när någon hade det svårt, långa meddelanden mitt i natten.
 
-Johan hade blivit lämnad av sin flickvän Sofie i januari, efter sex år. Han hade skrivit ett enda meddelande om det: ”Det är slut med Sofie. Orkar inte prata om det.” Sedan ingenting.
+Johan hade blivit lämnad av sin **flickvän** Sofie i januari, efter sex år. Han hade skrivit ett enda meddelande om det: ”Det är slut med Sofie. Orkar inte prata om det.” Sedan ingenting.
 
 ”Jag har ringt fem gånger”, skrev Lina. ”Han svarar inte.”
 
-”Han har inte varit på jobbet heller”, skrev Tobbe, som jobbade på samma företag. ”Han är **sjukskriven**.”
+”Han har inte varit på jobbet heller”, skrev Tobbe, som jobbade på samma företag. ”Han är sjukskriven.”
 
 De bestämde sig. På lördagen klockan tio stod de alla tre utanför Johans dörr i Majorna. Lina hade en hink med städgrejer. Tobbe hade en kasse med mat. Amir hade en stor termos kaffe och en påse kanelbullar.
 
 De ringde på. Ingen öppnade. De ringde igen. Till slut hörde de steg.
 
-Johan öppnade dörren **på glänt**. Han hade skägg, vilket han aldrig hade haft förut, och en t-tröja med fläckar. Han såg inte glad ut att se dem.
+Johan öppnade dörren **på glänt**. Han hade skägg, vilket han aldrig hade haft förut, och en t-tröja med **fläckar**. Han såg inte glad ut att se dem.
 
 – Vad gör ni här? sa han.
 
@@ -328,13 +333,13 @@ Johan öppnade dörren **på glänt**. Han hade skägg, vilket han aldrig hade h
 
 Men Amir hade redan trängt sig förbi honom in i hallen.
 
-Lägenheten var ett **katastrofområde**. Det var pizzakartonger på köksbänken och disk som hade stått i veckor. Det luktade instängt. Gardinerna var fördragna. Tvätten låg i en hög på golvet i sovrummet, och det var svårt att se vad som var rent och vad som var smutsigt.
+Lägenheten var ett **katastrofområde**. Det var pizzakartonger på köksbänken och **disk** som hade stått i veckor. Det luktade instängt. Gardinerna var fördragna. Tvätten låg i en hög på golvet i **sovrummet**, och det var svårt att se vad som var rent och vad som var smutsigt.
 
-Johan stod i hallen och skämdes. Det syntes. Han såg ut som om han ville **försvinna**.
+Johan stod i hallen och skämdes. Det syntes. Han såg ut som om han ville försvinna.
 
 – Förlåt, sa han tyst. Jag har inte riktigt orkat.
 
-Lina satte ner hinken och kramade honom. Han stod stel först. Sedan kramade han tillbaka.
+Lina satte ner hinken och **kramade** honom. Han stod stel först. Sedan kramade han tillbaka.
 
 – Du behöver inte be om ursäkt, sa hon. Det är därför vi är här.
 
@@ -360,7 +365,7 @@ När de gick sa Johan i dörren: – Tack. Jag vet inte vad jag ska säga.
 
 – Säg inget, sa Lina. Svara i chatten bara.
 
-Han svarade i chatten samma kväll. Det var bara en bild: hans rena kök, med en **ensam** kanelbulle på bänken.
+Han svarade i chatten samma kväll. Det var bara en bild: hans rena kök, med en ensam kanelbulle på bänken.
 
 ”Ni är bäst”, stod det under.
 
@@ -368,11 +373,13 @@ Det tog ett halvår innan Johan var sig själv igen. Men han var aldrig ensam me
 
 Nu har gänget en ny tradition. En gång per år, på våren, har de en städdag. De tar en lägenhet i taget. Det spelar ingen roll om den behöver städas eller inte.
 
-Det handlar inte om **städningen**.
+Det handlar inte om städningen.
 ---
-sjukskriven = on sick leave
-katastrofområde = disaster area
-försvinna = disappear
-ensam = lonely, single
-städningen > städning = cleaning
+lina = rope, line
+flickvän = girlfriend
 på glänt = ajar, slightly open
+fläckar > fläck = spot
+katastrofområde = disaster area
+disk = washing-up; counter
+sovrummet > sovrum = bedroom
+kramade > krama = hug, squeeze

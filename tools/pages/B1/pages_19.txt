@@ -3,7 +3,7 @@ title: Vegetarian i en köttfamilj
 topic: Mat
 context: Sixteen-year-old Klara becomes a vegetarian. Her father is a hunter and her mother runs a butcher's shop in Småland. Christmas is coming.
 ---
-Klaras pappa var **jägare**. Han jagade älg varje höst. Hennes mamma hade en köttbutik i Växjö. Hela familjen åt kött varje dag. Korv till frukost, köttbullar till lunch, stek till middag.
+Klaras pappa var **jägare**. Han jagade älg varje höst. Hennes mamma hade en **köttbutik** i Växjö. Hela familjen åt kött varje dag. Korv till frukost, köttbullar till lunch, stek till middag.
 
 I september, när Klara var sexton, bestämde hon sig. Hon skulle bli **vegetarian**.
 
@@ -17,13 +17,13 @@ Det blev tyst runt bordet. Pappa lade ner gaffeln. Mamma tittade på henne som o
 
 – Ja, sa Klara.
 
-– Vad ska du äta då? sa mamma. Bara potatis?
+– Vad ska du äta då? sa mamma. Bara **potatis**?
 
-Det blev ett stort bråk. Pappa tyckte att hon var naiv. Mamma var **sårad**, som om Klara kritiserade hennes jobb. Klara gick till sitt rum och smällde igen dörren.
+Det blev ett stort bråk. Pappa tyckte att hon var naiv. Mamma var sårad, som om Klara kritiserade hennes jobb. Klara gick till sitt rum och smällde igen dörren.
 
 De första veckorna var svåra. Klara åt potatis och grönsaker medan resten av familjen åt kött. Mamma lagade ingen speciell mat till henne. Klara fick laga själv. Hon kunde inte mycket.
 
-Sedan började hon lära sig. Hon lånade kokböcker på biblioteket. Hon lagade linsgryta, falafel och grönsakslasagne. Hon lagade tillräckligt för hela familjen och ställde det på bordet bredvid köttet.
+Sedan började hon lära sig. Hon lånade kokböcker på biblioteket. Hon lagade **linsgryta**, falafel och grönsakslasagne. Hon lagade tillräckligt för hela familjen och ställde det på bordet bredvid köttet.
 
 Först rörde ingen hennes mat. Sedan tog lillebror Viktor lite lasagne. Han tyckte att den var god. Sedan tog mamma lite linsgryta. Hon sa ingenting, men hon tog en gång till.
 
@@ -47,7 +47,7 @@ Pappa nickade långsamt.
 
 – Den är god, sa han. Jag säger inte att den är bättre än skinka. Men den är god.
 
-Det var det **finaste** pappa hade sagt till henne på flera månader.
+Det var det finaste pappa hade sagt till henne på flera månader.
 
 Nu är Klara nitton. Hon är fortfarande vegetarian. Pappa jagar fortfarande. Mamma säljer fortfarande kött.
 
@@ -55,14 +55,14 @@ Men varje söndag äter familjen vegetariskt. Det var mammas idé.
 
 Och i mammas butik finns det numera en hylla med vegetariska produkter. Klara har hjälpt henne att välja ut dem.
 
-– Vi har **kompromissat**, säger mamma. Det gör man i en familj.
+– Vi har kompromissat, säger mamma. Det gör man i en familj.
 ---
-vegetarian = vegetarian
-sårad = hurt (feelings)
-finaste > fin = nicest
-kompromissat > kompromissa = compromise
 jägare = hunter
+köttbutik = butcher's
+vegetarian = vegetarian
 djurhållning = animal farming
+potatis = potato
+linsgryta = lentil stew
 revbensspjäll = spare ribs
 
 # 97
@@ -74,7 +74,7 @@ Tilde och Ines hade varit bästa vänner sedan de var fem. De bodde på samma ga
 
 När de var tolv kom Ines hem från skolan en dag och grät.
 
-– Vi ska **flytta**, sa hon. Till Kanada. Pappa har fått jobb i Vancouver.
+– Vi ska flytta, sa hon. Till Kanada. Pappa har fått jobb i Vancouver.
 
 Tilde förstod inte först. Kanada? Det var på andra sidan jorden.
 
@@ -84,7 +84,7 @@ Tilde förstod inte först. Kanada? Det var på andra sidan jorden.
 
 Det var fyra månader kvar.
 
-De försökte göra det bästa av tiden. De gjorde en lista med allt de ville göra tillsammans innan Ines flyttade. Bada i havet i Lomma. Sova i ett tält i trädgården. Äta glass varje dag i en vecka. Gå på Liseberg. Göra en film om sig själva.
+De försökte göra det bästa av tiden. De gjorde en lista med allt de ville göra tillsammans innan Ines flyttade. **Bada** i havet i Lomma. Sova i ett **tält** i trädgården. Äta glass varje dag i en vecka. Gå på Liseberg. Göra en film om sig själva.
 
 De gjorde allt på listan.
 
@@ -94,19 +94,19 @@ Sista kvällen sov Ines hos Tilde. De låg vakna hela natten och pratade. Om all
 
 – Jag lovar, sa Tilde.
 
-På morgonen stod Tilde på gatan och vinkade när Ines familj åkte iväg i en taxi. Hon vinkade tills bilen var borta. Sedan gick hon in och grät i tre timmar.
+På morgonen stod Tilde på gatan och vinkade när Ines familj åkte iväg i en **taxi**. Hon vinkade tills bilen var borta. Sedan gick hon in och grät i tre timmar.
 
 De första månaderna pratade de varje dag. På video. Det var svårt, för det var nio timmars **tidsskillnad**. När Tilde vaknade skulle Ines lägga sig. De fick prata på eftermiddagen i Sverige, som var morgon i Kanada.
 
-Ines berättade om sin nya skola. Om nya kompisar. Om berg och hav och björnar. Tilde berättade om sin klass. Om en ny tjej som hade börjat. Om vad som hände i Lund.
+Ines berättade om sin nya skola. Om nya kompisar. Om berg och hav och **björnar**. Tilde berättade om sin klass. Om en ny tjej som hade börjat. Om vad som hände i Lund.
 
-Efter ett halvår pratade de inte varje dag. Kanske två gånger i veckan. Efter ett år en gång i veckan.
+Efter ett **halvår** pratade de inte varje dag. Kanske två gånger i veckan. Efter ett år en gång i veckan.
 
-Tilde blev rädd. Höll de på att **glida isär**?
+Tilde blev rädd. Höll de på att glida isär?
 
 Hon pratade med sin mamma.
 
-– Det är **normalt**, sa mamma. Ni lever olika liv nu. Men det betyder inte att ni inte är vänner.
+– Det är normalt, sa mamma. Ni lever olika liv nu. Men det betyder inte att ni inte är vänner.
 
 – Men det känns som om vi försvinner från varandra.
 
@@ -124,10 +124,12 @@ Nu är de tjugo. Ines bor fortfarande i Kanada. Tilde bor i Lund. De pratar inte
 
 Och deras hemliga språk kan de fortfarande. Ingen annan i världen förstår det.
 ---
-flytta = move
+bada = swim, bathe
+tält = tent
+taxi = taxi
 tidsskillnad = time difference
-normalt > normal = normal
-glida isär = drift apart
+björnar > björn = bear
+halvår = half a year, six months
 vänskap = friendship
 
 # 98
@@ -143,17 +145,17 @@ I mars fick han ett brev från Migrationsverket. Han hade fått svenskt **medbor
 
 Han läste brevet flera gånger. Han var glad. Men han kände också något annat som han inte kunde förklara.
 
-I brevet fanns en inbjudan. Kommunen skulle ha en **medborgarskapsceremoni** på nationaldagen, den sjätte juni. Alla nya medborgare var välkomna.
+I brevet fanns en inbjudan. Kommunen skulle ha en **medborgarskapsceremoni** på **nationaldagen**, den sjätte juni. Alla nya medborgare var välkomna.
 
-Reza tvekade. Han tyckte inte om stora ceremonier. Och han var inte säker på hur han skulle känna sig. Var han svensk nu? Var han fortfarande afghan? Var han båda? Ingenting?
+Reza tvekade. Han tyckte inte om stora ceremonier. Och han var inte säker på hur han skulle känna sig. Var han svensk nu? Var han fortfarande **afghan**? Var han båda? Ingenting?
 
 – Gå, sa Elin. Jag följer med.
 
-Ceremonin var i stadshuset. Det var hundratals människor där. Nya medborgare från hela världen. Syrien, Somalia, Polen, Thailand, Chile, Eritrea. Familjer med barn, gamla människor, unga.
+Ceremonin var i **stadshuset**. Det var hundratals människor där. Nya medborgare från hela världen. Syrien, Somalia, Polen, Thailand, Chile, Eritrea. Familjer med barn, gamla människor, unga.
 
 Det fanns blomsterdekorationer och svenska flaggor överallt. En kör sjöng. Kommunens ordförande höll ett tal.
 
-Hon pratade om vad det betydde att vara svensk. Att det inte handlade om var man var född. Det handlade om att vara en del av ett samhälle. Om att ha **rättigheter** och **skyldigheter**. Om att få vara med och bestämma.
+Hon pratade om vad det betydde att vara svensk. Att det inte handlade om var man var född. Det handlade om att vara en del av ett samhälle. Om att ha rättigheter och skyldigheter. Om att få vara med och bestämma.
 
 – Ni är inte gäster här längre, sa hon. Ni är hemma.
 
@@ -179,34 +181,34 @@ På kvällen ringde han henne på video. Han visade diplomet.
 
 Reza tänkte länge.
 
-– Jag är **både och**, sa han. Jag är din son från Kabul. Och jag är en elektriker från Örebro. Det går att vara båda.
+– Jag är både och, sa han. Jag är din son från Kabul. Och jag är en elektriker från Örebro. Det går att vara båda.
 
 Hans mamma log. Det var första gången på länge han såg henne le.
 ---
+ensamkommande = unaccompanied (minor)
 elektriker = electrician
 medborgarskap = citizenship
 medborgarskapsceremoni = citizenship ceremony
-både och = both
-ensamkommande = unaccompanied (minor)
-rättigheter > rättighet = right
-skyldigheter > skyldighet = duty, obligation
+nationaldagen = National Day (6 June)
+afghan = Afghan (person)
+stadshuset > stadshus = city hall
 
 # 99
 title: Den andra chansen
 topic: Jobb
 context: Thirty-five-year-old Dennis has been in prison. Now he is out, and no one wants to hire him. Then a bakery owner gives him a chance.
 ---
-Dennis hade suttit i fängelse i tre år. Han hade gjort dumma saker när han var ung. Stöld, droger, dåliga vänner. Han var trettiofem nu. Han hade lärt sig mycket i fängelset. Han ville börja om.
+Dennis hade suttit i fängelse i tre år. Han hade gjort dumma saker när han var ung. **Stöld**, droger, dåliga vänner. Han var trettiofem nu. Han hade lärt sig mycket i fängelset. Han ville börja om.
 
-Men det var svårt. Han sökte jobb överallt. Lager, restauranger, städfirmor. Han fick nästan inga svar. Och när han fick en **intervju** frågade de alltid samma sak.
+Men det var svårt. Han sökte jobb överallt. **Lager**, restauranger, städfirmor. Han fick nästan inga svar. Och när han fick en intervju frågade de alltid samma sak.
 
 – Vad har du gjort de senaste tre åren?
 
 När han berättade blev det tyst. Sedan sa de att de skulle höra av sig. Det gjorde de aldrig.
 
-Han bodde i en liten lägenhet i Malmö. Han hade nästan inga pengar. Han hade inga vänner som inte var dåliga för honom. Han kände sig mer och mer **hopplös**.
+Han bodde i en liten lägenhet i Malmö. Han hade nästan inga pengar. Han hade inga vänner som inte var dåliga för honom. Han kände sig mer och mer hopplös.
 
-En dag gick han förbi ett litet bageri på Möllan. Det luktade nybakat bröd. I fönstret satt en lapp. Bageriet sökte en **bagarlärling**.
+En dag gick han förbi ett litet bageri på Möllan. Det **luktade** nybakat bröd. I fönstret satt en **lapp**. Bageriet sökte en **bagarlärling**.
 
 Han hade bakat bröd i fängelset. Det var det enda han hade tyckt om där. Det fanns ett bageri i fängelset, och han hade jobbat där i två år.
 
@@ -250,11 +252,12 @@ Förra året gick Agneta i pension. Hon frågade om Dennis ville ta över bageri
 
 Nu är det hans. Han har satt en ny lapp i fönstret.
 
-*Bagarlärling sökes. Alla förtjänar en andra **chans**.*
+*Bagarlärling sökes. Alla förtjänar en andra chans.*
 ---
-intervju = interview
-hopplös = hopeless
-chans = chance
+stöld = theft
+lager = stock, storeroom
+luktade > lukta = smell
+lapp = note, label
 bagarlärling = baker's apprentice
 surdegsbröd = sourdough bread
 gesällbrev = journeyman's certificate
@@ -266,17 +269,17 @@ context: As a writing exercise in her Swedish class, Leyla is asked to write a l
 ---
 *Uppgift: Skriv ett brev till dig själv. Till den du var den första dagen i Sverige. Vad vill du säga?*
 
-Leyla läste uppgiften på tavlan. Hon studerade svenska på högskolan nu. Hon skulle bli **lärare**. Hon tänkte länge. Sedan började hon skriva.
+Leyla läste uppgiften på **tavlan**. Hon studerade svenska på högskolan nu. Hon skulle bli lärare. Hon tänkte länge. Sedan började hon skriva.
 
 *Hej Leyla,*
 
-*Du sitter på ett flygplan. Du är nitton år gammal. Du har en resväska, ett telefonnummer till en kusin och en ordbok. Du är mycket rädd. Du tittar ut genom fönstret och ser bara moln.*
+*Du sitter på ett flygplan. Du är nitton år gammal. Du har en resväska, ett telefonnummer till en **kusin** och en ordbok. Du är mycket rädd. Du tittar ut genom fönstret och ser bara **moln**.*
 
 *Jag vill berätta några saker för dig.*
 
-*För det första: det kommer att vara kallt. Kallare än du kan föreställa dig. Du kommer att frysa hela den första vintern. Köp riktiga vantar. Inte de tunna som du har i väskan. Och lär dig ordet ”**lager-på-lager**”.*
+*För det första: det kommer att vara kallt. Kallare än du kan föreställa dig. Du kommer att **frysa** hela den första vintern. Köp riktiga vantar. Inte de **tunna** som du har i väskan. Och lär dig ordet ”**lager-på-lager**”.*
 
-*För det andra: språket kommer att vara svårt. Du kommer att gråta över en och ett. Du kommer att säga fel saker. En gång kommer du att säga ”jag är full” när du menar ”jag är mätt”, efter en middag hos grannen. Hela klassen kommer att skratta. Du kommer att vilja sjunka genom jorden. Men du kommer att överleva. Och det kommer att bli en rolig **historia**.*
+*För det andra: språket kommer att vara svårt. Du kommer att gråta över en och ett. Du kommer att säga fel saker. En gång kommer du att säga ”jag är full” när du menar ”jag är mätt”, efter en middag hos grannen. Hela klassen kommer att skratta. Du kommer att vilja sjunka genom jorden. Men du kommer att överleva. Och det kommer att bli en rolig historia.*
 
 *För det tredje: du kommer att vara ensam. Mycket ensam. Du kommer att sitta i ditt rum och lyssna på musik från hemma och gråta. Du kommer att undra om det var rätt att komma hit.*
 
@@ -284,7 +287,7 @@ Leyla läste uppgiften på tavlan. Hon studerade svenska på högskolan nu. Hon 
 
 *De kommer att bli din familj här.*
 
-*För det fjärde: du kommer att sakna hemma varje dag. Det går inte över. Men det kommer att bli lättare. Och en dag kommer du att märka att du har två hem. Inte ett. Det är inte en **förlust**. Det är en **rikedom**.*
+*För det fjärde: du kommer att sakna hemma varje dag. Det går inte över. Men det kommer att bli lättare. Och en dag kommer du att märka att du har två hem. Inte ett. Det är inte en förlust. Det är en **rikedom**.*
 
 *För det femte: du kommer att vara stark. Mycket starkare än du tror. Du kommer att lära dig ett nytt språk, gå i skolan igen, få jobb och börja på högskolan. Du kommer att klara allt som du är rädd för nu.*
 
@@ -302,14 +305,14 @@ Läraren samlade in breven. En vecka senare fick Leyla tillbaka sitt. Det fanns 
 
 Leyla har brevet i en ram på sin vägg nu.
 
-Och när hon får nya **elever** som är rädda och ensamma och nya i Sverige, ger hon dem samma uppgift.
+Och när hon får nya elever som är rädda och ensamma och nya i Sverige, ger hon dem samma uppgift.
 
-De flesta gråter när de skriver. Alla blir lite **starkare**.
+De flesta gråter när de skriver. Alla blir lite starkare.
 ---
-lärare = teacher
-historia = story
-rikedom = richness, wealth
-elever > elev = student, pupil
-starkare > stark = stronger
-förlust = loss
+tavlan > tavla = painting, picture
+kusin = cousin
+moln = cloud
+frysa = freeze
+tunna > tunn = thin
 lager-på-lager = layering (clothes)
+rikedom = richness, wealth

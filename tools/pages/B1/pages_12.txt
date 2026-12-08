@@ -3,13 +3,13 @@ title: Provfilmningen
 topic: Kultur
 context: Amateur cook Hassan applies to a TV cooking show as a joke. He gets called in for a screen test.
 ---
-Hassan lagade mat varje dag. Han hade lärt sig av sin mamma i Bagdad, och sedan hade han lärt sig svensk mat av sin svärmor i Västerås. Han gjorde de bästa köttbullarna i hela släkten. Och den bästa biryanin.
+Hassan lagade mat varje dag. Han hade lärt sig av sin mamma i Bagdad, och sedan hade han lärt sig svensk mat av sin **svärmor** i Västerås. Han gjorde de bästa köttbullarna i hela släkten. Och den bästa **biryanin**.
 
-Hans dotter Leila tittade på ett matlagningsprogram på tv. Det hette ”Sveriges bästa hemmakock”. **Amatörer** tävlade mot varandra i ett stort kök.
+Hans dotter Leila tittade på ett **matlagningsprogram** på tv. Det hette ”Sveriges bästa **hemmakock**”. Amatörer tävlade mot varandra i ett stort kök.
 
 – Pappa, sa hon. Du borde vara med.
 
-– Absolut inte, sa Hassan. Jag är femtiotvå. Jag är **busschaufför**.
+– Absolut inte, sa Hassan. Jag är femtiotvå. Jag är busschaufför.
 
 Leila sa ingenting. Men samma kväll fyllde hon i en ansökan på programmets hemsida. Med hans namn. Hon skickade en bild på hans biryani och en video där han lagade köttbullar och pratade om sin mamma.
 
@@ -23,13 +23,13 @@ Han ville säga nej. Men hans fru Karin sa:
 
 – Du har lagat mat för oss i tjugofem år. Nu kan du laga mat för hela Sverige.
 
-Provfilmningen var i Stockholm. Det var ett stort kök med kameror och starka lampor. Det fanns tre **domare**. En berömd kock, en **matskribent** och en kvinna som hade en restaurang i Göteborg.
+Provfilmningen var i Stockholm. Det var ett stort kök med kameror och starka lampor. Det fanns tre domare. En berömd kock, en **matskribent** och en kvinna som hade en restaurang i Göteborg.
 
 – Laga något som betyder något för dig, sa den berömda kocken.
 
 Hassan var så nervös att hans händer skakade. Han tappade en kastrull. Han glömde saltet. Kamerorna filmade allt.
 
-Sedan började han laga **dolma**. Fyllda vinblad med ris, lamm och kryddor. Det var hans mammas recept. Hon hade lärt honom när han var åtta år.
+Sedan började han laga dolma. Fyllda **vinblad** med ris, lamm och kryddor. Det var hans mammas recept. Hon hade lärt honom när han var åtta år.
 
 När han började rulla vinbladen slutade händerna att skaka. Han glömde kamerorna. Han var i sin mammas kök i Bagdad igen.
 
@@ -39,7 +39,7 @@ När han serverade dolman var det tyst i köket. Domarna smakade.
 
 Kvinnan från Göteborg torkade sina ögon.
 
-– Det här, sa hon, är inte bara mat. Det är en **berättelse**.
+– Det här, sa hon, är inte bara mat. Det är en berättelse.
 
 Hassan kom med i programmet. Han vann inte. Han kom på tredje plats. Men han blev publikens favorit.
 
@@ -53,20 +53,20 @@ Han tystnar en stund.
 
 – Och sedan hade hon sagt att jag använde för lite citron.
 ---
-busschaufför = bus driver
+svärmor = mother-in-law
+biryanin > biryani = biryani (rice dish)
+matlagningsprogram = cookery programme
+hemmakock = home cook
 provfilmning = screen test
-dolma = dolma (stuffed vine leaves)
-berättelse = story
-amatörer > amatör = amateur
-domare = judge
 matskribent = food writer
+vinblad = vine leaf
 
 # 62
 title: Hundpromenaden
 topic: Djur
 context: Since getting a dog, shy Erik has met more people in three months than in three years. His dog seems to pick his friends for him.
 ---
-Erik hade bott i Linköping i tre år. Han jobbade hemifrån som **översättare**. Han var **blyg**. Han hade nästan inga vänner i stan. Han pratade mest med sina kunder via mejl.
+Erik hade bott i Linköping i tre år. Han jobbade hemifrån som översättare. Han var blyg. Han hade nästan inga vänner i stan. Han pratade mest med sina kunder via mejl.
 
 Hans syster tyckte att han var för ensam.
 
@@ -76,15 +76,15 @@ Erik skaffade en hund. En svart labrador som hette Doris. Hon var två år och �
 
 Han hade tänkt gå korta promenader runt **kvarteret**. Men Doris hade andra planer.
 
-Första veckan drog hon honom fram till en äldre man på en parkbänk. Mannen hade en påse med bröd. Doris satte sig framför honom och tittade på honom med stora ögon.
+Första veckan drog hon honom fram till en äldre man på en parkbänk. Mannen hade en **påse** med bröd. Doris satte sig framför honom och tittade på honom med stora ögon.
 
 – Hon vill nog ha bröd, sa mannen och skrattade.
 
-– Förlåt, sa Erik. Hon är lite **påträngande**.
+– **Förlåt**, sa Erik. Hon är lite **påträngande**.
 
-Mannen hette Göran. Han var åttio och hade haft labradorer i hela sitt liv. Han satt på samma bänk varje morgon. Erik satte sig bredvid honom. De pratade i en halvtimme.
+Mannen hette Göran. Han var åttio och hade haft labradorer i hela sitt liv. Han satt på samma bänk varje morgon. Erik satte sig bredvid honom. De pratade i en **halvtimme**.
 
-Andra veckan drog Doris honom till en ung kvinna som satt i gräset med en bok. Doris lade sig bredvid henne och lade huvudet i hennes knä.
+Andra veckan drog Doris honom till en ung kvinna som satt i **gräset** med en bok. Doris lade sig bredvid henne och lade huvudet i hennes knä.
 
 – Förlåt, sa Erik igen.
 
@@ -100,11 +100,11 @@ Han var fortfarande blyg. Men det var lättare nu. Han behövde inte veta vad ha
 
 – Hon väljer mina vänner, sa han till sin syster. Jag har ingenting att säga till om.
 
-– Hon har bra **smak**, sa systern.
+– Hon har bra smak, sa systern.
 
 Sara och Erik började träffas oftare. Inte bara på onsdagar. De gick på bio. De lagade middag tillsammans.
 
-En kväll i oktober satt de på hans soffa med Doris mellan sig.
+En kväll i oktober satt de på hans **soffa** med Doris mellan sig.
 
 – Vet du, sa Sara. Jag gick inte bara med på promenaderna för att jag saknade min hund.
 
@@ -114,15 +114,15 @@ Doris visste. Hon flyttade sig. Hon lade sig på golvet och lämnade en tom plat
 
 Erik och Sara tittade på varandra. Sedan skrattade de båda och flyttade närmare varandra.
 
-Doris suckade nöjt på golvet. **Uppdraget** var **slutfört**.
+Doris suckade nöjt på golvet. Uppdraget var slutfört.
 ---
-blyg = shy
-påträngande = pushy, intrusive
-smak = taste
-uppdraget > uppdrag = mission, task
-översättare = translator
 kvarteret > kvarter = block, neighbourhood
-slutfört > slutförd = completed
+påse = bag
+Förlåt > förlåta = forgive
+påträngande = pushy, intrusive
+halvtimme = half-hour, half an hour
+gräset > gräs = grass
+soffa = sofa
 
 # 63
 title: Utvecklingssamtalet
@@ -141,15 +141,15 @@ Mikael tittade på henne.
 
 – Vilka texter?
 
-Anneli tog fram en **mapp**. Den var full av papper.
+Anneli tog fram en mapp. Den var full av papper.
 
-– Oliver skriver, sa hon. **Noveller**. **Dikter**. Han har skrivit mer än någon annan i klassen i år. Och det är bra. Det är verkligen bra.
+– Oliver skriver, sa hon. **Noveller**. Dikter. Han har skrivit mer än någon annan i klassen i år. Och det är bra. Det är verkligen bra.
 
 Mikael tittade på sin son. Oliver var röd i ansiktet.
 
 – Du skriver? sa Mikael.
 
-Oliver ryckte på axlarna.
+Oliver ryckte på **axlarna**.
 
 Anneli gav Mikael en text. Den hette ”Pappa i bilen”. Han läste den medan de satt där.
 
@@ -161,7 +161,7 @@ Mikael läste den två gånger. Han kunde inte säga något. Han kom ihåg lörd
 
 – Han har **talang**, sa Anneli. Jag tycker att han ska söka till en skrivarlinje på gymnasiet. Och det finns en tävling för unga författare i vår. Jag tycker att han ska skicka in något.
 
-Resten av samtalet handlade om matte och engelska. Mikael hörde knappt.
+Resten av samtalet handlade om **matte** och engelska. Mikael hörde knappt.
 
 I bilen hem var det tyst. Som vanligt. Mikael hade satt på musik. Olivers favoritband.
 
@@ -173,31 +173,32 @@ Oliver tittade ut genom fönstret.
 
 – Jag trodde inte att du skulle tycka att det var viktigt, sa han.
 
-Mikael kände något hugga i bröstet.
+Mikael kände något **hugga** i **bröstet**.
 
 – Det är det viktigaste jag har hört i år, sa han.
 
 Oliver tittade på honom. Han log lite.
 
-Den kvällen satt de vid köksbordet och Oliver läste högt ur sina texter. Mikael lyssnade. Han **frågade** saker. Han skrattade på de roliga ställena. Han grät nästan på de sorgliga.
+Den kvällen satt de vid köksbordet och Oliver läste högt ur sina texter. Mikael lyssnade. Han frågade saker. Han skrattade på de roliga ställena. Han grät nästan på de sorgliga.
 
 Oliver skickade in en novell till tävlingen. Han kom på andra plats.
 
 Novellen hette ”Pappa i bilen”.
 ---
 utvecklingssamtalet > utvecklingssamtal = progress review meeting (parent-teacher-student)
-talang = talent
-frågade > fråga = ask
 noveller > novell = short story
-dikter > dikt = poem
-mapp = folder
+axlarna > axel = shoulder
+talang = talent
+matte = maths
+hugga = chop
+bröstet > bröst = chest, breast
 
 # 64
 title: Lånet
 topic: Vardag
 context: Jesper lends his best friend 20,000 kronor. Months pass. The money doesn't come back, and neither does the friendship, it seems.
 ---
-Jesper och Kalle hade varit bästa vänner sedan lågstadiet. De hade spelat fotboll tillsammans, gått i samma klass och åkt på tågluff tillsammans. Kalle hade varit **best man** på Jespers bröllop.
+Jesper och Kalle hade varit bästa vänner sedan lågstadiet. De hade spelat fotboll tillsammans, gått i samma klass och åkt på tågluff tillsammans. Kalle hade varit best man på Jespers **bröllop**.
 
 En kväll i mars ringde Kalle.
 
@@ -207,19 +208,19 @@ Jesper blev förvånad. Det var mycket pengar.
 
 – Vad har hänt?
 
-Kalle berättade. Han hade förlorat jobbet i december. Han hade **skulder**. Han kunde inte betala hyran. Han var rädd att bli **vräkt**.
+Kalle berättade. Han hade förlorat jobbet i december. Han hade skulder. Han kunde inte betala **hyran**. Han var rädd att bli **vräkt**.
 
 – Jag betalar tillbaka i juni, sa han. Jag lovar. Jag har fått ett nytt jobb som börjar i maj.
 
 Jesper pratade med sin fru Anna. Hon var tveksam.
 
-– Pengar och vänskap är en dålig **kombination**, sa hon.
+– Pengar och **vänskap** är en dålig kombination, sa hon.
 
 Men Jesper kunde inte säga nej till Kalle. Han förde över pengarna samma kväll.
 
 Juni kom. Kalle sa ingenting om pengarna. Juli kom. Inget.
 
-Jesper skickade ett försiktigt sms i augusti. *Hur går det med jobbet? Kan du börja betala tillbaka?*
+Jesper skickade ett **försiktigt** sms i augusti. *Hur går det med jobbet? Kan du börja betala tillbaka?*
 
 Kalle svarade inte på två dagar. Sedan: *Snart. Det har varit lite **rörigt**.*
 
@@ -241,7 +242,7 @@ De satte sig i köket. Kalle berättade allt. Det nya jobbet hade inte blivit av
 
 – Jag trodde att du hatade mig, sa Kalle.
 
-– Jag trodde att du **struntade** i mig, sa Jesper.
+– Jag trodde att du struntade i mig, sa Jesper.
 
 De satt tysta en stund.
 
@@ -257,13 +258,13 @@ Förra fredagen bjöd han Jesper på middag.
 
 – Det här räknas inte som **avbetalning**, sa han. Det här är för att jag är glad att du ringde på.
 ---
-best man = best man
-kombination = combination
-avbetalning = (repayment) instalment
-skulder > skuld = debt
+bröllop = wedding
+hyran > hyra = rent
 vräkt > vräka = evict
+vänskap = friendship
+försiktigt > försiktig = careful
 rörigt > rörig = messy, chaotic
-struntade > strunta i = not care about, ignore
+avbetalning = (repayment) instalment
 
 # 65
 title: Pappa på sjukhuset
@@ -272,7 +273,7 @@ context: Workaholic Johanna hasn't had a real conversation with her father in ye
 ---
 Johanna jobbade som advokat i Stockholm. Hon jobbade sextio timmar i veckan. Hon ringde sina föräldrar i Sundsvall kanske en gång i månaden. Samtalen var korta. Hur mår du? Bra. Hur är vädret? Kallt. Hej då.
 
-Hennes pappa Lars var sjuttiotvå. Han hade varit lärare i hela sitt liv. Han var tyst och lugn och pratade mest om fåglar och fiske. De hade aldrig haft så mycket att säga till varandra.
+Hennes pappa Lars var sjuttiotvå. Han hade varit lärare i hela sitt liv. Han var tyst och lugn och pratade mest om fåglar och **fiske**. De hade aldrig haft så mycket att säga till varandra.
 
 En tisdag i november ringde hennes mamma. Klockan var sju på morgonen.
 
@@ -298,17 +299,17 @@ Pappa berättade om sin egen pappa, som hade jobbat i **sågverket** och aldrig 
 
 Johanna grät. Hon hade aldrig hört honom säga det.
 
-Hon berättade om sitt jobb. Om hur trött hon var. Om att hon ibland undrade om det var **värt** det.
+Hon berättade om sitt jobb. Om hur trött hon var. Om att hon ibland undrade om det var värt det.
 
 Pappa lyssnade. Han gav inga råd. Han bara lyssnade.
 
-Sista dagen gav han henne en bok. Det var en gammal fågelbok med hans anteckningar i marginalen.
+Sista dagen gav han henne en bok. Det var en gammal fågelbok med hans **anteckningar** i **marginalen**.
 
 – Jag har alltid velat visa dig fåglarna, sa han. Du var aldrig intresserad när du var liten.
 
 – Jag är intresserad nu, sa Johanna.
 
-I maj, när pappa var frisk, åkte hon till Sundsvall igen. De gick ut i skogen tidigt en morgon med **kikare**. Pappa visade henne en **trana**. En hackspett. En gök. Han visste namnet på varje fågel och varje sång.
+I maj, när pappa var frisk, åkte hon till Sundsvall igen. De gick ut i skogen tidigt en morgon med **kikare**. Pappa visade henne en trana. En hackspett. En gök. Han visste namnet på varje fågel och varje sång.
 
 Hon förstod inte hur mycket hon hade missat.
 
@@ -316,12 +317,12 @@ Nu ringer Johanna sin pappa varje söndag. Samtalen är långa. Ibland pratar de
 
 Hon har börjat jobba mindre. Inte mycket mindre. Men lite.
 
-– Ibland behöver man en **väckarklocka**, säger hon till sina kollegor. Min var en hjärtinfarkt. Fast det var inte ens min.
+– Ibland behöver man en väckarklocka, säger hon till sina kollegor. Min var en hjärtinfarkt. Fast det var inte ens min.
 ---
+fiske = fishing
 hjärtinfarkt = heart attack
-värt > värd = worth
-trana = crane (bird)
-väckarklocka = alarm clock; wake-up call
 slangar > slang = tube
-kikare = binoculars
 sågverket > sågverk = sawmill
+anteckningar > anteckning = note
+marginalen > marginal = margin
+kikare = binoculars

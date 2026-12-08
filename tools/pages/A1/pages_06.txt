@@ -3,17 +3,17 @@ title: Flytten
 topic: Vardag
 context: Anna and Mikael move to a new flat in Norrköping. They have many boxes and a very big sofa.
 ---
-I dag **flyttar** Anna och Mikael. De har bott i en liten etta i fyra år. Nu ska de bo i en trea. Den har tre rum och en balkong.
+I dag **flyttar** Anna och Mikael. De har bott i en liten etta i fyra år. Nu ska de bo i en trea. Den har tre **rum** och en balkong.
 
-De har packat i en vecka. Det finns trettio **kartonger** i hallen. På varje kartong står det vad som finns i den. *Kök. Böcker. Kläder. Badrum.*
+De har packat i en vecka. Det finns trettio kartonger i hallen. På varje kartong står det vad som finns i den. *Kök. **Böcker**. **Kläder**. Badrum.*
 
 Klockan nio kommer deras vänner. Jonas, Sara och Ali. De ska hjälpa till. Mikael har hyrt en stor bil.
 
-De bär kartonger. De bär sängen. De bär bordet och stolarna. Det går bra.
+De **bär** kartonger. De bär sängen. De bär bordet och stolarna. Det går bra.
 
-Sedan ska de bära **soffan**. Den är stor och tung. De bär den ner för trappan. Det tar lång tid.
+Sedan ska de bära soffan. Den är stor och tung. De bär den ner för trappan. Det tar lång tid.
 
-I den nya lägenheten bor de på tredje våningen. Det finns ingen **hiss**.
+I den nya lägenheten bor de på tredje våningen. Det finns ingen hiss.
 
 De bär soffan upp för trappan. Ett steg i taget. Alla svettas. Jonas säger fula ord. Sara skrattar.
 
@@ -32,9 +32,10 @@ Anna beställer pizza till alla.
 – Nästa gång ni flyttar, säger Jonas, köper ni en mindre soffa.
 ---
 flyttar > flytta = move (house)
-kartonger > kartong = (cardboard) box
-soffan > soffa = sofa
-hiss = lift, elevator
+rum = room
+Böcker > bok = book
+kläder = clothes
+bär > bära = carry, wear
 bäst = best
 
 # 52
@@ -42,7 +43,7 @@ title: Kaffe eller te?
 topic: Kärlek
 context: Pelle loves coffee. His new girlfriend Lin loves tea. Every morning they disagree.
 ---
-Pelle älskar **kaffe**. Han dricker fem koppar om dagen. Starkt och svart. Utan socker.
+Pelle **älskar** kaffe. Han dricker fem koppar om dagen. Starkt och **svart**. Utan socker.
 
 Hans nya flickvän Lin älskar **te**. Grönt te, svart te, te med mynta. Hon tycker att kaffe smakar bränt.
 
@@ -56,19 +57,19 @@ Varje morgon är det samma sak.
 
 – Kaffe är **godare**.
 
-– Te är **nyttigare**.
+– Te är nyttigare.
 
 De skrattar. Men det är lite sant också. De tycker olika.
 
-Pelle har en stor kaffebryggare i köket. Lin har inte en vattenkokare. Hon kokar vatten i en kastrull varje morgon. Det tar lång tid.
+Pelle har en stor kaffebryggare i köket. Lin har inte en **vattenkokare**. Hon kokar vatten i en kastrull varje morgon. Det tar lång tid.
 
-En lördag är det Lins födelsedag. Pelle ger henne ett paket. Det är en ny **vattenkokare**. Den är röd och fin.
+En lördag är det Lins födelsedag. Pelle ger henne ett paket. Det är en ny vattenkokare. Den är röd och fin.
 
 – Nu kan du göra te snabbt, säger han.
 
 Lin blir glad. Hon ger honom en kram.
 
-På Pelles födelsedag ger Lin honom ett paket. Han öppnar det. Det är en **burk** med kaffe. Det dyraste kaffet från affären.
+På Pelles födelsedag ger Lin honom ett paket. Han öppnar det. Det är en burk med kaffe. Det dyraste kaffet från affären.
 
 – Men du tycker inte om kaffe! säger Pelle.
 
@@ -78,12 +79,11 @@ Nu står kaffebryggaren och vattenkokaren bredvid varandra i köket. Varje morgo
 
 Ibland smakar Lin lite på hans kaffe. Hon gör en **grimas**. Det gör Pelle glad.
 ---
-kaffe = coffee
+älskar > älska = love
+svart = black
 te = tea
 godare > god = tastier
-nyttigare > nyttig = healthier
 vattenkokare = kettle
-burk = tin, jar
 grimas = grimace, face
 
 # 53
@@ -91,9 +91,9 @@ title: Fel namn
 topic: Humor
 context: For six months, Hassan's new colleague has called him "Hasse". Hassan is too polite to say anything.
 ---
-Hassan jobbar på ett lager i Borås. Han har jobbat där i ett år.
+**Hassan** **jobbar** på ett lager i Borås. Han har jobbat där i ett år.
 
-För sex månader sedan kom en ny **kollega**. Han heter Göran. Han är trevlig och pratar mycket.
+För sex månader sedan kom en ny kollega. Han heter Göran. Han är trevlig och pratar mycket.
 
 Första dagen säger Göran:
 
@@ -103,7 +103,7 @@ Första dagen säger Göran:
 
 – Hasse! säger Göran. Välkommen, Hasse!
 
-Hassan säger ingenting. Det var första dagen. Han vill inte vara **otrevlig**.
+Hassan säger ingenting. Det var första dagen. Han vill inte vara otrevlig.
 
 Nästa dag säger Göran:
 
@@ -115,11 +115,11 @@ Det fortsätter. En vecka. En månad. Sex månader. Alla dagar säger Göran Has
 
 Andra kollegor börjar också säga Hasse. Även chefen.
 
-En dag är det fest på jobbet. Göran håller ett litet tal.
+En dag är det fest på **jobbet**. Göran håller ett litet tal.
 
 – Och vi vill tacka Hasse, säger han. Han jobbar alltid så bra!
 
-Alla applåderar. Hassans fru Leila är också på festen. Hon tittar på honom.
+Alla applåderar. Hassans **fru** Leila är också på festen. Hon tittar på honom.
 
 – Hasse? viskar hon.
 
@@ -131,7 +131,7 @@ Efter festen går Leila fram till Göran.
 
 – Hassans? säger Göran.
 
-– Ja. Han heter **Hassan**.
+– Ja. Han heter Hassan.
 
 Göran blir alldeles röd i ansiktet. Han tittar på Hassan.
 
@@ -143,10 +143,11 @@ Hassan rycker på axlarna.
 
 Nu säger alla Hassan på jobbet. Utom Göran. Han säger fortfarande Hasse. Men nu frågar han först.
 ---
-kollega = colleague
-otrevlig = rude, unpleasant
-sent = late
 Hassan = Hassan (a name)
+jobbar > jobba = work
+sent = late
+jobbet > jobb = job
+fru = wife
 trevligt > trevlig = nice, pleasant
 
 # 54
@@ -156,13 +157,13 @@ context: Sixteen-year-old Nora has a summer job at a nursing home. Today she get
 ---
 Nora är sexton år. Hon har ett **sommarjobb** på ett äldreboende i Västerås. Hon hjälper de gamla. Hon serverar kaffe, går på promenader med dem och läser tidningen högt.
 
-Hon har jobbat i fyra veckor. I dag är det den tjugofemte. I dag får hon sin första **lön**.
+Hon har **jobbat** i fyra veckor. I dag är det den tjugofemte. I dag får hon sin första **lön**.
 
-Hon tittar på telefonen på morgonen. Banken har skickat ett meddelande. Det har kommit pengar på hennes konto.
+Hon tittar på telefonen på morgonen. Banken har skickat ett meddelande. Det har kommit **pengar** på hennes konto.
 
 Elvatusen kronor.
 
-Nora har aldrig haft så mycket pengar. Hon tänker på allt hon kan köpa. Nya skor. En ny telefon. Kläder. Biljetter till en konsert.
+Nora har aldrig haft så mycket pengar. Hon tänker på allt hon kan **köpa**. Nya skor. En ny telefon. Kläder. Biljetter till en konsert.
 
 På jobbet frågar hon en gammal dam som heter Margit:
 
@@ -170,7 +171,7 @@ På jobbet frågar hon en gammal dam som heter Margit:
 
 Margit tänker. Hon är nittio år.
 
-– Jag köpte en **klänning** till min mamma, säger hon. Hon hade aldrig en fin klänning. Hon blev så glad.
+– Jag köpte en klänning till min mamma, säger hon. Hon hade aldrig en fin klänning. Hon blev så glad.
 
 Nora tänker på det hela dagen.
 
@@ -188,13 +189,14 @@ Mamma öppnar paketet. Hon blir tyst. Sedan kramar hon Nora länge.
 
 Nästa dag berättar Nora för Margit.
 
-– Bra, säger Margit och **nickar**. Resten får du köpa skor för.
+– Bra, säger Margit och nickar. Resten får du köpa skor för.
 ---
 sommarjobb = summer job
+jobbat > jobba = work
 lön = salary, pay
-klänning = dress
+pengar > peng = coin (pengar = money)
+köpa = buy
 halsduk = scarf
-nickar > nicka = nod
 
 # 55
 title: Skolan börjar
@@ -203,7 +205,7 @@ context: Today is Elias's first day at school. He is six years old and very exci
 ---
 Det är augusti. I dag börjar Elias i **skolan**. Han är sex år.
 
-Han vaknar klockan sex. Han har redan på sig sina nya kläder. Han har en ny **ryggsäck**. Den är röd och har en raket på sig.
+Han vaknar **klockan** sex. Han har redan på sig sina nya kläder. Han har en ny ryggsäck. Den är röd och har en raket på sig.
 
 – Mamma, kom! säger han. Vi måste gå!
 
@@ -211,11 +213,11 @@ Han vaknar klockan sex. Han har redan på sig sina nya kläder. Han har en ny **
 
 Elias äter frukost snabbt. Sedan sitter han i hallen och väntar. Med ryggsäcken på ryggen.
 
-Mamma är **nervös**. Hon dricker tre koppar kaffe. Tänk om Elias inte hittar toaletten? Tänk om han inte får några kompisar? Tänk om han gråter?
+Mamma är nervös. Hon dricker tre koppar kaffe. Tänk om Elias inte hittar toaletten? Tänk om han inte får några kompisar? Tänk om han gråter?
 
 Klockan halv åtta går de. Skolan ligger nära.
 
-På skolgården finns många barn och föräldrar. Några barn gråter. Några föräldrar gråter.
+På skolgården finns många barn och **föräldrar**. Några barn gråter. Några föräldrar gråter.
 
 **Läraren** heter Hanna. Hon är ung och glad.
 
@@ -223,11 +225,11 @@ På skolgården finns många barn och föräldrar. Några barn gråter. Några f
 
 Elias sätter sig vid ett bord. Bredvid honom sitter en flicka med två flätor.
 
-– Jag heter Alice, säger hon. Jag har en hund.
+– Jag heter Alice, säger hon. Jag har en **hund**.
 
 – Jag har en katt, säger Elias.
 
-De börjar prata. Om djur, om **raketer**, om glass.
+De börjar prata. Om djur, om raketer, om glass.
 
 Mamma står vid dörren. Hon vinkar. Elias ser henne inte. Han pratar med Alice.
 
@@ -242,10 +244,10 @@ Klockan två hämtar hon Elias.
 – **Kul**, säger Elias. Alice har en hund. Kan vi skaffa en hund?
 ---
 skolan > skola = school
-ryggsäck = backpack, rucksack
-nervös = nervous
+klockan > klocka = clock, watch (klockan sju = at seven o'clock)
+föräldrar > förälder = parent
 läraren > lärare = teacher
-raketer > raket = rocket
+hund = dog
 kul = fun
 
 # 56
@@ -253,9 +255,9 @@ title: Hösten
 topic: Säsonger
 context: Lucía from Mexico loves the Swedish autumn. Her Swedish friend Karin doesn't understand why.
 ---
-Lucía kommer från Mexiko. Hon har bott i Sverige i ett år. Hon studerar i Uppsala.
+Lucía kommer från Mexiko. Hon har bott i Sverige i ett år. Hon **studerar** i Uppsala.
 
-Nu är det oktober. Det är **höst**.
+Nu är det **oktober**. Det är **höst**.
 
 Svenskarna klagar. Det blir mörkt tidigt. Det regnar. Det blåser. Det är kallt. Sommaren är slut.
 
@@ -265,7 +267,7 @@ Men Lucía älskar hösten.
 
 – Titta! säger Lucía.
 
-Hon pekar på träden. **Löven** är gula, orange och röda. De lyser i solen. Det ser ut som eld.
+Hon pekar på träden. Löven är gula, orange och röda. De lyser i solen. Det ser ut som eld.
 
 – I Mexiko har vi inte det här, säger Lucía. Träden är gröna hela året.
 
@@ -273,7 +275,7 @@ De går i parken. Löven ligger på marken. Det prasslar när de går. Lucía sp
 
 Hon tycker om mörkret också. Alla tänder **ljus** i fönstren. Det ser mysigt ut. Folk dricker te och sitter under filtar.
 
-Hon tycker om **svamp**. I Mexiko köper man svamp i affären. Här plockar man i skogen. Karins pappa har lärt henne.
+Hon tycker om svamp. I Mexiko köper man svamp i affären. Här plockar man i skogen. Karins pappa har lärt henne.
 
 Hon tycker om regnet. Det låter fint på taket på natten.
 
@@ -291,11 +293,11 @@ Karin tänker länge.
 
 – Nej, säger hon. Regnet är bara regn.
 ---
+studerar > studera = study
+oktober = October
 höst = autumn
 deprimerande = depressing
-löven > löv = leaf
 ljus = candle; light
-svamp = mushroom
 vackra > vacker = beautiful
 
 # 57
@@ -357,11 +359,11 @@ title: Kanelbullens dag
 topic: Mat
 context: On 4 October, Sweden celebrates Cinnamon Bun Day. Two flatmates in Umeå decide to bake their own.
 ---
-Den fjärde oktober är det **Kanelbullens dag** i Sverige. Alla äter kanelbullar. I affärerna, på kaféerna, på jobbet.
+Den fjärde **oktober** är det Kanelbullens dag i Sverige. Alla **äter** kanelbullar. I affärerna, på kaféerna, på **jobbet**.
 
-Oskar och Jakob bor i samma lägenhet i Umeå. De är studenter.
+Oskar och Jakob bor i samma lägenhet i Umeå. De är **studenter**.
 
-– Vi bakar egna kanelbullar i år, säger Oskar.
+– Vi bakar **egna** kanelbullar i år, säger Oskar.
 
 – Kan du baka? frågar Jakob.
 
@@ -369,9 +371,9 @@ Oskar och Jakob bor i samma lägenhet i Umeå. De är studenter.
 
 – Nej.
 
-De hittar ett **recept** på nätet. Det ser lätt ut. Mjöl, smör, mjölk, socker, jäst och kanel.
+De hittar ett recept på **nätet**. Det ser lätt ut. Mjöl, smör, mjölk, socker, jäst och kanel.
 
-De köper allt. De blandar. De knådar **degen**. Den är kladdig. Jakob har deg i håret.
+De köper allt. De blandar. De knådar degen. Den är kladdig. Jakob har deg i håret.
 
 Degen ska jäsa i en timme. De spelar tv-spel under tiden.
 
@@ -381,7 +383,7 @@ Sedan kavlar de ut degen. De breder smör, socker och kanel på den. De rullar i
 
 Det är sant. Några är stora. Några är små. En ser ut som en sko.
 
-De bakar dem i **ugnen**. Hela lägenheten luktar kanel. Grannen knackar på.
+De bakar dem i ugnen. Hela lägenheten luktar kanel. Grannen knackar på.
 
 – Vad gör ni? Det luktar fantastiskt!
 
@@ -395,25 +397,25 @@ De smakar.
 
 – Mmm, säger Oskar.
 
-De är inte **perfekta**. Men de är goda. De äter sju var. De ger tre till grannen.
+De är inte perfekta. Men de är goda. De äter sju var. De ger tre till grannen.
 
-– Nästa år, säger Jakob med munnen full, bakar vi **dubbelt** så många.
+– Nästa år, säger Jakob med munnen full, bakar vi dubbelt så många.
 ---
-Kanelbullens dag = Cinnamon Bun Day (4 October)
-recept = recipe
-degen > deg = dough
-ugnen > ugn = oven
-perfekta > perfekt = perfect
-dubbelt = double, twice
+oktober = October
+äter > äta = eat
+jobbet > jobb = job
+studenter > student = student
+egna > egen = own
+nätet > nät = net; the internet
 
 # 59
 title: Pizzan
 topic: Mat
 context: Elsa orders a pizza on the phone for the first time in Swedish. She gets something unexpected.
 ---
-Elsa kommer från Ukraina. Hon har bott i Sverige i sex månader. I kväll är hon trött. Hon vill inte laga mat. Hon vill **beställa** pizza.
+Elsa kommer från Ukraina. Hon har bott i Sverige i sex månader. I kväll är hon **trött**. Hon vill inte laga mat. Hon vill beställa pizza.
 
-Hon ringer till en pizzeria. Hon har övat. Hon vet vad hon ska säga.
+Hon ringer till en **pizzeria**. Hon har övat. Hon vet vad hon ska säga.
 
 – Hej, säger en man. Pizzeria Napoli.
 
@@ -433,7 +435,7 @@ Elsa tittar på menyn. Det finns sextio pizzor. Alla har konstiga namn. Hawaii. 
 
 – Ja.
 
-– Vill du ha något att dricka?
+– Vill du ha något att **dricka**?
 
 – Ja.
 
@@ -455,9 +457,11 @@ Hemma äter hon pizza och pizzasallad. Pizzasalladen är **konstig**. Men god. H
 
 Nästa gång säger hon nej. Ibland.
 ---
-beställa = order
+trött = tired
+pizzeria = pizzeria
 pizzasallad = pizza salad (cabbage salad served with pizza)
 extra = extra
+dricka = drink
 konstig = strange, weird
 
 # 60
@@ -465,15 +469,15 @@ title: Gymmet
 topic: Hälsa
 context: Lars is fifty. His doctor says he must exercise more. He goes to a gym for the first time in his life.
 ---
-Lars är femtio år. Han jobbar på ett kontor. Han sitter hela dagen. På kvällen sitter han i soffan.
+Lars är femtio år. Han **jobbar** på ett kontor. Han sitter hela dagen. På kvällen sitter han i soffan.
 
 Hos doktorn får han ett **råd**.
 
 – Du måste röra på dig, säger doktorn. Tre gånger i veckan.
 
-Lars köper ett **kort** på ett gym. Han köper nya träningskläder. Han känner sig lite dum.
+Lars **köper** ett **kort** på ett gym. Han köper nya träningskläder. Han känner sig lite dum.
 
-Första gången är han mycket nervös. Gymmet är stort. Det finns maskiner överallt. Det finns spegelväggar. Unga människor lyfter tunga vikter. De har hörlurar och muskler.
+Första gången är han mycket nervös. Gymmet är stort. Det finns maskiner överallt. Det finns spegelväggar. Unga människor **lyfter** tunga vikter. De har hörlurar och muskler.
 
 Lars vet inte vad han ska göra. Han står vid dörren.
 
@@ -483,13 +487,13 @@ En kvinna kommer fram. Hon jobbar på gymmet. Hon heter Amra.
 
 – Ja, säger Lars. Jag vet inte hur allt fungerar.
 
-– Jag visar dig, säger hon.
+– Jag **visar** dig, säger hon.
 
-Hon visar honom maskinerna. Hur man cyklar. Hur man lyfter. Hur man **tränar** magen och ryggen.
+Hon visar honom maskinerna. Hur man cyklar. Hur man lyfter. Hur man tränar magen och ryggen.
 
 – Börja lätt, säger hon. Det är inte en tävling.
 
-Efter en halvtimme är Lars röd och **svettig**. Han är trött. Men han känner sig bra.
+Efter en halvtimme är Lars röd och svettig. Han är trött. Men han känner sig bra.
 
 Nästa dag gör allt ont. Armarna, benen, magen. Han kan nästan inte gå i trappan.
 
@@ -497,10 +501,11 @@ Men han går tillbaka. Tre gånger i veckan.
 
 Efter tre månader springer han fem kilometer. Han sover bättre. Han är gladare.
 
-Han sitter fortfarande i soffan på kvällarna. Men nu är han **stolt** när han sitter där.
+Han sitter fortfarande i soffan på kvällarna. Men nu är han stolt när han sitter där.
 ---
+jobbar > jobba = work
 råd = advice
+köper > köpa = buy
 kort = card (membership card)
-tränar > träna = train, work out
-svettig = sweaty
-stolt = proud
+lyfter > lyfta = raise, take off
+visar > visa = show

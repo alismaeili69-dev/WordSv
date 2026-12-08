@@ -3,19 +3,19 @@ title: Talet
 topic: Samhälle
 context: Newly elected municipal councillor Fatima, a 29-year-old nurse, must give her first speech in the council chamber on whether to close a village school. Both sides have strong arguments.
 ---
-Fatima hade aldrig trott att hon skulle bli politiker. Hon var sjuksköterska på vårdcentralen i en liten kommun i Dalarna. Hon hade börjat engagera sig lokalt för att hon var trött på att klaga vid fikabordet utan att göra något. Hon gick på några möten. Hon blev tillfrågad om hon ville stå på en lista till **kommunfullmäktige**. Hon sa ja, mest för att vara artig.
+Fatima hade aldrig trott att hon skulle bli politiker. Hon var sjuksköterska på vårdcentralen i en liten kommun i Dalarna. Hon hade börjat engagera sig lokalt för att hon var trött på att klaga vid fikabordet utan att göra något. Hon gick på några möten. Hon blev tillfrågad om hon ville stå på en lista till kommunfullmäktige. Hon sa ja, mest för att vara artig.
 
 Hon blev **invald**. Hon var tjugonio.
 
 Det första stora ärendet hon skulle ta ställning till var om byskolan i Lillsjöbo skulle läggas ner.
 
-Det var en liten skola med trettioåtta elever från förskoleklass till årskurs sex. Den låg i en by tjugo kilometer från centralorten. Den hade funnits sedan 1880-talet. Byborna älskade den. Det var den sista **samhällsservicen** som fanns kvar i byn: posten, affären och bensinmacken hade försvunnit för länge sedan.
+Det var en liten skola med trettioåtta elever från förskoleklass till årskurs sex. Den låg i en by tjugo kilometer från **centralorten**. Den hade funnits sedan 1880-talet. Byborna älskade den. Det var den sista **samhällsservicen** som fanns kvar i byn: posten, affären och bensinmacken hade försvunnit för länge sedan.
 
-Men kommunen hade ekonomiska problem. Befolkningen minskade. Det föddes färre barn. Skolan i Lillsjöbo kostade nästan dubbelt så mycket per elev som skolan i centralorten. Lärarna var svåra att rekrytera. Utbildningsförvaltningen hade gjort en **utredning**. Den föreslog att skolan skulle stängas och att eleverna skulle åka buss till centralorten.
+Men kommunen hade ekonomiska problem. Befolkningen minskade. Det föddes färre barn. Skolan i Lillsjöbo kostade nästan dubbelt så mycket per elev som skolan i centralorten. Lärarna var svåra att rekrytera. Utbildningsförvaltningen hade gjort en utredning. Den föreslog att skolan skulle stängas och att eleverna skulle åka buss till centralorten.
 
 Det var en fråga som delade kommunen. Och den delade Fatima.
 
-Hon läste utredningen noga. Hon tyckte att den hade bra argument. Kommunens pengar var begränsade. Varje krona som gick till en dyr byskola var en krona som inte gick till äldreomsorgen, till förskolan eller till vårdcentralen där hon själv arbetade. I en större skola kunde eleverna få fler lärare med rätt **behörighet**, bättre lokaler och mer stöd för de barn som behövde det. Det fanns forskning som visade att mycket små skolor kunde ha svårt att ge alla elever det de hade rätt till.
+Hon läste utredningen noga. Hon tyckte att den hade bra argument. Kommunens pengar var begränsade. Varje krona som gick till en dyr byskola var en krona som inte gick till äldreomsorgen, till förskolan eller till vårdcentralen där hon själv arbetade. I en större skola kunde eleverna få fler lärare med rätt behörighet, bättre lokaler och mer stöd för de barn som behövde det. Det fanns forskning som visade att mycket små skolor kunde ha svårt att ge alla elever det de hade rätt till.
 
 Men hon åkte också till Lillsjöbo. Hon gick runt i skolan. Hon pratade med lärarna, med föräldrarna och med barnen. Hon förstod vad det handlade om för dem.
 
@@ -23,7 +23,7 @@ En mamma berättade att hennes sexåring skulle behöva åka buss i en timme var
 
 Fatima förstod att båda sidor hade rätt. Det var det som gjorde det så svårt.
 
-Kvällen före **sammanträdet** satt hon vid köksbordet och skrev sitt tal. Hon skrev om och om igen. Hennes parti hade en linje i frågan. Men hon var inte säker på att hon höll med om den. Hon kände trycket från alla håll.
+Kvällen före sammanträdet satt hon vid köksbordet och skrev sitt tal. Hon skrev om och om igen. Hennes parti hade en linje i frågan. Men hon var inte säker på att hon höll med om den. Hon kände trycket från alla håll.
 
 Hon ringde sin mormor, som hade varit **fullmäktigeledamot** i trettio år.
 
@@ -63,18 +63,15 @@ Hennes mormor sa efteråt att hon var stolt.
 
 – Du sa vad du tyckte, sa mormor. Och du sa vad de andra hade rätt i. Det är ovanligt. Fortsätt med det.
 ---
-fullmäktigeledamot = member of the municipal council
-eftergiven = yielding, too lenient
-kommunfullmäktige = municipal council
 invald = elected
+centralorten > centralort = main town (of a municipality)
 samhällsservicen > samhällsservice = public services
-utredning = inquiry, report
-behörighet = qualification, certification
-sammanträdet > sammanträde = meeting, session
+fullmäktigeledamot = member of the municipal council
 läktaren > läktare = gallery, stand
 plakat = placard
-klubban > klubba = gavel
 distansundervisning = distance learning
+klubban > klubba = gavel
+eftergiven = yielding, too lenient
 
 # 97
 title: Tidskapseln
@@ -83,11 +80,11 @@ context: In 1999, a class of twelve-year-olds buried a time capsule with predict
 ---
 Det var våren 1999. Klass 6B på Rosendalsskolan i Västerås hade under ett halvår arbetat med ett projekt om framtiden. Deras lärare, Monica, hade fått idén från ett tv-program. Varje elev skulle skriva ett brev till sig själv om tjugofem år. De skulle beskriva sitt liv som det var och gissa hur världen skulle se ut år 2025. Breven skulle läggas i en **tidskapsel** som grävdes ner på skolgården.
 
-Det var tjugotre elever i klassen. De skrev på papper, för de flesta hade ingen dator hemma. Några ritade bilder. Några lade med föremål: ett Pokémonkort, en **diskett**, ett **kassettband** med en låt från topplistan, en bild av sitt husdjur.
+Det var tjugotre elever i klassen. De skrev på papper, för de flesta hade ingen dator hemma. Några ritade bilder. Några lade med föremål: ett Pokémonkort, en **diskett**, ett **kassettband** med en låt från **topplistan**, en bild av sitt **husdjur**.
 
 Tidskapseln var en metallåda som vaktmästaren hade gjort. Den grävdes ner bakom gymnastiksalen en solig dag i juni. Hela klassen stod runt hålet. Monica höll ett kort tal. Hon sa att de skulle träffas igen om tjugofem år och öppna lådan tillsammans.
 
-Ingen trodde riktigt på det. Tjugofem år var en **evighet**.
+Ingen trodde riktigt på det. Tjugofem år var en evighet.
 
 Men tjugofem år gick.
 
@@ -101,9 +98,9 @@ De öppnade den.
 
 Det var en konstig känsla att läsa sina egna ord från när man var tolv. Handstilen var barnslig. **Stavfelen** var många. Men det var deras röster, frusna i tiden.
 
-De läste breven högt för varandra. Det var **gripande**, pinsamt och väldigt roligt.
+De läste breven högt för varandra. Det var gripande, pinsamt och väldigt roligt.
 
-**Förutsägelserna** om **tekniken** var särskilt underhållande. Martin hade skrivit att alla skulle ha flygande bilar år 2025. Sara hade skrivit att robotar skulle göra all städning. Ahmed hade gissat att man skulle kunna äta en tablett i stället för mat. Ingen av dem hade fått rätt.
+**Förutsägelserna** om tekniken var särskilt underhållande. Martin hade skrivit att alla skulle ha flygande bilar år 2025. Sara hade skrivit att robotar skulle göra all städning. Ahmed hade gissat att man skulle kunna äta en tablett i stället för mat. Ingen av dem hade fått rätt.
 
 Men det fanns förutsägelser som var nästan **kusliga**.
 
@@ -119,7 +116,7 @@ Det blev en lång diskussion. Om hur tekniken hade förändrat deras liv. Om soc
 
 Det mest gripande var inte förutsägelserna om tekniken. Det var de personliga.
 
-Martin hade skrivit att han ville bli astronaut. Han var nu bilmekaniker. Han skrattade åt det. Men sedan sa han att han älskade sitt jobb och att han hade en dotter som drömde om att bli astronaut. Han tänkte **stötta** henne hela vägen.
+Martin hade skrivit att han ville bli astronaut. Han var nu bilmekaniker. Han skrattade åt det. Men sedan sa han att han älskade sitt jobb och att han hade en dotter som drömde om att bli astronaut. Han tänkte stötta henne hela vägen.
 
 Sara hade skrivit att hon hoppades att hennes föräldrar skulle sluta bråka. De hade skilt sig året efter. Hon hade aldrig berättat det för någon i klassen.
 
@@ -148,15 +145,13 @@ Alla skrattade.
 – Kompisar, sa Lina. Hoppas jag.
 ---
 tidskapsel = time capsule
-tekniken > teknik = technology
-kusliga > kuslig = eerie, uncanny
 diskett = floppy disk
 kassettband = cassette tape
-evighet = eternity
+topplistan > topplista = chart, top list
+husdjur = pet
 stavfelen > stavfel = spelling mistake
-gripande = moving, touching
 förutsägelserna > förutsägelse = prediction
-stötta = support
+kusliga > kuslig = eerie, uncanny
 asylsökande = asylum seeker
 
 # 98
@@ -170,7 +165,7 @@ Linnea var en av dem som serverade.
 
 Hon var tjugotre och läste **statsvetenskap** vid Stockholms universitet. Hon hade sökt jobbet som extra servitris för att hon behövde pengar och för att det lät spännande. Hon hade aldrig trott att hon skulle bli antagen. Det var hundratals sökande. Men hon hade jobbat på restaurang i fyra år och hade goda referenser.
 
-Förberedelserna började i september. Det var mer **noggrant** än något hon hade varit med om.
+Förberedelserna började i september. Det var mer noggrant än något hon hade varit med om.
 
 Alla servitörer fick gå på flera träningar. De lärde sig exakt hur man skulle gå, hur man skulle bära tallrikarna och hur man skulle ställa ner dem. Allt skulle ske samtidigt. När ett tecken gavs skulle över tvåhundra servitörer marschera ner för den stora trappan i Blå hallen, i perfekt **synkronisering**, med tallrikar i händerna. Det var en koreografi. Varje steg var inövat.
 
@@ -178,7 +173,7 @@ Alla servitörer fick gå på flera träningar. De lärde sig exakt hur man skul
 
 Linnea övade i flera veckor. Hon gick upp och ned för trappor med tomma tallrikar. Hon lärde sig att hålla balansen med en tung bricka. Hon lärde sig att le utan att se nervös ut.
 
-Menyn var hemlig in i det sista. Den **avslöjades** först när gästerna satte sig. Det var en del av traditionen. Linnea visste bara att det skulle vara tre rätter och att kockarna hade arbetat med den i månader.
+Menyn var hemlig in i det sista. Den avslöjades först när gästerna satte sig. Det var en del av traditionen. Linnea visste bara att det skulle vara tre rätter och att kockarna hade arbetat med den i månader.
 
 På själva dagen var hon på plats klockan tolv. Middagen började klockan sju. Det var sju timmar av förberedelser. Dukning, där varje glas och varje **bestick** mättes med linjal. Genomgångar. Ännu en genomgång.
 
@@ -220,7 +215,7 @@ Han tittade på henne.
 
 Sedan kom tecknet igen, och Linnea fick gå tillbaka till köket. Hon hann inte prata mer med honom.
 
-Det var två på natten när hon kom hem. Hennes fötter värkte. Hon var helt slut. Men hon kunde inte sova. Hon letade upp hans tal från Nobelfesten för tjugo år sedan. Han hade talat om **nyfikenhet**, om att våga ställa frågor som ingen annan ställde, och om alla som hade hjälpt honom längs vägen. Han hade nämnt sina lärare och sin mamma. Och han hade nämnt, utan att säga namnet, en restaurangägare som hade gett en fattig student ett jobb och en chans.
+Det var två på natten när hon kom hem. Hennes fötter värkte. Hon var helt slut. Men hon kunde inte sova. Hon letade upp hans tal från Nobelfesten för tjugo år sedan. Han hade talat om nyfikenhet, om att våga ställa frågor som ingen annan ställde, och om alla som hade hjälpt honom längs vägen. Han hade nämnt sina lärare och sin mamma. Och han hade nämnt, utan att säga namnet, en restaurangägare som hade gett en fattig student ett jobb och en chans.
 
 Hon tänkte på allt hon hade sett. **Glansen**, ljuset, den perfekta koreografin. Men mest tänkte hon på mannen vid bord tjugofyra. Hur han hade sett henne, en servitris, och tagit sig tid.
 
@@ -228,14 +223,11 @@ Hon har arbetat på Nobelfesten tre gånger sedan dess. Det är alltid lika spä
 
 Hon skriver nu en doktorsavhandling i statsvetenskap. Den handlar om hur forskning finansieras och varför vissa frågor aldrig blir undersökta. Det är en fråga som hon blev nyfiken på en decemberkväll i Blå hallen.
 ---
-noggrant > noggrann = meticulous, careful
-synkronisering = synchronisation
-nyfikenhet = curiosity
 pristagarna > pristagare = prizewinner, laureate
 frack = tails, tailcoat
 statsvetenskap = political science
+synkronisering = synchronisation
 servischefen > servischef = head of service (waiting staff)
-avslöjades > avslöjas = be revealed
 bestick = cutlery
 fanfaren > fanfar = fanfare
 brytning = (foreign) accent
@@ -264,7 +256,7 @@ Men han gick dit. Han var nervös som en tonåring. Han hade köpt nya skor och 
 
 Det var fjorton män på planen. De var mellan femtio och sjuttiotvå år. En del var smala och snabba. De flesta var inte det. En hade en **knäskena**. En annan hade en mage som var ännu större än Patriks. De hälsade glatt på honom.
 
-– Välkommen till andra halvlek, sa lagledaren, en pensionerad brandman som hette Kjell.
+– Välkommen till **andra halvlek**, sa lagledaren, en pensionerad brandman som hette Kjell.
 
 Den första träningen var **förödmjukande**. Patrik hade inte någon **kondition** alls. Han blev **andfådd** efter fem minuter. Han sparkade bollen snett. Han ramlade en gång och låg kvar på gräset och kände sig som en idiot.
 
@@ -290,7 +282,7 @@ Det var så det var. Ingen sa något stort. Men alla var där.
 
 Efter två år spelade laget i en **veteranturnering** i Göteborg. De var med i klassen för spelare över femtio. Patrik var nervös igen, som när han var sjutton. Han hade inte spelat en tävlingsmatch på över trettio år.
 
-De förlorade de två första matcherna. Den tredje matchen var mot ett lag från Norge. Det var jämnt. I andra halvlek fick Patrik bollen på mitten. Han såg en **lucka**. Han slog en lång passning till Kjell, som sprang in bakom försvaret och sköt i mål.
+De förlorade de två första matcherna. Den tredje matchen var mot ett lag från Norge. Det var jämnt. I andra halvlek fick Patrik bollen på mitten. Han såg en lucka. Han slog en lång passning till Kjell, som sprang in bakom försvaret och sköt i mål.
 
 De vann med ett noll. De firade som om de hade vunnit VM.
 
@@ -302,17 +294,16 @@ Patrik kände något i bröstet som han inte hade känt på trettio år. Det var
 
 Han spelar fortfarande, varje onsdag. Han är femtiosex nu. Han har fått ont i knät igen, och han vet att han inte kommer att kunna spela för evigt. Men han säger att det inte gör något.
 
-– Det är som Kjell sa första dagen, säger han. Det här är andra halvlek. Den är inte lika snabb som den första. Men den är minst lika rolig. Och det är ofta i **andra halvlek** som matchen avgörs.
+– Det är som Kjell sa första dagen, säger han. Det här är andra halvlek. Den är inte lika snabb som den första. Men den är minst lika rolig. Och det är ofta i andra halvlek som matchen avgörs.
 ---
-andra halvlek = second half (of a match)
-förödmjukande = humiliating
 juniorlandslaget > juniorlandslag = junior national team
 stillasittande = sedentary
 hälsokontrollen > hälsokontroll = health check-up
 knäskena = knee brace
+andra halvlek = second half (of a match)
+förödmjukande = humiliating
 kondition = fitness, stamina
 andfådd = out of breath
-lucka = gap, opening
 veteranturnering = veterans' tournament
 
 # 100
@@ -324,23 +315,23 @@ Birgitta hade undervisat i svenska för invandrare i trettiosex år. Hon hade b�
 
 Under de åren hade hon haft tusentals elever. Hon hade undervisat människor från nästan hundra länder. Från Chile och Iran på åttiotalet, från Bosnien och Somalia på nittiotalet, från Irak och Afghanistan på tvåtusentalet, från Syrien, Eritrea och Ukraina senare. Hon hade undervisat läkare och **analfabeter**, tonåringar och pensionärer, människor som hade flytt från krig och människor som hade flyttat för kärlek.
 
-Hon hade lärt dem att säga *hej* och *tack*. Att skilja på *en* och *ett*. Att förstå varför man säger *jag har ätit* men *jag åt*. Att **uttala** *sju* och *tjugosju* och *sjuksköterska* utan att ge upp. Hon hade lärt dem att fylla i blanketter, att ringa vårdcentralen och att förstå vad läraren på föräldramötet menade.
+Hon hade lärt dem att säga *hej* och *tack*. Att skilja på *en* och *ett*. Att förstå varför man säger *jag har ätit* men *jag åt*. Att uttala *sju* och *tjugosju* och *sjuksköterska* utan att ge upp. Hon hade lärt dem att fylla i **blanketter**, att ringa **vårdcentralen** och att förstå vad läraren på föräldramötet menade.
 
 Men hon hade alltid tyckt att hon fick mer än hon gav.
 
 Hennes elever hade lärt henne om världen. Om maträtter, högtider, sånger och sorger som hon aldrig hade hört talas om. De hade lärt henne vad det betyder att börja om från början. Att vara vuxen och plötsligt inte kunna uttrycka sig. Att vara läkare och behöva lära sig vad en **armbåge** heter. Att vara mor och inte kunna läsa sitt barns skolbrev.
 
-Hon hade sett dem kämpa. Hon hade sett dem gråta av frustration över ett språk som verkade sakna logik. Och hon hade sett dem lyckas. Hon hade sett dem få jobb, starta företag, gifta sig, få barn som pratade svenska som **modersmål**.
+Hon hade sett dem kämpa. Hon hade sett dem gråta av frustration över ett språk som verkade sakna logik. Och hon hade sett dem lyckas. Hon hade sett dem få jobb, starta företag, gifta sig, få barn som pratade svenska som modersmål.
 
 Det var hennes sista dag nu.
 
 Hennes sista klass var en blandad grupp. Fjorton elever från nio länder. De hade varit hos henne i ett år. De var på kurs D, den sista nivån. Snart skulle de vara klara.
 
-När hon kom in i klassrummet var det mörkt. Gardinerna var **fördragna**. Sedan tändes ljuset och alla ropade på en gång: *Grattis, Birgitta!*
+När hon kom in i klassrummet var det mörkt. **Gardinerna** var fördragna. Sedan tändes ljuset och alla ropade på en gång: *Grattis, Birgitta!*
 
-Det fanns en tårta på bordet. Någon hade skrivit *TACK* med grädde på den. Det fanns blommor. Och det fanns en bok.
+Det fanns en **tårta** på bordet. Någon hade skrivit *TACK* med grädde på den. Det fanns blommor. Och det fanns en bok.
 
-Den var hemgjord, med ett **omslag** av blått tyg. På framsidan stod det, i guldbokstäver som någon hade **limmat** fast:
+Den var hemgjord, med ett omslag av blått tyg. På framsidan stod det, i guldbokstäver som någon hade **limmat** fast:
 
 *Epilog – Vår svenska historia*
 
@@ -352,7 +343,7 @@ Det fanns en sida från en man som hette Carlos. Han hade kommit från Chile 198
 
 Det fanns en sida från en kvinna som hette Amina. Hon hade kommit från Somalia på nittiotalet. Hon var nu rektor för en skola i Uppsala. Hon skrev: *Du sa att språket är en dörr. Jag har gått igenom den. Nu håller jag den öppen för andra.*
 
-Det fanns en sida från Olena, som hade kommit från Ukraina för tre år sedan. Hon var i den **nuvarande** klassen. Hon skrev: *Jag trodde att jag förlorade mitt land. Du hjälpte mig att hitta ett nytt hem. Jag har två nu. Det är inte mindre. Det är mer.*
+Det fanns en sida från Olena, som hade kommit från Ukraina för tre år sedan. Hon var i den nuvarande klassen. Hon skrev: *Jag trodde att jag förlorade mitt land. Du hjälpte mig att hitta ett nytt hem. Jag har två nu. Det är inte mindre. Det är mer.*
 
 Det fanns sidor på enkel svenska och sidor på svenska som var vackrare än hennes egen. Det fanns sidor med stavfel och sidor med poesi. Det fanns teckningar. Det fanns foton av barn och barnbarn, med texter som: *Hon pratar svenska bättre än jag nu. Tack vare dig.*
 
@@ -368,7 +359,7 @@ Till slut sa hon något som hon hade tänkt på länge. Hon sa det långsamt och
 
 – Jag har undervisat i svenska i trettiosex år, sa hon. Och jag har lärt mig en sak. Ett språk är inte bara ord och grammatik. Det är ett sätt att komma nära andra människor. Varje ord ni lär er är en bro. Och ni har byggt tusentals broar. Inte bara till Sverige. Till varandra. Till era barn. Till mig.
 
-Hon tittade på boken i sitt **knä**.
+Hon tittade på boken i sitt knä.
 
 – Men det här är inte en epilog, sa hon. En epilog är slutet. Det här är inte slutet. Ni kommer att fortsätta. Ni kommer att lära er fler ord, och ni kommer att lära andra. Någon av er kommer kanske att stå här en dag och undervisa själv.
 
@@ -384,14 +375,12 @@ Farid blev lärare. Han undervisar i svenska för invandrare i Örebro. Första 
 
 *Det är okej att inte förstå. Det är så alla börjar.*
 ---
-epilog = epilogue
 utexaminerad = qualified, graduated
 analfabeter > analfabet = illiterate person
-uttala = pronounce
+blanketter > blankett = form
+vårdcentralen > vårdcentral = health centre
 armbåge = elbow
-modersmål = mother tongue
-fördragna > fördragen = drawn (curtains)
-omslag = cover
+Gardinerna > gardin = drapery, curtain
+tårta = cake, gateau
 limmat > limma = glue
-nuvarande = current
-knä = lap; knee
+epilog = epilogue

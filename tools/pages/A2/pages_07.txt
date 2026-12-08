@@ -3,15 +3,15 @@ title: Svampskogen
 topic: Natur
 context: Lena takes her neighbour Tariq from Iraq mushroom picking for the first time. He finds a lot of mushrooms. Not all of them are good.
 ---
-Lena hade plockat **svamp** i hela sitt liv. Hennes mamma hade lärt henne när hon var liten. Varje september gick hon ut i skogen med en korg och en kniv.
+Lena hade **plockat** svamp i hela sitt liv. Hennes mamma hade lärt henne när hon var liten. Varje september gick hon ut i skogen med en korg och en kniv.
 
-I år frågade hon sin granne Tariq om han ville följa med. Tariq kom från Irak och hade bott i Sverige i tre år. Han hade aldrig plockat svamp.
+I år frågade hon sin **granne** Tariq om han ville följa med. Tariq kom från Irak och hade bott i Sverige i tre år. Han hade aldrig plockat svamp.
 
-– I Irak köper vi svamp i affären, sa han. Är det inte farligt att plocka själv?
+– I Irak köper vi svamp i **affären**, sa han. Är det inte farligt att plocka själv?
 
-– Jo, sa Lena. Om man inte vet vad man gör. Därför ska du bara plocka det jag säger. Och du ska aldrig äta något som jag inte har **kontrollerat**.
+– Jo, sa Lena. Om man inte vet vad man gör. Därför ska du bara plocka det jag säger. Och du ska aldrig äta något som jag inte har kontrollerat.
 
-De åkte till en skog utanför Borlänge. Det var en fin dag. Det luktade mossa och fuktig jord. Lena visade Tariq de gula **kantarellerna**. Hur de såg ut. Hur de luktade. Var de brukade växa.
+De åkte till en skog utanför Borlänge. Det var en fin dag. Det luktade mossa och fuktig jord. Lena visade Tariq de **gula** **kantarellerna**. Hur de såg ut. Hur de luktade. Var de brukade växa.
 
 Tariq var duktig. Han hade bra ögon. Han hittade kantareller under granar och i mossan vid stenar.
 
@@ -25,7 +25,7 @@ Lena tittade i korgen. Hon tog bort några svampar.
 
 Hon höll upp en vit svamp. Den var vacker, helt vit med en ring på foten.
 
-– Den här är mycket **giftig**, sa hon. Den heter vit flugsvamp. Om man äter den kan man dö.
+– Den här är mycket giftig, sa hon. Den heter vit flugsvamp. Om man äter den kan man dö.
 
 Tariq blev blek. Han hade tyckt att den var den finaste svampen i hela skogen.
 
@@ -41,10 +41,11 @@ Nu har Tariq köpt en egen **svampbok**. Han läser den på kvällarna. Nästa �
 
 Lena tycker att det är det **klokaste** han har sagt.
 ---
-svamp = mushroom
-kontrollerat > kontrollera = check
+plockat > plocka = pick, gather
+granne = neighbour
+affären > affär = shop
+gula > gul = yellow
 kantarellerna > kantarell = chanterelle
-giftig = poisonous
 svampbok = mushroom guide (book)
 klokaste > klok = wisest
 
@@ -57,13 +58,13 @@ Varje morgon klockan tio gick Daniel till **lekparken** med sin dotter Alice. Ho
 
 Det var alltid samma människor där. Fyra eller fem mammor som satt på en bänk och pratade. Och Daniel.
 
-Mammorna var trevliga. De sa hej. Men de pratade inte med honom. De pratade med varandra om sömn, om mat, om förskolor. Daniel stod vid gungorna och gungade Alice. Han kände sig lite **utanför**.
+Mammorna var trevliga. De sa hej. Men de pratade inte med honom. De pratade med varandra om sömn, om mat, om **förskolor**. Daniel stod vid gungorna och gungade Alice. Han kände sig lite utanför.
 
 Han hade tagit **föräldraledigt** i ett år. Hans fru var läkare och hade ett viktigt jobb. Det var hans tur att vara hemma. Han tyckte om det. Men han var ofta ensam.
 
 En dag i oktober hände något.
 
-En liten pojke föll från klätterställningen. Han landade på armen och började skrika. Hans mamma sprang dit. Hon satte sig på knä. Hon var rädd. Hon visste inte vad hon skulle göra.
+En liten pojke föll från klätterställningen. Han landade på **armen** och började skrika. Hans mamma sprang dit. Hon satte sig på knä. Hon var rädd. Hon visste inte vad hon skulle göra.
 
 Daniel sprang också dit. Han var sjuksköterska. Han hade jobbat på akuten i tio år.
 
@@ -92,8 +93,9 @@ Nu, två år senare, går alla barnen på samma förskola. Föräldrarna träffa
 Daniel tycker inte att det är **jobbigt**. Han tycker att det är fint att vara med.
 ---
 lekparken > lekpark = playground
-utanför = outside, left out
+förskolor > förskola = preschool
 föräldraledigt > föräldraledig = on parental leave
+armen > arm = arm
 stukning = sprain
 gänget > gäng = gang, group of friends
 jobbigt > jobbig = tiresome, annoying
@@ -105,17 +107,17 @@ context: Fifteen-year-old Wilma babysits for the first time. The children are tw
 ---
 Wilma var femton år. Hon ville tjäna pengar. Familjen Andersson på hennes gata behövde en **barnvakt** på lördag kväll. De skulle gå på bröllop. Wilma sa ja.
 
-– Det är lätt, sa mamma Andersson. Tvillingarna äter klockan sex. Sedan tittar de på en film. Sedan borstar de tänderna och lägger sig klockan åtta. Vi kommer hem klockan elva.
+– Det är lätt, sa mamma Andersson. Tvillingarna äter klockan sex. Sedan tittar de på en film. Sedan borstar de **tänderna** och lägger sig klockan åtta. Vi kommer hem klockan elva.
 
 Tvillingarna hette Hugo och Vera. De var fyra år. De såg söta och snälla ut när föräldrarna gick.
 
 Dörren stängdes. Hugo och Vera tittade på Wilma. Sedan tittade de på varandra.
 
-Sedan började **kaoset**.
+Sedan började kaoset.
 
-Hugo sprang upp för trappan. Vera sprang ner i källaren. Wilma visste inte vem hon skulle springa efter. När hon hittade Hugo hade han klätt ut sig till en tiger. När hon hittade Vera hade hon tagit fram alla kastruller i köket.
+Hugo sprang upp för trappan. Vera sprang ner i källaren. Wilma visste inte vem hon skulle springa efter. När hon hittade Hugo hade han klätt ut sig till en tiger. När hon hittade Vera hade hon tagit fram alla kastruller i **köket**.
 
-Vid middagen åt de ingenting. De ville bara ha **glass**. Wilma sa nej. Hugo grät. Vera kastade en köttbulle på katten.
+Vid **middagen** åt de ingenting. De ville bara ha glass. Wilma sa nej. Hugo **grät**. Vera kastade en köttbulle på katten.
 
 Filmen gick bättre. De satt still i tio minuter. Sedan ville de se en annan film. Sedan en tredje.
 
@@ -139,17 +141,18 @@ Klockan elva kom föräldrarna hem. De såg sina barn sova i soffan bredvid barn
 
 Pappa Andersson tog en bild.
 
-Nästa dag fick Wilma femhundra kronor och ett **meddelande**: *Barnen frågar när du kommer tillbaka. Kan du nästa lördag?*
+Nästa dag fick Wilma femhundra kronor och ett meddelande: *Barnen frågar när du kommer tillbaka. Kan du nästa lördag?*
 
 Wilma tänkte efter i en timme. Sedan svarade hon ja.
 
 Men den här gången tog hon med sig fem **sagoböcker**.
 ---
 barnvakt = babysitter
-kaoset > kaos = chaos
-glass = ice cream
+tänderna > tand = tooth
+köket > kök = kitchen
+middagen > middag = dinner
+grät > gråta = cry, weep
 saga = fairy tale, bedtime story
-meddelande = message
 sagoböcker > sagobok = storybook
 
 # 48
@@ -157,27 +160,27 @@ title: Fem kilometer
 topic: Hälsa
 context: Forty-five-year-old Ulrika has never run more than a few hundred metres. She signs up for a 5 km race in Göteborg. She has ten weeks.
 ---
-Ulrika hade aldrig tyckt om att **springa**. I skolan hade hon alltid varit sist på idrotten. Hon hade gömt sig när de skulle springa runt skolan.
+Ulrika hade aldrig tyckt om att springa. I skolan hade hon alltid varit sist på idrotten. Hon hade **gömt** sig när de skulle springa runt skolan.
 
 Men hon fyllde fyrtiofem i januari. Hon kände sig trött och tung. Hennes dotter, som var sjutton, sprang tre gånger i veckan.
 
-– Spring med mig, mamma, sa hon. Vi kan anmäla oss till ett **lopp**. Fem kilometer. I april.
+– Spring med mig, mamma, sa hon. Vi kan anmäla oss till ett **lopp**. Fem **kilometer**. I april.
 
-Ulrika skrattade. Sedan tänkte hon efter. Sedan sa hon ja.
+Ulrika **skrattade**. Sedan tänkte hon efter. Sedan sa hon ja.
 
-Dottern hittade ett program för **nybörjare**. Det hette ”Från soffan till fem kilometer”. Man skulle springa tre gånger i veckan i tio veckor.
+Dottern hittade ett program för nybörjare. Det hette ”Från soffan till fem kilometer”. Man skulle springa tre gånger i veckan i tio veckor.
 
 Första veckan skulle hon springa en minut och gå en och en halv minut. Åtta gånger.
 
 En minut. Det lät lätt.
 
-Det var inte lätt. Efter en minut hade hon svårt att andas. Hennes ben var tunga. Hennes ansikte var rött. Folk tittade på henne. Hon ville sluta.
+Det var inte lätt. Efter en minut hade hon svårt att **andas**. Hennes **ben** var tunga. Hennes ansikte var rött. Folk tittade på henne. Hon ville sluta.
 
 Men hon fortsatte. Hennes dotter sprang bredvid och pratade. Det hjälpte.
 
 Andra veckan sprang hon en och en halv minut. Tredje veckan tre minuter. Fjärde veckan fem.
 
-Det blev inte lätt. Men det blev **lättare**. Hon andades bättre. Hon sov bättre på nätterna. Hon började se fram emot passen. Det var konstigt. Hon hade aldrig sett fram emot att springa.
+Det blev inte lätt. Men det blev lättare. Hon andades bättre. Hon sov bättre på nätterna. Hon började se fram emot passen. Det var konstigt. Hon hade aldrig sett fram emot att springa.
 
 Vecka åtta sprang hon tjugo minuter utan att stanna. Hon stod på gatan efteråt och grät lite. Hon hade aldrig trott att hon kunde.
 
@@ -185,7 +188,7 @@ Loppet var en söndag i april. Det fanns tusen löpare. Ulrika var nervös. Henn
 
 Pistolen small. De sprang.
 
-Hon sprang långsamt. Många sprang förbi henne. Det gjorde ingenting. Hon sprang sitt eget **tempo**. Efter tre kilometer gjorde det ont i sidan. Efter fyra kilometer ville hon gå. Hon gick inte.
+Hon sprang långsamt. Många sprang förbi henne. Det gjorde ingenting. Hon sprang sitt eget tempo. Efter tre kilometer gjorde det ont i sidan. Efter fyra kilometer ville hon gå. Hon gick inte.
 
 Hon kom i mål efter trettiofem minuter. Hennes dotter stod vid **mållinjen** och skrek. Hon hade sprungit klart tio minuter tidigare och väntat.
 
@@ -195,11 +198,12 @@ Ulrika fick en medalj. Den hänger i hallen. Hon tittar på den varje gång hon 
 
 Det gör hon tre gånger i veckan nu.
 ---
-springa = run
+gömt > gömma = hide
 lopp = race
-nybörjare = beginner
-lättare > lätt = easier
-tempo = pace
+kilometer = kilometre
+skrattade > skratta = laugh
+andas > anda = spirit, atmosphere; breath
+ben = leg; bone
 mållinjen > mållinje = finish line
 
 # 49
@@ -211,13 +215,13 @@ Hampus var sex år. En kväll när han åt ett äpple hände något. Han kände 
 
 Det var en **tand**. Hans första tand.
 
-– Mamma! Pappa! skrek han. Min tand har ramlat ut!
+– Mamma! Pappa! **skrek** han. Min tand har ramlat ut!
 
-Han var mycket stolt. Han visade hålet i munnen för alla. Han visade tanden för katten.
+Han var mycket **stolt**. Han visade **hålet** i munnen för alla. Han visade tanden för katten.
 
-– Nu måste du lägga den under **kudden**, sa mamma. I natt kommer **tandfen**. Hon tar tanden och lämnar pengar.
+– Nu måste du lägga den under kudden, sa mamma. I natt kommer **tandfen**. Hon tar tanden och lämnar pengar.
 
-Hampus lade tanden i en liten ask. Han lade asken under kudden. Han hade svårt att somna. Han ville se tandfen. Men till slut somnade han.
+Hampus lade tanden i en liten ask. Han lade asken under kudden. Han hade svårt att **somna**. Han ville se tandfen. Men till slut somnade han.
 
 På morgonen vaknade han och tittade under kudden.
 
@@ -227,7 +231,7 @@ Han sprang in till mamma och pappa.
 
 – Tandfen kom inte!
 
-Mamma och pappa tittade på varandra. De hade **glömt**.
+Mamma och pappa tittade på varandra. De hade glömt.
 
 – Kanske… hade hon mycket att göra i natt, sa pappa. Det är många barn som tappar tänder.
 
@@ -237,9 +241,9 @@ Hampus såg ledsen ut. Han satte sig på sängen.
 
 Då hade pappa en idé.
 
-– Vet du vad, sa han. Vi skriver ett **brev** till tandfen. Då hittar hon hit i natt.
+– Vet du vad, sa han. Vi skriver ett brev till tandfen. Då hittar hon hit i natt.
 
-De skrev ett brev tillsammans. Hampus ritade en karta. Han ritade huset, trädet i trädgården och sitt fönster. Han skrev med stora bokstäver: HEJ TANDFEN. JAG BOR HÄR. MIN TAND ÄR UNDER KUDDEN. HÄLSNINGAR HAMPUS 6 ÅR.
+De skrev ett brev tillsammans. Hampus ritade en **karta**. Han ritade huset, trädet i trädgården och sitt fönster. Han skrev med stora bokstäver: HEJ TANDFEN. JAG BOR HÄR. MIN TAND ÄR UNDER KUDDEN. HÄLSNINGAR HAMPUS 6 ÅR.
 
 De lade brevet bredvid asken.
 
@@ -249,43 +253,44 @@ Den kvällen kom tandfen. På morgonen låg det tjugo kronor i asken. Och ett li
 
 Hampus läste brevet hundra gånger. Han sparar det i sin skrivbordslåda.
 
-Mamma och pappa har skrivit en **påminnelse** i telefonen. Det står: *TANDFEN!!!* Den ringer varje gång Hampus har en lös tand.
+Mamma och pappa har skrivit en påminnelse i telefonen. Det står: *TANDFEN!!!* Den ringer varje gång Hampus har en lös tand.
 ---
 tand = tooth
-kudden > kudde = pillow
+skrek > skrika = scream, shout
+stolt = proud
+hålet > hål = hole
 tandfen > tandfe = tooth fairy
-glömt > glömma = forget
-brev = letter
-påminnelse = reminder
+somna = fall asleep, drop off
+karta = map
 
 # 50
 title: Uppsatsen
 topic: Teknik
 context: Student Arvid has worked on his essay for two weeks. The night before the deadline, his computer crashes.
 ---
-Arvid studerade historia på universitetet i Lund. Han hade skrivit en **uppsats** i två veckor. Den handlade om vikingarna. Den var femton sidor lång. Han skulle lämna in den nästa dag klockan nio.
+Arvid studerade historia på universitetet i Lund. Han hade skrivit en uppsats i två veckor. Den handlade om **vikingarna**. Den var femton sidor lång. Han skulle lämna in den nästa dag klockan nio.
 
 Klockan elva på kvällen skrev han de sista meningarna. Han var trött men glad. Han skulle bara läsa igenom den en sista gång.
 
 Då blev skärmen svart.
 
-Datorn stängdes av. Han tryckte på knappen. Ingenting hände. Han tryckte igen. Ett konstigt ljud. Sedan ingenting.
+Datorn stängdes av. Han tryckte på knappen. Ingenting hände. Han tryckte igen. Ett konstigt **ljud**. Sedan ingenting.
 
-Han kopplade in **laddaren**. Han väntade. Han försökte igen. Datorn startade inte.
+Han **kopplade** in **laddaren**. Han väntade. Han försökte igen. Datorn startade inte.
 
 Arvid satt helt stilla. Femton sidor. Två veckor. Allt var i datorn.
 
 Hade han sparat uppsatsen någon annanstans? Han tänkte. Nej. Han hade tänkt göra en **säkerhetskopia** varje dag. Han hade aldrig gjort det.
 
-Han ringde sin kompis Fatima. Hon studerade data.
+Han ringde sin kompis Fatima. Hon studerade **data**.
 
 – Min dator har dött, sa han. Min uppsats är borta.
 
 – Kom hit, sa Fatima. Ta med datorn.
 
-Han cyklade till hennes korridor. Det var midnatt. Hon tog isär datorn på sitt skrivbord. Hon tog ut **hårddisken**. Hon kopplade den till sin egen dator med en sladd.
+Han cyklade till hennes korridor. Det var midnatt. Hon tog isär datorn på sitt skrivbord. Hon tog ut hårddisken. Hon kopplade den till sin egen dator med en sladd.
 
-Det tog en timme. Arvid satt och tittade på henne. Han drack tre koppar kaffe.
+Det tog en timme. Arvid satt och tittade på henne. Han drack tre koppar **kaffe**.
 
 Klockan halv två sa Fatima:
 
@@ -299,7 +304,7 @@ Arvid kramade henne så hårt att hon nästan föll av stolen.
 
 – Jag har räddat din uppsats, sa Fatima. Det är inte samma sak. Och nu ska du lära dig en sak.
 
-Hon visade honom hur han kunde spara allt i **molnet**. Automatiskt. Varje fem minuter.
+Hon visade honom hur han kunde spara allt i molnet. Automatiskt. Varje fem minuter.
 
 Han lämnade in uppsatsen klockan nio. Han fick bra betyg.
 
@@ -307,29 +312,30 @@ Han köpte en tårta till Fatima. På tårtan stod det: *TACK. SÄKERHETSKOPIA. 
 
 Nu sparar Arvid allt på tre ställen. I datorn, i molnet och på ett USB-minne som han har runt halsen.
 
-Fatima tycker att det är lite **överdrivet**. Men hon förstår.
+Fatima tycker att det är lite överdrivet. Men hon förstår.
 ---
-uppsats = essay
+vikingarna > viking = Viking
+ljud = sound, noise
+kopplade > koppla = connect
 laddaren > laddare = charger
 säkerhetskopia = backup
-hårddisken > hårddisk = hard drive
-molnet > moln = cloud (the cloud)
-överdrivet > överdriven = exaggerated, over the top
+data = data
+kaffe = coffee
 
 # 51
 title: Domaren
 topic: Vänner
 context: Sixteen-year-old Liam becomes a referee for children's football matches. In his first game, the parents shout at him.
 ---
-Liam spelade fotboll sedan han var sex år. När han fyllde sexton gick han en kurs för att bli **domare**. Han skulle döma matcher för små barn. Han fick tvåhundra kronor per match.
+Liam spelade **fotboll** sedan han var sex år. När han fyllde sexton gick han en kurs för att bli **domare**. Han skulle döma matcher för små barn. Han fick tvåhundra kronor per match.
 
 Hans första match var en lördag i maj. Två lag med nioåringar. Liam hade svart tröja, en **visselpipa** och röda och gula kort i fickan. Han var mycket nervös.
 
 Matchen började. Barnen sprang efter bollen alla på en gång, som en svärm bin. Det var roligt att titta på.
 
-Efter tio minuter blåste Liam för en frispark. En pojke hade knuffat en annan pojke.
+Efter tio minuter **blåste** Liam för en frispark. En pojke hade knuffat en annan pojke.
 
-– Det var ingen frispark! skrek en pappa från sidan av planen. Är du blind?
+– Det var ingen frispark! **skrek** en pappa från sidan av planen. Är du blind?
 
 Liam blev röd i ansiktet. Han låtsades att han inte hörde.
 
@@ -347,7 +353,7 @@ Sedan gjorde hon något. Hon gick till föräldrarna på sidan av planen.
 
 Det blev tyst. Föräldrarna tittade ner i marken.
 
-Andra halvleken var annorlunda. Ingen skrek. Några föräldrar klappade till och med när han tog ett bra **beslut**.
+Andra halvleken var annorlunda. Ingen skrek. Några föräldrar klappade till och med när han tog ett bra beslut.
 
 Efter matchen kom en av papporna fram. Det var han som hade skrikit först.
 
@@ -361,8 +367,10 @@ Och varje gång en förälder börjar skrika, tittar han bara på dem. Han säge
 
 Han har lärt sig att det fungerar bättre än allt annat.
 ---
+fotboll = football
 domare = referee; judge
-offside = offside
-beslut = decision
-lugn = calm
 visselpipa = whistle
+blåste > blåsa = blow
+skrek > skrika = scream, shout
+offside = offside
+lugn = calm

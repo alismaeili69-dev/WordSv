@@ -3,21 +3,21 @@ title: Gräsklipparen
 topic: Humor
 context: Every Saturday at eight in the morning, neighbour Rolf mows his lawn. Every Saturday at eight, Lisa wants to kill him. She decides to have a word.
 ---
-Lisa arbetade som sjuksköterska och jobbade ofta nätter. På lördagarna ville hon sova. Det var den enda dagen i veckan hon kunde sova länge.
+Lisa arbetade som **sjuksköterska** och jobbade ofta nätter. På lördagarna ville hon sova. Det var den enda dagen i veckan hon kunde sova länge.
 
 Men varje lördag klockan åtta på morgonen hände samma sak.
 
 Brrrrrrrr.
 
-Grannen Rolf klippte gräset.
+Grannen Rolf **klippte** **gräset**.
 
-Han hade en gammal **gräsklippare** som lät som ett flygplan. Han klippte i en timme. Fram och tillbaka, fram och tillbaka. Även när gräset inte behövde klippas. Även när det regnade.
+Han hade en gammal **gräsklippare** som lät som ett flygplan. Han klippte i en timme. Fram och tillbaka, fram och tillbaka. Även när gräset inte behövde klippas. Även när det **regnade**.
 
 Lisa låg i sängen med kudden över huvudet. Hon kunde inte sova. Hon blev arg. Varje lördag blev hon lite argare.
 
 Efter tre månader bestämde hon sig. Hon skulle prata med honom.
 
-Hon hade aldrig pratat ordentligt med Rolf. Hon visste bara att han var pensionär, bodde ensam och var mycket **noggrann** med sin trädgård. Hans gräsmatta var perfekt. Grön och jämn som en golfbana.
+Hon hade aldrig pratat ordentligt med Rolf. Hon visste bara att han var pensionär, bodde ensam och var mycket noggrann med sin trädgård. Hans gräsmatta var perfekt. Grön och jämn som en golfbana.
 
 En lördag klockan halv nio gick hon ut i morgonrock. Rolf stängde av gräsklipparen när han såg henne.
 
@@ -35,7 +35,7 @@ Det blev tyst en stund.
 
 Rolf tittade på sin gräsmatta.
 
-– Min fru och jag klippte alltid gräset på lördagsmorgonen, sa han. Klockan åtta. Sedan drack vi kaffe på trappan och tittade på det. Hon dog för två år sedan. Jag har bara fortsatt.
+– Min fru och jag klippte alltid gräset på lördagsmorgonen, sa han. Klockan åtta. Sedan drack vi kaffe på **trappan** och tittade på det. Hon dog för två år sedan. Jag har bara fortsatt.
 
 Lisa kände hur **ilskan** försvann. Hon visste inte vad hon skulle säga.
 
@@ -51,28 +51,30 @@ Rolf tittade på henne. Sedan log han. Det var första gången hon hade sett hon
 
 Nu klipper Rolf gräset klockan elva på lördagarna. Lisa sover till halv elva. Sedan går hon över med två koppar kaffe. De sitter på trappan och tittar på gräsmattan.
 
-Den är fortfarande perfekt. Rolf säger att han har en **hemlighet**. Han vill inte berätta vad det är.
+Den är fortfarande perfekt. Rolf säger att han har en hemlighet. Han vill inte berätta vad det är.
 
-Lisa **misstänker** att hemligheten är att han klipper den tre gånger i veckan.
+Lisa misstänker att hemligheten är att han klipper den tre gånger i veckan.
 ---
+sjuksköterska = nurse
+klippte > klippa = cut
+gräset > gräs = grass
 gräsklippare = lawnmower
-noggrann = meticulous, careful
-hemlighet = secret
+regnade > regna = rain
+trappan > trappa = staircase, flight of stairs
 ilskan > ilska = anger
-misstänker > misstänka = suspect
 
 # 82
 title: Tolken
 topic: Jobb
 context: Interpreter Rania translates between Arabic and Swedish at hospitals, courts and job centres. One day she interprets for a family that reminds her of her own.
 ---
-Rania var **tolk**. Hon översatte mellan arabiska och svenska. Hon hade jobbat som tolk i tio år. Hon hade varit på sjukhus, i **domstolar**, på skolor och på Arbetsförmedlingen.
+Rania var tolk. Hon översatte mellan arabiska och svenska. Hon hade jobbat som tolk i tio år. Hon hade varit på sjukhus, i domstolar, på skolor och på Arbetsförmedlingen.
 
 Det var ett viktigt jobb. Utan tolk kunde många människor inte prata med läkare, lärare eller **myndigheter**. Rania var deras röst.
 
-Men det var också ett svårt jobb. Hon fick höra mycket. Sjukdomar, skilsmässor, sorg. Hon fick inte visa känslor. Hon skulle bara översätta. Exakt, neutralt, utan att lägga till eller ta bort något. Det var **regeln**.
+Men det var också ett svårt jobb. Hon fick höra mycket. Sjukdomar, **skilsmässor**, sorg. Hon fick inte visa känslor. Hon skulle bara översätta. Exakt, neutralt, utan att lägga till eller ta bort något. Det var regeln.
 
-En dag i februari ringde en barnläkare på sjukhuset i Malmö. En familj från Syrien hade kommit in med sin dotter. Flickan var sex år och hade hög feber. Familjen pratade ingen svenska.
+En dag i februari ringde en **barnläkare** på sjukhuset i Malmö. En familj från Syrien hade kommit in med sin dotter. Flickan var sex år och hade hög **feber**. Familjen pratade ingen svenska.
 
 Rania kom till sjukhuset. Mamman satt på en stol och höll sin dotter i famnen. Pappan stod bredvid. Båda såg trötta och rädda ut. De hade kommit till Sverige för två månader sedan.
 
@@ -80,7 +82,7 @@ Rania kände igen något. Det var som att se sina egna föräldrar. För tjugo �
 
 Läkaren pratade. Rania översatte. Flickan hade en infektion i öronen. Det var inte farligt. Hon skulle få medicin. Hon skulle bli frisk på några dagar.
 
-Mamman började gråta av lättnad. Pappan tog Ranias hand.
+Mamman började gråta av **lättnad**. Pappan tog Ranias hand.
 
 – Tack, sa han på arabiska. Tack, min dotter.
 
@@ -94,32 +96,32 @@ Det var därför hon hade blivit tolk. Det hade hon aldrig sagt högt. Inte ens 
 
 Nästa vecka ringde hennes **samordnare**.
 
-– Vi har en ny utbildning för tolkar, sa hon. Om hur man hanterar svåra känslor i jobbet. Vill du gå?
+– Vi har en ny utbildning för tolkar, sa hon. Om hur man **hanterar** svåra känslor i jobbet. Vill du gå?
 
 Rania sa ja.
 
-Hon lärde sig att det var okej att bli **berörd**. Att man kunde vara neutral i rummet och ändå få känna något efteråt. Att det var viktigt att prata om det.
+Hon lärde sig att det var okej att bli berörd. Att man kunde vara neutral i rummet och ändå få känna något efteråt. Att det var viktigt att prata om det.
 
-Nu har hon ett **nätverk** med andra tolkar. De träffas en gång i månaden och pratar om sina jobb. Om det som är svårt. Om det som är fint.
+Nu har hon ett nätverk med andra tolkar. De träffas en gång i månaden och pratar om sina jobb. Om det som är svårt. Om det som är fint.
 
 Rania jobbar fortfarande som tolk. Hon tycker fortfarande att det är det viktigaste jobbet hon kan tänka sig.
 
 – Jag är en bro, säger hon. Mellan två språk. Mellan två världar. Ibland går jag själv över den.
 ---
-tolk = interpreter
-regeln > regel = rule
-samordnare = coordinator
-nätverk = network
-domstolar > domstol = court
 myndigheter > myndighet = (government) authority
-berörd = moved, affected
+skilsmässor > skilsmässa = divorce
+barnläkare = paediatrician
+feber = fever
+lättnad = relief
+samordnare = coordinator
+hanterar > hantera = handle, deal with
 
 # 83
 title: Fritidsledaren
 topic: Vänner
 context: At a youth centre in Göteborg, leader Ahmed notices a quiet fourteen-year-old who sits alone every evening. He finds a way to reach him.
 ---
-Ahmed var **fritidsledare** på en fritidsgård i Hjällbo i Göteborg. Han hade jobbat där i åtta år. Han kände nästan alla ungdomar i området. Han visste vilka som spelade fotboll, vilka som rappade, vilka som hade det svårt hemma.
+Ahmed var **fritidsledare** på en fritidsgård i Hjällbo i Göteborg. Han hade jobbat där i åtta år. Han kände nästan alla ungdomar i området. Han visste vilka som spelade fotboll, vilka som **rappade**, vilka som hade det svårt hemma.
 
 En kväll i september kom en ny kille. Han var kanske fjorton. Han satte sig i ett hörn med sina hörlurar. Han pratade inte med någon. Han tittade inte upp.
 
@@ -141,7 +143,7 @@ De andra fritidsledarna sa att han skulle ge upp.
 
 Men Ahmed tänkte på sig själv när han var fjorton. Hur han hade suttit i ett hörn på en fritidsgård i Angered. Ensam och arg. Hur en fritidsledare som hette Lasse hade vägrat ge upp med honom.
 
-En kväll såg Ahmed vad Daniel gjorde med sina händer. Han ritade. På ett gammalt kvitto ritade han ett ansikte. Det var otroligt bra. **Detaljerat** och levande.
+En kväll såg Ahmed vad Daniel gjorde med sina händer. Han **ritade**. På ett gammalt kvitto ritade han ett ansikte. Det var otroligt bra. **Detaljerat** och levande.
 
 Ahmed gick fram och satte sig bredvid honom. Han sa ingenting om teckningen. Han lade bara ett **skissblock** och en låda med pennor på bordet. Sedan gick han.
 
@@ -173,33 +175,34 @@ När väggmålningen var klar hade de en fest. Det kom föräldrar, grannar och 
 
 Daniel stod bredvid den med sin mamma. Hon grät.
 
-Nu går Daniel på ett **estetiskt** program på gymnasiet. Han vill bli konstnär.
+Nu går Daniel på ett estetiskt program på gymnasiet. Han vill bli konstnär.
 
 Han kommer fortfarande till fritidsgården. Men han sitter inte i hörnet längre. Han lär de yngre att rita.
 
 Ahmed ser honom ibland och tänker på Lasse.
 ---
 fritidsledare = youth worker
+rappade > rappa = rap
+ifred = alone, in peace (vara ifred = be left alone)
+ritade > rita = draw, design
+detaljerat > detaljerad = detailed
 skissblock = sketchbook
 väggmålning = mural
-ifred = alone, in peace (vara ifred = be left alone)
-detaljerat > detaljerad = detailed
-estetiskt > estetisk = arts (programme), aesthetic
 
 # 84
 title: Fyrvaktarens dotter
 topic: Natur
 context: Seventy-five-year-old Inga grew up on a lighthouse island off the west coast. She returns for the first time in sixty years.
 ---
-Inga var född på en ö långt ute i havet utanför Bohuslän. Det fanns inga träd där, bara klippor, gräs och en hög vit **fyr**. Hennes pappa var **fyrvaktare**. Han tände fyren varje kväll och släckte den varje morgon. Han såg till att fartygen inte **körde på grund**.
+Inga var född på en ö långt ute i havet utanför Bohuslän. Det fanns inga träd där, bara klippor, **gräs** och en hög vit fyr. Hennes pappa var **fyrvaktare**. Han **tände** fyren varje kväll och släckte den varje morgon. Han såg till att fartygen inte körde på grund.
 
 De bodde i ett litet hus bredvid fyren. Inga, hennes föräldrar och hennes två bröder. Det fanns ingen el och inget rinnande vatten. Mat kom med båt en gång i veckan. På vintern, när isen låg, kunde det gå en månad utan att någon kom.
 
 Hon gick inte i skolan förrän hon var tio. Hennes mamma lärde henne att läsa och räkna vid köksbordet. Hennes pappa lärde henne om fåglar, vindar och stjärnor.
 
-När hon var femton blev fyren **automatiserad**. Det behövdes ingen fyrvaktare längre. Familjen flyttade in till Göteborg. Inga började på gymnasiet. Hon blev sjuksköterska, gifte sig och fick tre barn. Hon åkte aldrig tillbaka till ön.
+När hon var femton blev fyren **automatiserad**. Det behövdes ingen fyrvaktare längre. Familjen flyttade in till Göteborg. Inga började på gymnasiet. Hon blev **sjuksköterska**, gifte sig och fick tre barn. Hon åkte aldrig tillbaka till ön.
 
-Nu var hon sjuttiofem. Hennes man hade dött. Hennes barnbarn Emil, som var tjugo, frågade henne en dag om hennes barndom.
+Nu var hon sjuttiofem. Hennes man hade dött. Hennes barnbarn Emil, som var tjugo, frågade henne en dag om hennes **barndom**.
 
 Hon berättade om ön. Om fyren. Om stormarna när vågorna slog över hela ön. Om stilla sommarnätter när havet var som en spegel.
 
@@ -221,23 +224,23 @@ Hon satte sig på en klippa och tittade ut över havet. Hon grät. Emil satte si
 
 – Jag trodde att jag hade glömt, sa hon. Men jag har inte glömt någonting.
 
-Hon berättade i två timmar. Varje klippa hade en historia. Varje vik. Här hade hennes bror nästan **drunknat**. Här hade hennes pappa visat henne en säl. Här hade hon suttit och drömt om världen bortom havet.
+Hon berättade i två timmar. Varje klippa hade en historia. Varje vik. Här hade hennes bror nästan drunknat. Här hade hennes pappa visat henne en säl. Här hade hon suttit och drömt om världen bortom havet.
 
 När de åkte därifrån tittade hon bakåt tills ön försvann.
 
-– Tack, sa hon till Emil. Du gav mig min **barndom** tillbaka.
+– Tack, sa hon till Emil. Du gav mig min barndom tillbaka.
 
 Emil har skrivit ner alla hennes berättelser. Han vill göra en bok av dem.
 
 Den ska heta ”Fyrvaktarens dotter”.
 ---
-fyr = lighthouse
-automatiserad = automated
-barndom = childhood
+gräs = grass
 fyrvaktare = lighthouse keeper
-körde på grund > köra på grund = run aground
+tände > tända = light, ignite
+automatiserad = automated
+sjuksköterska = nurse
+barndom = childhood
 havsbandet > havsband = outer archipelago
-drunknat > drunkna = drown
 
 # 85
 title: Tre dagar i Paris
@@ -246,11 +249,11 @@ context: For their thirtieth wedding anniversary, Kerstin and Bengt go to Paris.
 ---
 Kerstin och Bengt hade varit gifta i trettio år. Kerstin hade alltid velat åka till Paris. Bengt hade aldrig velat åka någonstans. Han tyckte om Sverige. Han tyckte om sitt hus i Hudiksvall, sin båt och sin fiskesjö.
 
-– Varför ska man åka till Paris? sa han. Där är det bara turister och dyr mat.
+– Varför ska man åka till Paris? sa han. Där är det bara **turister** och dyr mat.
 
 Men på deras **bröllopsdag** gav barnen dem en resa. Tre dagar i Paris. Flyg och hotell var redan betalda. Bengt kunde inte säga nej.
 
-Han klagade redan på flygplatsen. Det var för mycket folk. Kaffet var för dyrt. Planet var för trångt.
+Han klagade redan på flygplatsen. Det var för mycket folk. Kaffet var för dyrt. Planet var för **trångt**.
 
 I Paris klagade han ännu mer. Gatorna var för smala. Trafiken var galen. Folk pratade för snabbt. Hotellrummet var litet.
 
@@ -260,7 +263,7 @@ Den första kvällen gick de till en liten restaurang nära hotellet. Bengt titt
 
 – Det finns ingen vanlig mat här, sa han.
 
-Kerstin beställde åt honom. En biff med pommes frites och en sås som hette béarnaise. Och ett glas rött vin.
+Kerstin beställde åt honom. En biff med pommes frites och en sås som hette **béarnaise**. Och ett glas rött vin.
 
 Bengt smakade. Han blev tyst. Han tog en tugga till.
 
@@ -270,7 +273,7 @@ Han frågade servitören. Servitören pratade ingen svenska och lite engelska. M
 
 Bengt lyssnade som ett barn.
 
-Andra dagen gick de på en **marknad**. Bengt stannade vid varje stånd. Ost, korv, bröd, oliver. Han smakade allt. Han köpte en ost som luktade så illa att Kerstin inte ville ha den i hotellrummet.
+Andra dagen gick de på en marknad. Bengt stannade vid varje stånd. Ost, korv, bröd, oliver. Han smakade allt. Han köpte en ost som luktade så illa att Kerstin inte ville ha den i hotellrummet.
 
 På eftermiddagen satt de på ett kafé vid Seine. De tittade på båtarna. Bengt var tyst länge.
 
@@ -288,7 +291,7 @@ Bengt tog Kerstins hand.
 
 När de kom hem till Hudiksvall gjorde Bengt béarnaisesås. Det tog honom fem försök att få den rätt. Han bjöd hela släkten på biff och béarnaise.
 
-– Det här har jag lärt mig i Paris, sa han **stolt**.
+– Det här har jag lärt mig i Paris, sa han stolt.
 
 Barnen tittade på varandra. De visste inte vad som hade hänt med pappa.
 
@@ -296,9 +299,10 @@ Nästa år åker Kerstin och Bengt till Italien. Det var Bengts idé.
 
 Han vill lära sig göra **pasta**.
 ---
+turister > turist = tourist
 bröllopsdag = wedding anniversary
-marknad = market
-stolt = proudly, proud
-pasta = pasta
+trångt > trång = narrow, tight
+béarnaise = béarnaise sauce
 äggulor > äggula = egg yolk
 dragon = tarragon
+pasta = pasta

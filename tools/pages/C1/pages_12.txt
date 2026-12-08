@@ -3,7 +3,7 @@ title: Tjänstledigheten
 topic: Jobb
 context: After fifteen years as a bank manager, Peter takes a year's unpaid leave to work as an apprentice boat builder. He wants to find out whether the dream is better than the reality.
 ---
-Peter hade varit kontorschef på en bank i Norrköping i femton år. Han hade en bra lön, en tjänstebil och ett kontor med utsikt över Motala ström. Han hade också, sedan ungefär tre år, en känsla som han inte kunde sätta ord på. Det var inte riktigt olycka. Det var mer som en **leda**. Som om dagarna gled förbi utan att lämna några spår.
+Peter hade varit kontorschef på en bank i Norrköping i femton år. Han hade en bra lön, en tjänstebil och ett kontor med utsikt över Motala ström. Han hade också, sedan ungefär tre år, en känsla som han inte kunde sätta ord på. Det var inte riktigt olycka. Det var mer som en leda. Som om dagarna gled förbi utan att lämna några spår.
 
 Det var på semestern i Bohuslän som han såg den gamla båtbyggaren. Han stod i ett skjul vid en brygga i en liten fiskeby och byggde en **klinkbyggd** träbåt för hand. Peter stod och tittade på honom i en timme. Han såg hur mannen formade varje bräda, hur han fick träet att böja sig och hur båten långsamt växte fram.
 
@@ -57,19 +57,17 @@ Han gjorde om sitt liv på ett mindre dramatiskt sätt. Han gick ner till åttio
 
 Han säger ibland att det var det bästa året i hans liv, och att han inte skulle vilja göra om det. Folk förstår inte hur båda kan vara sant samtidigt. Men det är det.
 
-– Man behöver inte alltid förverkliga en dröm fullt ut, säger han. Ibland räcker det att man vågar pröva den. Då vet man vad som är **väsentligt**.
+– Man behöver inte alltid förverkliga en dröm fullt ut, säger han. Ibland räcker det att man vågar pröva den. Då vet man vad som är väsentligt.
 
 Arne dog för två år sedan. Peter var på begravningen. Han rodde ut med Arnes aska i snipan de hade byggt tillsammans och strödde den över fjorden. Det var vad Arne hade bett om.
 ---
-leda = tedium, ennui
-tjänstledighet = leave of absence
-medelålderskris = midlife crisis
-dåre = fool
-väsentligt > väsentlig = essential
 klinkbyggd = clinker-built
 fnös > fnysa = snort
+tjänstledighet = leave of absence
 förbluffad = astonished
+medelålderskris = midlife crisis
 valkar > valk = callus
+dåre = fool
 sjösatte > sjösätta = launch (a boat)
 snipa = double-ended rowing boat
 
@@ -78,13 +76,13 @@ title: Riskkapitalet
 topic: Jobb
 context: Lina has built a small company making sustainable children's clothes. An investor offers her ten million kronor, but with conditions that could change everything.
 ---
-Lina hade startat företaget i sitt kök sex år tidigare. Hon hade varit föräldraledig och irriterat sig på att barnkläder var så dåliga. De gick sönder efter några tvättar, de var ofta gjorda av material med tveksamt ursprung, och barnen växte ur dem innan de hann bli slitna. Hon började sy egna kläder som var **tåliga**, hållbara och kunde ”växa med barnet” tack vare justerbara ärmar och **resårer**.
+Lina hade startat företaget i sitt kök sex år tidigare. Hon hade varit föräldraledig och **irriterat** sig på att barnkläder var så dåliga. De gick sönder efter några tvättar, de var ofta gjorda av material med tveksamt ursprung, och barnen växte ur dem innan de hann bli slitna. Hon började sy egna kläder som var **tåliga**, hållbara och kunde ”växa med barnet” tack vare justerbara ärmar och **resårer**.
 
-Hon sålde de första plaggen till vänner. Sedan på en lokal marknad i Örebro. Sedan via en webbutik. Nu hade företaget tolv anställda, en egen ateljé och kunder i hela Norden. **Omsättningen** var femton miljoner kronor. Vinsten var liten men stabil.
+Hon sålde de första plaggen till vänner. Sedan på en lokal marknad i Örebro. Sedan via en webbutik. Nu hade företaget tolv anställda, en egen ateljé och kunder i hela Norden. Omsättningen var femton miljoner kronor. Vinsten var liten men stabil.
 
 Det var då **riskkapitalisten** hörde av sig.
 
-Han hette Fredrik och representerade ett investmentbolag i Stockholm. Han kom till Örebro med en kollega och en presentation på fyrtio sidor. Han var charmig, kunnig och verkade genuint imponerad av vad Lina hade byggt.
+Han hette Fredrik och representerade ett **investmentbolag** i Stockholm. Han kom till Örebro med en kollega och en presentation på fyrtio sidor. Han var charmig, kunnig och verkade genuint imponerad av vad Lina hade byggt.
 
 – Ni har något unikt, sa han. Ett starkt varumärke, lojala kunder och en tydlig hållbarhetsprofil. Men ni växer för långsamt. Med rätt kapital skulle ni kunna bli tio gånger större på fem år.
 
@@ -94,11 +92,11 @@ Lina gick hem och kunde inte sova.
 
 Tio miljoner var mer pengar än hon någonsin hade kunnat drömma om. Med dem kunde hon öppna butiker i Stockholm och Göteborg. Hon kunde anställa fler. Hon kunde nå ut till kunder i Tyskland och Storbritannien. Hon kunde, som Fredrik sa, ta företaget till nästa nivå.
 
-Men när hon läste avtalet noggrant hittade hon detaljer som oroade henne. Investmentbolaget ville ha rätt att vara med och besluta om produktionen. De talade om ”effektivisering” och ”**skalbarhet**”. I en **bilaga** föreslog de att man skulle flytta en del av tillverkningen från den lilla fabriken i Portugal, som Lina personligen hade besökt och kontrollerat, till en större tillverkare i Asien. Det skulle sänka kostnaderna med trettio procent.
+Men när hon läste avtalet noggrant hittade hon detaljer som oroade henne. Investmentbolaget ville ha rätt att vara med och besluta om produktionen. De talade om ”effektivisering” och ”**skalbarhet**”. I en bilaga föreslog de att man skulle flytta en del av tillverkningen från den lilla fabriken i Portugal, som Lina personligen hade besökt och kontrollerat, till en större tillverkare i Asien. Det skulle sänka kostnaderna med trettio procent.
 
-Hon visste också att riskkapitalbolag ofta ville sälja sina **andelar** efter några år med stor vinst. Vad skulle hända med företaget då? Vem skulle köpa det?
+Hon visste också att riskkapitalbolag ofta ville sälja sina andelar efter några år med stor vinst. Vad skulle hända med företaget då? Vem skulle köpa det?
 
-Hon pratade med sin revisor, som sa att erbjudandet var ovanligt **generöst**. Hon pratade med en annan företagare som hade tagit in riskkapital. Han sa att det hade gjort att hans företag växte enormt, men att han hade förlorat kontrollen. Han var nu anställd i sitt eget företag och fick inte längre fatta de stora besluten.
+Hon pratade med sin revisor, som sa att erbjudandet var ovanligt generöst. Hon pratade med en annan företagare som hade tagit in riskkapital. Han sa att det hade gjort att hans företag växte enormt, men att han hade förlorat kontrollen. Han var nu anställd i sitt eget företag och fick inte längre fatta de stora besluten.
 
 – Jag blev rik, sa han. Men jag är inte säker på att jag blev lycklig.
 
@@ -136,28 +134,26 @@ Fredrik hörde av sig ett år senare. Han ville gratulera. Han sa att han hade f
 
 Lina har ett citat uppsatt i ateljén. Hon skrev det själv på en lapp kvällen efter samtalet med sin dotter. *Tillväxt är ett medel, inte ett mål.*
 ---
-riskkapitalisten > riskkapitalist = venture capitalist
-generöst > generös = generous
-gräsrotsfinansiering = crowdfunding
+irriterat > irritera = irritate, annoy
 tåliga > tålig = durable, hard-wearing
 resårer > resår = elastic
-omsättningen > omsättning = turnover
+riskkapitalisten > riskkapitalist = venture capitalist
+investmentbolag = investment company
 i gengäld = in return
 skalbarhet = scalability
-bilaga = appendix, attachment
-andelar > andel = share, stake
 bolagsordningen > bolagsordning = articles of association
+gräsrotsfinansiering = crowdfunding
 
 # 58
 title: Den ofrivillige kändisen
 topic: Teknik
 context: Fifty-year-old Lennart slips on ice outside a supermarket. A teenager films it, and overnight Lennart becomes an internet meme seen by millions.
 ---
-Lennart var femtio år, arbetade som revisor på ett kommunalt bolag i Gävle och hade aldrig i sitt liv velat synas. Han hade inga konton på sociala medier. Han tyckte inte om att bli fotograferad. På firmafesten stod han helst vid väggen.
+Lennart var femtio år, arbetade som **revisor** på ett kommunalt bolag i Gävle och hade aldrig i sitt liv velat synas. Han hade inga konton på sociala medier. Han tyckte inte om att bli fotograferad. På firmafesten stod han helst vid väggen.
 
-En tisdag i januari gick han ut från matbutiken med två kassar. Det hade regnat och sedan frusit. Parkeringen var som en **skridskobana**.
+En tisdag i januari gick han ut från matbutiken med två kassar. Det hade regnat och sedan frusit. **Parkeringen** var som en **skridskobana**.
 
-Han halkade. Det var inte ett vanligt fall. Det var en lång, nästan **koreograferad** serie rörelser där han försökte hålla balansen, viftade med armarna, snurrade ett halvt varv, tappade kassarna och till slut landade på rumpan i en stor pöl. En apelsin rullade sakta bort över isen. Han satt kvar i pölen och tittade efter den med ett uttryck av djup, filosofisk **uppgivenhet**.
+Han halkade. Det var inte ett vanligt fall. Det var en lång, nästan koreograferad serie rörelser där han försökte hålla balansen, viftade med armarna, snurrade ett halvt varv, tappade kassarna och till slut landade på rumpan i en stor pöl. En apelsin rullade sakta bort över isen. Han satt kvar i pölen och tittade efter den med ett uttryck av djup, filosofisk **uppgivenhet**.
 
 En sextonåring som stod och väntade på bussen filmade alltihop.
 
@@ -177,9 +173,9 @@ Lennart satt framför datorn med sin dotter och stirrade.
 
 – Ja, sa dottern. Och du är kändis nu.
 
-Han ville inte vara kändis. Han ville gömma sig. Men det gick inte. På jobbet stod kollegor och visade videon för varandra. I matbutiken tittade folk på honom och **fnissade**. En lokal tidning ringde och ville intervjua honom. Han sa nej. En tv-kanal ringde. Han sa nej igen.
+Han ville inte vara kändis. Han ville gömma sig. Men det gick inte. På jobbet stod kollegor och visade videon för varandra. I matbutiken tittade folk på honom och fnissade. En lokal tidning ringde och ville intervjua honom. Han sa nej. En tv-kanal ringde. Han sa nej igen.
 
-Han kände sig **kränkt**. Någon hade filmat honom i hans mest förödmjukande ögonblick och lagt ut det utan att fråga. Han hade inget att säga till om. Han undersökte om det var olagligt. Han fick veta att det var en **gråzon**. Det var tillåtet att filma på offentlig plats, men det fanns gränser för hur man fick sprida bilder som kunde vara kränkande. Det var svårt att avgöra var gränsen gick.
+Han kände sig kränkt. Någon hade filmat honom i hans mest förödmjukande ögonblick och lagt ut det utan att fråga. Han hade inget att säga till om. Han undersökte om det var olagligt. Han fick veta att det var en **gråzon**. Det var tillåtet att filma på offentlig plats, men det fanns gränser för hur man fick sprida bilder som kunde vara kränkande. Det var svårt att avgöra var gränsen gick.
 
 Han övervägde att anmäla. Men han visste inte ens vem den unge mannen var. Och videon fanns redan på tusentals ställen. Det gick inte att stoppa.
 
@@ -197,7 +193,7 @@ Den unge mannen som hade filmat hörde av sig. Han skrev ett mejl och bad om urs
 
 Lennart svarade. Han skrev att han förlät honom. Men han bad honom tänka sig för nästa gång.
 
-Det har gått två år. Videon dyker fortfarande upp ibland. Lennart har lärt sig att leva med det. Han har till och med blivit inbjuden att föreläsa på högstadieskolor om **integritet** på nätet. Han berättar sin historia och frågar eleverna hur de skulle känna om det var de.
+Det har gått två år. Videon dyker fortfarande upp ibland. Lennart har lärt sig att leva med det. Han har till och med blivit inbjuden att föreläsa på högstadieskolor om integritet på nätet. Han berättar sin historia och frågar eleverna hur de skulle känna om det var de.
 
 Han avslutar alltid med samma mening.
 
@@ -205,14 +201,12 @@ Han avslutar alltid med samma mening.
 
 Han har inte börjat med sociala medier. Men han har köpt **broddar** till skorna.
 ---
-uppgivenhet = resignation
-meme = meme
-kränkt = violated, offended
-integritet = privacy, integrity
+revisor = auditor
+Parkeringen > parkering = parking
 skridskobana = ice rink
-koreograferad = choreographed
+uppgivenhet = resignation
 svanskotan > svanskota = tailbone
-fnissade > fnissa = giggle
+meme = meme
 gråzon = grey area
 förhåller > förhålla sig = relate to, deal with
 broddar > brodd = ice grip, crampon (for shoes)
@@ -222,21 +216,21 @@ title: Ryktet
 topic: Teknik
 context: A fake audio clip of a school principal making offensive remarks spreads in a small town. Computer science teacher Johanna sets out to prove it was made with AI.
 ---
-Det började med ett ljudklipp i en föräldragrupp på nätet. Det var fyrtio sekunder långt. En röst som lät exakt som rektorn på kommunens högstadieskola, Per Ekström, sa **nedsättande** saker om eleverna från ett av stadens bostadsområden. Han sa att de var ”hopplösa fall” och att skolan borde ”sluta slösa resurser” på dem.
+Det började med ett ljudklipp i en föräldragrupp på nätet. Det var fyrtio sekunder långt. En röst som lät exakt som rektorn på kommunens högstadieskola, Per Ekström, sa **nedsättande** saker om eleverna från ett av stadens bostadsområden. Han sa att de var ”**hopplösa** fall” och att skolan borde ”sluta slösa resurser” på dem.
 
-Klippet spreds som en **löpeld**. Inom ett dygn hade det delats tusentals gånger. Föräldrar var rasande. En demonstration utanför skolan organiserades. Lokaltidningen skrev om det. Per Ekström blev **avstängd** i väntan på utredning.
+Klippet spreds som en **löpeld**. Inom ett dygn hade det delats tusentals gånger. Föräldrar var rasande. En demonstration utanför skolan organiserades. Lokaltidningen skrev om det. Per Ekström blev avstängd i väntan på utredning.
 
 Han förnekade allt. Han sa att han aldrig hade sagt något sådant. Han sa att han inte förstod hur det kunde låta som han.
 
-Nästan ingen trodde honom. Ljudet var så **övertygande**.
+Nästan ingen trodde honom. Ljudet var så övertygande.
 
 Johanna var lärare i teknik och programmering på samma skola. Hon hade känt Per i tio år. Han var inte en perfekt chef, och de hade varit oense om mycket. Men hon hade svårt att tro att han skulle säga något sådant. Det passade inte ihop med den Per hon kände, som hade kämpat för extra resurser till just de eleverna.
 
 Hon lyssnade på klippet om och om igen. Och något störde henne.
 
-Det var andningen. Eller snarare **frånvaron** av den. I verkliga inspelningar andas människor. De gör små pauser, harklar sig och säger ”eh”. Den här rösten pratade i ett enda flöde. Den var nästan för ren.
+Det var andningen. Eller snarare frånvaron av den. I verkliga inspelningar andas människor. De gör små pauser, harklar sig och säger ”eh”. Den här rösten pratade i ett enda flöde. Den var nästan för ren.
 
-Hon hade läst om **deepfakes**, ljud och video som skapats med artificiell intelligens för att efterlikna riktiga människor. Teknologin hade blivit så bra att det räckte med några minuters inspelat tal för att skapa en falsk röst som var nästan omöjlig att skilja från den äkta. Och Per hade hållit många tal. Det fanns timmar av inspelningar av honom på skolans hemsida, från avslutningar och föräldramöten.
+Hon hade läst om **deepfakes**, ljud och video som skapats med **artificiell** intelligens för att **efterlikna** riktiga människor. Teknologin hade blivit så bra att det räckte med några minuters inspelat tal för att skapa en falsk röst som var nästan omöjlig att skilja från den äkta. Och Per hade hållit många tal. Det fanns timmar av inspelningar av honom på skolans hemsida, från avslutningar och föräldramöten.
 
 Johanna bestämde sig för att undersöka saken. Hon gjorde det på sin fritid, eftersom skolledningen inte ville att personalen skulle blanda sig i utredningen.
 
@@ -246,7 +240,7 @@ Men hon visste att det inte räckte. Hon var lärare, inte expert. Folk skulle s
 
 Hon kontaktade en forskare på KTH som arbetade med att upptäcka manipulerade medier. Forskaren blev intresserad. Hon körde klippet genom flera avancerade analysverktyg. Resultatet kom efter en vecka. Det var med mycket hög sannolikhet **syntetiskt**.
 
-Men det fanns ett problem. Även med forskarens rapport var det svårt att övertyga folk. Många hade redan bestämt sig. Några sa att rapporten var ett försök att skydda en **makthavare**. Några sa att det inte spelade någon roll om klippet var falskt, för att det säkert speglade vad han egentligen tyckte.
+Men det fanns ett problem. Även med forskarens rapport var det svårt att övertyga folk. Många hade redan bestämt sig. Några sa att rapporten var ett försök att skydda en makthavare. Några sa att det inte spelade någon roll om klippet var falskt, för att det säkert speglade vad han egentligen tyckte.
 
 Johanna förstod då något obehagligt. En lögn som sprids snabbt är svår att fånga in. Sanningen kommer alltid efter.
 
@@ -264,25 +258,24 @@ Men det viktigaste hon lär dem är inte tekniskt.
 
 Eleverna tycker att det är den mest användbara lektionen de har haft. Johanna tycker att det är den mest skrämmande hon har behövt ge.
 ---
-övertygande = convincing
-deepfakes > deepfake = deepfake
-syntetiskt > syntetisk = synthetic
-källkritik = source criticism
 nedsättande = derogatory, disparaging
+hopplösa > hopplös = hopeless
 löpeld = wildfire
-avstängd = suspended
-frånvaron > frånvaro = absence
-makthavare = person in power
+deepfakes > deepfake = deepfake
+artificiell = artificial
+efterlikna = imitate, mimic
+syntetiskt > syntetisk = synthetic
 hämnas = take revenge
+källkritik = source criticism
 
 # 60
 title: Sista dansen
 topic: Kärlek
 context: An old dance pavilion in Västergötland is closing after ninety years. On the last night, Birgit and Holger, who met there in 1966, dance one final time, while a young couple watches.
 ---
-Dansbanan låg i en **glänta** i skogen utanför Falköping. Den hade byggts 1934 av ortens ungdomsförening och var en enkel byggnad: ett runt trägolv under ett tak, en liten scen, en kiosk som sålde korv och läsk och en parkering som på sommarkvällarna fylldes av bilar från hela Västergötland.
+Dansbanan låg i en glänta i skogen utanför Falköping. Den hade byggts 1934 av ortens ungdomsförening och var en enkel byggnad: ett runt trägolv under ett tak, en liten scen, en kiosk som sålde korv och läsk och en parkering som på sommarkvällarna fylldes av bilar från hela Västergötland.
 
-På sextiotalet hade det kommit tusen personer på en lördagskväll. **Dansbandsmusiken** hade hörts över hela **trakten**. Folk dansade foxtrot, bugg och vals tills ljuset kom tillbaka på morgonen.
+På sextiotalet hade det kommit tusen personer på en lördagskväll. **Dansbandsmusiken** hade hörts över hela trakten. Folk dansade foxtrot, bugg och vals tills ljuset kom tillbaka på morgonen.
 
 Nu kom det sällan mer än femtio. Ungdomsföreningen fanns inte längre. Golvet behövde läggas om. Kommunen hade inga pengar. Det sista styrelsemötet hade beslutat att dansbanan skulle stänga efter nittio år.
 
@@ -346,10 +339,7 @@ Birgit klappade henne på kinden.
 
 – Det är så det går till, sa hon. Någon visar en annan. Dansen tar aldrig slut. Den byter bara **dansare**.
 ---
-dansare = dancer
-glänta = clearing (in a forest)
 dansbandsmusiken > dansbandsmusik = Swedish dance-band music
-trakten > trakt = area, district
 socknen > socken = parish
 förlovat sig > förlova sig = get engaged
 förlägenhet = embarrassment, awkwardness
@@ -357,3 +347,4 @@ grundstegen > grundsteg = basic step
 klumpig = clumsy
 tillsagd = told off, told (to stop)
 minnessten = memorial stone
+dansare = dancer

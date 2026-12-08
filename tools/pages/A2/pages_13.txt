@@ -3,11 +3,11 @@ title: Skolpjäsen
 topic: Kultur
 context: Eleven-year-old Hugo has the smallest part in the school play: a tree. On the evening of the show, the main actor gets sick.
 ---
-Klass fem skulle spela **teater** för föräldrarna. Pjäsen hette ”Skogens hemlighet”. Den handlade om en flicka som gick vilse i skogen och träffade talande djur.
+Klass fem skulle spela teater för föräldrarna. Pjäsen hette ”Skogens **hemlighet**”. Den handlade om en flicka som gick vilse i skogen och träffade talande djur.
 
-Hugo fick rollen som Träd nummer tre. Han hade ingen replik. Han skulle bara stå på scenen i en brun kostym med gröna löv och vifta med armarna när det blåste.
+Hugo fick rollen som Träd nummer tre. Han hade ingen **replik**. Han skulle bara stå på **scenen** i en brun kostym med gröna löv och vifta med **armarna** när det blåste.
 
-– Det är en viktig **roll**, sa läraren Petra. Utan träd finns det ingen skog.
+– Det är en viktig roll, sa läraren Petra. Utan träd finns det ingen skog.
 
 Hugo var inte övertygad. Hans bästa kompis Elias var Räven. Räven hade flest repliker i hela pjäsen. Han var huvudrollen.
 
@@ -31,11 +31,11 @@ Petra tittade på honom.
 
 – Hela pjäsen, sa Hugo.
 
-De bytte kostym på två minuter. Hugo fick Elias rävöron och svans. En annan elev fick vara Träd nummer tre. Det spelade ingen roll, för trädet hade inga repliker.
+De bytte kostym på två minuter. Hugo fick Elias rävöron och svans. En annan elev fick vara Träd nummer tre. Det spelade ingen roll, för **trädet** hade inga repliker.
 
 Ridån gick upp.
 
-Hugo var fantastisk. Han kom ihåg varje ord. Han var rolig och snabb. Publiken skrattade på rätt ställen. När pjäsen var slut stod alla upp och **applåderade**.
+Hugo var fantastisk. Han kom ihåg varje ord. Han var rolig och snabb. Publiken skrattade på rätt ställen. När pjäsen var slut stod alla upp och applåderade.
 
 Petra kramade honom bakom scenen.
 
@@ -45,23 +45,24 @@ Petra kramade honom bakom scenen.
 
 Efteråt filmade hans mamma honom när han sa hej till Elias i telefonen. Elias låg i soffan med en filt.
 
-– Du var bättre än mig, sa Elias. Det är **orättvist**.
+– Du var bättre än mig, sa Elias. Det är orättvist.
 
 – Nästa år, sa Hugo, får du vara trädet.
 ---
-teater = theatre (spela teater = put on a play)
-roll = part, role
-ridån > ridå = (stage) curtain
-applåderade > applådera = applaud
-orättvist > orättvis = unfair
+hemlighet = secret
+replik = line (in a film or play)
+scenen > scen = scene
+armarna > arm = arm
 repetitioner > repetition = rehearsal
+ridån > ridå = (stage) curtain
+trädet > träd = tree
 
 # 82
 title: Kanoten
 topic: Natur
 context: Couple Erik and Sanna paddle a canoe across a lake in Dalsland. They do not agree on which way to go.
 ---
-Erik och Sanna hade hyrt en **kanot** för tre dagar i Dalsland. Där finns hundratals sjöar och kanaler mellan skogarna. Det skulle bli en romantisk resa. Bara de två, vattnet och naturen.
+Erik och Sanna hade **hyrt** en **kanot** för tre dagar i Dalsland. Där finns hundratals **sjöar** och kanaler mellan skogarna. Det skulle bli en romantisk resa. Bara de två, vattnet och naturen.
 
 De packade tältet, sovsäckarna och mat i **vattentäta** säckar. De fick en karta och en kort instruktion av mannen som hyrde ut kanoter.
 
@@ -77,7 +78,7 @@ Det gick inte så bra.
 
 – Vi sitter åt samma håll!
 
-Kanoten gick i sicksack över sjön. De **paddlade** i **takt** i fem minuter. Sedan i otakt i tjugo. Erik ville gå åt höger runt en ö. Sanna ville gå åt vänster. De gick rakt fram och körde nästan på ön.
+Kanoten gick i sicksack över sjön. De **paddlade** i takt i fem minuter. Sedan i otakt i tjugo. Erik ville gå åt höger runt en ö. Sanna ville gå åt vänster. De gick rakt fram och körde nästan på ön.
 
 Efter två timmar var de trötta och sura. De sa inte mycket.
 
@@ -87,7 +88,7 @@ Sedan kom vinden. Den blåste rakt emot dem. Vågorna slog mot kanoten. De paddl
 
 Erik nickade. De slutade prata. De räknade högt i stället. Ett, två. Ett, två. De paddlade i samma takt. Kanoten började gå framåt. Långsamt, men framåt.
 
-Efter en timme kom de fram till en liten ö med en sandstrand. De drog upp kanoten och lade sig på stranden. Båda skrattade.
+Efter en timme kom de fram till en liten ö med en sandstrand. De drog upp kanoten och lade sig på stranden. Båda **skrattade**.
 
 – Vi är världens sämsta kanotpar, sa Erik.
 
@@ -105,25 +106,26 @@ De gifte sig två år senare. I talet berättade Eriks bror om kanoten.
 
 – Om de klarade den resan, sa han, klarar de allt.
 
-Alla gästerna skrattade. Erik och Sanna tittade på varandra och tänkte: Det är faktiskt **sant**.
+Alla gästerna skrattade. Erik och Sanna tittade på varandra och tänkte: Det är faktiskt sant.
 ---
+hyrt > hyra = rent
 kanot = canoe
+sjöar > sjö = lake
+vattentäta > vattentät = waterproof
 paddlade > paddla = paddle
 samarbeta = cooperate, work together
-sant > sann = true
-vattentäta > vattentät = waterproof
-takt = rhythm, time (i takt = in time)
+skrattade > skratta = laugh
 
 # 83
 title: Morfar glömmer
 topic: Familj
 context: Grandpa Åke has dementia. He doesn't always remember his grandson's name. But he remembers how to fish.
 ---
-Morfar Åke hade fått **demens** för två år sedan. Han glömde saker. Först små saker, som var han hade lagt nycklarna. Sedan större saker. Ibland visste han inte vilken dag det var. Ibland visste han inte var han var.
+Morfar Åke hade fått **demens** för två år sedan. Han glömde saker. Först små saker, som var han hade lagt **nycklarna**. Sedan större saker. Ibland visste han inte vilken dag det var. Ibland visste han inte var han var.
 
-Han bodde på ett **boende** nu. Personalen var snäll. Men han var ofta förvirrad och ledsen.
+Han bodde på ett boende nu. Personalen var snäll. Men han var ofta förvirrad och ledsen.
 
-Viktor var femton år. Han hälsade på morfar varje söndag med sin mamma. Det var svårt. Ibland kände morfar igen honom. Ibland trodde han att Viktor var hans bror, som hade dött för länge sedan.
+Viktor var femton år. Han **hälsade** på morfar varje söndag med sin mamma. Det var svårt. Ibland kände morfar igen honom. Ibland trodde han att Viktor var hans bror, som hade dött för länge sedan.
 
 – Hej, morfar, sa Viktor en söndag.
 
@@ -131,7 +133,7 @@ Morfar tittade på honom. Han visste inte vem han var. Det syntes i hans ögon.
 
 Viktor blev ledsen. Han visste inte vad han skulle säga. Han satt tyst bredvid morfar i hans rum.
 
-Sedan såg han något på hyllan. Ett gammalt foto. Morfar och en liten pojke i en båt. Pojken höll upp en fisk. Det var Viktor. Han var sex år på bilden.
+Sedan såg han något på hyllan. Ett gammalt foto. Morfar och en liten pojke i en båt. Pojken höll upp en **fisk**. Det var Viktor. Han var sex år på bilden.
 
 Viktor tog fotot och visade det.
 
@@ -141,7 +143,7 @@ Morfar tittade på fotot länge. Sedan lyste hans ansikte upp.
 
 – **Abborre**, sa han. Den var stor. Du var så stolt.
 
-Han kom ihåg. Inte Viktors namn. Men fisken, båten och sjön.
+Han kom ihåg. Inte Viktors namn. Men fisken, båten och **sjön**.
 
 Viktor fick en idé. Han pratade med personalen. Nästa söndag tog han med två **fiskespön** och hämtade morfar. De åkte till en liten sjö nära boendet.
 
@@ -157,16 +159,17 @@ De fick en liten abborre.
 
 – Viktor, sa morfar. Ett fint namn.
 
-Nu fiskar de varje söndag när det är varmt. Morfar kommer inte alltid ihåg Viktors namn. Men han kommer alltid ihåg **bryggan**.
+Nu fiskar de varje söndag när det är varmt. Morfar kommer inte alltid ihåg Viktors namn. Men han kommer alltid ihåg bryggan.
 
-Och Viktor har lärt sig att det är **nog**.
+Och Viktor har lärt sig att det är nog.
 ---
 demens = dementia
+nycklarna > nyckel = key
+hälsade > hälsa = say hello, greet; health
+fisk = fish
 abborre = perch
+sjön > sjö = lake
 fiskespön > fiskespö = fishing rod
-bryggan > brygga = jetty, pier
-nog = enough
-boende = care home, residence
 
 # 84
 title: Ridskolan
@@ -175,13 +178,13 @@ context: Ten-year-old Noor starts riding lessons. The horse she gets is the olde
 ---
 Noor hade velat rida i flera år. När hon fyllde tio fick hon börja på en **ridskola** utanför Örebro. Hon hade nya ridbyxor och en svart hjälm. Hon var så glad att hon inte kunde sova natten innan.
 
-På ridskolan fanns tjugo hästar. Noor tittade på dem i **stallet**. Det fanns en stor vit häst som hette Storm. En snabb brun häst som hette Blixt. En svart ponny med lång man som hette Midnatt.
+På ridskolan fanns tjugo hästar. Noor tittade på dem i stallet. Det fanns en stor vit häst som hette Storm. En snabb brun häst som hette Blixt. En svart **ponny** med lång man som hette Midnatt.
 
-– Du ska rida Gubben i dag, sa ridläraren Karin.
+– Du ska rida **Gubben** i dag, sa **ridläraren** Karin.
 
 Gubben var den äldsta hästen på ridskolan. Han var tjugofem år. Han var grå i ansiktet och gick väldigt långsamt. Han sov nästan när han stod upp.
 
-Noor blev **besviken**. Hon ville rida Storm. Eller Blixt.
+Noor blev besviken. Hon ville rida Storm. Eller Blixt.
 
 – Alla börjar med Gubben, sa Karin. Han lär dig.
 
@@ -191,7 +194,7 @@ På lektionen var alla andra snabbare. Noor och Gubben gick sist. Långsamt. Run
 
 Men efter några veckor märkte Noor något. Gubben lyssnade på henne. Om hon satt rätt gick han fint. Om hon satt fel stannade han. Han var som en lärare. Han visade henne när hon gjorde fel.
 
-En dag blev en annan häst rädd. Det var Blixt. Han hoppade och sprang. Flickan på hans rygg skrek. Alla hästar i ridhuset blev oroliga.
+En dag blev en annan häst **rädd**. Det var Blixt. Han hoppade och sprang. Flickan på hans rygg skrek. Alla hästar i ridhuset blev oroliga.
 
 Utom Gubben. Han stod helt stilla. Han tittade på Blixt med lugna ögon. Sakta lugnade Blixt ner sig. Han gick fram och ställde sig bredvid Gubben.
 
@@ -203,37 +206,38 @@ Sedan fick hon rida Storm. Och Blixt. Och Midnatt.
 
 Men varje gång hon kommer till stallet går hon först till Gubben. Hon ger honom en morot. Han **gnäggar** lite.
 
-Hon tror att han **känner igen** henne. Karin säger att han gör det.
+Hon tror att han känner igen henne. Karin säger att han gör det.
 ---
 ridskola = riding school
-besviken = disappointed
+ponny = pony
+Gubben > gubbe = old man
+ridläraren > ridlärare = riding teacher
 ridhuset > ridhus = indoor riding arena
+rädd = afraid, scared
 gnäggar > gnägga = neigh, whinny
-känner igen > känna igen = recognise
-stallet > stall = stable
 
 # 85
 title: Jobbintervjun
 topic: Jobb
 context: Ana from Brazil has her first job interview in Swedish. She has prepared answers to every question. Then they ask something she didn't expect.
 ---
-Ana hade sökt jobb i ett halvår. Hon var **ingenjör** från Brasilien. Hon hade bott i Sverige i två år och läst svenska varje dag. Hon hade skickat fyrtio **ansökningar**. Nu hade hon äntligen fått en **intervju**. På ett företag i Västerås som byggde tåg.
+**Ana** hade sökt jobb i ett halvår. Hon var ingenjör från Brasilien. Hon hade bott i Sverige i två år och läst svenska varje dag. Hon hade skickat fyrtio **ansökningar**. Nu hade hon äntligen fått en intervju. På ett företag i Västerås som byggde tåg.
 
-Hon förberedde sig i en vecka. Hon skrev ner alla frågor som hon trodde att de skulle ställa. Berätta om dig själv. Vad är dina styrkor? Vad är dina svagheter? Varför vill du jobba här? Hon skrev svar på svenska. Hon övade framför spegeln. Hon övade med sin granne Gunnel, som var pensionerad lärare.
+Hon **förberedde** sig i en vecka. Hon skrev ner alla frågor som hon trodde att de skulle ställa. Berätta om dig själv. Vad är dina styrkor? Vad är dina svagheter? Varför vill du jobba här? Hon skrev svar på svenska. Hon övade framför spegeln. Hon övade med sin granne Gunnel, som var pensionerad lärare.
 
 På intervjudagen tog hon på sig sin finaste kavaj. Hon var där tjugo minuter för tidigt.
 
 Det var tre personer i rummet. En chef, en ingenjör och en person från HR. De var trevliga. De bjöd på kaffe.
 
-Intervjun gick bra. De frågade om hennes erfarenhet. Hon svarade. De frågade om hennes styrkor. Hon svarade. Hon kände sig lugnare och lugnare.
+Intervjun gick bra. De frågade om hennes erfarenhet. Hon svarade. De frågade om hennes styrkor. Hon svarade. Hon kände sig **lugnare** och lugnare.
 
 Sedan frågade chefen något som inte stod på hennes lista.
 
-– Vad gör du på **fritiden**?
+– Vad gör du på fritiden?
 
 Ana visste inte vad hon skulle säga. Hon hade inte förberett något. Hon tänkte på sanningen.
 
-– Jag dansar samba, sa hon. I en grupp i Stockholm. Vi är femton personer. Vi uppträder på festivaler. Och jag lär svenska barn att dansa.
+– Jag **dansar** **samba**, sa hon. I en grupp i Stockholm. Vi är femton personer. Vi uppträder på festivaler. Och jag lär svenska barn att dansa.
 
 Chefen tittade på henne. Sedan började han le.
 
@@ -249,11 +253,12 @@ En vecka senare ringde de. Hon hade fått jobbet.
 
 Nu har Ana jobbat där i ett år. På företagets julfest dansade hon samba. Hela avdelningen var med.
 
-Chefen var sämst. Men han var mest **entusiastisk**.
+Chefen var sämst. Men han var mest entusiastisk.
 ---
-ingenjör = engineer
-intervju = interview
-fritiden > fritid = free time, spare time
-kandidater > kandidat = candidate
-entusiastisk = enthusiastic
+ana = sense, suspect
 ansökningar > ansökan = application
+förberedde > förbereda = prepare
+lugnare > lugn = calm, quiet
+dansar > dansa = dance
+samba = samba
+kandidater > kandidat = candidate

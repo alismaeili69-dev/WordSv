@@ -3,13 +3,13 @@ title: Pappas podd
 topic: Teknik
 context: Fifty-five-year-old Lennart starts a podcast about fishing. His teenage daughter is mortified. Then it becomes popular.
 ---
-Lennart hade fiskat i hela sitt liv. Han visste allt om gädda, abborre och öring. Han kunde prata om fiske i timmar. Hans familj hade slutat lyssna för länge sedan.
+Lennart hade fiskat i hela sitt liv. Han visste allt om gädda, abborre och **öring**. Han kunde prata om **fiske** i timmar. Hans familj hade slutat lyssna för länge sedan.
 
 – Varför startar du inte en **podd**? sa hans kollega Magnus en dag. Då kan du prata om fiske med folk som faktiskt vill lyssna.
 
-Lennart visste knappt vad en podd var. Men han googlade. Han köpte en mikrofon. Han satte upp den i garaget mellan fiskespöna och en gammal frys.
+Lennart visste knappt vad en podd var. Men han googlade. Han köpte en mikrofon. Han satte upp den i garaget mellan fiskespöna och en gammal **frys**.
 
-Första avsnittet hette ”Gäddfiske i oktober”. Det var fyrtiofem minuter långt. Lennart pratade om drag, om vatten och om sin största gädda någonsin. Han spelade in det fyra gånger, för han sa ”eh” för mycket.
+Första avsnittet hette ”**Gäddfiske** i oktober”. Det var fyrtiofem minuter långt. Lennart pratade om drag, om vatten och om sin största gädda någonsin. Han spelade in det fyra gånger, för han sa ”eh” för mycket.
 
 Han lade upp det på nätet. Tre personer lyssnade. En av dem var Magnus.
 
@@ -17,11 +17,11 @@ Hans dotter Wilma, som var sexton, var **förfärad**.
 
 – Pappa, sa hon. Snälla, säg inte till någon att du har en podd. Säg aldrig till mina kompisar.
 
-Men Lennart fortsatte. Han gjorde ett **avsnitt** i veckan. Han pratade om flugfiske, om isfiske, om hur man **rensar** fisk. Han intervjuade sin gamla fiskekompis Bosse, som berättade historier från sjuttiotalet.
+Men Lennart fortsatte. Han gjorde ett avsnitt i veckan. Han pratade om flugfiske, om isfiske, om hur man **rensar** fisk. Han intervjuade sin gamla fiskekompis Bosse, som berättade historier från sjuttiotalet.
 
 Efter tre månader hade han femtio lyssnare. Efter sex månader femhundra. Folk skrev till honom. De ställde frågor. De skickade bilder på fiskar som de hade fått med hans tips.
 
-Sedan hände något. En stor fiskebutik i Stockholm hörde podden. De ville **sponsra** den. De skulle betala honom för att nämna deras butik i början av varje avsnitt.
+Sedan hände något. En stor fiskebutik i Stockholm hörde podden. De ville sponsra den. De skulle betala honom för att nämna deras butik i början av varje avsnitt.
 
 Lennart kunde inte tro det. Han tjänade pengar på att prata om fiske.
 
@@ -49,13 +49,14 @@ Det blev det mest populära avsnittet någonsin. Det hette ”Min pappa och gäd
 
 Wilma har varit med i tio avsnitt nu. Hon har till och med följt med och fiskat. Hon fick en abborre.
 
-Lennart **spelade in** den stunden. Det är hans favoritljud. Hans dotter som skriker av glädje på en brygga i Småland.
+Lennart spelade in den stunden. Det är hans favoritljud. Hans dotter som skriker av glädje på en brygga i Småland.
 ---
+öring = trout
+fiske = fishing
 podd = podcast
+frys > frysa = freeze
+gäddfiske = pike fishing
 förfärad = horrified
-sponsra = sponsor
-spelade in > spela in = record
-avsnitt = episode
 rensar > rensa = clean (fish), gut
 
 # 32
@@ -63,13 +64,13 @@ title: Vikarien
 topic: Studier
 context: Twenty-three-year-old Jonas works as a substitute teacher. Today he is sent to the most difficult class in the school.
 ---
-Jonas hade **vikarierat** på skolor i Göteborg i ett halvår. Han pluggade till lärare och ville få erfarenhet. Det mesta gick bra. Han hade haft snälla mellanstadieklasser och lugna gymnasieklasser.
+Jonas hade **vikarierat** på skolor i Göteborg i ett **halvår**. Han **pluggade** till lärare och ville få erfarenhet. Det mesta gick bra. Han hade haft snälla **mellanstadieklasser** och lugna **gymnasieklasser**.
 
 En måndag morgon ringde telefonen klockan sex.
 
 – Kan du ta 8C i dag? frågade rektorn. Deras lärare är sjuk.
 
-Jonas hade hört om 8C. Alla hade hört om 8C. Det var den **stökigaste** klassen på hela skolan. De tre senaste vikarierna hade gått hem gråtande.
+Jonas hade hört om 8C. Alla hade hört om 8C. Det var den stökigaste klassen på hela skolan. De tre senaste vikarierna hade gått hem gråtande.
 
 – Visst, sa Jonas. Han behövde pengarna.
 
@@ -81,7 +82,7 @@ Ingen lyssnade.
 
 Han försökte igen. Högre. Han skrev sitt namn på tavlan. Han delade ut uppgifter. Ingen gjorde dem. Någon kastade en pappersboll på honom.
 
-Efter tjugo minuter var Jonas **desperat**. Han satte sig vid **katedern** och tittade ut över klassrummet.
+Efter tjugo minuter var Jonas desperat. Han satte sig vid **katedern** och tittade ut över klassrummet.
 
 Sedan fick han en idé.
 
@@ -99,7 +100,7 @@ Han började prata om låten. Varför den var bra. Vad texten handlade om. Vem s
 
 – Okej, sa Jonas. Bevisa det. Spela den bästa låten du vet.
 
-Ahmed spelade en rap-låt. Jonas lyssnade. Han frågade vad texten handlade om. Ahmed förklarade. Han visste mycket. Om rytm, om rim, om **budskapet**.
+Ahmed spelade en rap-låt. Jonas lyssnade. Han frågade vad texten handlade om. Ahmed förklarade. Han visste mycket. Om rytm, om rim, om budskapet.
 
 Snart ville alla spela sina låtar. Och förklara varför de var bäst.
 
@@ -117,32 +118,32 @@ När lektionen var slut kom Ahmed fram.
 
 Jonas vikarierade i 8C i tre veckor. Det var inte alltid lätt. Men han hade hittat ett sätt att nå dem.
 
-Han lärde sig något viktigt de veckorna. De flesta stökiga elever är inte dåliga. De vill bara bli **sedda**.
+Han lärde sig något viktigt de veckorna. De flesta stökiga elever är inte dåliga. De vill bara bli sedda.
 
 Nu är Jonas klar med utbildningen. Han jobbar på samma skola. Han har en egen klass.
 
 De lyssnar på musik varje fredag.
 ---
 vikarierat > vikariera = work as a substitute, cover
-stökigaste > stökig = most unruly, rowdiest
-desperat = desperate
-budskapet > budskap = message
-sedda > se = see (bli sedd = be seen, noticed)
-katedern > kateder = teacher's desk
+halvår = half a year, six months
+pluggade > plugga = study (informal)
+mellanstadieklasser > mellanstadieklass = middle-school class
+gymnasieklasser > gymnasieklass = upper-secondary class
 sudd = eraser, rubber
+katedern > kateder = teacher's desk
 
 # 33
 title: Det tomma huset
 topic: Familj
 context: When their youngest child moves out, Anna and Per are alone in their big house for the first time in twenty-five years. They don't know what to talk about.
 ---
-Den sista augusti flyttade Elsa hemifrån. Hon var nitton och skulle plugga i Umeå. Anna och Per körde henne dit med en bil full av kartonger, en säng och en **krukväxt**.
+Den sista augusti flyttade Elsa hemifrån. Hon var nitton och skulle **plugga** i Umeå. Anna och Per körde henne dit med en bil full av kartonger, en säng och en **krukväxt**.
 
-De hjälpte henne att packa upp. De kramades länge. Sedan körde de hem. Det var femtio mil. Ingen av dem sa mycket i bilen.
+De hjälpte henne att **packa** upp. De kramades länge. Sedan körde de hem. Det var femtio mil. Ingen av dem sa mycket i bilen.
 
-När de kom hem var huset **tyst**.
+När de kom hem var huset tyst.
 
-Det var första gången på tjugofem år. Först hade de haft Viktor, sedan Elsa. Det hade alltid varit ljud i huset. Musik, bråk, skratt, kompisar, telefoner, dörrar som smällde.
+Det var första gången på tjugofem år. Först hade de haft Viktor, sedan Elsa. Det hade alltid varit ljud i huset. Musik, **bråk**, **skratt**, kompisar, telefoner, dörrar som smällde.
 
 Nu var det bara de två.
 
@@ -162,7 +163,7 @@ En kväll i september satt Anna ensam i Elsas tomma rum och grät. Per hittade h
 
 – Jag saknar henne också, sa han.
 
-– Det är inte bara det, sa Anna. Jag vet inte vem vi är **längre**. Utan barnen.
+– Det är inte bara det, sa Anna. Jag vet inte vem vi är längre. Utan barnen.
 
 Per var tyst länge. Sedan sa han:
 
@@ -194,7 +195,7 @@ När Elsa kom hem till jul hittade hon sina föräldrar i köket. De dansade til
 
 – Vad gör ni? frågade hon.
 
-– Vi **övar**, sa Per. Vi ska på dans i kväll.
+– Vi övar, sa Per. Vi ska på dans i kväll.
 
 Elsa tittade på dem. Sedan log hon.
 
@@ -202,33 +203,34 @@ Elsa tittade på dem. Sedan log hon.
 
 Men hon tog en bild och skickade till Viktor. *Kolla våra föräldrar*, skrev hon. *De har fått ett liv.*
 ---
-tyst = quiet, silent
-längre = any more, any longer
-övar > öva = practise
-pinsamma > pinsam = embarrassing
-ringrostiga > ringrostig = rusty, out of practice
+plugga = study (informal)
 krukväxt = pot plant
+packa = pack
+bråk = row, trouble
+skratt = laugh, laughter
+ringrostiga > ringrostig = rusty, out of practice
+pinsamma > pinsam = embarrassing
 
 # 34
 title: Trädet som skymde utsikten
 topic: Vardag
 context: A big oak tree blocks Lennart's view of the sea. It stands on his neighbour's land. Lennart wants it cut down. The neighbour refuses.
 ---
-Lennart hade köpt sitt hus på grund av **utsikten**. Det låg på en kulle utanför Varberg, och från vardagsrummet kunde man se havet. Åtminstone på vintern.
+Lennart hade köpt sitt hus på grund av utsikten. Det låg på en kulle utanför Varberg, och från vardagsrummet kunde man se havet. Åtminstone på vintern.
 
 På sommaren kunde man inte se havet alls. Det stod en enorm ek precis framför fönstret. Den växte på grannens tomt. Den var säkert hundra år gammal. På sommaren var den full av löv, och allt Lennart såg var grönt.
 
-Han gick till grannen. Hon hette Marianne och var en änka i sjuttioårsåldern.
+Han gick till grannen. Hon hette Marianne och var en **änka** i sjuttioårsåldern.
 
-– Hej, sa Lennart. Jag undrar om du skulle kunna tänka dig att **fälla** eken. Den **skymmer** hela min utsikt.
+– Hej, sa Lennart. Jag undrar om du skulle kunna tänka dig att fälla eken. Den **skymmer** hela min utsikt.
 
-Marianne tittade på honom som om han hade föreslagit att hon skulle sälja sin mormor.
+Marianne tittade på honom som om han hade föreslagit att hon skulle sälja sin **mormor**.
 
 – Aldrig, sa hon. Och stängde dörren.
 
 Lennart blev arg. Han pratade med kommunen. De sa att trädet stod på Mariannes mark och att hon bestämde. Han pratade med en advokat. Han sa samma sak.
 
-Han skrev ett brev till Marianne. Han erbjöd sig att betala för fällningen. Han erbjöd sig att plantera nya träd någon annanstans. Hon svarade inte.
+Han skrev ett brev till Marianne. Han erbjöd sig att betala för fällningen. Han erbjöd sig att plantera nya träd någon **annanstans**. Hon svarade inte.
 
 Ett år gick. Lennart tittade på eken varje dag och blev sur. Han slutade hälsa på Marianne. Hon slutade hälsa på honom.
 
@@ -242,7 +244,7 @@ Marianne pekade upp i trädet. Där satt en liten trälåda, en **fågelholk**.
 
 – Min man byggde den, sa hon. 1975. Samma år som vi gifte oss. Jag ville bara se om någon bodde där i år.
 
-På sjukhuset berättade hon mer. Eken var mycket äldre än de båda. Men de hade friat under den. De hade gift sig under den. Deras barn hade lekt i den. Hennes mans **aska** var spridd under den.
+På sjukhuset berättade hon mer. Eken var mycket äldre än de båda. Men de hade friat under den. De hade gift sig under den. Deras barn hade lekt i den. Hennes mans aska var spridd under den.
 
 Lennart satt tyst. Han hade aldrig frågat. Han hade bara sett ett träd som var i vägen.
 
@@ -258,20 +260,20 @@ Han har fortfarande ingen havsutsikt på sommaren. Men han har slutat bry sig.
 
 – Jag har en **ekutsikt**, säger han till folk. Den är bättre.
 ---
-utsikten > utsikt = view
-fälla = fell, cut down
-aska = ashes
-ekutsikt = oak view (joke)
+änka = widow
 skymmer > skymma = block (a view)
-fågelholk = nesting box, birdhouse
+mormor = grandmother (mother's mother)
+annanstans = elsewhere
 handleden > handled = wrist
+fågelholk = nesting box, birdhouse
+ekutsikt = oak view (joke)
 
 # 35
 title: Elbilen
 topic: Teknik
 context: Dad buys an electric car and plans a road trip from Malmö to Kiruna. He has calculated everything. Almost.
 ---
-Johans familj hade köpt en **elbil**. Johan var mycket stolt. Han hade läst om elbilar i ett år. Han hade jämfört modeller, **räckvidd** och priser. Han visste allt.
+Johans familj hade köpt en **elbil**. Johan var mycket stolt. Han hade läst om elbilar i ett år. Han hade jämfört modeller, räckvidd och priser. Han visste allt.
 
 – I sommar, sa han, kör vi till Kiruna. Med elbilen. Hela vägen från Malmö.
 
@@ -285,7 +287,7 @@ Det hade han. Han hade en app som visade alla **laddstationer** längs vägen. H
 
 De åkte en måndag i juli. Johan, Malin och barnen Elsa och Hugo. Första dagen gick perfekt. De laddade i Jönköping och i Örebro. Medan bilen laddade åt de lunch och gick promenader. Det var nästan **avslappnande**.
 
-Andra dagen var det värre. Laddstationen i Sundsvall var trasig. Nästa var fyra mil bort. Bilen hade bara räckvidd för fem mil. Johan körde väldigt långsamt för att spara ström. Elsa och Hugo bråkade i baksätet. Malin sa ingenting, vilket var värre än om hon hade skrikit.
+Andra dagen var det värre. Laddstationen i Sundsvall var trasig. Nästa var fyra mil bort. Bilen hade bara räckvidd för fem mil. Johan körde väldigt **långsamt** för att spara ström. Elsa och Hugo bråkade i baksätet. Malin sa ingenting, vilket var värre än om hon hade skrikit.
 
 De kom fram till nästa laddstation med två procent kvar. Där fanns fyra laddare. Alla var upptagna. De fick vänta i en timme.
 
@@ -297,7 +299,7 @@ Johan var nära att ge upp. Men Malin tog hans hand.
 
 – Kom, sa hon. Vi går och tittar på byn.
 
-Byn hette Sorsele. De hade aldrig hört talas om den. De gick ner till en älv där vattnet forsade. En äldre man fiskade. Han visade barnen hur man kastade. Hugo fick en öring. Den var stor och prickig och mycket vacker.
+Byn hette Sorsele. De hade aldrig hört talas om den. De gick ner till en **älv** där vattnet forsade. En äldre man fiskade. Han visade barnen hur man kastade. Hugo fick en öring. Den var stor och prickig och mycket vacker.
 
 Mannen bjöd dem på kaffe i sin stuga. Han berättade om livet i norra Sverige. Om vintrar med fyrtio minusgrader och somrar där solen aldrig gick ner.
 
@@ -309,7 +311,7 @@ På vägen hem stannade de i Sorsele igen. Mannen fiskade fortfarande vid älven
 
 – Ni igen, sa han och log.
 
-– Vi laddade här, sa Johan. Det var det bästa **stoppet** på hela resan.
+– Vi laddade här, sa Johan. Det var det bästa stoppet på hela resan.
 
 Nu, när folk frågar om det är jobbigt att köra elbil långt, säger Johan alltid samma sak:
 
@@ -317,8 +319,8 @@ Nu, när folk frågar om det är jobbigt att köra elbil långt, säger Johan al
 ---
 elbil = electric car
 laddstationer > laddstation = charging station
-avslappnande = relaxing
-stoppet > stopp = stop
-räckvidd = range
 kalkylblad = spreadsheet
+avslappnande = relaxing
+långsamt = slowly
 luftkonditionering = air conditioning
+älv = river

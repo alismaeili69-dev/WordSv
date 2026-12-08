@@ -3,19 +3,19 @@ title: Betygsinflationen
 topic: Studier
 context: Upper-secondary teacher Katarina is pressured by a parent to raise a student's grade. She has to decide between fairness, kindness and the school's reputation.
 ---
-Det var tre dagar före betygssättningen när mejlet kom. Katarina hade undervisat i svenska och historia på ett gymnasium i Lund i arton år. Hon hade fått många mejl från föräldrar. Men det här var annorlunda.
+Det var tre dagar före **betygssättningen** när mejlet kom. Katarina hade undervisat i svenska och historia på ett gymnasium i Lund i arton år. Hon hade fått många mejl från föräldrar. Men det här var annorlunda.
 
 Det kom från pappan till en elev som hette Viktor. Viktor gick sista året och skulle söka till läkarprogrammet. Han behövde högsta betyg i alla ämnen för att ha en chans. I svenska låg han på ett B. Katarina hade tänkt sätta ett B.
 
-Pappan var advokat. Det märktes. Mejlet var artigt, välformulerat och fullt av **underförstådda** hot. Han skrev att han hade gått igenom Viktors uppgifter och att han ”utifrån **kunskapskraven**” inte kunde förstå varför sonen inte hade fått A. Han påpekade att andra elever på andra skolor fick A för mindre. Han nämnde att han kände rektorn. Han avslutade med att säga att han ”utgick från att betyget skulle bli rättvist”.
+Pappan var advokat. Det märktes. Mejlet var artigt, **välformulerat** och fullt av **underförstådda** hot. Han skrev att han hade gått igenom Viktors uppgifter och att han ”utifrån **kunskapskraven**” inte kunde förstå varför sonen inte hade fått A. Han påpekade att andra elever på andra skolor fick A för mindre. Han nämnde att han kände rektorn. Han avslutade med att säga att han ”utgick från att betyget skulle bli rättvist”.
 
 Katarina läste mejlet tre gånger. Sedan gick hon och hämtade kaffe.
 
-Det var inte första gången hon kände trycket. Det fanns något som alla lärare pratade om men som sällan sades högt. **Betygsinflation**. Under de senaste tjugo åren hade **snittbetygen** i Sverige stigit kraftigt, utan att elevernas kunskaper hade blivit bättre i samma takt, enligt flera **granskningar**. Det fanns många förklaringar. Skolor konkurrerade om elever. Föräldrar hade blivit mer krävande. Betygen hade blivit en **valuta** som avgjorde framtiden, och alla ville ha mer av den.
+Det var inte första gången hon kände trycket. Det fanns något som alla lärare pratade om men som sällan sades högt. **Betygsinflation**. Under de senaste tjugo åren hade **snittbetygen** i Sverige stigit kraftigt, utan att elevernas kunskaper hade blivit bättre i samma takt, enligt flera granskningar. Det fanns många förklaringar. Skolor konkurrerade om elever. Föräldrar hade blivit mer krävande. Betygen hade blivit en valuta som avgjorde framtiden, och alla ville ha mer av den.
 
 Katarina hade alltid försökt stå emot. Hon satte betyg efter vad eleverna faktiskt kunde. Det gjorde att hennes elever ibland fick lägre betyg än elever med samma kunskaper på andra skolor. Det kändes orättvist mot hennes elever. Men att ge efter kändes orättvist mot alla andra.
 
-Hon tog fram Viktors arbeten och gick igenom dem igen. Han var duktig, det fanns ingen tvekan om det. Hans texter var tydliga och välstrukturerade. Men de saknade något. De var korrekta men inte djupa. Han analyserade inte. Han **återberättade** skickligt men tog sällan ställning eller drog egna slutsatser. Det var precis det som skilde ett B från ett A.
+Hon tog fram Viktors arbeten och gick igenom dem igen. Han var duktig, det fanns ingen tvekan om det. Hans texter var tydliga och **välstrukturerade**. Men de saknade något. De var korrekta men inte djupa. Han analyserade inte. Han **återberättade** skickligt men tog sällan ställning eller drog egna slutsatser. Det var precis det som skilde ett B från ett A.
 
 Hon ringde sin kollega Peter, som undervisade i samma ämne.
 
@@ -47,42 +47,40 @@ Han ryckte på axlarna.
 
 – För att det kan vara fel. Och om det är fel får man inte A.
 
-Katarina kände en våg av sorg. Där satt en begåvad ung man som hade lärt sig att det viktigaste inte var att tänka utan att **prestera**. Det var, tänkte hon, kanske den verkliga kostnaden för betygsjakten.
+Katarina kände en våg av sorg. Där satt en begåvad ung man som hade lärt sig att det viktigaste inte var att tänka utan att prestera. Det var, tänkte hon, kanske den verkliga kostnaden för **betygsjakten**.
 
 Hon satte ett B.
 
-Pappan klagade till rektorn. Rektorn, som till Katarinas lättnad stod på hennes sida, förklarade att betygen sattes av lärarna enligt kunskapskraven och att hon hade dokumenterat sin bedömning noggrant. Pappan **överklagade** inte vidare.
+Pappan klagade till rektorn. Rektorn, som till Katarinas lättnad stod på hennes sida, förklarade att betygen sattes av lärarna enligt kunskapskraven och att hon hade dokumenterat sin bedömning noggrant. Pappan överklagade inte vidare.
 
-Viktor kom inte in på läkarprogrammet det året. Han tog ett sabbatsår och läste upp sitt betyg på **komvux**. Där hade han en lärare som lät honom skriva fritt om saker han brann för. Han skrev en uppsats om medicinsk etik som fick lärarna att lyfta på ögonbrynen. Han fick A.
+Viktor kom inte in på läkarprogrammet det året. Han tog ett sabbatsår och läste upp sitt betyg på komvux. Där hade han en lärare som lät honom skriva fritt om saker han brann för. Han skrev en uppsats om medicinsk etik som fick lärarna att lyfta på ögonbrynen. Han fick A.
 
 Han kom in på läkarprogrammet året därpå. Han skickade ett mejl till Katarina. Det var kort.
 
 *Tack för att du inte gav mig ett A jag inte förtjänade. Jag hade aldrig lärt mig att tänka själv annars.*
 
-Katarina har mejlet utskrivet i sin skrivbordslåda. Hon tar fram det ibland, när trycket blir för stort. Det påminner henne om att ett betyg inte bara är en **siffra**. Det är ett löfte om vad någon faktiskt kan.
+Katarina har mejlet utskrivet i sin skrivbordslåda. Hon tar fram det ibland, när trycket blir för stort. Det påminner henne om att ett betyg inte bara är en siffra. Det är ett löfte om vad någon faktiskt kan.
 ---
+betygssättningen > betygssättning = grading
+välformulerat > välformulerad = well-phrased
 underförstådda > underförstådd = implied, implicit
-betygsinflation = grade inflation
-valuta = currency
-siffra = figure, digit
 kunskapskraven > kunskapskrav = knowledge requirements (grading criteria)
+betygsinflation = grade inflation
 snittbetygen > snittbetyg = average grade
-granskningar > granskning = review, inspection
+välstrukturerade > välstrukturerad = well-structured
 återberättade > återberätta = retell, summarise
-prestera = perform, achieve
-överklagade > överklaga = appeal
-komvux = municipal adult education
+betygsjakten > betygsjakt = chase for top grades
 
 # 42
 title: Nattredaktören
 topic: Jobb
 context: Late at night, night editor Jens receives an unconfirmed report that a well-known politician has been involved in an accident. He has minutes to decide whether to publish.
 ---
-Klockan var tjugo över ett på natten när tipset kom. Jens satt ensam på nyhetsdesken på en av Sveriges största nättidningar. Han hade varit nattredaktör i sex år. Han var van vid lugna nätter med en och annan trafikolycka, ett väderlarm eller en fotbollsmatch i Sydamerika som gick på övertid.
+Klockan var tjugo över ett på natten när tipset kom. Jens satt ensam på **nyhetsdesken** på en av Sveriges största nättidningar. Han hade varit **nattredaktör** i sex år. Han var van vid lugna nätter med en och annan trafikolycka, ett väderlarm eller en fotbollsmatch i Sydamerika som gick på övertid.
 
 Det här var inte en lugn natt.
 
-Tipset kom via mejl från en person som sa sig ha bevittnat en bilolycka på en landsväg utanför Västerås. Personen skrev att en av de inblandade var en välkänd minister. Det fanns en suddig bild bifogad. Den visade en bil i diket, blåljus och en man som stod vid vägkanten. Det kunde vara ministern. Det kunde vara någon annan.
+Tipset kom via mejl från en person som sa sig ha bevittnat en bilolycka på en landsväg utanför Västerås. Personen skrev att en av de inblandade var en välkänd minister. Det fanns en suddig bild bifogad. Den visade en bil i **diket**, blåljus och en man som stod vid vägkanten. Det kunde vara ministern. Det kunde vara någon annan.
 
 Jens kände hur pulsen steg.
 
@@ -100,11 +98,11 @@ Han såg på sociala medier. Ryktet hade redan börjat spridas. Någon hade lagt
 
 Jens förstod att han stod inför ett **vägval**.
 
-Han kunde publicera en kort artikel nu. *Minister **uppges** vara inblandad i olycka.* Han kunde skriva att uppgifterna var obekräftade. Det gjorde andra medier ibland. Det skulle ge klick, och det skulle ge tidningen en plats i nyhetsflödet.
+Han kunde publicera en kort artikel nu. *Minister uppges vara inblandad i olycka.* Han kunde skriva att uppgifterna var obekräftade. Det gjorde andra medier ibland. Det skulle ge klick, och det skulle ge tidningen en plats i nyhetsflödet.
 
 Men han tänkte på något som hans första chef hade sagt till honom. *En publicerad nyhet går inte att avpublicera. Den lever kvar, även om du rättar den.*
 
-Han tänkte också på en annan sak. Om han publicerade och det inte var ministern skulle han ha kopplat en oskyldig persons namn till en olycka och till alla spekulationer som följde med. Om det var ministern skulle han ha publicerat utan att veta något om **omständigheterna**. Ingen visste om någon hade druckit. Ingen visste vems fel det var.
+Han tänkte också på en annan sak. Om han publicerade och det inte var ministern skulle han ha kopplat en oskyldig persons namn till en olycka och till alla spekulationer som följde med. Om det var ministern skulle han ha publicerat utan att veta något om omständigheterna. Ingen visste om någon hade druckit. Ingen visste vems fel det var.
 
 Han bestämde sig för att vänta.
 
@@ -120,7 +118,7 @@ Han raderade utkastet.
 
 Men det var inte över. På morgonen hade ryktet spridit sig. Två mindre sajter hade publicerat artiklar med rubriker som *Uppgifter: Minister i olycka*. De rättade sig senare, men då hade artiklarna redan delats tiotusentals gånger. Företagaren från Västerås fick sitt namn och sin bild spridd på nätet med kommentarer som anklagade honom för **rattfylleri**. Han hade inte druckit en droppe.
 
-Jens tidning publicerade en artikel på förmiddagen. Den handlade inte om olyckan. Den handlade om hur ett **rykte** spreds under en natt och vad det hade fått för konsekvenser för en oskyldig man. Det var Jens som skrev den. Den blev en av veckans mest lästa.
+Jens tidning publicerade en artikel på förmiddagen. Den handlade inte om olyckan. Den handlade om hur ett rykte spreds under en natt och vad det hade fått för konsekvenser för en oskyldig man. Det var Jens som skrev den. Den blev en av veckans mest lästa.
 
 Hans chef kom fram till honom efteråt.
 
@@ -130,16 +128,15 @@ Hans chef kom fram till honom efteråt.
 
 – Det är därför det var ett bra beslut, sa hon. Det är lätt att vänta när man inte frestas.
 
-Jens har fortfarande nattpass. Han har satt upp en lapp ovanför sin skärm. Det står bara fyra ord på den: *Hellre rätt än först.* Han säger att det är den viktigaste regeln inom **journalistik**, och den svåraste att följa klockan två på natten.
+Jens har fortfarande nattpass. Han har satt upp en lapp ovanför sin skärm. Det står bara fyra ord på den: *Hellre rätt än först.* Han säger att det är den viktigaste regeln inom journalistik, och den svåraste att följa klockan två på natten.
 ---
+nyhetsdesken > nyhetsdesk = news desk
+nattredaktör = night editor
+diket > dike = ditch
 toppnyhet = top story
-vägval = crossroads, choice of direction
-rykte = rumour; reputation
-journalistik = journalism
 ledningscentral = command centre
 röstbrevlådan > röstbrevlåda = voicemail
-uppges > uppge = state, report (uppges = is reported)
-omständigheterna > omständighet = circumstance
+vägval = crossroads, choice of direction
 väjt > väja = swerve
 rattfylleri = drink-driving
 
@@ -152,7 +149,7 @@ Shirin hade kört blåbuss linje 4 i Stockholm i tolv år. Hon kände rutten som
 
 Hon kände också passagerarna. Inte alla, förstås. Linje 4 var en av stadens mest **trafikerade** busslinjer, och de flesta resenärerna var främlingar som klev på och av utan att lyfta blicken från sina mobiler. Men det fanns en kärna av **stamresenärer** som åkte samma tid varje dag.
 
-Det var gamle herr Lindqvist, som klev på vid Fridhemsplan varje morgon klockan nio och alltid sa ”god morgon, chaufför” med samma formella ton. Det var en ung mamma med tvillingar i en dubbelvagn som alltid behövde hjälp med rampen. Det var en tonårspojke med hörlurar som aldrig sa något men som alltid nickade när han klev av. Det var en äldre kvinna med **käpp** som hette Signe och som brukade sitta längst fram och berätta om sina barnbarn.
+Det var gamle herr Lindqvist, som klev på vid Fridhemsplan varje morgon klockan nio och alltid sa ”god morgon, chaufför” med samma formella ton. Det var en ung mamma med **tvillingar** i en dubbelvagn som alltid behövde hjälp med rampen. Det var en tonårspojke med hörlurar som aldrig sa något men som alltid nickade när han klev av. Det var en äldre kvinna med käpp som hette Signe och som brukade sitta längst fram och berätta om sina barnbarn.
 
 Shirin hade kommit till Sverige från Iran som tjugoåring. Hon hade varit lärare där. I Sverige hade det varit svårt att få sin utbildning godkänd, och efter några år av **praktikplatser** och språkkurser hade hon tagit busskörkort. Hon hade trott att det skulle vara tillfälligt. Det blev det inte. Och hon hade, till sin förvåning, upptäckt att hon trivdes.
 
@@ -196,15 +193,15 @@ Men hon har också lärt sig att det inte krävs mycket för att det ska förän
 
 Elias har slutat ha hörlurar på morgonbussen. Han sitter bredvid herr Lindqvist nu. De pratar om fotboll. Ingen av dem kan särskilt mycket om det. Men det spelar ingen roll.
 ---
-stamresenärer > stamresenär = regular passenger
-transportmedel = means of transport
 gupp = bump
 trafikerade > trafikerad = busy (with traffic)
-käpp = walking stick
+stamresenärer > stamresenär = regular passenger
+tvillingar > tvilling = twin
 praktikplatser > praktikplats = work placement, internship
 köldknäpp = cold snap
 höft = hip
 rullator = rollator, walking frame
+transportmedel = means of transport
 
 # 44
 title: Sorgens tidtabell
@@ -217,19 +214,19 @@ I början hade alla frågat. Hur mår du? Behöver du något? Ska jag komma för
 
 Nu var det tyst.
 
-Det var inte så att folk hade slutat bry sig. Hon förstod det. De hade sina egna liv. Det fanns barn som skulle hämtas, jobb som skulle göras, semestrar som skulle planeras. Och i deras ögon hade det gått sex månader. Det var väl dags att gå vidare?
+Det var inte så att folk hade slutat bry sig. Hon förstod det. De hade sina egna liv. Det fanns barn som skulle hämtas, jobb som skulle göras, semestrar som skulle planeras. Och i deras ögon hade det gått sex månader. Det var väl dags att **gå vidare**?
 
 Men Gunilla hade inte gått vidare. Hon vaknade fortfarande varje natt klockan tre, samma tid som hon hade fått samtalet från sjukhuset. Lars hade fått en hjärtinfarkt på golfbanan. Han hade varit sextiofyra år och fullt frisk, eller det hade de trott. Han hade lämnat hemmet på morgonen och sagt att han skulle vara hemma till lunch. Han kom aldrig hem.
 
 Hon dukade fortfarande för två ibland innan hon kom på sig själv. Hon hade fortfarande hans röst på telefonsvararen, och hon ringde ibland bara för att höra den. Hon hade inte orkat tömma hans garderob.
 
-En kväll när hon träffade sin syster sa systern, med all **välmening**, att hon kanske borde börja **gå vidare**.
+En kväll när hon träffade sin syster sa systern, med all **välmening**, att hon kanske borde börja gå vidare.
 
 – Det har gått ett halvår, Gunilla. Lars hade inte velat att du skulle sitta så här.
 
 Gunilla svarade inte. Men hon gick hem och grät mer än hon hade gjort på flera veckor. Inte bara av sorg utan av något som kändes som skam. Var det något fel på henne? Borde hon ha kommit längre?
 
-Det var hennes läkare på vårdcentralen som föreslog en **sorgegrupp**. Gunilla var skeptisk. Hon tyckte inte om att prata om känslor med främlingar. Men hon var desperat nog att gå dit.
+Det var hennes läkare på **vårdcentralen** som föreslog en **sorgegrupp**. Gunilla var skeptisk. Hon tyckte inte om att prata om känslor med främlingar. Men hon var desperat nog att gå dit.
 
 Gruppen träffades i ett rum i kyrkans församlingshem varannan tisdag. Det var åtta personer. En **diakon** ledde samtalen. Det fanns en man som hade förlorat sin fru i cancer för två år sedan. Det fanns en ung kvinna vars bror hade **omkommit** i en trafikolycka. Det fanns ett äldre par som hade förlorat sin vuxna dotter.
 
@@ -247,9 +244,9 @@ Mannen som hade förlorat sin fru nickade.
 
 Den unga kvinnan sa att hon brukade tänka på sorgen som vågor. Ibland var det lugnt i veckor. Sedan kom en låt på radion, eller en doft, och då slog vågen över henne igen.
 
-Gunilla kände hur något lossnade i bröstet. Det var första gången på sex månader som hon kände sig **normal**.
+Gunilla kände hur något lossnade i bröstet. Det var första gången på sex månader som hon kände sig normal.
 
-Hon gick i gruppen i ett och ett halvt år. Hon grät mycket. Hon skrattade också, mer än hon hade trott. Hon lärde sig att sorg och glädje kunde finnas samtidigt. Att hon kunde sakna Lars och ändå njuta av en solig morgon. Att det inte var ett **svek** mot honom.
+Hon gick i gruppen i ett och ett halvt år. Hon grät mycket. Hon skrattade också, mer än hon hade trott. Hon lärde sig att sorg och glädje kunde finnas samtidigt. Att hon kunde sakna Lars och ändå njuta av en solig morgon. Att det inte var ett svek mot honom.
 
 Hon tömde hans garderob efter ett år. Hon gjorde det tillsammans med deras son. De hittade saker som fick dem att skratta: en hawaiiskjorta som Lars hade köpt på en resa och aldrig vågat ha på sig, en låda full av golfbollar med små ansikten ritade på. Hon behöll skjortan. Hon har den ibland som **nattlinne**.
 
@@ -257,18 +254,16 @@ Gunilla leder nu själv en sorgegrupp i församlingshemmet. Det första hon säg
 
 – Det finns ingen rätt tid. Ni ska inte komma över det här. Ni ska lära er att leva med det. Det tar den tid det tar.
 
-Hon har inte raderat Lars röst från telefonsvararen. Hon ringer den inte så ofta längre. Men ibland, när det är tyst i huset, gör hon det fortfarande. Hon tror inte att det kommer att sluta. Och hon har slutat tro att det **måste**.
+Hon har inte raderat Lars röst från telefonsvararen. Hon ringer den inte så ofta längre. Men ibland, när det är tyst i huset, gör hon det fortfarande. Hon tror inte att det kommer att sluta. Och hon har slutat tro att det måste.
 ---
-gå vidare = move on
-sorgegrupp = grief support group
-tidtabell = timetable
-normal = normal
-måste = must
 väninnor > väninna = (female) friend
+gå vidare = move on
 välmening = good intentions
+vårdcentralen > vårdcentral = health centre
+sorgegrupp = grief support group
 diakon = deacon
 omkommit > omkomma = die, be killed (in an accident)
-svek = betrayal
+tidtabell = timetable
 nattlinne = nightgown
 
 # 45
@@ -276,11 +271,11 @@ title: Ensamvargen
 topic: Vänner
 context: Programmer Mattias has always preferred his own company. When his company moves to a shared office with no fixed desks, he is forced into contact with colleagues, and one of them doesn't give up on him.
 ---
-Mattias hade alltid trivts bäst ensam. Han hade jobbat som programmerare på ett försäkringsbolag i Stockholm i nio år och hade under den tiden ätit lunch med kollegor ungefär fem gånger. Han hade ett hörnrum med en dörr som gick att stänga. Han hade hörlurar som stängde ute allt ljud. Han hade en välorganiserad **tillvaro** där han kunde arbeta i timmar utan att prata med någon.
+Mattias hade alltid trivts bäst ensam. Han hade jobbat som **programmerare** på ett försäkringsbolag i Stockholm i nio år och hade under den tiden ätit lunch med kollegor ungefär fem gånger. Han hade ett hörnrum med en dörr som gick att stänga. Han hade hörlurar som stängde ute allt ljud. Han hade en välorganiserad tillvaro där han kunde arbeta i timmar utan att prata med någon.
 
 Det var inte så att han ogillade människor. Han tyckte bara att de var **ansträngande**. Samtal krävde energi, och han hade inte så mycket av den att ge bort.
 
-Sedan bestämde ledningen att bolaget skulle flytta till ett nytt kontor. Ett så kallat **aktivitetsbaserat** kontor. Inga fasta platser. Inga egna rum. Varje morgon skulle man välja ett skrivbord i ett stort öppet landskap. Det fanns ”fokusrum” som man kunde boka, men de var alltid upptagna.
+Sedan bestämde ledningen att bolaget skulle flytta till ett nytt kontor. Ett så kallat aktivitetsbaserat kontor. Inga fasta platser. Inga egna rum. Varje morgon skulle man välja ett skrivbord i ett stort öppet landskap. Det fanns ”**fokusrum**” som man kunde boka, men de var alltid upptagna.
 
 Mattias kände sig som en fisk på land.
 
@@ -288,7 +283,7 @@ Den första veckan försökte han komma tidigt för att få en plats i ett hörn
 
 Den tredje veckan hamnade han bredvid Nadia.
 
-Nadia jobbade på marknadsavdelningen. Hon var allt som Mattias inte var. Hon pratade högt, skrattade ofta och verkade känna alla på kontoret. Hon hälsade på honom första morgonen med ett stort leende.
+Nadia jobbade på **marknadsavdelningen**. Hon var allt som Mattias inte var. Hon pratade högt, skrattade ofta och verkade känna alla på kontoret. Hon hälsade på honom första morgonen med ett stort leende.
 
 – Hej! Du är han som aldrig äter lunch, va?
 
@@ -296,7 +291,7 @@ Mattias visste inte vad han skulle svara. Han nickade kort och tog på sig hörl
 
 Nadia lät sig inte **nedslås**. Nästa dag satte hon sig bredvid honom igen. Hon frågade vad han jobbade med. Han svarade så kort han kunde. Hon frågade om han hade sett en film som alla pratade om. Han hade inte det.
 
-Han började **undvika** henne. Han satte sig på andra platser. Men det var något märkligt med kontoret: hon dök ofta upp där han var.
+Han började undvika henne. Han satte sig på andra platser. Men det var något märkligt med kontoret: hon dök ofta upp där han var.
 
 En dag, efter ungefär en månad, kom hon fram till honom med två kaffekoppar.
 
@@ -330,17 +325,16 @@ Mattias tänkte länge på det. Han hade alltid trott att människor som Nadia h
 
 Han är fortfarande en **ensamvarg**. Han jobbar fortfarande bäst ensam med hörlurarna på. Men han har en vän nu. Och genom Nadia har han lärt känna några till. Han äter lunch med kollegor ibland. Han har varit med på en afterwork. Han gick hem efter en timme, men han var där.
 
-Han har insett något om sig själv. Han behövde aldrig bli någon annan. Han behövde bara någon som accepterade honom som han var, och som var tillräckligt **envis** för att inte ge upp.
+Han har insett något om sig själv. Han behövde aldrig bli någon annan. Han behövde bara någon som accepterade honom som han var, och som var tillräckligt envis för att inte ge upp.
 
-Nadia brukar skämta om att hon har **tämjt** en varg. Mattias brukar svara att det är fel. Vargar tämjs inte, säger han. De väljer sin **flock**.
+Nadia brukar skämta om att hon har **tämjt** en varg. Mattias brukar svara att det är fel. Vargar **tämjs** inte, säger han. De väljer sin flock.
 ---
-ansträngande = tiring, demanding
-aktivitetsbaserat > aktivitetsbaserad = activity-based (office)
+programmerare = programmer
+ansträngande > anstränga = strain, exert
+fokusrum = quiet room (in an office)
+marknadsavdelningen > marknadsavdelning = marketing department
+nedslås > låta sig nedslås = be discouraged
 geni = genius
 ensamvarg = lone wolf
-envis = stubborn, persistent
-tillvaro = existence, life
-nedslås > låta sig nedslås = be discouraged
-undvika = avoid
 tämjt > tämja = tame
-flock = pack, flock
+tämjs > tämjas = be tamed

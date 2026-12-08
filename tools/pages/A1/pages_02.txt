@@ -3,13 +3,13 @@ title: Födelsedagen
 topic: Familj
 context: Leo turns seven today. He wakes up early and waits for the birthday song.
 ---
-I dag är det Leos **födelsedag**. Han fyller sju år.
+I dag är det Leos födelsedag. Han **fyller** sju år.
 
-Han vaknar klockan sex. Det är mörkt ute. Han ligger i sängen och lyssnar. Är mamma och pappa vakna?
+Han vaknar **klockan** sex. Det är mörkt ute. Han ligger i sängen och lyssnar. Är mamma och pappa vakna?
 
 Nej. Det är tyst i huset.
 
-Leo väntar. Han vet vad som händer på en födelsedag i Sverige. Familjen kommer in i rummet och **sjunger** ”Ja må han leva”. De har tårta och presenter. Det är det bästa på hela året.
+Leo väntar. Han vet vad som händer på en födelsedag i Sverige. Familjen kommer in i **rummet** och sjunger ”Ja må han leva”. De har tårta och presenter. Det är det bästa på hela året.
 
 Klockan blir halv sju. Sedan sju. Ingen kommer.
 
@@ -17,13 +17,13 @@ Leo blir ledsen. Har de **glömt** hans födelsedag?
 
 Han går upp och öppnar dörren. Hallen är tom. Köket är tomt. Han går till vardagsrummet.
 
-– **Grattis**! ropar alla.
+– Grattis! ropar alla.
 
-Mamma, pappa, storasyster Wilma och farmor står där. Rummet är fullt av ballonger. På bordet står en stor tårta med sju ljus.
+Mamma, pappa, storasyster Wilma och farmor står där. Rummet är fullt av ballonger. På bordet står en stor tårta med sju **ljus**.
 
 – Vi skulle komma in till dig, säger pappa. Men vi sov för länge!
 
-Alla sjunger. Leo blåser ut ljusen. Han får tre **paket**. Det första är en bok. Det andra är en fotboll. Det tredje är litet och mjukt.
+Alla sjunger. Leo blåser ut ljusen. Han får tre paket. Det första är en bok. Det andra är en fotboll. Det tredje är litet och mjukt.
 
 Det är en mössa. Farmor har stickat den. Den är blå och gul och har en stor tofs.
 
@@ -31,11 +31,11 @@ Det är en mössa. Farmor har stickat den. Den är blå och gul och har en stor 
 
 Han tar på sig mössan. Den är lite för stor. Han har den på sig hela dagen. Även när han äter tårta.
 ---
-födelsedag = birthday
-sjunger > sjunga = sing
+fyller > fylla = fill
+klockan > klocka = clock, watch (klockan sju = at seven o'clock)
+rummet > rum = room
 glömt > glömma = forget
-grattis = congratulations, happy birthday
-paket = parcel, present
+ljus = light, bright
 fin = nice, pretty
 
 # 12
@@ -43,9 +43,9 @@ title: Fika
 topic: Jobb
 context: Tom from England starts working at an office in Västerås. At ten o'clock, everybody suddenly stands up.
 ---
-Tom kommer från England. Han jobbar på ett **kontor** i Västerås. Det är hans andra vecka.
+Tom kommer från England. Han jobbar på ett kontor i Västerås. Det är hans andra vecka.
 
-Klockan är tio. Plötsligt reser sig alla. De lämnar sina datorer och går ut ur rummet.
+**Klockan** är tio. Plötsligt **reser** sig alla. De lämnar sina **datorer** och går ut ur rummet.
 
 Tom blir orolig. Är det brand? Är det ett **möte**? Han reser sig också och går efter dem.
 
@@ -57,7 +57,7 @@ Alla går till köket. Där står kaffe, te och en stor tallrik med kanelbullar.
 
 – Fika?
 
-– Ja. Vi dricker kaffe och äter något **sött**. Och vi pratar. Varje dag klockan tio och klockan tre.
+– Ja. Vi dricker kaffe och äter något sött. Och vi pratar. Varje dag klockan tio och klockan tre.
 
 – Varje dag? Två gånger?
 
@@ -65,7 +65,7 @@ Alla går till köket. Där står kaffe, te och en stor tallrik med kanelbullar.
 
 Tom tar en kopp kaffe och en bulle. Han sätter sig vid bordet. Hans kollegor pratar om helgen, om vädret och om en tv-serie. De pratar inte om jobbet.
 
-Chefen Anders sitter också där. Han berättar om sin **trädgård**. Han har stora tomater i år.
+Chefen Anders sitter också där. Han berättar om sin trädgård. Han har stora tomater i år.
 
 Tom tycker att det är trevligt. I England dricker han kaffe vid datorn. Ensam.
 
@@ -79,11 +79,11 @@ Lena skrattar.
 
 – Nu är du **svensk**, säger hon.
 ---
-kontor = office
+Klockan > klocka = clock, watch (klockan sju = at seven o'clock)
+reser > resa = journey, travel
+datorer > dator = computer
 möte = meeting
-sött > söt = sweet
 viktigt > viktig = important
-trädgård = garden
 svensk = Swedish
 
 # 13
@@ -91,11 +91,11 @@ title: I parken
 topic: Djur
 context: Hanna walks her dog Sixten in the park every morning. Today Sixten runs away.
 ---
-Varje morgon går Hanna till parken med sin hund Sixten. Sixten är en liten brun hund. Han är tre år och mycket **glad**.
+Varje morgon går Hanna till parken med sin **hund** Sixten. Sixten är en liten brun hund. Han är tre år och mycket **glad**.
 
-I dag är det **sol**. Det är många människor i parken. Barn leker. Gamla människor sitter på bänkar. En man spelar gitarr.
+I dag är det **sol**. Det är många människor i parken. Barn leker. Gamla människor sitter på bänkar. En man **spelar** gitarr.
 
-Hanna tar av Sixtens **koppel**. Han får springa lite på gräset. Det brukar han göra.
+Hanna tar av Sixtens **koppel**. Han får **springa** lite på gräset. Det brukar han göra.
 
 Men i dag ser Sixten en fågel. Han springer efter den. Fågeln flyger. Sixten springer. Fågeln flyger över en buske. Sixten springer runt busken.
 
@@ -111,11 +111,11 @@ Hanna springer runt i parken. Hon frågar människor.
 
 – Nej, tyvärr.
 
-Hon blir mer och mer **rädd**. Parken är stor. Det finns bilar på gatan.
+Hon blir mer och mer rädd. Parken är stor. Det finns bilar på gatan.
 
 Då hör hon musik. Det är mannen med gitarren. Han spelar och sjunger. Och framför honom sitter en liten brun hund och lyssnar.
 
-Det är Sixten. Han sitter helt stilla. Han tittar på mannen. Han **viftar** på svansen.
+Det är Sixten. Han sitter helt stilla. Han tittar på mannen. Han viftar på svansen.
 
 – Är det din hund? frågar mannen och skrattar. Han gillar min musik.
 
@@ -125,11 +125,12 @@ Mannen spelar en låt till. Sedan går Hanna och Sixten hem.
 
 Sixten har kopplet på sig hela vägen.
 ---
+hund = dog
 glad = happy
 sol = sun
+spelar > spela = play
 koppel = lead, leash
-rädd = afraid, scared
-viftar > vifta = wag, wave
+springa = run
 
 # 14
 title: Snö!
@@ -138,7 +139,7 @@ context: Amir moved to Sweden from Syria in the summer. One morning in November,
 ---
 Amir bor i Sverige sedan juni. Han kom från Syrien med sin familj. Nu bor de i Östersund.
 
-På sommaren var det varmt och ljust. På hösten blev det kallt och mörkt. Amir tyckte inte om hösten.
+På sommaren var det **varmt** och ljust. På hösten blev det **kallt** och mörkt. Amir tyckte inte om hösten.
 
 En morgon i november vaknar han. Det är **konstigt** ljust i rummet. Han går till fönstret.
 
@@ -148,7 +149,7 @@ Allt är vitt. Gatan, bilarna, träden, taken. Allt.
 
 Mamma kommer. Pappa kommer. Lillasyster Rima kommer. De står vid fönstret och tittar.
 
-– **Snö**, säger pappa. Det är snö.
+– Snö, säger pappa. Det är snö.
 
 Amir har sett snö på tv. Men aldrig i **verkligheten**. Han tar på sig jackan och springer ut.
 
@@ -174,8 +175,9 @@ Pappa tittar ut på snön och ler.
 
 – Fråga mig igen i mars, säger han.
 ---
+varmt > varm = hot, warm
+kallt > kall = cold
 konstigt > konstig = strange
-snö = snow
 verkligheten > verklighet = reality (i verkligheten = in real life)
 pulkor > pulka = sledge, toboggan
 gillar > gilla = like
@@ -185,15 +187,15 @@ title: Tåget
 topic: Resor
 context: Lina takes the train from Göteborg to Stockholm. The train is late, but the person next to her is a surprise.
 ---
-Lina ska åka **tåg** till Stockholm. Hon ska träffa sin syster. Tåget går klockan nio från Göteborg.
+Lina ska **åka** tåg till Stockholm. Hon ska **träffa** sin syster. Tåget går klockan nio från Göteborg.
 
-Hon sitter på stationen och väntar. Hon tittar på **skylten**.
+Hon sitter på stationen och **väntar**. Hon tittar på skylten.
 
 *Stockholm C. 09.00. Försenat 30 minuter.*
 
 Lina suckar. Hon köper kaffe och väntar.
 
-Till slut kommer tåget. Hon går på och hittar sin plats. Det är vid fönstret. Bredvid henne sitter en kvinna med en stor hatt och läser en bok.
+Till slut kommer tåget. Hon går på och hittar sin plats. Det är vid fönstret. Bredvid henne sitter en kvinna med en stor hatt och läser en **bok**.
 
 Tåget går. Lina tittar ut. Hon ser skog, sjöar och små röda hus.
 
@@ -201,15 +203,15 @@ Kvinnan bredvid tittar upp från boken. Hon tittar på Lina. Sedan tittar hon ig
 
 – Lina? säger hon. Lina Andersson?
 
-Lina tittar på kvinnan. Hon **känner igen** ansiktet. Det är Sofia. De gick i samma klass i skolan. För femton år sedan!
+Lina tittar på kvinnan. Hon känner igen ansiktet. Det är Sofia. De gick i samma klass i skolan. För femton år sedan!
 
 – Sofia! säger Lina. Vad roligt!
 
-De pratar och pratar. Om skolan. Om **lärarna**. Om killen som alltid kom för sent. Sofia bor i Stockholm nu. Hon har två barn och en hund.
+De **pratar** och pratar. Om skolan. Om **lärarna**. Om killen som alltid kom för sent. Sofia bor i Stockholm nu. Hon har två barn och en hund.
 
 Tiden går snabbt. Plötsligt säger en röst i högtalaren:
 
-– Nästa **station**: Stockholm Central.
+– Nästa station: Stockholm Central.
 
 – Redan? säger Lina.
 
@@ -219,26 +221,27 @@ De skriver sina nummer i telefonerna.
 
 – Ja, säger Lina. Och tack, SJ, för att tåget var försenat.
 ---
-tåg = train
-skylten > skylt = sign, board
-känner igen > känna igen = recognise
+åka = go, ride
+träffa = meet, hit
+väntar > vänta = wait
+bok = book
+pratar > prata = talk
 lärarna > lärare = teacher
-station = station
 
 # 16
 title: Nya skor
 topic: Vardag
 context: David needs new shoes. He finds a very nice pair, but there is one small problem.
 ---
-Davids skor är gamla. De har ett hål. När det regnar blir hans **strumpor** blöta.
+Davids skor är gamla. De har ett hål. När det regnar blir hans strumpor blöta.
 
-– Du måste köpa nya skor, säger hans fru Maria.
+– Du måste **köpa** nya skor, säger hans **fru** Maria.
 
-På lördagen går David till en skoaffär i stan. Det finns många skor. Svarta, bruna, vita, röda. Höga och låga.
+På **lördagen** går David till en **skoaffär** i stan. Det finns många skor. **Svarta**, bruna, vita, röda. Höga och låga.
 
-Han ser ett par bruna skor. De är **snygga**. Han tittar på priset. Åttahundra kronor. Det är okej.
+Han ser ett par bruna skor. De är snygga. Han tittar på priset. Åttahundra kronor. Det är okej.
 
-– Vilken **storlek** har du? frågar försäljaren.
+– Vilken storlek har du? frågar försäljaren.
 
 – Fyrtiotre, säger David.
 
@@ -252,13 +255,13 @@ Han tar på sig skorna. De är lite små. Tårna trycker. Men skorna är så sny
 
 – De är bra, säger David. Jag tar dem.
 
-Han går hem i de nya skorna. Efter tio minuter gör fötterna ont. Efter tjugo minuter gör fötterna mycket ont. Han går **långsamt**, som en gammal man.
+Han går hem i de nya skorna. Efter tio minuter gör **fötterna** ont. Efter tjugo minuter gör fötterna mycket ont. Han går långsamt, som en gammal man.
 
 Maria tittar på honom när han kommer hem.
 
 – Vad är det med dig?
 
-– Ingenting, säger David. Mina nya skor är **perfekta**.
+– Ingenting, säger David. Mina nya skor är perfekta.
 
 Han tar av sig skorna. Han sätter sig i soffan.
 
@@ -266,22 +269,23 @@ På måndagen går han tillbaka till affären. Han byter skorna mot ett par svar
 
 De är inte lika snygga. Men de gör inte ont.
 ---
-strumpor > strumpa = sock
-snygga > snygg = good-looking, smart
-storlek = size
-långsamt > långsam = slowly
-perfekta > perfekt = perfect
+köpa = buy
+fru = wife
+lördagen > lördag = Saturday
+skoaffär = shoe shop
+Svarta > svart = black
+fötterna > fot = foot
 
 # 17
 title: Kylskåpet är tomt
 topic: Mat
 context: It is Sunday evening. Three students share a flat in Linköping. They are hungry, and the fridge is almost empty.
 ---
-Det är söndag kväll. Klockan är åtta. Emil, Fatima och Jonas är **hungriga**.
+Det är söndag kväll. Klockan är åtta. Emil, Fatima och Jonas är hungriga.
 
 De bor tillsammans i en lägenhet i Linköping. De studerar på universitetet. De har inte handlat på en vecka.
 
-Emil öppnar kylskåpet. Där finns tre ägg, lite ost, en gammal **lök** och ketchup.
+Emil **öppnar** kylskåpet. Där finns tre **ägg**, lite **ost**, en gammal lök och ketchup.
 
 Fatima öppnar skåpet. Där finns pasta, ris och en burk tomater.
 
@@ -317,8 +321,9 @@ Emil tänker.
 
 Nu lagar de söndagspasta varje söndag. Även när kylskåpet är fullt.
 ---
-hungriga > hungrig = hungry
-lök = onion
+öppnar > öppna = open
+ägg = egg
+ost = cheese
 månaden > månad = month
 konstigt > konstig = strange, odd
 rätten > rätt = dish (food)
@@ -328,13 +333,13 @@ title: Svenskakursen
 topic: Studier
 context: Rosa from Chile goes to a Swedish course for adults. Today the class learns something difficult.
 ---
-Rosa går på **SFI**. Det betyder Svenska för invandrare. Hon kommer från Chile och har bott i Sverige i fem månader.
+Rosa går på **SFI**. Det betyder **Svenska** för invandrare. Hon kommer från Chile och har bott i Sverige i fem månader.
 
-I klassen finns tjugo personer. De kommer från många länder. Somalia, Ukraina, Thailand, Iran, Polen. Alla vill lära sig **svenska**.
+I klassen finns tjugo personer. De kommer från många länder. Somalia, Ukraina, Thailand, Iran, Polen. Alla vill lära sig svenska.
 
 Läraren heter Eva. Hon är snäll och pratar tydligt.
 
-I dag skriver Eva två ord på tavlan.
+I dag **skriver** Eva två ord på tavlan.
 
 *EN* och *ETT*.
 
@@ -378,6 +383,7 @@ Han tittar på lapparna. Sedan tar han en penna och skriver en lapp till. Han s�
 ---
 SFI = Swedish for immigrants (language course)
 svenska = Swedish (language)
+skriver > skriva = write
 substantiv = noun
 regel = rule
 övar > öva = practise
@@ -387,15 +393,15 @@ title: Min lillebror
 topic: Familj
 context: Twelve-year-old Ebba has a little brother who copies everything she does. Everything.
 ---
-Jag heter Ebba. Jag är tolv år. Jag har en **lillebror**. Han heter Sam och är fem år.
+Jag heter Ebba. Jag är tolv år. Jag har en lillebror. Han heter Sam och är fem år.
 
 Sam gör allt som jag gör. Allt.
 
-Om jag äter yoghurt, vill Sam äta yoghurt. Om jag läser en bok, tar Sam en bok. Han kan inte läsa, men han håller boken och tittar på den. Ibland håller han den upp och ner.
+Om jag **äter** **yoghurt**, vill Sam äta yoghurt. Om jag läser en **bok**, tar Sam en bok. Han kan inte läsa, men han håller boken och tittar på den. Ibland håller han den upp och ner.
 
 Om jag sjunger, sjunger Sam. Om jag dansar, dansar Sam. Om jag har en röd tröja, vill Sam ha en röd tröja.
 
-Det är **jobbigt**.
+Det är jobbigt.
 
 – Mamma! säger jag. Sam **härmar** mig!
 
@@ -421,8 +427,9 @@ Jag tycker inte att det är jobbigt längre. Jag tycker att det är lite **gulli
 
 Men säg inte det till Sam.
 ---
-lillebror = little brother
-jobbigt > jobbig = annoying, tiresome
+äter > äta = eat
+yoghurt = yoghurt
+bok = book
 härmar > härma = copy, imitate
 plåster = plaster, Band-Aid
 gulligt > gullig = sweet, cute
@@ -432,11 +439,11 @@ title: Biblioteket
 topic: Kultur
 context: Ahmed is 70 and wants to read in Swedish. He goes to the library for the first time.
 ---
-Ahmed är sjuttio år. Han bor i Malmö. Han har bott i Sverige i tre år. Han kan prata lite svenska nu, men han vill **läsa** också.
+Ahmed är sjuttio år. Han bor i Malmö. Han har bott i Sverige i tre år. Han kan prata lite **svenska** nu, men han vill **läsa** också.
 
-En dag går han till **biblioteket**. Det är ett stort hus med många fönster. Inne är det tyst och varmt.
+En dag går han till biblioteket. Det är ett stort hus med många fönster. Inne är det tyst och varmt.
 
-Han tittar på alla böcker. Det finns tusentals. Han vet inte var han ska börja.
+Han tittar på alla **böcker**. Det finns tusentals. Han vet inte var han ska börja.
 
 En ung kvinna kommer fram. Hon jobbar på biblioteket.
 
@@ -450,7 +457,7 @@ Hon visar honom en hylla. Där finns böcker med stor text och korta meningar. D
 
 Ahmed tar en bok om en fiskare. Han läser första sidan. Han förstår nästan allt.
 
-– Den här vill jag **låna**, säger han.
+– Den här vill jag låna, säger han.
 
 – Har du ett **lånekort**?
 
@@ -472,9 +479,9 @@ Han läser i tre veckor. Sedan är boken **slut**. Han är stolt.
 
 Han går tillbaka till biblioteket och lånar två.
 ---
+svenska > svensk = Swedish
 läsa = read
-biblioteket > bibliotek = library
+böcker > bok = book
 lättlästa > lättläst = easy to read
-låna = borrow
 lånekort = library card
 slut = finished

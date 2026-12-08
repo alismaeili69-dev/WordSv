@@ -3,13 +3,13 @@ title: Rekryteringen
 topic: Jobb
 context: Thirty-four-year-old recruiter Tove interviews a fifty-eight-year-old applicant for a job at a tech company. Her manager has hinted they want someone "young and dynamic".
 ---
-Tjänsten var som projektledare på ett snabbväxande techföretag i Malmö. Det hade kommit in hundrafyrtio ansökningar. Tove, som var rekryterare på företaget, hade gått igenom dem alla och valt ut åtta kandidater till intervju.
+Tjänsten var som projektledare på ett snabbväxande techföretag i Malmö. Det hade kommit in hundrafyrtio ansökningar. Tove, som var **rekryterare** på företaget, hade gått igenom dem alla och valt ut åtta kandidater till intervju.
 
 En av dem hette Lars-Göran Svensson. Han var femtioåtta år.
 
-Tove hade tvekat innan hon kallade honom. Hans **meriter** var utmärkta. Han hade lett stora projekt inom industrin i trettio år. Han hade tekniska kunskaper, erfarenhet av internationellt samarbete och goda referenser. Men han var femtioåtta. Och hennes chef, Viktor, hade sagt något som hon inte kunde släppa.
+Tove hade tvekat innan hon kallade honom. Hans meriter var utmärkta. Han hade lett stora projekt inom industrin i trettio år. Han hade tekniska kunskaper, erfarenhet av internationellt samarbete och goda referenser. Men han var femtioåtta. Och hennes chef, Viktor, hade sagt något som hon inte kunde släppa.
 
-– Vi letar efter någon som passar in i teamet, hade han sagt. Ung och **dynamisk**. Du förstår vad jag menar.
+– Vi letar efter någon som passar in i teamet, hade han sagt. Ung och dynamisk. Du förstår vad jag menar.
 
 Tove förstod precis vad han menade. Det var därför hon kallade Lars-Göran ändå.
 
@@ -17,7 +17,7 @@ Hon visste att det var förbjudet att diskriminera på grund av ålder. Det stod
 
 Hon hade sett det förut. Hon hade, för att vara helt ärlig, gjort det själv. Hon hade sorterat bort sökande för att de inte ”kändes rätt”, utan att riktigt kunna förklara varför. Det var något hon inte var stolt över.
 
-Lars-Göran kom till intervjun i kostym. Alla andra på kontoret hade jeans och hoodies. Han såg lite **malplacerad** ut i den öppna kontorsmiljön med sina **sittsäckar** och sitt pingisbord. Tove såg att flera av de unga utvecklarna tittade på honom.
+Lars-Göran kom till intervjun i kostym. Alla andra på kontoret hade jeans och hoodies. Han såg lite **malplacerad** ut i den öppna kontorsmiljön med sina **sittsäckar** och sitt pingisbord. Tove såg att flera av de unga **utvecklarna** tittade på honom.
 
 Men när intervjun började förändrades något.
 
@@ -33,7 +33,7 @@ Han tvekade lite.
 
 – Jag vet vad du tänker, sa han sedan. Alla tänker det. Att jag är för gammal. Att jag inte kommer att förstå kulturen. Att jag kommer att gå i pension om några år. Men jag har minst nio år kvar till pension. Det är längre än de flesta trettioåringar stannar på ett jobb i den här branschen.
 
-Tove kunde inte låta bli att le. Han hade rätt. Den **genomsnittliga** anställningstiden på företaget var två år.
+Tove kunde inte låta bli att le. Han hade rätt. Den genomsnittliga anställningstiden på företaget var två år.
 
 Efter intervjuerna gick hon igenom alla kandidater. Lars-Göran var den bästa. Det var inte ens nära.
 
@@ -49,13 +49,13 @@ Viktor tvekade.
 
 – Han är mer som oss.
 
-– Är det ett **kriterium**? frågade Tove. För om det är det, borde vi kanske skriva det i annonsen. Men jag tror inte att våra jurister skulle tycka om det.
+– Är det ett kriterium? frågade Tove. För om det är det, borde vi kanske skriva det i annonsen. Men jag tror inte att våra jurister skulle tycka om det.
 
 Det blev tyst.
 
 Tove gick igenom bedömningen punkt för punkt. Hon visade hur Lars-Göran hade fått högre poäng på nästan alla kriterier i deras eget bedömningsunderlag. Hon påpekade att om de valde bort honom på grund av ålder kunde det bli ett ärende för Diskrimineringsombudsmannen. Men framför allt sa hon något annat.
 
-– Vi säger att vi vill ha **mångfald**. Vi har en sida på hemsidan om det. Men vi menar bara mångfald som ser ut som oss. Ett team där alla är trettio har samma **blinda fläckar**.
+– Vi säger att vi vill ha mångfald. Vi har en sida på hemsidan om det. Men vi menar bara mångfald som ser ut som oss. Ett team där alla är trettio har samma **blinda fläckar**.
 
 Viktor var tyst länge. Sedan suckade han.
 
@@ -77,20 +77,16 @@ Tove har ändrat hur hon arbetar. Hon har infört **anonymiserade** ansökningar
 
 *Vem väljer jag bort, och varför?*
 
-Hon säger att det är den viktigaste frågan en **rekryterare** kan ställa sig.
+Hon säger att det är den viktigaste frågan en rekryterare kan ställa sig.
 ---
-dynamisk = dynamic
-kriterium = criterion
-fördomsfull = prejudiced
 rekryterare = recruiter
-meriter > merit = qualification
 diskrimineringslagen > diskrimineringslag = anti-discrimination act
 malplacerad = out of place
 sittsäckar > sittsäck = beanbag
-genomsnittliga > genomsnittlig = average
-mångfald = diversity
+utvecklarna > utvecklare = developer
 blinda fläckar > blind fläck = blind spot
 friktionsfritt > friktionsfri = smooth, without friction
+fördomsfull = prejudiced
 anonymiserade > anonymiserad = anonymised
 
 # 87
@@ -110,7 +106,7 @@ Sedan var det middagarna. När vännerna kom på besök satt han tyst. Han log o
 
 – Jag hör utmärkt, sa Bosse. Det är ni som mumlar.
 
-Det var ett **förnekande** som Gun kände igen. Bosse hade alltid varit stolt. Han hade varit lokförare i fyrtio år och aldrig varit sjuk en dag. Han tyckte inte om att vara svag. Och att höra dåligt, tyckte han, var något som gamla människor gjorde.
+Det var ett förnekande som Gun kände igen. Bosse hade alltid varit stolt. Han hade varit lokförare i fyrtio år och aldrig varit sjuk en dag. Han tyckte inte om att vara svag. Och att höra dåligt, tyckte han, var något som gamla människor gjorde.
 
 Gun lät det vara ett tag. Men det blev värre.
 
@@ -150,7 +146,7 @@ Han stannade.
 
 Han hörde fåglar. Han hade inte hört fåglar på flera år. Han hade trott att de hade blivit färre. Men de hade funnits där hela tiden. Det var talgoxar i en buske, en koltrast som sjöng i ett träd och någonstans långt bort en kråka.
 
-Han hörde löven **prassla** i vinden. Han hörde sina egna steg på asfalten. Han hörde en bil som backade och ett barn som skrattade.
+Han hörde löven prassla i vinden. Han hörde sina egna steg på asfalten. Han hörde en bil som backade och ett barn som skrattade.
 
 Han stod på parkeringen och grät.
 
@@ -160,7 +156,7 @@ Gun satt i bilen och väntade. Hon såg honom komma. Hon såg att han hade gråt
 
 – Jag hör dig, sa han. Du har en vacker röst. Jag hade glömt det.
 
-Det tog några månader att vänja sig. Hörapparaterna gjorde att allt lät högt i början. Diskmaskinen var **öronbedövande**. Prasslet från tidningar var irriterande. Men hjärnan vande sig, som audionomen hade sagt att den skulle göra.
+Det tog några månader att vänja sig. Hörapparaterna gjorde att allt lät högt i början. Diskmaskinen var öronbedövande. Prasslet från tidningar var irriterande. Men hjärnan vande sig, som audionomen hade sagt att den skulle göra.
 
 Och livet förändrades. Bosse började delta i samtalen igen. Han svarade i telefon. Han gick med i en kör, något han hade velat göra i flera år men inte vågat.
 
@@ -174,29 +170,26 @@ Han är nu något av en ambassadör för hörapparater i sin vänkrets. Han prat
 
 – Det är ingen skam att höra dåligt, säger han. Skammen är att låta bli att göra något åt det. Man missar så mycket. Fåglarna, till exempel.
 ---
-förnekande = denial
-hörselnedsättning = hearing loss
-hörapparater > hörapparat = hearing aid
 mumlade > mumla = mumble
 studentmottagning = graduation party
 uppspelt = excited, elated
 audionom = audiologist
 måttlig = moderate
+hörselnedsättning = hearing loss
 nedstämdhet = low mood
 kognitiv = cognitive
-prassla = rustle
-öronbedövande = deafening
+hörapparater > hörapparat = hearing aid
 
 # 88
 title: Förlagsmötet
 topic: Kultur
 context: At a publishing house's weekly meeting, the editors must choose between a ghostwritten celebrity memoir that will sell and a strange, brilliant debut novel that probably won't.
 ---
-Förlagsmötet hölls varje tisdag klockan nio. Det var då **redaktörerna** på det medelstora förlaget i Stockholm samlades runt ett långt bord för att diskutera vilka manus som skulle ges ut. Det fanns kaffe, kanelbullar och en viss spänning i luften. Förlagets ekonomi var ansträngd. Varje beslut vägde tungt.
+Förlagsmötet hölls varje tisdag klockan nio. Det var då redaktörerna på det medelstora förlaget i Stockholm samlades runt ett långt bord för att diskutera vilka manus som skulle ges ut. Det fanns kaffe, kanelbullar och en viss spänning i luften. Förlagets ekonomi var ansträngd. Varje beslut vägde tungt.
 
 Den här tisdagen fanns det två manus på bordet, och bara plats i budgeten för ett av dem.
 
-Det första var en självbiografi av en känd programledare. Hon hade varit med i tv i tjugo år, haft en **uppmärksammad** skilsmässa och en ännu mer uppmärksammad comeback. Boken var skriven med hjälp av en spökskrivare. Den var lättläst, underhållande och innehöll flera **avslöjanden** som skulle ge rubriker. Förlaget räknade med att den skulle sälja minst femtiotusen exemplar.
+Det första var en självbiografi av en känd programledare. Hon hade varit med i tv i tjugo år, haft en uppmärksammad skilsmässa och en ännu mer uppmärksammad comeback. Boken var skriven med hjälp av en spökskrivare. Den var lättläst, underhållande och innehöll flera avslöjanden som skulle ge rubriker. Förlaget räknade med att den skulle sälja minst femtiotusen exemplar.
 
 Det andra var en **debutroman** av en okänd författare. Hon hette Sigrid Nyström, var fyrtiofem år och arbetade som undersköterska i Härnösand. Romanen hette *Vattnet minns*. Den handlade om tre generationer kvinnor i en by vid Ångermanälven. Den var skriven på ett språk som var både vackert och märkligt, med långa meningar som flöt som en älv och plötsliga, korta stycken som stack som is. Den var svår att beskriva. Den var svår att sälja.
 
@@ -206,7 +199,7 @@ Det andra var en **debutroman** av en okänd författare. Hon hette Sigrid Nystr
 
 Marknadschefen, Petra, talade först. Hon var tydlig.
 
-– Det finns inget att diskutera, sa hon. Programledaren är en säker **storsäljare**. Hon har en halv miljon följare. Hon kommer att vara med i alla morgonprogram. Den boken betalar för hela vårt höstprogram. Debutromanen kommer att sälja tvåtusen ex om vi har tur.
+– Det finns inget att diskutera, sa hon. Programledaren är en säker **storsäljare**. Hon har en halv miljon följare. Hon kommer att vara med i alla morgonprogram. Den boken betalar för hela vårt **höstprogram**. Debutromanen kommer att sälja tvåtusen ex om vi har tur.
 
 Det var svårt att argumentera mot siffrorna.
 
@@ -218,7 +211,7 @@ Men redaktören Anna, som hade läst Sigrids manus, var inte beredd att ge upp.
 
 Det blev en lång diskussion. Andra redaktörer tog ställning. Några höll med Petra. Ett förlag måste överleva, sa de. Utan storsäljarna kan man inte ge ut något alls. Andra höll med Anna. Ett förlag som bara gav ut säkra kort skulle förlora sin själ, menade de, och till slut också sina läsare.
 
-Gunnar lyssnade. Han hade suttit i den här diskussionen många gånger. Det var den eviga **konflikten** inom förlagsbranschen: kultur mot **kommers**, konst mot ekonomi. Och den gick aldrig att lösa en gång för alla.
+Gunnar lyssnade. Han hade suttit i den här diskussionen många gånger. Det var den eviga konflikten inom **förlagsbranschen**: kultur mot **kommers**, konst mot ekonomi. Och den gick aldrig att lösa en gång för alla.
 
 – Får jag säga något? sa en röst längst bort vid bordet.
 
@@ -228,7 +221,7 @@ Det var Jonas, förlagets yngsta redaktör. Han var tjugosju och hade jobbat dä
 
 Alla tittade på honom.
 
-Han förklarade. Programledarens bok skulle ges ut som planerat. Men en del av **intäkterna**, han föreslog tio procent, skulle **öronmärkas** för att stödja debutanter. Det skulle göras öppet. Det skulle vara en del av marknadsföringen. *Varje köpt exemplar hjälper en ny röst att höras.* Han trodde att läsarna skulle tycka om det. Han trodde till och med att programledaren skulle tycka om det.
+Han förklarade. Programledarens bok skulle ges ut som planerat. Men en del av intäkterna, han föreslog tio procent, skulle **öronmärkas** för att stödja debutanter. Det skulle göras öppet. Det skulle vara en del av marknadsföringen. *Varje köpt exemplar hjälper en ny röst att höras.* Han trodde att läsarna skulle tycka om det. Han trodde till och med att programledaren skulle tycka om det.
 
 Petra var skeptisk. Det var inte så man brukade göra. Men Gunnar var intresserad. Han ringde programledarens agent samma eftermiddag.
 
@@ -238,7 +231,7 @@ Båda böckerna gavs ut samma höst.
 
 Programledarens bok sålde sextiotusen exemplar. Hon pratade om Sigrids roman i varje intervju. Hon sa att hon hade läst den och gråtit.
 
-Sigrids roman sålde inte femtiotusen exemplar. Den sålde åttatusen, vilket var fyra gånger mer än vad som var vanligt för en debut. Den fick lysande recensioner. Den **nominerades** till ett stort litterärt pris. Den vann inte. Men den översattes till tolv språk.
+Sigrids roman sålde inte femtiotusen exemplar. Den sålde åttatusen, vilket var fyra gånger mer än vad som var vanligt för en **debut**. Den fick lysande recensioner. Den **nominerades** till ett stort litterärt pris. Den vann inte. Men den översattes till tolv språk.
 
 Sigrid arbetar fortfarande som undersköterska. Men på halvtid nu. Resten av tiden skriver hon. Hennes andra roman kom ut förra året.
 
@@ -246,16 +239,14 @@ Anna har ett inramat foto på sin vägg. Det är från releasefesten. På bilden
 
 *Det går att göra både och.*
 ---
-storsäljare = bestseller
-konflikten > konflikt = conflict
-redaktörerna > redaktör = editor
-uppmärksammad = high-profile, much-discussed
-avslöjanden > avslöjande = revelation
 debutroman = debut novel
 förläggaren > förläggare = publisher
+storsäljare = bestseller
+höstprogram = autumn list (of a publisher)
+förlagsbranschen > förlagsbransch = publishing industry
 kommers = commerce
-intäkterna > intäkt = revenue, income
 öronmärkas > öronmärka = earmark
+debut = debut
 nominerades > nominera = nominate
 
 # 89
@@ -317,13 +308,13 @@ Han vände sig om. Hans ögon var blanka.
 
 De låg kvar i naturhamnen. Mikael ringde sin fru och förklarade. Hon var lättad.
 
-Kulingen kom tidigare än prognosen hade sagt. Redan vid tolvtiden mörknade himlen i väster. Vid ettiden ven vinden i riggen och vågorna slog vitt mot klipporna utanför hamnen. De satt i **sittbrunnen** med oljeställ på och såg det hela. Ellinor låg tryggt **förtöjd** i lä bakom en ö.
+Kulingen kom tidigare än prognosen hade sagt. Redan vid tolvtiden mörknade himlen i väster. Vid ettiden ven vinden i riggen och vågorna slog vitt mot klipporna utanför hamnen. De satt i sittbrunnen med oljeställ på och såg det hela. Ellinor låg tryggt förtöjd i lä bakom en ö.
 
 – Vi hade varit mitt ute nu, sa Mikael.
 
 Göran nickade. Han sa ingenting.
 
-På kvällen, när det hade lugnat sig, lagade de mat i båtens lilla **pentry**. De drack ett glas vin. Det var första gången på länge som de pratade på riktigt. Om Görans pappa. Om Mikaels barn. Om att bli gammal.
+På kvällen, när det hade lugnat sig, lagade de mat i båtens lilla pentry. De drack ett glas vin. Det var första gången på länge som de pratade på riktigt. Om Görans pappa. Om Mikaels barn. Om att bli gammal.
 
 – Det är svårt att lämna över rodret, sa Göran. Man vill inte erkänna att man inte längre är den som ska styra.
 
@@ -335,36 +326,32 @@ Göran seglar fortfarande. Men aldrig ensam längre. Mikael är **skeppare** nu,
 
 – Det är den bästa platsen i båten, säger han. Man kan njuta av utsikten utan att behöva oroa sig för vädret.
 
-Mikaels son är åtta. Förra sommaren lärde Göran honom att knyta en **pålstek**.
+Mikaels son är åtta. Förra sommaren lärde Göran honom att knyta en pålstek.
 ---
-Vänern = Lake Vänern (Sweden's largest lake)
-lömsk = treacherous, insidious
-skeppare = skipper
 knopar > knop = knot (sailing)
 trimmade > trimma = trim (sails)
+Vänern = Lake Vänern (Sweden's largest lake)
+lömsk = treacherous, insidious
 naturhamn = natural harbour
 kuling = gale
 sjömil = nautical mile
 örfil = slap in the face
-sittbrunnen > sittbrunn = cockpit (of a sailing boat)
-förtöjd = moored
-pentry = galley, kitchenette
-pålstek = bowline (knot)
+skeppare = skipper
 
 # 90
 title: Dödsboet
 topic: Familj
 context: After their mother's death, siblings Eva and Thomas must empty the family house in Eskilstuna. Among the things they argue about, they find a box of letters that changes how they see their parents.
 ---
-Huset i Eskilstuna hade varit deras barndomshem. Ett gult tegelhus från femtiotalet med en trädgård full av äppelträd och en källare full av saker. Deras pappa hade dött för tio år sedan. Deras mamma hade bott kvar ensam tills hon dog i mars, nittio år gammal.
+Huset i Eskilstuna hade varit deras barndomshem. Ett gult tegelhus från femtiotalet med en trädgård full av äppelträd och en **källare** full av saker. Deras pappa hade dött för tio år sedan. Deras mamma hade bott kvar ensam tills hon dog i mars, nittio år gammal.
 
 Nu skulle **dödsboet** delas upp. Eva och Thomas hade fått tre veckor på sig innan huset skulle visas för köpare.
 
-De hade inte setts på länge. Eva bodde i Stockholm och arbetade som jurist. Thomas bodde i Luleå och var ingenjör på ett gruvbolag. De hade aldrig varit särskilt nära. De hade olika personligheter. Eva var organiserad, effektiv och lite kontrollerande. Thomas var avslappnad, **sentimental** och lite oorganiserad.
+De hade inte setts på länge. Eva bodde i Stockholm och arbetade som jurist. Thomas bodde i Luleå och var ingenjör på ett gruvbolag. De hade aldrig varit särskilt nära. De hade olika personligheter. Eva var organiserad, effektiv och lite kontrollerande. Thomas var **avslappnad**, sentimental och lite oorganiserad.
 
 Det märktes direkt.
 
-Eva hade gjort ett schema. Hon hade delat upp huset i zoner. Varje dag skulle de tömma en zon. Hon hade beställt en container, kontaktat en firma för auktioner och bokat tid på kommunens **återvinningscentral**.
+Eva hade gjort ett **schema**. Hon hade delat upp huset i zoner. Varje dag skulle de **tömma** en zon. Hon hade beställt en container, kontaktat en firma för auktioner och bokat tid på kommunens återvinningscentral.
 
 Thomas ville gå igenom varje sak. Han ville hålla i den, berätta om den, minnas.
 
@@ -376,11 +363,11 @@ Thomas ville gå igenom varje sak. Han ville hålla i den, berätta om den, minn
 
 – Thomas, vi har tre veckor. Vi kan inte spara allt.
 
-Det blev det första av många gräl.
+Det blev det första av många **gräl**.
 
 De grälade om pappas verktyg. Om mammas porslin. Om möblerna i vardagsrummet. Om fotoalbumen. Om vem som skulle få vad. Det var inte pengarna de grälade om. Det fanns inte mycket av värde. Det var minnena. Eller kanske något annat, något som låg djupare.
 
-Den andra veckan exploderade det. De stod i källaren och skulle tömma en gammal **byrå**. Eva ville slänga allt. Thomas ville gå igenom det.
+Den andra veckan exploderade det. De stod i källaren och skulle tömma en gammal byrå. Eva ville slänga allt. Thomas ville gå igenom det.
 
 – Du har alltid varit så här, sa han. Kall. Effektiv. Du var likadan när pappa dog. Du ordnade begravningen som om det var ett projekt på jobbet.
 
@@ -388,13 +375,13 @@ Eva blev blek.
 
 – Någon var tvungen att göra det, sa hon. Du satt bara och grät. Någon var tvungen att ta hand om allt.
 
-– Jag **sörjde**. Det är det man gör när ens pappa dör.
+– Jag sörjde. Det är det man gör när ens pappa dör.
 
 – Och du tror att inte jag sörjde?
 
 De stod och stirrade på varandra. Sedan vände sig Eva om och gick upp. Hon satte sig i bilen och körde iväg.
 
-Thomas blev kvar i källaren. Han var arg, men också **skamsen**. Han visste att han hade varit orättvis. Han började tömma byrån för att ha något att göra.
+Thomas blev kvar i källaren. Han var arg, men också skamsen. Han visste att han hade varit orättvis. Han började tömma byrån för att ha något att göra.
 
 I den nedersta lådan hittade han en **skokartong**. Den var gammal och knuten med ett snöre. Det stod ingenting på den.
 
@@ -410,15 +397,15 @@ Hon blev aldrig lärare. Hon reste aldrig till Paris. Hon blev **hemmafru** och 
 
 Thomas hade aldrig vetat om det.
 
-Eva kom tillbaka på kvällen. Hon hade gråtit. Thomas satt vid köksbordet med breven **utspridda** framför sig.
+Eva kom tillbaka på kvällen. Hon hade gråtit. Thomas satt vid köksbordet med breven utspridda framför sig.
 
 – Förlåt, sa han. Jag var orättvis.
 
 – Jag också, sa Eva.
 
-Han visade henne breven. De satt i köket och läste tills långt efter midnatt. De turades om att läsa högt. Ibland skrattade de. Ibland grät de.
+Han visade henne breven. De satt i köket och läste tills långt efter **midnatt**. De turades om att läsa högt. Ibland skrattade de. Ibland grät de.
 
-I ett av breven skrev mamma om sina **blivande** barn. *Jag hoppas att de blir olika. En som är stark och en som är mjuk. Då kan de ta hand om varandra.*
+I ett av breven skrev mamma om sina blivande barn. *Jag hoppas att de blir olika. En som är stark och en som är mjuk. Då kan de ta hand om varandra.*
 
 Eva och Thomas tittade på varandra.
 
@@ -438,13 +425,12 @@ De tog med sig ett av mammas brev. Det där hon skrev om sin dröm. De läste de
 
 – Ja, sa Thomas. Genom oss.
 ---
+källare = basement, cellar
 dödsboet > dödsbo = estate of a deceased person
-återvinningscentral = recycling centre
-sentimental = sentimental
-byrå = chest of drawers
-sörjde > sörja = grieve, mourn
-skamsen = ashamed
+avslappnad = relaxed
+schema = timetable, schedule
+tömma = empty
+gräl = quarrel
 skokartong = shoebox
-utspridda > utspridd = scattered, spread out
 hemmafru = housewife
-blivande = future, prospective
+midnatt = midnight

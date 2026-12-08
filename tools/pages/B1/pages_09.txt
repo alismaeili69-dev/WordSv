@@ -3,7 +3,7 @@ title: Mammas nya pojkvän
 topic: Familj
 context: Sixteen-year-old Moa's mother has a new boyfriend. He is nice, he tries hard, and Moa cannot stand him.
 ---
-Moas föräldrar hade skilt sig för tre år sedan. Pappa hade flyttat till Göteborg. Moa bodde med mamma i Linköping. Det hade varit svårt i början, men nu fungerade det. De var ett team, hon och mamma.
+Moas föräldrar hade skilt sig för tre år sedan. Pappa hade flyttat till Göteborg. Moa bodde med mamma i Linköping. Det hade varit svårt i början, men nu fungerade det. De var ett **team**, hon och mamma.
 
 Sedan kom Thomas.
 
@@ -11,15 +11,15 @@ Mamma hade träffat honom på jobbet. Han var lärare, femtio år och skallig. H
 
 Moa tyckte inte om honom.
 
-Hon visste inte riktigt varför. Han gjorde ingenting fel. Han lagade mat när han var hos dem. Han frågade om hennes skola och hennes kompisar. Han köpte en present till henne på hennes födelsedag. En bok som hon faktiskt ville ha.
+Hon visste inte riktigt varför. Han gjorde ingenting fel. Han lagade mat när han var hos dem. Han frågade om hennes skola och hennes kompisar. Han köpte en **present** till henne på hennes **födelsedag**. En bok som hon faktiskt ville ha.
 
-Det gjorde det värre. Det kändes som om han försökte **muta** henne.
+Det gjorde det värre. Det kändes som om han försökte muta henne.
 
 – Han är jättetrevlig, sa hennes bästa kompis Ella.
 
 – Det är det som är problemet, sa Moa.
 
-Hon var **otrevlig** mot honom. Inte mycket, men lite. Hon svarade med ett ord när han frågade något. Hon gick till sitt rum när han kom. Hon himlade med ögonen åt hans skämt.
+Hon var otrevlig mot honom. Inte mycket, men lite. Hon svarade med ett ord när han frågade något. Hon gick till sitt rum när han kom. Hon himlade med ögonen åt hans **skämt**.
 
 Mamma märkte det. En kväll satte hon sig på Moas säng.
 
@@ -41,7 +41,7 @@ Några dagar senare kom Thomas fram till Moa i köket. Mamma var inte hemma.
 
 – Kan jag säga en sak? frågade han.
 
-Moa ryckte på axlarna.
+Moa ryckte på **axlarna**.
 
 – När mina föräldrar skilde sig var jag femton, sa Thomas. Min mamma träffade en ny man. Jag hatade honom. Jag var hemsk mot honom i två år.
 
@@ -49,9 +49,9 @@ Moa tittade upp.
 
 – Han var inte min pappa, sa Thomas. Och det försökte han aldrig vara. Han var bara där. Och till slut förstod jag att det var okej att tycka om honom ändå. Utan att det betydde att jag **svek** min pappa.
 
-Han ställde en kopp te framför henne.
+Han ställde en **kopp** te framför henne.
 
-– Jag försöker inte vara din pappa, sa han. Jag vill bara vara någon som du kan **stå ut med**. Det räcker för mig.
+– Jag försöker inte vara din pappa, sa han. Jag vill bara vara någon som du kan stå ut med. Det räcker för mig.
 
 Moa sa ingenting. Men hon drack teet.
 
@@ -59,28 +59,30 @@ Det tog lång tid. Men något förändrades den dagen. Moa slutade himla med ög
 
 Nu bor Thomas hos dem. Bosse också. Moa går ut med Bosse varje kväll. Hon säger att det är för hundens skull.
 
-Thomas vet att det inte bara är det. Men han säger ingenting. Han är **klok** på det sättet.
+Thomas vet att det inte bara är det. Men han säger ingenting. Han är klok på det sättet.
 ---
-muta = bribe
-otrevlig = unfriendly, rude
-klok = wise
+team = team
+present = present
+födelsedag = birthday
+skämt = joke, jest
+axlarna > axel = shoulder
 svek > svika = betray, let down
-stå ut med = put up with
+kopp = cup
 
 # 47
 title: Vinprovningen
 topic: Humor
 context: To impress his new colleagues, Oskar pretends to know a lot about wine at an office wine-tasting evening. He knows nothing.
 ---
-Oskar hade börjat på en reklambyrå i Stockholm för en månad sedan. Han ville göra ett bra **intryck**. Hans kollegor verkade så **sofistikerade**. De pratade om design, konst och resor till Toscana.
+Oskar hade börjat på en reklambyrå i Stockholm för en månad sedan. Han ville göra ett bra intryck. Hans kollegor verkade så sofistikerade. De pratade om design, konst och resor till Toscana.
 
 En dag fick han en inbjudan. *Vinprovning på fredag! Vi provar sex viner från Frankrike och Italien. Kom och lär dig något nytt!*
 
 Oskar visste ingenting om vin. Han drack ibland en öl. På fester drack han det som fanns. Men han ville inte verka **okunnig**.
 
-Han googlade i två dagar. Han lärde sig ord som ”tanniner”, ”syra” och ”eftersmak”. Han tittade på videor där män i kavaj snurrade på vinglas och luktade på vinet med slutna ögon.
+Han googlade i två dagar. Han lärde sig ord som ”tanniner”, ”syra” och ”eftersmak”. Han tittade på videor där män i kavaj snurrade på vinglas och **luktade** på vinet med slutna ögon.
 
-På fredagen kom han till vinprovningen. Det var femton kollegor runt ett långt bord. En **sommelier** från en vinbutik stod längst fram.
+På fredagen kom han till vinprovningen. Det var femton kollegor runt ett långt bord. En **sommelier** från en **vinbutik** stod längst fram.
 
 Det första vinet hälldes upp. Oskar snurrade på glaset. Han luktade. Han slöt ögonen. Han smakade.
 
@@ -92,7 +94,7 @@ Sommelieren tittade på honom.
 
 Det blev tyst runt bordet. Oskar tittade på sitt glas. Vinet var gult. Inte rött. Han hade varit så nervös att han inte hade tittat.
 
-Någon fnissade.
+Någon **fnissade**.
 
 Oskar kände hur ansiktet blev varmt. Han ville försvinna. Han tänkte på att gå hem.
 
@@ -108,34 +110,34 @@ Det var tyst en sekund. Sedan började hela bordet skratta. Inte åt honom. Med 
 
 – Jag har aldrig varit i Toscana, sa en tredje. Jag har bara sett bilder på Instagram.
 
-Plötsligt var stämningen helt annorlunda. Folk **slappnade av**. De sa vad de faktiskt tyckte. Sommelieren skrattade också. Hon berättade om viner på ett enkelt sätt, utan svåra ord. Alla lärde sig mer än de hade gjort annars.
+Plötsligt var stämningen helt annorlunda. Folk slappnade av. De sa vad de faktiskt tyckte. Sommelieren skrattade också. Hon berättade om viner på ett enkelt sätt, utan svåra ord. Alla lärde sig mer än de hade gjort annars.
 
 Efter vinprovningen gick halva gänget och tog en öl.
 
-– Du var modig, sa Linnea till Oskar. De flesta hade bara låtsats.
+– Du var modig, sa Linnea till Oskar. De flesta hade bara **låtsats**.
 
-– Jag var inte modig, sa Oskar. Jag hade inget **val**. Det var ett vitt vin.
+– Jag var inte modig, sa Oskar. Jag hade inget val. Det var ett vitt vin.
 
 Nu kallar hans kollegor honom ”Körsbärs-Oskar”. Han tycker inte att det är så illa.
 
-Han har faktiskt börjat intressera sig för vin. På riktigt. Han har gått en kurs. Han kan skilja på rött och vitt nu.
+Han har faktiskt börjat **intressera** sig för vin. På riktigt. Han har gått en kurs. Han kan skilja på rött och vitt nu.
 
-Med **ögonen** öppna.
+Med ögonen öppna.
 ---
 okunnig = ignorant, uninformed
+luktade > lukta = smell
 sommelier = sommelier, wine expert
-val = choice
-ögonen > öga = eye
-intryck = impression
-sofistikerade > sofistikerad = sophisticated
-slappnade av > slappna av = relax
+vinbutik = wine shop
+fnissade > fnissa = giggle
+låtsats > låtsas = pretend
+intressera = interest
 
 # 48
 title: Första egna lägenheten
 topic: Stad
 context: Twenty-year-old Emil finally gets his first flat after six years in the housing queue. He realises that living alone means doing everything yourself.
 ---
-Emil hade stått i **bostadskön** sedan han var fjorton. Hans mamma hade anmält honom. Nu var han tjugo och hade äntligen fått en lägenhet. En etta på tjugoåtta kvadratmeter i Gävle.
+Emil hade stått i bostadskön sedan han var fjorton. Hans mamma hade anmält honom. Nu var han tjugo och hade äntligen fått en lägenhet. En etta på tjugoåtta kvadratmeter i Gävle.
 
 Han var lycklig. Han skulle få bo själv. Göra vad han ville. Ingen mamma som tjatade om disk, städning och att komma hem i tid.
 
@@ -143,11 +145,11 @@ Den första veckan var fantastisk. Han spelade musik så högt han ville. Han å
 
 Den andra veckan började han märka saker.
 
-Disken diskade inte sig själv. Den stod i diskhon och började lukta. Tvätten tvättade inte sig själv. Han hade inga rena strumpor. Kylskåpet fylldes inte av sig självt. Det var tomt, förutom en flaska ketchup och en gammal citron.
+Disken diskade inte sig själv. Den stod i **diskhon** och började **lukta**. Tvätten **tvättade** inte sig själv. Han hade inga rena strumpor. Kylskåpet fylldes inte av sig självt. Det var tomt, förutom en **flaska** ketchup och en gammal citron.
 
 Och räkningarna. Det kom räkningar hela tiden. Hyra. El. Internet. **Hemförsäkring**. Han hade inte ens vetat att man behövde en hemförsäkring.
 
-Han satt vid köksbordet en kväll med alla räkningar framför sig och räknade. Hans lön från jobbet på lagret räckte. Precis. Om han inte åt pizza varje dag.
+Han satt vid köksbordet en kväll med alla räkningar framför sig och räknade. Hans lön från jobbet på **lagret** räckte. Precis. Om han inte åt pizza varje dag.
 
 Han ringde mamma.
 
@@ -157,13 +159,13 @@ Han ringde mamma.
 
 – Allt.
 
-Mamma skrattade. Inte elakt. Men hon skrattade länge.
+Mamma skrattade. Inte **elakt**. Men hon skrattade länge.
 
 Hon kom över på lördagen. Hon tog med en kasse med mat och en låda med städgrejer. Men hon städade inte åt honom.
 
 – Jag visar dig, sa hon. Sedan gör du det själv.
 
-Hon lärde honom att göra en **budget**. Att planera mat för en vecka och handla en gång, i stället för varje dag. Att laga stora portioner och frysa in. Att tvätta mörkt och ljust för sig.
+Hon lärde honom att göra en budget. Att planera mat för en vecka och handla en gång, i stället för varje dag. Att laga stora portioner och frysa in. Att tvätta mörkt och ljust för sig.
 
 – Varför har du inte lärt mig det här förut? frågade Emil.
 
@@ -171,7 +173,7 @@ Hon lärde honom att göra en **budget**. Att planera mat för en vecka och hand
 
 Det var sant.
 
-Emil lärde sig. Det gick långsamt. Han brände pastan första gången. Han krympte sin favorittröja i tvättmaskinen. Han glömde att betala elräkningen och fick en **påminnelse** med en **avgift**.
+Emil lärde sig. Det gick långsamt. Han brände pastan första gången. Han krympte sin favorittröja i tvättmaskinen. Han glömde att betala elräkningen och fick en påminnelse med en avgift.
 
 Men efter ett halvår fungerade det. Han hade ett schema för städning. Han lagade mat fyra dagar i veckan. Han sparade femhundra kronor i månaden.
 
@@ -183,14 +185,15 @@ Mamma tittade sig omkring. Hon fick tårar i ögonen.
 
 – Nej, sa Emil. Jag har bara blivit trött på att inte ha rena strumpor.
 
-Mamma skrattade igen. Men den här gången var hon också **stolt**.
+Mamma skrattade igen. Men den här gången var hon också stolt.
 ---
-bostadskön > bostadskö = housing queue
+diskhon > diskho = sink
+lukta = smell
+tvättade > tvätta = do the laundry, wash
+flaska = bottle
 hemförsäkring = home insurance
-budget = budget
-påminnelse = reminder
-stolt = proud
-avgift = fee, charge
+lagret > lager = stock, storeroom
+elakt > elak = mean, nasty
 
 # 49
 title: Kärlek i kassakön
@@ -199,19 +202,19 @@ context: Every Saturday, Erik and Lina stand in the same supermarket queue in Up
 ---
 Varje lördag klockan tio handlade Erik på ICA på sin gata i Uppsala. Varje lördag klockan tio handlade Lina där också.
 
-De kände inte varandra. Men de stod ofta i samma kö. Och Erik började lägga märke till henne.
+De kände inte varandra. Men de stod ofta i samma **kö**. Och Erik började lägga märke till henne.
 
 Hon var i trettioårsåldern, med mörkt hår i en **tofs** och alltid samma gröna jacka. Hon läste alltid något i kön. En bok, aldrig telefonen.
 
-Och han började lägga märke till hennes **korg**.
+Och han började lägga märke till hennes korg.
 
-Den sa mycket om henne. Hon köpte grönsaker, mycket grönsaker. Hon köpte havregryn och färskt bröd. Hon köpte alltid en liten bit dyr ost. Och varje lördag en bukett tulpaner.
+Den sa mycket om henne. Hon köpte grönsaker, mycket grönsaker. Hon köpte havregryn och **färskt** bröd. Hon köpte alltid en liten bit dyr ost. Och varje lördag en bukett tulpaner.
 
 Han undrade vem tulpanerna var till.
 
 Lina hade också lagt märke till Erik. Han var lång, hade glasögon och såg alltid lite trött ut. Hon tittade också på hans korg.
 
-Den var **sorglig**, tyckte hon. Färdigmat. Frysta pizzor. Mikromat. En stor påse chips. Aldrig en grönsak.
+Den var **sorglig**, tyckte hon. **Färdigmat**. Frysta pizzor. Mikromat. En stor **påse** chips. Aldrig en grönsak.
 
 Hon undrade om han bodde ensam.
 
@@ -259,13 +262,15 @@ Och en bukett tulpaner. Erik köper dem nu. Till henne.
 
 – Jag behöver inte köpa blommor till mig själv längre, säger Lina.
 
-– Nej, säger Erik. Det är mitt **jobb** nu.
+– Nej, säger Erik. Det är mitt jobb nu.
 ---
-korg = basket
-sorglig = sad
-jobb = job
-oförskämt > oförskämd = rude
+kö = queue
 tofs = ponytail
+färskt > färsk = fresh, new
+sorglig = sad
+färdigmat = ready meals
+påse = bag
+oförskämt > oförskämd = rude
 
 # 50
 title: Läxhjälpen
@@ -274,13 +279,13 @@ context: Retired engineer Bengt volunteers at a homework club in Malmö. His fir
 ---
 Bengt hade varit ingenjör i fyrtio år. När han gick i pension visste han inte vad han skulle göra med all sin tid. Han spelade golf. Han läste tidningen. Han var uttråkad.
 
-Hans dotter visade honom en annons. Ett bibliotek i Rosengård i Malmö sökte **volontärer** till en läxhjälp. Två kvällar i veckan skulle man hjälpa elever med deras skolarbete.
+Hans dotter visade honom en annons. Ett bibliotek i Rosengård i Malmö sökte volontärer till en läxhjälp. Två kvällar i veckan skulle man hjälpa elever med deras skolarbete.
 
-– Du är ju bra på matte, sa dottern.
+– Du är ju bra på **matte**, sa dottern.
 
 Bengt anmälde sig.
 
-Första kvällen satt han vid ett bord i biblioteket. En pojke kom och satte sig mittemot. Han hette Yusuf och var fjorton år. Han hade en mattebok och en sur min.
+Första kvällen satt han vid ett bord i biblioteket. En pojke kom och satte sig mittemot. Han hette Yusuf och var fjorton år. Han hade en mattebok och en **sur** min.
 
 – Jag hatar matte, sa Yusuf. Det är **meningslöst**. Jag kommer aldrig att använda det.
 
@@ -294,7 +299,7 @@ Yusuf tittade misstänksamt på honom.
 
 – Okej, sa Bengt. Då pratar vi om fotboll.
 
-Han tog ett papper. Han ritade en fotbollsplan. Han pratade om **vinklar**. När man skjuter en straff, vilken vinkel ger störst chans att göra mål? Hur långt är det från **straffpunkten** till målets hörn? Hur snabbt måste bollen gå för att målvakten inte ska hinna?
+Han tog ett papper. Han **ritade** en fotbollsplan. Han pratade om **vinklar**. När man skjuter en straff, vilken vinkel ger störst chans att göra mål? Hur långt är det från **straffpunkten** till målets hörn? Hur snabbt måste bollen gå för att målvakten inte ska hinna?
 
 Yusuf började lyssna. Sedan började han räkna. Han använde Pythagoras sats utan att veta att det hette så.
 
@@ -320,12 +325,12 @@ Förra året fick Bengt ett brev. Det var från Yusuf. Han hade kommit in på pi
 
 Bengt läste brevet många gånger. Han har det i en ram på väggen.
 
-– Det är det bästa jag har **byggt**, säger han till alla som frågar. Och jag har byggt **broar**.
+– Det är det bästa jag har byggt, säger han till alla som frågar. Och jag har byggt broar.
 ---
-volontärer > volontär = volunteer
-geometri = geometry
-byggt > bygga = build
-broar > bro = bridge
-vinklar > vinkel = angle
+matte = maths
+sur = grumpy; sour
 meningslöst > meningslös = pointless
+ritade > rita = draw, design
+vinklar > vinkel = angle
 straffpunkten > straffpunkt = penalty spot
+geometri = geometry

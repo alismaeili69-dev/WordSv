@@ -3,7 +3,7 @@ title: Lapparna i böckerna
 topic: Mysterium
 context: Librarian Amanda in Östersund keeps finding small handwritten notes inside returned books. Someone is leaving messages. But for whom?
 ---
-Den första lappen hittade Amanda i en bok av Kerstin Ekman. Den låg mellan sidorna 112 och 113, ett litet vikt papper med blyerts:
+Den första lappen hittade Amanda i en bok av Kerstin Ekman. Den låg mellan sidorna 112 och 113, ett litet vikt papper med **blyerts**:
 
 *Du läser för fort. Stanna här en stund.*
 
@@ -13,9 +13,9 @@ Men en vecka senare hittade hon en till. Den låg i en bok av Tove Jansson.
 
 *Den här meningen skrevs för dig. Läs den två gånger.*
 
-Meningen ovanför lappen var understruken med blyerts, mycket lätt. Den handlade om att det är modigt att vara rädd och göra något ändå.
+Meningen ovanför lappen var understruken med blyerts, mycket lätt. Den handlade om att det är **modigt** att vara rädd och göra något ändå.
 
-Amanda blev **nyfiken**. Hon började leta. Varje gång en bok lämnades tillbaka bläddrade hon igenom den. Under en månad hittade hon nio lappar till. Alla var skrivna med samma prydliga blyertshandstil. Alla låg i böcker som hade lånats och lämnats tillbaka. Och alla var riktade till någon som skulle läsa boken efteråt.
+Amanda blev nyfiken. Hon började leta. Varje gång en bok lämnades tillbaka **bläddrade** hon igenom den. Under en månad hittade hon nio lappar till. Alla var skrivna med samma prydliga blyertshandstil. Alla låg i böcker som hade lånats och lämnats tillbaka. Och alla var riktade till någon som skulle läsa boken efteråt.
 
 *Sidan 45 är den bästa. Hoppa inte över den.*
 
@@ -23,15 +23,15 @@ Amanda blev **nyfiken**. Hon började leta. Varje gång en bok lämnades tillbak
 
 *Ring din mamma.*
 
-Hon pratade med sina kollegor. Ingen visste något. Hon kollade i systemet vilka som hade lånat böckerna. Det var olika människor varje gång, men det fanns ett **mönster**. Någon hade lånat alla böckerna precis innan. Ett och samma lånekort, som tillhörde en kvinna som hette Elsa Bergström, född 1938.
+Hon pratade med sina kollegor. Ingen visste något. Hon kollade i systemet vilka som hade lånat böckerna. Det var olika människor varje gång, men det fanns ett mönster. Någon hade lånat alla böckerna precis innan. Ett och samma lånekort, som tillhörde en kvinna som hette Elsa Bergström, född 1938.
 
 Amanda kände igen namnet. Elsa var en av bibliotekets mest trogna besökare. Hon kom varje tisdag och torsdag, alltid i samma blå kappa, och lånade alltid tre böcker. Hon var tystlåten och artig och satt ofta i fåtöljen vid fönstret i en timme innan hon gick.
 
 Nästa tisdag väntade Amanda på henne.
 
-– Elsa, sa hon försiktigt när den gamla damen kom fram till disken. Får jag fråga en sak? Är det du som skriver lapparna?
+– Elsa, sa hon försiktigt när den gamla damen kom fram till **disken**. Får jag fråga en sak? Är det du som skriver lapparna?
 
-Elsa tittade på henne. Först trodde Amanda att hon skulle förneka det. Sedan log hon, lite **generat**.
+Elsa tittade på henne. Först trodde Amanda att hon skulle förneka det. Sedan log hon, lite generat.
 
 – Ja, sa hon. Är det förbjudet?
 
@@ -39,7 +39,7 @@ Elsa tittade på henne. Först trodde Amanda att hon skulle förneka det. Sedan 
 
 Elsa satte sig i fåtöljen vid fönstret. Amanda satte sig bredvid.
 
-– Min man Gösta var bibliotekarie, sa Elsa. Här, i trettio år. Han älskade böcker mer än något annat. Utom mig, hoppades jag alltid. Han brukade säga att en bok är som ett brev till en främling. Man vet aldrig vem som läser det, eller när, eller varför.
+– Min man Gösta var bibliotekarie, sa Elsa. Här, i trettio år. Han älskade böcker mer än något annat. Utom mig, hoppades jag alltid. Han brukade säga att en bok är som ett brev till en **främling**. Man vet aldrig vem som läser det, eller när, eller varför.
 
 Hon tittade ut genom fönstret.
 
@@ -51,7 +51,7 @@ Amanda sa ingenting på en lång stund. Hon hade en klump i halsen.
 
 – Självklart, sa Amanda.
 
-Lapparna fortsatte. Amanda slutade **plocka bort** dem. Hon lät dem ligga kvar. Ibland hörde hon låntagare prata om dem vid disken. ”Har ni också hittat en sådan?” Folk började tycka om det. Det blev en **gåta** i stan. Lokaltidningen skrev en artikel om ”den hemliga lappskrivaren”. Amanda sa ingenting.
+Lapparna fortsatte. Amanda slutade **plocka bort** dem. Hon lät dem ligga kvar. Ibland hörde hon **låntagare** prata om dem vid disken. ”Har ni också hittat en sådan?” Folk började tycka om det. Det blev en **gåta** i stan. Lokaltidningen skrev en artikel om ”den hemliga lappskrivaren”. Amanda sa ingenting.
 
 Elsa dog två år senare, nittio år gammal. Det kom fler människor på hennes begravning än någon hade väntat sig.
 
@@ -59,33 +59,35 @@ Veckan efter hittade Amanda en lapp i en bok som någon helt annan hade lämnat 
 
 *Tack till den som skrev lapparna. Nu är det min tur.*
 
-Amanda stod länge vid disken med lappen i handen. Sedan lade hon tillbaka den i boken och ställde den på hyllan, där nästa **låntagare** skulle hitta den.
+Amanda stod länge vid disken med lappen i handen. Sedan lade hon tillbaka den i boken och ställde den på hyllan, där nästa låntagare skulle hitta den.
 ---
-nyfiken = curious
-mönster = pattern
-generat > generad = embarrassed, shy
+blyerts = pencil lead; pencil
+modigt > modig = brave
+bläddrade > bläddra = browse through, turn the pages
+disken > disk = washing-up; counter
+främling = stranger
 plocka bort = remove, pick out
-gåta = riddle, mystery
 låntagare = borrower
+gåta = riddle, mystery
 
 # 57
 title: Den nya chefen
 topic: Jobb
 context: The design agency in Norrköping gets a new boss. She is twenty-nine, younger than everyone in the team. Nobody is happy.
 ---
-När ledningen berättade vem som skulle bli ny chef för designavdelningen blev det tyst i konferensrummet.
+När ledningen berättade vem som skulle bli ny chef för **designavdelningen** blev det tyst i konferensrummet.
 
-Hon hette Jasmine. Hon var tjugonio år. Hon kom från en startup i Stockholm. Hon hade aldrig varit chef förut.
+Hon hette Jasmine. Hon var tjugonio år. Hon kom från en **startup** i Stockholm. Hon hade aldrig varit chef förut.
 
-Medelåldern på avdelningen var fyrtiosex.
+**Medelåldern** på avdelningen var fyrtiosex.
 
-– Det här kommer att **gå åt skogen**, sa Lotta, femtiotvå, efteråt i fikarummet. Hon kommer att komma hit med sina post-it-lappar och sina workshops och förstöra allt som fungerar.
+– Det här kommer att **gå åt skogen**, sa Lotta, femtiotvå, efteråt i fikarummet. Hon kommer att komma hit med sina post-it-lappar och sina **workshops** och förstöra allt som fungerar.
 
 – Hon har nog läst en bok om ledarskap på flyget, sa Peter, fyrtioåtta.
 
 Alla skrattade. Utom Malik, som var trettioett och den yngsta på avdelningen innan Jasmine kom. Han sa ingenting.
 
-Jasmine började en måndag. Hon kom inte med post-it-lappar. Hon kom med kanelbullar, som hon hade bakat själv. Hon satte sig i fikarummet och sa:
+Jasmine började en måndag. Hon kom inte med post-it-lappar. Hon kom med kanelbullar, som hon hade **bakat** själv. Hon satte sig i fikarummet och sa:
 
 – Jag vet att ni tycker att jag är för ung. Jag tycker också det, ärligt talat. Så jag tänker inte ändra på någonting de första månaderna. Jag tänker lyssna.
 
@@ -99,13 +101,13 @@ Lotta gick in på sitt möte med armarna i kors.
 
 Lotta blev ställd. Ingen chef hade frågat henne det på tjugo år.
 
-– Alla **möten**, sa hon efter en stund. Vi har möten om möten. Vi har inte tid att jobba.
+– Alla möten, sa hon efter en stund. Vi har möten om möten. Vi har inte tid att jobba.
 
 Jasmine skrev ner det. – Något mer?
 
 Det kom mer. Mycket mer. Lotta pratade i en timme och tjugo minuter. När hon gick ut kände hon sig konstigt lätt.
 
-Det visade sig att alla hade sagt samma sak. För många möten. För lite tid. För många **beslut** som togs ovanför deras huvuden.
+Det visade sig att alla hade sagt samma sak. För många möten. För lite tid. För många beslut som togs ovanför deras huvuden.
 
 Efter två månader samlade Jasmine hela avdelningen.
 
@@ -139,29 +141,31 @@ Malik ryckte på axlarna. – Jag tänkte att hon kanske skulle **överraska** o
 
 Lotta nickade långsamt. Hon hade jobbat i tjugo år och trott att hon visste allt om chefer.
 
-Det hade hon inte. **Ålder** säger ingenting, tänkte hon. Det handlar om att lyssna.
+Det hade hon inte. Ålder säger ingenting, tänkte hon. Det handlar om att lyssna.
 
 Hon tog en kanelbulle till. Jasmine hade bakat dem.
 ---
+designavdelningen > designavdelning = design department
+startup = start-up (company)
+Medelåldern > medelålder = middle age
 gå åt skogen = go wrong, fail (idiom)
-möten > möte = meeting
-beslut = decision
+workshops > workshop = workshop
+bakat > baka = bake
 smällen > smäll = the blame, the hit (ta smällen = take the hit)
 överraska = surprise
-ålder = age
 
 # 58
 title: Cykeln på Blocket
 topic: Stad
 context: Moa's beloved bike is stolen outside Malmö Central. Two weeks later, she finds it for sale on Blocket, Sweden's biggest second-hand marketplace.
 ---
-Moas cykel var inte vilken cykel som helst. Den var en gammal grön Crescent från 1978, som hon hade ärvt efter sin farfar. Den hade en korg fram, en ringklocka som lät som en kyrkklocka och en sadel som var lappad med silvertejp. Den var tung och långsam och helt omöjlig att byta ut.
+Moas cykel var inte vilken cykel som helst. Den var en gammal grön Crescent från 1978, som hon hade ärvt efter sin **farfar**. Den hade en korg fram, en ringklocka som lät som en kyrkklocka och en sadel som var **lappad** med **silvertejp**. Den var tung och långsam och helt omöjlig att byta ut.
 
 En tisdag i oktober låste hon den utanför Malmö Central. När hon kom tillbaka två timmar senare var den borta. Låset låg kvar på marken, avklippt.
 
 Hon gjorde en **polisanmälan**. Polisen var vänlig men ärlig. – Det stjäls tusentals cyklar i Malmö varje år, sa han. Det är tyvärr väldigt ovanligt att vi hittar dem.
 
-Moa var **förtvivlad** i två veckor. Hon tog bussen överallt och tänkte på farfar.
+Moa var förtvivlad i två veckor. Hon tog bussen överallt och tänkte på farfar.
 
 Sedan skickade hennes kompis Sanna en länk.
 
@@ -183,19 +187,19 @@ Sanna tyckte att det var en dålig idé. – Tänk om det är någon farlig?
 
 – Då tar jag med dig, sa Moa.
 
-Klockan sex stod de utanför ett hyreshus i Rosengård. Moa var nervös. Hon hade ingen plan. Hon visste inte vad hon skulle säga.
+Klockan sex stod de utanför ett hyreshus i Rosengård. Moa var **nervös**. Hon hade ingen plan. Hon visste inte vad hon skulle säga.
 
-En kille kom ut ur porten. Han var kanske femton år, smal, med för stor jacka. Han ledde cykeln. När han såg Moa och Sanna såg han osäker ut.
+En kille kom ut ur porten. Han var kanske femton år, smal, med för stor **jacka**. Han ledde cykeln. När han såg Moa och Sanna såg han osäker ut.
 
 – Är det ni som ska köpa? frågade han.
 
-Moa tittade på honom. Han såg inte ut som en tjuv. Han såg ut som en tonåring som var obekväm.
+Moa tittade på honom. Han såg inte ut som en **tjuv**. Han såg ut som en tonåring som var **obekväm**.
 
 – Det här är min cykel, sa hon lugnt. Den blev stulen vid Centralen för två veckor sedan.
 
 Killen blev blek. – Va? Nej. Jag köpte den. Av en kille på Möllan. För femhundra.
 
-Han såg verkligen chockad ut. Moa trodde honom, **märkligt** nog.
+Han såg verkligen chockad ut. Moa trodde honom, märkligt nog.
 
 – Jag har bilder, sa hon och visade honom telefonen. Hon och farfar på cykeln, för tio år sedan. Silvertejpen. Repan.
 
@@ -215,27 +219,29 @@ Yusuf stirrade på henne. – Varför gör du det?
 
 Hon cyklade hem den kvällen på sin gröna Crescent, och ringklockan lät som en kyrkklocka genom hela Malmö.
 
-Två veckor senare fick hon ett meddelande från Yusuf. Han hade köpt en **begagnad** cykel, en lätt och snabb, och skickade en bild. ”Den här köpte jag i en riktig butik. Med **kvitto**.”
+Två veckor senare fick hon ett meddelande från Yusuf. Han hade köpt en begagnad cykel, en lätt och snabb, och skickade en bild. ”Den här köpte jag i en riktig butik. Med kvitto.”
 
 Moa skrattade och svarade med en tumme upp.
 
-Hon har ett nytt lås nu. Det väger två kilo och kostade nästan lika mycket som cykeln är värd i pengar. Men cykeln är inte värd pengar. Den är värd **betydligt** mer.
+Hon har ett nytt lås nu. Det väger två kilo och kostade nästan lika mycket som cykeln är värd i pengar. Men cykeln är inte värd pengar. Den är värd betydligt mer.
 ---
+farfar = grandfather
+lappad = patched
+silvertejp = duct tape
 polisanmälan = police report
-förtvivlad = desperate, distraught
-märkligt > märklig = oddly, strangely
-kvitto = receipt
-betydligt = considerably
-begagnad = second-hand, used
+nervös = nervous
+jacka = jacket
+tjuv = thief
+obekväm = uncomfortable, awkward
 
 # 59
 title: Hundra år
 topic: Familj
 context: Great-grandmother Signe turns one hundred. The whole family gathers in Kalmar. Signe has one wish, and it surprises everyone.
 ---
-Gammelmormor Signe fyllde hundra år en lördag i april. Hela släkten kom till Kalmar för att fira. Det var fyra generationer: hennes två döttrar, fem barnbarn, elva barnbarnsbarn och ett barnbarnsbarnsbarn som var tre månader gammalt och sov i en bärsele.
+Gammelmormor Signe fyllde hundra år en lördag i april. Hela släkten kom till Kalmar för att fira. Det var fyra generationer: hennes två döttrar, fem barnbarn, elva barnbarnsbarn och ett barnbarnsbarnsbarn som var tre månader gammalt och sov i en **bärsele**.
 
-Festen var i församlingshemmet. Det fanns smörgåstårta och prinsesstårta och en stor skylt med en hundra på. Kommunen hade skickat blommor. Kungen hade skickat ett telegram, vilket han gör till alla som fyller hundra, men det var ändå stort. Lokaltidningen kom och tog en bild.
+Festen var i församlingshemmet. Det fanns smörgåstårta och prinsesstårta och en stor skylt med en hundra på. Kommunen hade skickat blommor. Kungen hade skickat ett **telegram**, vilket han gör till alla som fyller hundra, men det var ändå stort. Lokaltidningen kom och tog en bild.
 
 Signe satt i mitten av rummet i en rullstol med en blå filt över knäna. Hon var liten och skrynklig och hörde dåligt, men hennes ögon var lika klara som någonsin.
 
@@ -245,9 +251,9 @@ Signe tittade på honom. – Som nittionio, sa hon. Fast med mer tårta.
 
 Alla skrattade.
 
-Under eftermiddagen kom folk fram en och en och pratade med henne. Hon kom ihåg alla. Hon frågade om deras jobb, deras barn, deras hundar. Hon kom ihåg att Felix hade brutit armen förra sommaren och att hennes barnbarnsbarn Linnea hade börjat på universitetet. Hennes **minne** var bättre än de flestas i rummet.
+Under eftermiddagen kom folk fram en och en och pratade med henne. Hon kom ihåg alla. Hon frågade om deras jobb, deras barn, deras hundar. Hon kom ihåg att Felix hade brutit armen förra sommaren och att hennes barnbarnsbarn Linnea hade börjat på universitetet. Hennes minne var bättre än de flestas i rummet.
 
-Mot slutet av kaffet knackade hennes äldsta dotter Kerstin på sitt glas.
+Mot slutet av kaffet **knackade** hennes äldsta dotter Kerstin på sitt glas.
 
 – Mamma, sa hon. Du har aldrig velat ha presenter. Men vi vill ge dig något. Finns det något du önskar dig?
 
@@ -261,13 +267,13 @@ Alla tittade på varandra. Öland låg på andra sidan bron. Det tog tjugo minut
 
 – Nej, sa Signe bestämt. I dag. Nu.
 
-Det var inte lätt att **ordna**. Rullstolen skulle in i en bil. Någon måste ringa hemtjänsten. Signes andra dotter, Barbro, var orolig för att det skulle bli för kallt. Men Signe var hundra år och hade bestämt sig, och det var ingen i hela släkten som vågade säga emot.
+Det var inte lätt att ordna. Rullstolen skulle in i en bil. Någon måste ringa hemtjänsten. Signes andra dotter, Barbro, var orolig för att det skulle bli för kallt. Men Signe var hundra år och hade bestämt sig, och det var ingen i hela släkten som vågade säga emot.
 
-Så en karavan med sex bilar körde över Ölandsbron i den sena eftermiddagssolen. Signe satt i första bilen med Kerstin. Hon sa ingenting under hela resan. Hon bara tittade ut över vattnet.
+Så en **karavan** med sex bilar körde över Ölandsbron i den sena eftermiddagssolen. Signe satt i första bilen med Kerstin. Hon sa ingenting under hela resan. Hon bara tittade ut över vattnet.
 
 – Vart ska vi, mamma? frågade Kerstin.
 
-– Till Borgholm. Till slottsruinen. Sen ska jag visa vägen.
+– Till Borgholm. Till **slottsruinen**. Sen ska jag visa vägen.
 
 De körde förbi ruinen och vidare längs en smal grusväg. Signe pekade. Vänster. Höger. Stanna här.
 
@@ -275,7 +281,7 @@ De var vid en liten **strandäng** där havet låg platt och silvrigt. Det fanns
 
 Signe ville ut. Barnbarnen lyfte ut rullstolen och sköt den fram till stenen. Hela släkten stod bakom och väntade.
 
-– Här träffade jag er pappa, sa Signe till sina döttrar. Midsommar 1943. Det var krig i världen. Han var soldat, **förlagd** här på Öland. Jag var arton och hade cyklat hit med mina väninnor. Han satt på den här stenen och spelade munspel.
+– Här träffade jag er pappa, sa Signe till sina döttrar. **Midsommar** 1943. Det var krig i världen. Han var soldat, **förlagd** här på Öland. Jag var arton och hade cyklat hit med mina väninnor. Han satt på den här stenen och spelade munspel.
 
 Kerstin och Barbro tittade på varandra. Det hade de aldrig hört.
 
@@ -289,17 +295,19 @@ Solen gick ner över Kalmarsund. Hela släkten stod tyst omkring henne. Även de
 
 Hon levde i två år till. Varje midsommar körde familjen henne till stenen.
 
-Nu åker de dit utan henne. Hela släkten, varje midsommar. De har en **picknick** vid stenen och berättar historier.
+Nu åker de dit utan henne. Hela släkten, varje midsommar. De har en picknick vid stenen och berättar historier.
 
 Felix har lärt sig spela munspel. Han spelar dåligt.
 
-Alla tycker att det är **perfekt**.
+Alla tycker att det är perfekt.
 ---
-minne = memory
-ordna = arrange, organise
+bärsele = baby carrier (sling)
+telegram = telegram
+knackade > knacka = knock
+karavan = caravan, procession
+slottsruinen > slottsruin = castle ruin
 strandäng = seaside meadow
-picknick = picnic
-perfekt = perfect
+midsommar = Midsummer
 förlagd = stationed (of soldiers)
 
 # 60
@@ -309,15 +317,15 @@ context: Every Sunday morning in winter, a group of people in Luleå cut a hole 
 ---
 – Det är bra för immunförsvaret, sa Jenny. Och för psyket. Och för blodcirkulationen. Och för allt.
 
-Fredrik tittade på henne över skrivbordet. – Du vill att jag ska hoppa ner i ett hål i isen. I januari. I Luleå.
+Fredrik tittade på henne över **skrivbordet**. – Du vill att jag ska hoppa ner i ett hål i isen. I januari. I Luleå.
 
 – Ja.
 
 – Det är minus tjugofem grader ute.
 
-– Det är därför det är så **skönt**.
+– Det är därför det är så skönt.
 
-Fredrik hade flyttat till Luleå från Lund i höstas, för ett jobb på ett teknikföretag. Han hade inte förstått hur mörkt det skulle bli. I december gick solen upp klockan halv tio och ner klockan halv ett. Han kände sig trött hela tiden. Han sov dåligt. Han hade börjat äta choklad till frukost.
+Fredrik hade flyttat till Luleå från Lund i höstas, för ett jobb på ett **teknikföretag**. Han hade inte förstått hur mörkt det skulle bli. I december gick solen upp klockan halv tio och ner klockan halv ett. Han kände sig trött hela tiden. Han sov dåligt. Han hade börjat äta choklad till frukost.
 
 Jenny var hans kollega, född och uppvuxen i Luleå, och hon hade en **orubblig** tro på vinterbad.
 
@@ -325,7 +333,7 @@ Jenny var hans kollega, född och uppvuxen i Luleå, och hon hade en **orubblig*
 
 Så söndag morgon klockan nio stod Fredrik vid havet utanför stan. Det var fortfarande mörkt. Isen låg vit och tjock över hela fjärden. Någon hade sågat upp en rektangel i isen, ungefär två gånger tre meter, och vattnet i den var svart och rykande. Det fanns en liten stege ner i hålet och en bastu på stranden, en gammal trästuga med en skorsten som pustade rök.
 
-Där fanns kanske femton personer. De flesta var äldre än Fredrik. En kvinna i sjuttioårsåldern stod i bara baddräkt och mössa och pratade glatt om sina barnbarn, som om det var en vanlig sommardag.
+Där fanns kanske femton personer. De flesta var äldre än Fredrik. En kvinna i sjuttioårsåldern stod i bara baddräkt och **mössa** och pratade glatt om sina barnbarn, som om det var en vanlig sommardag.
 
 – Det är Ulla, sa Jenny. Hon har badat varje söndag i fyrtio år.
 
@@ -345,7 +353,7 @@ Fredrik ställde sig på översta trappsteget. Han tittade ner i det svarta vatt
 
 Han gick ner.
 
-Det första som hände var att lungorna slutade fungera. Han flämtade. Kylan var inte en temperatur. Den var en **smärta**, överallt på samma gång, som tusen nålar. Hans hjärna gick i panik. Han ville ut.
+Det första som hände var att lungorna slutade fungera. Han flämtade. Kylan var inte en temperatur. Den var en smärta, överallt på samma gång, som tusen nålar. Hans hjärna gick i panik. Han ville ut.
 
 – Andas, sa Jenny lugnt bredvid honom. Långsamt ut. Långsamt in.
 
@@ -377,10 +385,11 @@ Det blev tyst i telefonen en lång stund.
 
 – Har du tagit **D-vitamin**? frågade hon till slut. Jag tror att mörkret har gått åt huvudet på dig.
 ---
-skönt > skön = lovely, pleasant
+skrivbordet > skrivbord = desk
+teknikföretag = tech company
 orubblig = unshakeable
-smärta = pain
+mössa = hat, beanie
 endorfinerna > endorfin = endorphin
 pigg = alert, full of energy
-D-vitamin = vitamin D
 isvak = hole in the ice
+D-vitamin = vitamin D

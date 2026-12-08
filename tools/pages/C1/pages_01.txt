@@ -11,7 +11,7 @@ Ett remissvar är svenska statens sätt att låtsas lyssna. När regeringen vill
 
 Den meningen hade Gunilla skrivit, med små variationer, ungefär trehundra gånger. Den betydde ingenting. Det var just därför den var så användbar.
 
-Nu var det hennes sista dag. Kollegorna hade köpt en tårta med marsipan och en blombukett som var lite för stor för hennes skrivbord. Avdelningschefen, en ambitiös man i fyrtioårsåldern som hette Fredrik, hade hållit ett tal där han beskrev henne som ”en klippa” och ”myndighetens institutionella minne”. Gunilla hade lett artigt och tänkt att hon hellre hade blivit beskriven som en människa.
+Nu var det hennes sista dag. Kollegorna hade köpt en **tårta** med marsipan och en blombukett som var lite för stor för hennes skrivbord. Avdelningschefen, en ambitiös man i fyrtioårsåldern som hette Fredrik, hade hållit ett tal där han beskrev henne som ”en klippa” och ”myndighetens institutionella minne”. Gunilla hade lett artigt och tänkt att hon hellre hade blivit beskriven som en människa.
 
 På eftermiddagen, när tårtan var uppäten, kom Fredrik fram till hennes skrivbord med en tunn pärm.
 
@@ -29,7 +29,7 @@ Hon började skriva.
 
 Det var början. Sedan, för första gången på trettioett år, skrev hon som hon tänkte.
 
-Hon skrev att ett arkiv inte bara är information utan ett **vittnesbörd**. Att papper åldras men inte försvinner när ett lösenord glöms bort eller ett filformat blir föråldrat. Att man inte kan skanna doften av en blåklint, och att förslaget i sin nuvarande form riskerade att **utplåna** just det som gjorde arkiven värda att bevara. Hon skrev att besparingen var verklig men kortsiktig, medan förlusten var osynlig men permanent.
+Hon skrev att ett arkiv inte bara är information utan ett vittnesbörd. Att papper åldras men inte försvinner när ett lösenord glöms bort eller ett filformat blir föråldrat. Att man inte kan skanna doften av en blåklint, och att förslaget i sin nuvarande form riskerade att utplåna just det som gjorde arkiven värda att bevara. Hon skrev att besparingen var verklig men kortsiktig, medan förlusten var osynlig men permanent.
 
 Hon avslutade, av gammal vana, med en formulering i myndighetsstil: *Myndigheten **avstyrker** därför förslaget i dess nuvarande utformning.*
 
@@ -49,29 +49,28 @@ Gunilla läste meningen flera gånger. Sedan gick hon ut på balkongen och titta
 
 Det var, tänkte hon, det första remissvaret hon någonsin hade skrivit som faktiskt hade **gjort skillnad**.
 ---
+författat > författa = write, compose (formal)
 remissvar = consultation response (to a government proposal)
 välavvägda > välavvägd = well-balanced, carefully weighed
+tårta = cake, gateau
 digitalisering = digitalisation
 blåklint = cornflower
-utplåna = wipe out, obliterate
-gjort skillnad > göra skillnad = make a difference
-författat > författa = write, compose (formal)
-vittnesbörd = testimony
 avstyrker > avstyrka = advise against, reject (formal)
 ordagrant = verbatim, word for word
+gjort skillnad > göra skillnad = make a difference
 
 # 2
 title: Den sista bokhandeln
 topic: Kultur
 context: In a small town in Hälsingland, Margareta has run the only bookshop for forty years. A national chain offers to buy her out. Her customers have opinions.
 ---
-När Margareta Holm öppnade sin bokhandel 1985 fanns det tre bokhandlar i Söderhamn. Nu fanns det en. Hennes.
+När Margareta Holm öppnade sin **bokhandel** 1985 fanns det tre bokhandlar i Söderhamn. Nu fanns det en. Hennes.
 
 Den låg på en sidogata nära torget, i ett gammalt trähus med knarrande golv och hyllor som gick ända upp till taket. Det luktade papper, damm och kaffe. I fönstret stod alltid en noggrant utvald hög med böcker och en handskriven lapp: *Margaretas val denna månad.*
 
 Butiken gick inte med vinst. Den hade knappt gjort det på femton år. Margareta levde på sin pension och på **envishet**. Hon sålde några böcker i veckan, beställde hem det som folk frågade efter och höll i en bokcirkel varannan torsdag. Mest av allt var butiken en plats där folk kunde sitta en stund och prata om det de läste.
 
-En dag i mars kom ett brev från en stor bokhandelskedja. De ville köpa hennes butik. De erbjöd ett belopp som fick henne att sätta sig ner. Planen var att renovera lokalen, utöka sortimentet med presentartiklar och kaffe, och göra den till en del av kedjan.
+En dag i mars kom ett brev från en stor **bokhandelskedja**. De ville köpa hennes butik. De erbjöd ett belopp som fick henne att sätta sig ner. Planen var att renovera lokalen, utöka sortimentet med presentartiklar och kaffe, och göra den till en del av kedjan.
 
 Margareta var sjuttiofyra år. Hennes knän värkte. Hennes son tyckte att hon skulle **tacka ja** och resa till Italien.
 
@@ -95,7 +94,7 @@ Erik, en ung man som jobbade på pappersbruket och som hade börjat komma till c
 
 Det blev tyst. Ingen hade något svar.
 
-Under veckorna som följde blev bokhandeln ett samtalsämne i hela stan. Lokaltidningen skrev en artikel med rubriken ”Margaretas bokhandel – kultur eller **kommers**?”. Folk skrev **insändare**. Vissa tyckte att det var sentimentalt att hålla fast vid en **olönsam** butik, att marknaden hade talat och att en modern kedja kanske var precis vad stan behövde. Andra menade att en bokhandel var en del av ortens **själ**, och att man inte kunde räkna allting i kronor.
+Under veckorna som följde blev bokhandeln ett samtalsämne i hela stan. Lokaltidningen skrev en artikel med rubriken ”Margaretas bokhandel – kultur eller **kommers**?”. Folk skrev insändare. Vissa tyckte att det var sentimentalt att hålla fast vid en **olönsam** butik, att marknaden hade talat och att en modern kedja kanske var precis vad stan behövde. Andra menade att en bokhandel var en del av ortens själ, och att man inte kunde räkna allting i kronor.
 
 Margareta läste allt. Hon tyckte att båda sidorna hade en poäng, vilket gjorde det hela ännu svårare.
 
@@ -111,7 +110,7 @@ Han satte sig vid bordet. Han verkade ha något på hjärtat.
 
 – Jag har pratat med några stycken från cirkeln, sa han. Vi undrar om det finns ett tredje alternativ.
 
-Han förklarade. Ett antal personer i stan hade gått samman. De ville bilda en **ekonomisk förening** och köpa butiken tillsammans. Medlemmarna skulle betala en **insats** och turas om att stå i kassan. Margareta skulle få ett rimligt pris, om än inte lika högt som kedjans. Och hon skulle få stanna kvar så länge hon ville, som rådgivare och själ i verksamheten.
+Han förklarade. Ett antal personer i stan hade gått samman. De ville bilda en **ekonomisk förening** och köpa butiken tillsammans. Medlemmarna skulle betala en insats och turas om att stå i kassan. Margareta skulle få ett rimligt pris, om än inte lika högt som kedjans. Och hon skulle få stanna kvar så länge hon ville, som rådgivare och själ i verksamheten.
 
 – Det blir inte lätt, sa Erik. Kanske går det inte ens. Men vi vill försöka.
 
@@ -131,16 +130,15 @@ Den ena lyder: *Margaretas val denna månad.*
 
 Den andra lyder: *Ägd av sina läsare.*
 ---
-tacka ja = accept (an offer)
-nyanserad = nuanced
-själ = soul
-ekonomisk förening = cooperative (association)
+bokhandel = bookshop
 envishet = stubbornness, perseverance
+bokhandelskedja = bookshop chain
+tacka ja = accept (an offer)
 i förbifarten = in passing
+nyanserad = nuanced
 kommers = commerce
-insändare = letter to the editor
 olönsam = unprofitable
-insats = (membership) contribution, stake
+ekonomisk förening = cooperative (association)
 
 # 3
 title: Arvet
@@ -151,7 +149,7 @@ Testamentet var kort och, som allt annat som mamma Ingrid hade gjort i livet, ty
 
 Det enda som inte nämndes var tavlan.
 
-Den hade hängt över soffan i vardagsrummet så länge någon av dem kunde minnas. En liten oljemålning av en sjö i skymningen, med en ensam roddbåt i förgrunden. Den var inte signerad. Ingen visste vem som hade målat den. Mamma hade aldrig velat berätta varifrån den kom.
+Den hade hängt över soffan i vardagsrummet så länge någon av dem kunde minnas. En liten oljemålning av en sjö i **skymningen**, med en ensam roddbåt i förgrunden. Den var inte **signerad**. Ingen visste vem som hade målat den. Mamma hade aldrig velat berätta varifrån den kom.
 
 – Den är bara en tavla, sa äldste brodern Henrik, när syskonen träffades i huset för att gå igenom **dödsboet**. Ta den du, Karin. Jag har ingen plats.
 
@@ -165,17 +163,17 @@ Karin tittade på honom. Han hade knappt varit hemma på tio år. Han hade missa
 
 Mattias svarade inte direkt.
 
-Det var så det började. Det som borde ha varit en enkel uppdelning av ett hem förvandlades till en **dragkamp**. Gamla **oförrätter** kom upp till ytan. Henrik påpekade att han alltid hade fått ta ansvar som äldst. Karin sa att hon hade burit mammas sjukdom ensam. Mattias sa nästan ingenting, vilket gjorde de andra ännu mer irriterade.
+Det var så det började. Det som borde ha varit en enkel uppdelning av ett hem förvandlades till en **dragkamp**. Gamla **oförrätter** kom upp till ytan. Henrik påpekade att han alltid hade fått ta ansvar som äldst. Karin sa att hon hade burit mammas sjukdom ensam. Mattias sa nästan ingenting, vilket gjorde de andra ännu mer **irriterade**.
 
-De pratade inte med varandra på två månader. Mäklaren fick kommunicera med dem var för sig. Tavlan blev kvar på väggen i det tomma huset.
+De pratade inte med varandra på två månader. **Mäklaren** fick kommunicera med dem var för sig. Tavlan blev kvar på väggen i det tomma huset.
 
 Det var Karin som till slut gav sig. En kväll i april körde hon ut till Sigtuna ensam. Hon ville se tavlan en sista gång innan huset visades för **spekulanter**.
 
-Hon tog ner den från väggen. Den var lättare än hon hade trott. När hon vände på den för att se om det stod något på baksidan föll ett kuvert ut ur ramen.
+Hon tog ner den från väggen. Den var lättare än hon hade trott. När hon vände på den för att se om det stod något på baksidan föll ett **kuvert** ut ur ramen.
 
 Det var adresserat med mammas handstil. *Till Mattias.*
 
-Karin satt länge på golvet med kuvertet i handen. Det kändes som ett **intrång** att öppna det. Det kändes som ett svek att låta bli. Till slut ringde hon sin lillebror.
+Karin satt länge på golvet med kuvertet i handen. Det kändes som ett intrång att öppna det. Det kändes som ett svek att låta bli. Till slut ringde hon sin lillebror.
 
 Han kom samma kväll. De satt på golvet i det tomma vardagsrummet medan han läste brevet. När han var klar räckte han det till henne utan ett ord.
 
@@ -187,17 +185,17 @@ Karin läste brevet två gånger. Sedan tittade hon på sin bror.
 
 – Visste du? frågade hon.
 
-– Jag **anade**, sa Mattias. Jag hittade gamla brev när jag var arton. Det var därför jag flyttade. Jag kunde inte vara i närheten av henne utan att vilja fråga. Och jag vågade inte.
+– Jag anade, sa Mattias. Jag hittade gamla brev när jag var arton. Det var därför jag flyttade. Jag kunde inte vara i närheten av henne utan att vilja fråga. Och jag vågade inte.
 
-Plötsligt förstod Karin så mycket. Hans frånvaro. Hans tystnad. Hans **envisa** fasthållande vid just den här tavlan.
+Plötsligt förstod Karin så mycket. Hans frånvaro. Hans tystnad. Hans envisa fasthållande vid just den här tavlan.
 
-Hon tänkte på alla **anklagelser** hon hade riktat mot honom de senaste månaderna. Hon skämdes.
+Hon tänkte på alla anklagelser hon hade riktat mot honom de senaste månaderna. Hon skämdes.
 
 – Förlåt, sa hon.
 
 – Du kunde inte veta, sa Mattias.
 
-De ringde Henrik tillsammans. Det blev ett långt samtal. Det fanns ilska och sorg och förvirring i det, men också något annat. En sorts **försoning**, som ingen av dem hade väntat sig.
+De ringde Henrik tillsammans. Det blev ett långt samtal. Det fanns ilska och sorg och förvirring i det, men också något annat. En sorts försoning, som ingen av dem hade väntat sig.
 
 Huset såldes i maj. Pengarna delades lika, precis som mamma hade velat.
 
@@ -207,24 +205,24 @@ Tavlan hänger nu i Mattias lägenhet i Göteborg. Men varje jul tar han med den
 
 – Den tillhör oss, svarar Mattias. Mamma ville bara att jag skulle veta varför.
 ---
-dragkamp = tug-of-war
-intrång = intrusion
-envisa > envis = stubborn
-försoning = reconciliation
+skymningen > skymning = dusk
+signerad > signera = sign
 dödsboet > dödsbo = estate (of a deceased person)
+dragkamp = tug-of-war
 oförrätter > oförrätt = wrong, injustice
+irriterade > irritera = irritate, annoy
+Mäklaren > mäklare = estate agent
 spekulanter > spekulant = prospective buyer
-anade > ana = suspect, sense
-anklagelser > anklagelse = accusation
+kuvert = envelope
 
 # 4
 title: Visselblåsaren
 topic: Jobb
 context: Accountant Sara discovers that her company is hiding safety problems from the authorities. Speaking up could cost her everything.
 ---
-Det var en helt vanlig tisdag när Sara hittade felet. Hon satt med kvartalsrapporten för företagets fabrik i Västerås och **stämde av** siffror, som hon hade gjort i sex år. Ett belopp stack ut. Det var en kostnad för ”extern konsulttjänst” som inte motsvarades av någon faktura hon kunde hitta.
+Det var en helt vanlig tisdag när Sara hittade felet. Hon satt med **kvartalsrapporten** för företagets fabrik i Västerås och **stämde av** siffror, som hon hade gjort i sex år. Ett belopp stack ut. Det var en kostnad för ”extern konsulttjänst” som inte motsvarades av någon faktura hon kunde hitta.
 
-Hon grävde vidare. Det var inte svårt; det som hade gömts var gömt slarvigt. Konsultfirman visade sig ha betalats för att skriva om en intern rapport om **brandsäkerheten** i en av fabrikens hallar. I originalversionen, som Sara hittade i en bortglömd mapp på servern, varnade en ingenjör för att sprinklersystemet inte fungerade som det skulle och att arbetare riskerade att skadas vid en brand. I den omskrivna versionen, som hade skickats till myndigheten, stod det att allt var i sin ordning.
+Hon grävde vidare. Det var inte svårt; det som hade gömts var gömt slarvigt. Konsultfirman visade sig ha betalats för att skriva om en intern rapport om **brandsäkerheten** i en av fabrikens hallar. I originalversionen, som Sara hittade i en bortglömd mapp på servern, varnade en ingenjör för att **sprinklersystemet** inte fungerade som det skulle och att arbetare riskerade att skadas vid en brand. I den omskrivna versionen, som hade skickats till myndigheten, stod det att allt var i sin ordning.
 
 Sara satt framför skärmen i en halvtimme utan att röra sig.
 
@@ -236,7 +234,7 @@ Hon tog upp det med Per först. Hon visade honom de båda versionerna av rapport
 
 – Det här vet jag ingenting om, sa han. Och jag tror att det är bäst om du inte heller vet något om det.
 
-– Per, det handlar om människors **säkerhet**.
+– Per, det handlar om människors säkerhet.
 
 – Det handlar om allas våra jobb, sa han lågt. Om fabriken stängs drabbas trehundra familjer. Tänk på det.
 
@@ -250,11 +248,11 @@ Det var hennes man som till slut sa det högt.
 
 Hon kunde inte det.
 
-Hon använde företagets interna **visselblåsarkanal** först, enligt lagen. När ingenting hände på sex veckor vände hon sig till myndigheten. Hon bifogade båda versionerna av rapporten och en noggrann **redogörelse**.
+Hon använde företagets interna **visselblåsarkanal** först, enligt lagen. När ingenting hände på sex veckor vände hon sig till myndigheten. Hon bifogade båda versionerna av rapporten och en noggrann redogörelse.
 
 Det som följde var ett halvår som hon helst inte vill minnas. Myndigheten inledde en inspektion. Hall C stängdes tillfälligt. Lokaltidningen skrev om ”uppgifter från en anställd”. Ingen nämnde hennes namn, men alla verkade veta. Kollegor slutade äta lunch med henne. Någon lämnade en lapp på hennes skrivbord med ett enda ord: *Förrädare.*
 
-Per sa upp sig i november. Två chefer på högre nivå fick lämna företaget. Det **framkom** att de hade beställt den omskrivna rapporten för att slippa en kostsam renovering inför en planerad försäljning av fabriken.
+Per sa upp sig i november. Två chefer på högre nivå fick lämna företaget. Det framkom att de hade beställt den omskrivna rapporten för att slippa en kostsam renovering inför en planerad försäljning av fabriken.
 
 Fabriken stängdes inte. Sprinklersystemet byttes ut. Hall C öppnade igen i februari, säkrare än någonsin.
 
@@ -274,29 +272,28 @@ Sedan gick han, lika tyst som han hade kommit.
 
 Sara har tänkt på honom många gånger sedan dess. Hon vet fortfarande inte vad han heter. Men det var hans handslag, mer än någon lag, som fick henne att förstå att hon hade **gjort rätt**.
 ---
-brandsäkerheten > brandsäkerhet = fire safety
-säkerhet = safety
-visselblåsare = whistle-blower
-visselblåsarkanal = whistle-blowing channel
-gjort rätt > göra rätt = do the right thing
+kvartalsrapporten > kvartalsrapport = quarterly report
 stämde av > stämma av = reconcile, check
+brandsäkerheten > brandsäkerhet = fire safety
+sprinklersystemet > sprinklersystem = sprinkler system
+visselblåsare = whistle-blower
 missförhållanden > missförhållande = wrongdoing, irregularity
 utfrusen = frozen out, ostracised
-redogörelse = account, report
-framkom > framkomma = emerge, come to light
+visselblåsarkanal = whistle-blowing channel
+gjort rätt > göra rätt = do the right thing
 
 # 5
 title: Tystnadens år
 topic: Kärlek
 context: After their son leaves home, Anders and Kristina realise they have stopped talking to each other. Not after a fight, but slowly, over many years.
 ---
-Det fanns inget gräl. Det var kanske det värsta. Om de hade grälat hade det åtminstone funnits något att **försonas** efter.
+Det fanns inget **gräl**. Det var kanske det värsta. Om de hade grälat hade det åtminstone funnits något att **försonas** efter.
 
-Anders och Kristina hade varit gifta i tjugosex år. De hade en son, Jakob, som flyttade till Umeå för att studera en augustidag när björkarna precis hade börjat gulna. När de hade vinkat av honom på perrongen i Uppsala och åkt hem till radhuset i Gottsunda, upptäckte de något som ingen av dem kunde sätta ord på.
+Anders och Kristina hade varit gifta i tjugosex år. De hade en son, Jakob, som flyttade till Umeå för att studera en augustidag när björkarna precis hade börjat gulna. När de hade **vinkat** av honom på perrongen i Uppsala och åkt hem till radhuset i Gottsunda, upptäckte de något som ingen av dem kunde sätta ord på.
 
 De hade ingenting att säga till varandra.
 
-Det var inte så att de var ovänner. De var vänliga, nästan **artiga**. De frågade hur den andra hade sovit. De kommenterade vädret och nyheterna. De delade på hushållsarbetet med en effektivitet som hade slipats under två **decennier**. Men under ytan fanns ett tomrum som hade vuxit så långsamt att ingen av dem hade märkt det.
+Det var inte så att de var ovänner. De var vänliga, nästan **artiga**. De frågade hur den andra hade sovit. De kommenterade vädret och nyheterna. De delade på hushållsarbetet med en effektivitet som hade slipats under två decennier. Men under ytan fanns ett tomrum som hade vuxit så långsamt att ingen av dem hade märkt det.
 
 Allt hade handlat om Jakob. Hans hockeyträningar, hans läxor, hans tonårskriser. Han hade varit deras gemensamma projekt och deras ständiga samtalsämne. Nu var han borta, och kvar fanns två människor som inte riktigt visste vilka de hade blivit.
 
@@ -304,7 +301,7 @@ Hösten gick. Anders tillbringade allt mer tid i garaget, där han höll på att
 
 En kväll i november satt Kristina i bilen utanför huset efter körövningen. Hon satt där i tjugo minuter med motorn avstängd och tittade på det upplysta köksfönstret. Hon kunde se Anders röra sig där inne. Han dukade för två. Han gjorde det noggrant, med servetter och ljus, som han alltid hade gjort.
 
-Hon kände plötsligt en sådan **ömhet** för honom att det gjorde ont. Och samtidigt en sådan **främlingskap** att hon inte visste om hon ville gå in.
+Hon kände plötsligt en sådan ömhet för honom att det gjorde ont. Och samtidigt en sådan **främlingskap** att hon inte visste om hon ville gå in.
 
 Det var den kvällen hon bestämde sig.
 
@@ -342,12 +339,12 @@ Kristina och Anders tittade på varandra.
 
 Det var en **underdrift**, och de visste det båda två. Men det var också den enklaste sanningen. Ibland räcker det inte att älska någon. Man måste också tala med dem. Och lyssna, när de svarar.
 ---
-artiga > artig = polite
-ömhet = tenderness
-parterapi = couples therapy
-underdrift = understatement
+gräl = quarrel
 försonas = be reconciled
-decennier > decennium = decade
+vinkat > vinka = wave
+artiga > artig = polite
 främlingskap = estrangement, sense of being strangers
 trevande = tentative, hesitant
 det tog emot > det tar emot = it is hard (to bring oneself to do something)
+parterapi = couples therapy
+underdrift = understatement

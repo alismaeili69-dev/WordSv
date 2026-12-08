@@ -15,15 +15,15 @@ Hennes mamma tjatade varje dag.
 
 Elin tog med hjälmen när hon gick hemifrån. Sedan hängde hon den på styret och cyklade utan den.
 
-En morgon i november var det **halt**. Det hade regnat på natten och sedan frusit. Vägen glänste. Elin cyklade lite för fort. Hon var sen till första lektionen.
+En morgon i november var det halt. Det hade regnat på natten och sedan frusit. Vägen glänste. Elin cyklade lite för fort. Hon var sen till första lektionen.
 
 I en kurva gled bakhjulet. Hon förlorade kontrollen. Hon föll.
 
 Hon kom inte ihåg själva fallet. Hon kom bara ihåg att hon låg på marken och att en kvinna stod över henne och pratade. Det gjorde ont i huvudet. Det var blod på asfalten.
 
-Kvinnan ringde efter en **ambulans**.
+Kvinnan ringde efter en ambulans.
 
-På sjukhuset sydde de sex **stygn** i pannan. Hon hade en **hjärnskakning**. Hon fick ligga kvar i två dagar.
+På **sjukhuset** sydde de sex **stygn** i pannan. Hon hade en **hjärnskakning**. Hon fick ligga kvar i två dagar.
 
 Läkaren var en äldre man. Han satt på hennes säng och tittade på henne.
 
@@ -39,37 +39,36 @@ Hennes kompisar tittade konstigt på henne först. Sedan såg de **ärret** i he
 
 Elin berättade. Det var tyst länge.
 
-En vecka senare kom hennes kompis Sara till skolan med en ny hjälm. Den var svart och ganska snygg.
+En vecka senare kom hennes kompis Sara till skolan med en ny hjälm. Den var svart och ganska **snygg**.
 
 – Min mamma köpte den, sa hon. Efter att jag berättade om dig.
 
 Elin log.
 
-– Den är **snygg**, sa hon.
+– Den är snygg, sa hon.
 ---
 cykelhjälmar > cykelhjälm = bike helmet
-halt = slippery
-ambulans = ambulance
+sjukhuset > sjukhus = hospital
+stygn = stitch
 hjärnskakning = concussion
 tråkigaste > tråkig = most boring
 ärret > ärr = scar
 snygg = good-looking, nice
-stygn = stitch
 
 # 58
 title: Kylskåpet som gick sönder
 topic: Vardag
 context: Hannes's fridge breaks in the middle of a heatwave. His landlord does not answer the phone. All his food is melting.
 ---
-Det var juli och det var trettio grader varmt i Stockholm. Hannes kom hem från jobbet och öppnade kylskåpet för att ta en kall öl.
+Det var juli och det var trettio grader varmt i Stockholm. Hannes kom hem från jobbet och öppnade kylskåpet för att ta en kall **öl**.
 
 Ölen var varm. Allt var varmt. Kylskåpet var tyst. Lampan lyste inte.
 
 Det hade gått **sönder**.
 
-I kylskåpet fanns mat för en vecka. Han hade handlat dagen innan. Kött, fisk, mjölk, ost, grönsaker. Och i frysen fanns glass som nu var soppa.
+I kylskåpet fanns mat för en vecka. Han hade handlat dagen innan. **Kött**, **fisk**, mjölk, ost, grönsaker. Och i frysen fanns glass som nu var soppa.
 
-Han ringde **hyresvärden**. Det var en röst som sa att kontoret var stängt för semester. *Vid **akuta** **ärenden**, ring jourservice.*
+Han ringde hyresvärden. Det var en röst som sa att kontoret var stängt för semester. *Vid akuta ärenden, ring jourservice.*
 
 Han ringde jourservice. En trött man svarade.
 
@@ -81,11 +80,11 @@ Hannes satt i köket och tittade på all mat. Han kunde inte äta allt själv. D
 
 Sedan fick han en idé. Han skrev en lapp och satte den i trapphuset.
 
-*Mitt kylskåp har gått sönder. Jag har för mycket mat. Grillfest på gården i kväll klockan sju. Alla välkomna!*
+*Mitt kylskåp har gått sönder. Jag har för mycket mat. Grillfest på **gården** i kväll klockan sju. Alla välkomna!*
 
-Han bar ut sin gamla grill. Han tände den. Han lagade allt kött och all fisk. Han gjorde en stor **sallad** av grönsakerna.
+Han bar ut sin gamla grill. Han tände den. Han lagade allt kött och all fisk. Han gjorde en stor sallad av grönsakerna.
 
-Klockan sju kom grannarna. Först en, sedan fem, sedan femton. En del tog med sig saker. Bröd, dryck, en tårta. En granne tog med sig kalla läsk från sitt eget kylskåp. En annan granne tog med sig en **kylväska** med is.
+Klockan sju kom **grannarna**. Först en, sedan fem, sedan femton. En del tog med sig saker. Bröd, dryck, en tårta. En granne tog med sig kalla läsk från sitt eget kylskåp. En annan granne tog med sig en **kylväska** med is.
 
 Det blev en fantastisk kväll. Barnen lekte på gården. De vuxna pratade och skrattade. Solen gick ner sent.
 
@@ -99,32 +98,32 @@ På måndagen kom en reparatör och lagade Hannes kylskåp. Det tog tio minuter.
 
 Hannes tackade Olle med en flaska vin.
 
-– Tacka inte mig, sa Olle. Det var den bästa kvällen på gården på tio år. Ditt kylskåp borde **gå sönder** oftare.
+– Tacka inte mig, sa Olle. Det var den bästa kvällen på gården på tio år. Ditt kylskåp borde gå sönder oftare.
 ---
+öl = beer
 sönder = broken (gå sönder = break)
-hyresvärden > hyresvärd = landlord
-sallad = salad
+kött = meat, flesh
+fisk = fish
+gården > gård = farm; yard
+grannarna > granne = neighbour
 kylväska = cool bag
-gå sönder = break (down)
-akuta > akut = urgent, emergency
-ärenden > ärende = matter, errand
 
 # 59
 title: Restaurangköket
 topic: Jobb
 context: Dawit gets a job as a dishwasher in a busy restaurant in Göteborg. The chef shouts all the time. Dawit stays calm.
 ---
-Dawit fick sitt första jobb i Sverige som **diskare** på en restaurang i Göteborg. Det var en populär restaurang vid hamnen. Den var full varje kväll.
+Dawit fick sitt första jobb i Sverige som **diskare** på en **restaurang** i Göteborg. Det var en populär restaurang vid hamnen. Den var full varje kväll.
 
-Köket var varmt och trångt. Det luktade stekt fisk och vitlök. Det var ljud överallt. Pannor, knivar, folk som ropade.
+**Köket** var varmt och trångt. Det luktade stekt **fisk** och vitlök. Det var ljud överallt. Pannor, knivar, folk som ropade.
 
-Kocken hette Magnus. Han var stor och röd i ansiktet och skrek hela tiden.
+Kocken hette Magnus. Han var stor och röd i ansiktet och **skrek** hela tiden.
 
 – Snabbare! Var är tallrikarna? Jag behöver rena **kastruller**! Nu!
 
 Den första kvällen var Dawit chockad. Han hade aldrig varit i ett kök som det här. Han diskade så snabbt han kunde. Hans händer blev röda av det varma vattnet.
 
-Efter en vecka hade han lärt sig **rytmen**. Han visste när det skulle bli mycket. Han hade rena tallrikar redo innan Magnus skrek. Han ställde kastrullerna på rätt plats.
+Efter en vecka hade han lärt sig rytmen. Han visste när det skulle bli mycket. Han hade rena tallrikar redo innan Magnus skrek. Han ställde kastrullerna på rätt plats.
 
 Magnus skrek fortfarande. Men inte på Dawit.
 
@@ -142,7 +141,7 @@ Magnus tittade på honom.
 
 Magnus tvekade en sekund. Sedan räckte han honom en kniv.
 
-– Hacka **lök**. Fort.
+– Hacka lök. Fort.
 
 Dawit hackade lök. Snabbt och perfekt. Sedan stekte han fisk. Sedan gjorde han en sås. Magnus tittade på honom med stora ögon.
 
@@ -154,17 +153,18 @@ Efter kvällen satt de båda på en back utanför köksdörren. De var genomsvet
 
 Magnus var tyst en lång stund.
 
-– Från och med måndag, sa han, är du **kock**. Inte diskare. Och jag lovar att skrika mindre.
+– Från och med måndag, sa han, är du kock. Inte diskare. Och jag lovar att skrika mindre.
 
 Det sista löftet höll han inte. Men Dawit fick jobbet.
 
 Nu, tre år senare, har Dawit en egen meny på restaurangen en gång i månaden. Det är eritreansk mat. Det är alltid **fullbokat**.
 ---
 diskare = dishwasher (person)
+restaurang = restaurant
+Köket > kök = kitchen
+fisk = fish
+skrek > skrika = scream, shout
 kastruller > kastrull = saucepan
-rytmen > rytm = rhythm
-lök = onion
-kock = cook, chef
 fullbokat > fullbokad = fully booked
 
 # 60
@@ -174,17 +174,17 @@ context: Twelve-year-old Ruby moves from London to a small town in Dalarna. On h
 ---
 Ruby var tolv år och hade bott i London hela sitt liv. Hennes mamma var svensk och hennes pappa var engelsk. Nu hade mamma fått jobb i Falun. Familjen flyttade dit i augusti.
 
-Ruby pratade lite svenska. Hon hade pratat med mormor på telefon. Men hon hade aldrig gått i svensk skola.
+Ruby pratade lite svenska. Hon hade pratat med mormor på **telefon**. Men hon hade aldrig gått i svensk skola.
 
-Första dagen stod hon framför klassen. Läraren hette Ingrid.
+Första dagen stod hon **framför** klassen. Läraren hette Ingrid.
 
-– Det här är Ruby, sa hon. Hon kommer från **England**. Var snälla mot henne.
+– Det här är Ruby, sa hon. Hon kommer från England. Var snälla mot henne.
 
 Tjugo barn tittade på Ruby. Hon ville försvinna.
 
-Lektionerna var svåra. Alla pratade snabbt. Hon förstod kanske hälften. På matematiken förstod hon siffrorna men inte orden. På svenskan förstod hon nästan ingenting.
+Lektionerna var svåra. Alla pratade snabbt. Hon förstod kanske **hälften**. På matematiken förstod hon siffrorna men inte orden. På svenskan förstod hon nästan ingenting.
 
-På rasten stod hon ensam vid väggen. Ingen pratade med henne. Hon tänkte på sina kompisar i London. Hon var nära att gråta.
+På rasten stod hon ensam vid **väggen**. Ingen pratade med henne. Hon tänkte på sina kompisar i London. Hon var nära att gråta.
 
 Sedan kom en tjej fram. Hon hade glasögon och en **fotboll** under armen.
 
@@ -196,7 +196,7 @@ Sedan kom en tjej fram. Hon hade glasögon och en **fotboll** under armen.
 
 Tjejen hette Alva. Ruby spelade fotboll med henne och fem andra barn. Hon var bra på fotboll. Hon gjorde två mål. Plötsligt pratade alla med henne. Med händer och fötter och lite engelska och lite svenska.
 
-Efter det blev det lättare. Alva pratade svenska med henne hela tiden. Långsamt. Hon **rättade** henne när hon sa fel. Ruby lärde Alva engelska **svordomar**. Det var ett bra byte.
+Efter det blev det lättare. Alva pratade svenska med henne hela tiden. Långsamt. Hon rättade henne när hon sa fel. Ruby lärde Alva engelska **svordomar**. Det var ett bra byte.
 
 Efter tre månader förstod Ruby nästan allt på lektionerna. Efter sex månader drömde hon på svenska.
 
@@ -214,10 +214,12 @@ Han nickade.
 
 – Kom då, sa Ruby. Vi behöver en till.
 ---
-England = England
+telefon = phone
+framför > framföra = present, give
+hälften > hälft = half
+väggen > vägg = wall
 fotboll = football
 svordomar > svordom = swear word
-rättade > rätta = correct
 blicken > blick = look, gaze
 
 # 61
@@ -227,7 +229,7 @@ context: Fourteen-year-old Ebba's cousins from Australia visit Sweden for the fi
 ---
 Ebbas morbror hade flyttat till Australien för tjugo år sedan. Han hade gift sig där och fått två barn, Jack och Mia. Ebba hade aldrig träffat dem. Hon hade bara sett dem på bilder.
 
-I juli kom de till Sverige. Jack var femton och Mia var tolv. De pratade engelska med **australisk** **brytning** och lite svenska. Morbror hade lärt dem.
+I juli kom de till Sverige. Jack var femton och Mia var tolv. De pratade engelska med **australisk** brytning och lite svenska. Morbror hade lärt dem.
 
 De hade packat för en svensk sommar. De hade tjocka tröjor, mössor och vantar.
 
@@ -237,7 +239,7 @@ De hade packat för en svensk sommar. De hade tjocka tröjor, mössor och vantar
 
 Det var tjugosju grader den dagen. Jack svettades i sin tröja.
 
-Under veckan gjorde kusinerna många **upptäckter**.
+Under veckan gjorde kusinerna många upptäckter.
 
 De upptäckte att det inte blev mörkt på natten. Mia kunde inte sova. Hon satt vid fönstret klockan ett och tittade ut på den ljusa himlen.
 
@@ -245,7 +247,7 @@ De upptäckte att det inte blev mörkt på natten. Mia kunde inte sova. Hon satt
 
 – Den går ner, sa Ebba. Bara lite.
 
-De upptäckte att svenskar badade i sjöar. Jack ville inte först. I Australien fanns det krokodiler i vissa sjöar.
+De upptäckte att svenskar badade i **sjöar**. Jack ville inte först. I Australien fanns det **krokodiler** i vissa sjöar.
 
 – Det finns inga krokodiler här, sa Ebba.
 
@@ -267,31 +269,32 @@ Sista kvällen satt alla tre på bryggan vid sjön. Solen hängde lågt över va
 
 – Jag trodde att Sverige var kallt och tråkigt, sa Jack. Men det är det inte.
 
-– Det är kallt på vintern, sa Ebba.
+– Det är kallt på **vintern**, sa Ebba.
 
-– Då kommer vi tillbaka på vintern, sa Mia. Jag vill se snö.
+– Då kommer vi tillbaka på vintern, sa Mia. Jag vill se **snö**.
 
 Ebba lovade att visa dem snö. I gengäld lovade de att visa henne kängurur.
 
-Nästa jul åker Ebba till Australien. Där är det **sommar** i december.
+Nästa jul åker Ebba till Australien. Där är det sommar i december.
 
 Hon har packat en bikini och solkräm. Och, för säkerhets skull, en mössa.
 ---
 australisk = Australian
-upptäckter > upptäckt = discovery
+sjöar > sjö = lake
+krokodiler > krokodil = crocodile
 surströmming = fermented herring
 myggor > mygga = mosquito
-sommar = summer
-brytning = accent (foreign)
+vintern > vinter = winter
+snö = snow
 
 # 62
 title: Turisten
 topic: Stad
 context: An American tourist asks Malin for directions in Stockholm's Old Town. She ends up spending the whole afternoon showing him around.
 ---
-Malin satt på en bänk i Gamla stan och åt en macka. Det var lunch och hon hade en timme. Hon jobbade på en bank i närheten.
+Malin satt på en bänk i Gamla stan och åt en macka. Det var **lunch** och hon hade en timme. Hon jobbade på en bank i **närheten**.
 
-En äldre man kom fram till henne. Han hade en stor kamera runt halsen och en karta i handen. Han såg **förvirrad** ut.
+En äldre man kom fram till henne. Han hade en stor **kamera** runt halsen och en karta i handen. Han såg förvirrad ut.
 
 – Excuse me, sa han. Do you speak English?
 
@@ -303,13 +306,13 @@ Malin pekade. Det låg bara hundra meter bort, på Stortorget.
 
 – Thank you, sa mannen. Han gick några steg. Sedan vände han sig om.
 
-– Do you know a good place for **lunch**? Something Swedish?
+– Do you know a good place for lunch? Something Swedish?
 
 Malin tänkte. Hon tittade på klockan. Hon hade fyrtio minuter kvar.
 
 – Kom, sa hon. Jag visar dig.
 
-Hon tog honom till en liten restaurang på en smal gata. De serverade köttbullar med lingon och potatismos. Mannen hette Robert och kom från Minnesota. Han berättade att hans farfars far hade kommit från Sverige. Från Småland, 1880.
+Hon tog honom till en liten restaurang på en **smal** gata. De serverade köttbullar med lingon och potatismos. Mannen hette Robert och kom från Minnesota. Han berättade att hans farfars far hade kommit från Sverige. Från Småland, 1880.
 
 – Jag har alltid velat se Sverige, sa han. Nu är jag sjuttiofem. Det var nu eller aldrig.
 
@@ -327,15 +330,16 @@ Robert tog hennes hand.
 
 Han gav henne ett **visitkort**. Han bodde i en liten stad i Minnesota som hette Lindström. Den hade fått sitt namn efter en svensk.
 
-Två månader senare kom ett paket till banken. Det var en bok om **svenskar** i Minnesota. På första sidan hade Robert skrivit:
+Två månader senare kom ett paket till banken. Det var en bok om svenskar i Minnesota. På första sidan hade Robert skrivit:
 
 *Till Malin, som visade mig mitt gamla land. Nästa gång visar jag dig ditt nya.*
 
 Malin har inte åkt till Minnesota än. Men hon har boken på sitt **nattduksbord**.
 ---
-Nobelmuseet = the Nobel Prize Museum
 lunch = lunch
+närheten > närhet = neighbourhood, vicinity
+kamera = camera
+Nobelmuseet = the Nobel Prize Museum
+smal = thin, narrow
 visitkort = business card
-svenskar > svensk = Swede
 nattduksbord = bedside table
-förvirrad = confused

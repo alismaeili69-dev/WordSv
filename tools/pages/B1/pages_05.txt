@@ -5,9 +5,9 @@ context: Twenty years after finishing school, Kristin goes to her class reunion 
 ---
 När inbjudan kom i mejlen kände Kristin något kallt i magen. *Klassträff! 20 år sedan studenten! Lördag den 12 juni, Kalmar.*
 
-Hon hade inte varit tillbaka i Kalmar på länge. Hon bodde i Stockholm, jobbade som arkitekt och hade ett bra liv. Men gymnasiet hade varit svårt. Hon hade varit tyst, blyg och lite annorlunda. Och det fanns en person som hade gjort de tre åren till en **plåga**.
+Hon hade inte varit tillbaka i Kalmar på länge. Hon bodde i Stockholm, jobbade som **arkitekt** och hade ett bra liv. Men gymnasiet hade varit svårt. Hon hade varit tyst, blyg och lite annorlunda. Och det fanns en person som hade gjort de tre åren till en plåga.
 
-Han hette Mattias. Han hade varit populär, högljudd och elak. Han hade gett henne ett **öknamn** som hela klassen använde. Han hade skrattat åt hennes kläder och härmat hennes röst. Hon hade gråtit i skolans toalett många gånger.
+Han hette Mattias. Han hade varit populär, högljudd och **elak**. Han hade gett henne ett **öknamn** som hela klassen använde. Han hade skrattat åt hennes kläder och härmat hennes röst. Hon hade gråtit i skolans **toalett** många gånger.
 
 Hon tänkte att hon inte skulle gå. Sedan tänkte hon att hon var trettioåtta år. Att hon inte skulle låta Mattias bestämma över henne längre.
 
@@ -29,11 +29,11 @@ De gick ut på terrassen. Det var en ljus sommarkväll. Båtarna låg stilla i h
 
 Mattias tittade ner i marken.
 
-– Jag har tänkt på det här i många år, sa han. Jag var hemsk mot dig. Det fanns ingen anledning. Jag var bara en osäker idiot som ville verka cool. Förlåt.
+– Jag har tänkt på det här i många år, sa han. Jag var hemsk mot dig. Det fanns ingen anledning. Jag var bara en osäker idiot som ville verka cool. **Förlåt**.
 
-Kristin visste inte vad hon skulle säga. Hon hade **föreställt** sig det här ögonblicket hundra gånger. I hennes fantasi hade hon alltid varit arg. Hon hade skrikit åt honom.
+Kristin visste inte vad hon skulle säga. Hon hade föreställt sig det här ögonblicket hundra gånger. I hennes fantasi hade hon alltid varit arg. Hon hade skrikit åt honom.
 
-Nu kände hon något annat. Inte **förlåtelse**, inte riktigt. Men något som liknade **lättnad**.
+Nu kände hon något annat. Inte förlåtelse, inte riktigt. Men något som liknade lättnad.
 
 – Varför säger du det nu? frågade hon.
 
@@ -57,24 +57,24 @@ Kristin log.
 
 *Jag berättar när jag kommer hem*, skrev hon.
 ---
-plåga = torment
+arkitekt = architect
+elak = mean, nasty
 öknamn = nickname (mean)
-förlåtelse = forgiveness
-lättnad = relief
+toalett = WC, toilet
 skallig = bald
+Förlåt > förlåta = forgive
 mobbad > mobba = bully
-föreställt > föreställa sig = imagine
 
 # 27
 title: Den stora presentationen
 topic: Jobb
 context: Junior engineer Yara must present her project to the whole company. She is terrified of public speaking.
 ---
-Yara hade jobbat som ingenjör på ett energiföretag i Västerås i ett år. Hon var duktig. Hon hade designat ett nytt system för att spara energi i fabriken. Det kunde spara företaget miljoner.
+Yara hade jobbat som ingenjör på ett energiföretag i Västerås i ett år. Hon var duktig. Hon hade **designat** ett nytt system för att spara energi i fabriken. Det kunde spara företaget miljoner.
 
 Nu skulle hon presentera det. För hela företaget. Tvåhundra personer, inklusive vd:n.
 
-Yara var livrädd. Hon hade alltid varit rädd för att tala inför folk. I skolan hade hon fått **panikattacker** när hon skulle **redovisa**. På universitetet hade hon alltid låtit andra i gruppen presentera.
+Yara var **livrädd**. Hon hade alltid varit rädd för att tala inför folk. I skolan hade hon fått **panikattacker** när hon skulle redovisa. På universitetet hade hon alltid låtit andra i gruppen presentera.
 
 – Kan inte någon annan göra det? frågade hon sin chef Lars.
 
@@ -82,7 +82,7 @@ Yara var livrädd. Hon hade alltid varit rädd för att tala inför folk. I skol
 
 Yara trodde inte på honom.
 
-Hon förberedde sig i tre veckor. Hon gjorde en snygg presentation med bilder och diagram. Hon skrev ett manus. Hon övade framför spegeln, framför sin sambo och framför katten.
+Hon förberedde sig i tre veckor. Hon gjorde en snygg **presentation** med bilder och diagram. Hon skrev ett **manus**. Hon övade framför spegeln, framför sin **sambo** och framför katten.
 
 Men varje gång hon tänkte på de tvåhundra personerna började hennes händer skaka.
 
@@ -98,19 +98,19 @@ Gunilla nickade.
 
 – Nej.
 
-– Lunch, sa Gunilla. Eller sina egna problem. Ingen sitter och väntar på att du ska **misslyckas**. De flesta vill att du ska lyckas. Då slipper de själva känna sig obekväma.
+– Lunch, sa Gunilla. Eller sina egna problem. Ingen sitter och väntar på att du ska misslyckas. De flesta vill att du ska lyckas. Då slipper de själva känna sig obekväma.
 
 Yara skrattade lite.
 
-– Och en sak till, sa Gunilla. Prata inte till tvåhundra personer. Hitta ett **vänligt** ansikte i publiken. Prata till den personen. Bara till den.
+– Och en sak till, sa Gunilla. Prata inte till tvåhundra personer. Hitta ett vänligt ansikte i publiken. Prata till den personen. Bara till den.
 
-På presentationsdagen stod Yara bakom scenen och andades. In och ut. Hennes hjärta slog hårt.
+På presentationsdagen stod Yara bakom scenen och **andades**. In och ut. Hennes hjärta slog hårt.
 
 Hon gick ut på scenen. Ljuset var starkt. Hon kunde inte se publiken ordentligt.
 
 Men hon såg Gunilla. Längst fram. Gunilla log och nickade.
 
-Yara började prata. Hon pratade till Gunilla. Hennes röst skakade lite i början. Sedan slutade den skaka. Hon glömde manuset. Det gjorde ingenting. Hon visste allt om sitt projekt. Hon berättade om det med **entusiasm**, för hon tyckte att det var spännande.
+Yara började prata. Hon pratade till Gunilla. Hennes röst skakade lite i början. Sedan slutade den skaka. Hon glömde manuset. Det gjorde ingenting. Hon visste allt om sitt projekt. Hon berättade om det med entusiasm, för hon tyckte att det var spännande.
 
 Efter tjugo minuter var det slut. Det var tyst en sekund. Sedan applåderade alla.
 
@@ -118,7 +118,7 @@ Vd:n kom fram efteråt och skakade hennes hand.
 
 – Det var den tydligaste presentationen jag har hört på länge, sa han. Vi kör på ditt förslag.
 
-Yara gick ut på toaletten och grät. Av **lättnad** den här gången.
+Yara gick ut på toaletten och grät. Av lättnad den här gången.
 
 Sedan gick hon och köpte blommor till Gunilla.
 
@@ -126,12 +126,13 @@ Nu håller Yara presentationer flera gånger om året. Hon är fortfarande nerv�
 
 Det finns nästan alltid ett.
 ---
+designat > designa = design
+livrädd = terrified
 panikattacker > panikattack = panic attack
-vänligt > vänlig = friendly, kind
-entusiasm = enthusiasm
-lättnad = relief
-redovisa = present (at school)
-misslyckas = fail
+presentation = presentation
+manus = manuscript
+sambo = cohabiting partner
+andades > andas = breathe
 
 # 28
 title: Två jular
@@ -142,19 +143,19 @@ Felix föräldrar hade skilt sig när han var sex. Nu var han elva. Han bodde va
 
 Men julen var svår.
 
-Varje år var det samma diskussion. Vem skulle få Felix på julafton? Ett år var det mamma. Nästa år var det pappa. Den andra fick fira på juldagen, som en sorts **reserv**-jul.
+Varje år var det samma diskussion. Vem skulle få Felix på julafton? Ett år var det mamma. Nästa år var det pappa. Den andra fick fira på juldagen, som en sorts reserv-jul.
 
-Felix fick två jular. Det tyckte många kompisar var coolt. Dubbelt så många presenter. Dubbelt så mycket mat.
+Felix fick två jular. Det tyckte många kompisar var **coolt**. Dubbelt så många **presenter**. Dubbelt så mycket mat.
 
 Men Felix tyckte inte att det var coolt. Han tyckte att det var ledsamt. När han var hos mamma på julafton tänkte han på pappa, som satt ensam i sin lägenhet. När han var hos pappa tänkte han på mamma.
 
-I år var det pappas tur på julafton. I november satt Felix vid köksbordet hos pappa och ritade. Pappa satt bredvid och läste.
+I år var det pappas tur på julafton. I november satt Felix vid köksbordet hos pappa och **ritade**. Pappa satt bredvid och läste.
 
-– Pappa, sa Felix. Kan jag önska mig en sak i julklapp?
+– Pappa, sa Felix. Kan jag önska mig en sak i **julklapp**?
 
 – Klart du kan.
 
-– Jag vill att vi firar julafton **tillsammans**. Alla. Du och mamma och jag.
+– Jag vill att vi firar julafton tillsammans. Alla. Du och mamma och jag.
 
 Pappa lade ner tidningen. Han såg ledsen ut.
 
@@ -166,17 +167,17 @@ Pappa sa ingenting mer den kvällen. Men han ringde mamma dagen efter.
 
 Felix visste inte vad de pratade om. Men samtalet tog en timme. Och mamma ringde pappa igen dagen efter.
 
-Två veckor senare satte sig båda föräldrarna ner med Felix. Det var första gången på flera år som han hade sett dem i samma rum utan att det kändes **spänt**.
+Två veckor senare satte sig båda föräldrarna ner med Felix. Det var första gången på flera år som han hade sett dem i samma rum utan att det kändes spänt.
 
-– Vi har pratat, sa mamma. Vi firar julafton hos mormor i år. Alla tre. Från tolv till sex.
+– Vi har pratat, sa mamma. Vi firar julafton hos **mormor** i år. Alla tre. Från tolv till sex.
 
 Felix kunde inte säga något. Han kramade dem båda. Samtidigt.
 
-Julafton hos mormor var inte perfekt. Det var lite **obekvämt** i början. Mamma och pappa satt i olika ändar av soffan. De pratade mest med mormor.
+Julafton hos mormor var inte perfekt. Det var lite obekvämt i början. Mamma och pappa satt i olika ändar av **soffan**. De pratade mest med mormor.
 
 Men när Kalle Anka började klockan tre satt alla i soffan. Felix i mitten. Och när Tjuren Ferdinand luktade på blommorna skrattade mamma och pappa samtidigt. Precis som förr.
 
-Efter maten spelade de Monopol. Pappa vann, som vanligt. Mamma **anklagade** honom för att fuska, som vanligt. Felix skrattade så mycket att han fick ont i magen.
+Efter maten spelade de Monopol. Pappa vann, som vanligt. Mamma anklagade honom för att fuska, som vanligt. Felix skrattade så mycket att han fick ont i magen.
 
 Klockan sex åkte pappa hem. Han kramade Felix vid dörren.
 
@@ -188,12 +189,13 @@ Mamma och pappa blev inte ihop igen. Det hade Felix aldrig trott. Men varje jula
 
 Det är Felix **favorittradition**.
 ---
-reserv = reserve, backup
-tillsammans = together
-spänt > spänd = tense
-obekvämt > obekväm = uncomfortable, awkward
+coolt > cool = cool
+presenter > present = present
+ritade > rita = draw, design
+julklapp = Christmas present
+mormor = grandmother (mother's mother)
+soffan > soffa = sofa
 favorittradition = favourite tradition
-anklagade > anklaga = accuse
 
 # 29
 title: Snålskjutsen
@@ -204,7 +206,7 @@ Robin var en trevlig kille. Han var rolig, alltid glad och bra på att berätta 
 
 Men han hade ett problem. Han betalade aldrig.
 
-När gänget åt middag på restaurang glömde han alltid plånboken. När de gick på bio hade han inga **kontanter**. När de tog en taxi hem var hans telefon alltid död, så han kunde inte swisha. Han lovade alltid att betala tillbaka. Han betalade aldrig tillbaka.
+När gänget åt middag på restaurang glömde han alltid **plånboken**. När de gick på bio hade han inga kontanter. När de tog en **taxi** hem var hans telefon alltid död, så han kunde inte swisha. Han lovade alltid att betala tillbaka. Han betalade aldrig tillbaka.
 
 – Han är en **snålskjuts**, sa Jesper en kväll när Robin hade gått hem. Han har ätit gratis i två år.
 
@@ -230,7 +232,7 @@ När **notan** kom tittade alla på varandra. Sedan sa Jesper:
 
 – Min telefon är död, sa Ali.
 
-– Jag har bara tjugo kronor, sa Sara och höll upp en **sedel**.
+– Jag har bara tjugo kronor, sa Sara och höll upp en sedel.
 
 Robin tittade på dem. Sedan tittade han på notan. Den var på fyratusen kronor.
 
@@ -250,13 +252,13 @@ Sedan började han skratta.
 
 Han berättade. Han hade vuxit upp i en familj där det aldrig fanns pengar. Han hade lärt sig att alltid vara **sparsam**. Att aldrig betala om någon annan kunde göra det. Det hade blivit en vana. Han hade inte ens tänkt på hur det såg ut för andra.
 
-– Förlåt, sa han. På riktigt.
+– **Förlåt**, sa han. På riktigt.
 
 Efter det ändrades Robin. Inte direkt, men lite i taget. Han betalade sin del. Han bjöd ibland. På sin födelsedag bjöd han hela gänget på middag.
 
 Ett år senare höll han ett tal på Jespers bröllop. Han avslutade med att lyfta glaset.
 
-– Och den här gången, sa han, är det jag som **bjuder** på baren.
+– Och den här gången, sa han, är det jag som bjuder på baren.
 
 Alla jublade. Jesper tittade på honom.
 
@@ -266,13 +268,13 @@ Alla jublade. Jesper tittade på honom.
 
 Alla skrattade. Han betalade ändå för två flaskor **champagne**.
 ---
+plånboken > plånbok = wallet
+taxi = taxi
 snålskjuts = freeloader
-sparsam = thrifty, careful with money
-bjuder > bjuda = treat, pay for (others)
-champagne = champagne
 notan > nota = bill
-sedel = banknote
-kontanter = cash
+sparsam = thrifty, careful with money
+Förlåt > förlåta = forgive
+champagne = champagne
 
 # 30
 title: Hemester
@@ -283,9 +285,9 @@ Det hade varit ett dyrt år för familjen Karlsson. Bilen hade gått sönder. Ta
 
 – Vi har **hemester** i år, sa mamma Petra en kväll i juni.
 
-– Hemester? sa sextonåriga Alva. Vad är det?
+– Hemester? sa **sextonåriga** Alva. Vad är det?
 
-– Semester hemma, sa pappa Joakim. Vi är turister i vår egen stad.
+– Semester hemma, sa pappa Joakim. Vi är **turister** i vår egen stad.
 
 Alva och hennes lillebror Theo, tolv, tittade på varandra. Deras kompisar skulle åka till Grekland, Spanien och Thailand. De skulle sitta hemma i Norrköping.
 
@@ -305,7 +307,7 @@ Dagarna gick. De tältade en natt på en ö i skärgården. De lagade mat tillsa
 
 En kväll satt de på balkongen och tittade på solnedgången. Alva hade inte tittat på telefonen på hela dagen.
 
-– Vet ni vad, sa hon. Det här har varit en bra **semester**.
+– Vet ni vad, sa hon. Det här har varit en bra semester.
 
 Föräldrarna tittade på varandra och log.
 
@@ -323,12 +325,12 @@ När skolan började frågade Alvas kompisar var hon hade varit. Hon berättade 
 
 Nästa sommar hade familjen Karlsson pengar till en resa. De åkte till Italien i en vecka.
 
-Men de hade hemester i en vecka också. Det var barnen som **bestämde** det.
+Men de hade hemester i en vecka också. Det var barnen som bestämde det.
 ---
+utlandsresa = trip abroad
 hemester = staycation
+sextonåriga > sextonårig = sixteen-year-old
+turister > turist = tourist
 havsörn = white-tailed eagle
 oväntat > oväntad = unexpectedly
-semester = holiday
-bestämde > bestämma = decide
 äventyrsbana = adventure course
-utlandsresa = trip abroad

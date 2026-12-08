@@ -3,7 +3,7 @@ title: Lördagsgodis
 topic: Familj
 context: In many Swedish families, children only eat sweets on Saturdays. Seven-year-old Wilma has a plan.
 ---
-I Wilmas familj finns en **regel**. Man äter godis bara på lördagar. Det heter lördagsgodis. Många familjer i Sverige gör så.
+I Wilmas **familj** finns en **regel**. Man **äter** godis bara på **lördagar**. Det heter lördagsgodis. Många familjer i Sverige gör så.
 
 Wilma är sju år. Hon tycker att regeln är dum. Hon vill äta godis varje dag.
 
@@ -25,7 +25,7 @@ På torsdag har hon en ny plan. Hon går till pappa.
 
 – Pappa, jag har städat mitt rum. Får jag godis?
 
-– Bra jobbat, säger pappa. Du får en **kram**.
+– Bra jobbat, säger pappa. Du får en kram.
 
 Det är inte godis.
 
@@ -35,7 +35,7 @@ Sedan är det äntligen lördag. Wilma vaknar klockan sex. Hon väcker hela fami
 
 – Det är lördag! Lördagsgodis!
 
-De går till affären klockan tio. Wilma får en **påse**. Hon väljer i tjugo minuter. Sura, söta, salta. Röda, gröna, blå.
+De går till affären klockan tio. Wilma får en påse. Hon väljer i tjugo minuter. Sura, söta, salta. Röda, gröna, blå.
 
 Hon äter godiset i soffan. Hon delar lite med lillebror. Hon sparar tre bitar till söndag.
 
@@ -45,10 +45,11 @@ Wilma tänker.
 
 – Ja, säger hon. Men nästa vecka flyttar vi till Australien.
 ---
+familj = family
 regel = rule
+äter > äta = eat
+lördagar > lördag = Saturday
 senare = later
-kram = hug
-påse = bag
 värt > värd = worth
 
 # 72
@@ -56,7 +57,7 @@ title: Sommarstugan
 topic: Natur
 context: Every summer, the Ahmadi family borrows a small red cottage by a lake. This year they are there for the first time without Grandpa.
 ---
-Familjen Ahmadi har en vän som heter Bengt. Bengt har en röd **stuga** vid en sjö i Småland. Varje sommar får familjen låna den i två veckor.
+**Familjen** Ahmadi har en vän som heter Bengt. Bengt har en röd stuga vid en sjö i Småland. Varje sommar får familjen låna den i två veckor.
 
 Stugan är liten. Den har två rum och ett kök. Det finns ingen dusch. Man tvättar sig i sjön. Toaletten är ett **utedass** i skogen.
 
@@ -84,7 +85,7 @@ En **lom** simmar på sjön. Den ropar. Det låter som någon som sjunger.
 
 De sitter kvar tills det blir mörkt. Det känns som om morfar också sitter där. Lite **närmare** än förut.
 ---
-stuga = cottage, cabin
+familjen > familj = family
 utedass = outdoor toilet
 verandan > veranda = porch, veranda
 blåbär = blueberry
@@ -96,19 +97,19 @@ title: Utsikten
 topic: Stad
 context: Emma moves into a flat on the tenth floor. She is afraid of heights. But the view is amazing.
 ---
-Emma har fått en ny **lägenhet**. Den är fin och billig. Den har två rum och ett stort kök.
+Emma har fått en ny lägenhet. Den är fin och billig. Den har två rum och ett stort kök.
 
-Det finns bara ett problem. Den ligger på tionde **våningen**. Och Emma är **höjdrädd**.
+Det finns bara ett problem. Den ligger på tionde våningen. Och Emma är **höjdrädd**.
 
 Hon tycker inte om balkonger. Hon tycker inte om broar. Hon tycker inte om hissar med glasväggar.
 
-Första dagen tittar hon inte ut genom fönstret. Hon drar för gardinerna.
+Första dagen tittar hon inte ut genom fönstret. Hon **drar** för gardinerna.
 
-Andra dagen tittar hon ut lite. Hon ser taken på andra hus. Hon ser långt ner till gatan. Bilarna är små som leksaker. Hon känner sig yr. Hon drar för gardinerna igen.
+Andra dagen tittar hon ut lite. Hon ser taken på andra **hus**. Hon ser långt ner till gatan. Bilarna är små som leksaker. Hon känner sig yr. Hon drar för gardinerna igen.
 
 Tredje dagen är det **soluppgång** när hon vaknar. Ljuset är rosa genom gardinerna. Hon är nyfiken. Hon öppnar dem.
 
-Hon ser hela staden. Husen, kyrkorna, parkerna. Hon ser floden som går genom staden. Hon ser skogen långt borta. Himlen är rosa, orange och gul.
+Hon ser hela **staden**. Husen, kyrkorna, parkerna. Hon ser floden som går genom staden. Hon ser skogen långt borta. Himlen är rosa, orange och gul.
 
 Det är det vackraste hon har sett.
 
@@ -120,10 +121,11 @@ Hon har inte gått ut på balkongen än. Det tar lite **tid**.
 
 Men hon har satt en blomma där. Hon vattnar den genom dörren. Med en lång kanna.
 ---
-lägenhet = flat, apartment
-våningen > våning = floor
 höjdrädd = afraid of heights
+drar > dra = pull
+hus = house
 soluppgång = sunrise
+staden > stad = town, city
 tid = time
 
 # 74
@@ -131,9 +133,9 @@ title: Ont i ryggen
 topic: Hälsa
 context: Malin works from home. After a few weeks she has a bad back. Her chair is the problem, and the solution surprises her.
 ---
-Malin jobbar **hemifrån**. Hon sitter vid köksbordet med sin dator. Hela dagen.
+Malin **jobbar** hemifrån. Hon sitter vid **köksbordet** med sin **dator**. Hela dagen.
 
-Efter tre veckor har hon ont i **ryggen**. Efter fyra veckor har hon ont i nacken också. Hon kan inte sova bra.
+Efter tre veckor har hon ont i ryggen. Efter fyra veckor har hon ont i nacken också. Hon kan inte **sova** bra.
 
 Hon går till en **sjukgymnast**. Han heter Anders.
 
@@ -149,11 +151,11 @@ Anders skakar på huvudet.
 
 – Det är för länge, säger han. Du måste röra på dig. Varje timme.
 
-Han ger henne några **övningar**. Hon ska sträcka armarna. Böja ryggen. Gå en promenad varje lunch.
+Han ger henne några övningar. Hon ska sträcka armarna. Böja ryggen. Gå en promenad varje lunch.
 
 – Och köp en bättre stol, säger han.
 
-Malin köper en bra kontorsstol. Hon ställer datorn högre. Hon sätter en klocka i telefonen. Varje timme piper den. Då reser hon sig och gör övningarna.
+Malin köper en bra kontorsstol. Hon ställer datorn högre. Hon sätter en **klocka** i telefonen. Varje timme piper den. Då reser hon sig och gör övningarna.
 
 Det är svårt att komma ihåg. Ibland ignorerar hon klockan.
 
@@ -167,44 +169,45 @@ Efter en månad har hon inte ont i ryggen längre. Hon sover bra.
 
 Anders frågar vad hon har gjort.
 
-– Jag har fått en **personlig tränare**, säger Malin. Hon har fyra ben.
+– Jag har fått en personlig tränare, säger Malin. Hon har fyra ben.
 ---
-hemifrån = from home
-ryggen > rygg = back
+jobbar > jobba = work
+köksbordet > köksbord = kitchen table
+dator = computer
+sova = sleep
 sjukgymnast = physiotherapist
-övningar > övning = exercise
-personlig tränare = personal trainer
+klocka = clock, watch (klockan sju = at seven o'clock)
 
 # 75
 title: Hissen
 topic: Humor
 context: Five strangers get stuck in a lift in an office building in Sundsvall. It takes an hour before help comes.
 ---
-Det är fredag eftermiddag. Fem personer går in i **hissen** på ett kontor i Sundsvall. De ska ner till entrén. De ska hem.
+Det är **fredag** eftermiddag. Fem personer går in i hissen på ett kontor i Sundsvall. De ska ner till entrén. De ska hem.
 
-En ung man med hörlurar. En kvinna med en stor väska. En gammal man med käpp. En tjej med en cykelhjälm. Och en man i kostym som pratar i telefon.
+En ung man med hörlurar. En kvinna med en stor väska. En gammal man med käpp. En **tjej** med en cykelhjälm. Och en man i kostym som **pratar** i telefon.
 
 Hissen går ner. Sedan stannar den. Mellan andra och tredje våningen. Lampan blinkar.
 
 – Nej, säger kvinnan.
 
-Mannen i kostym trycker på alla knappar. Ingenting händer. Han trycker på **larmknappen**. En röst svarar.
+Mannen i kostym **trycker** på alla knappar. Ingenting händer. Han trycker på **larmknappen**. En röst svarar.
 
 – Hej, det här är hisservice. Vi kommer. Det tar ungefär en timme.
 
 – En timme? säger alla.
 
-Först är det tyst och **stelt**. Ingen pratar. Alla tittar på sina telefoner. Men det finns ingen täckning i hissen.
+Först är det tyst och stelt. Ingen pratar. Alla tittar på sina telefoner. Men det finns ingen täckning i hissen.
 
 Efter tio minuter säger den gamla mannen:
 
-– Jag har **kakor**.
+– Jag har kakor.
 
 Han tar fram en påse med kakor från sin ficka. Han delar ut dem.
 
 Kvinnan med väskan har en flaska vatten. Hon delar den. Tjejen med hjälmen har ett kortspel.
 
-De spelar kort. De pratar. Mannen i kostym berättar att han är rädd för hissar. Den unga mannen berättar att han ska bli pappa nästa vecka. Alla **gratulerar**.
+De spelar kort. De pratar. Mannen i kostym **berättar** att han är rädd för hissar. Den unga mannen berättar att han ska bli pappa nästa vecka. Alla gratulerar.
 
 Efter en timme börjar hissen röra sig igen. Dörrarna öppnas.
 
@@ -214,35 +217,35 @@ Men ingen går ut direkt. De står kvar en stund.
 
 – Ska vi ta en fika? frågar den gamla mannen.
 
-De går till kaféet tvärs över gatan. Alla fem. Det blir en lång **fika**.
+De går till kaféet tvärs över gatan. Alla fem. Det blir en lång fika.
 ---
-hissen > hiss = lift, elevator
+fredag = Friday
+tjej = girl
+pratar > prata = talk
+trycker > trycka = press, push
 larmknappen > larmknapp = alarm button
-stelt > stel = stiff, awkward
-kakor > kaka = cookie
-gratulerar > gratulera = congratulate
-fika = coffee break
+berättar > berätta = tell
 
 # 76
 title: Mannen på bänken
 topic: Vänner
 context: Every morning, Noor walks past an old man on a park bench. He feeds the birds. One day, he is not there.
 ---
-Varje morgon går Noor genom parken till jobbet. Varje morgon sitter en gammal man på samma **bänk**. Han har en grön hatt och en brun rock. Han matar fåglarna med bröd.
+Varje morgon går Noor genom parken till **jobbet**. Varje morgon sitter en gammal man på samma bänk. Han har en **grön** hatt och en brun rock. Han matar fåglarna med bröd.
 
 Noor säger inte hej. Hon har bråttom. Hon har hörlurar.
 
-Men hon tittar på honom varje dag. Fåglarna sitter runt honom. Duvor, sparvar, ibland en kråka. Han pratar med dem. Han ser **lycklig** ut.
+Men hon tittar på honom varje dag. Fåglarna sitter runt honom. Duvor, sparvar, **ibland** en kråka. Han pratar med dem. Han ser lycklig ut.
 
-En måndag i november är bänken tom.
+En **måndag** i november är bänken tom.
 
 Noor stannar. Var är mannen? Hon tittar runt i parken. Ingen grön hatt. Fåglarna sitter på bänken och väntar.
 
 På tisdagen är bänken tom igen. På onsdagen också.
 
-Noor blir **orolig**. Hon vet inte varför. Hon känner inte mannen. Hon vet inte ens vad han heter.
+Noor blir orolig. Hon vet inte varför. Hon känner inte mannen. Hon vet inte ens vad han heter.
 
-På torsdagen köper hon bröd. Hon sätter sig på bänken och **matar** fåglarna. Det tar fem minuter. Hon kommer sent till jobbet.
+På torsdagen köper hon bröd. Hon sätter sig på bänken och matar fåglarna. Det tar fem minuter. Hon kommer sent till jobbet.
 
 Hon gör det på fredagen också.
 
@@ -264,10 +267,10 @@ Mannen tittar upp. Han ler.
 
 Nu säger de hej varje morgon. Ibland sitter Noor fem minuter på bänken. Sven berättar vad fåglarna heter. Han har gett dem namn.
 ---
-bänk = bench
-lycklig = happy
-orolig = worried
-matar > mata = feed
+jobbet > jobb = job
+grön = green
+ibland = sometimes
+måndag = Monday
 halsduk = scarf
 lunginflammation = pneumonia
 
@@ -276,21 +279,21 @@ title: Morfars hatt
 topic: Familj
 context: On a windy day at the beach, Grandpa's old hat blows away. The whole family runs after it.
 ---
-Morfar har en gammal **hatt**. Den är grå och lite trasig. Han har haft den i fyrtio år. Mormor köpte den till honom i Paris.
+Morfar har en gammal hatt. Den är grå och lite trasig. Han har haft den i fyrtio år. Mormor **köpte** den till honom i Paris.
 
-En söndag är hela familjen på stranden i Varberg. Det blåser mycket. **Vågorna** är stora. Morfar sitter på en filt med hatten på huvudet.
+En **söndag** är hela **familjen** på stranden i Varberg. Det blåser mycket. Vågorna är stora. Morfar sitter på en filt med hatten på huvudet.
 
 Plötsligt kommer en stark vind. Hatten flyger av.
 
 – Min hatt! ropar morfar.
 
-Hatten flyger över stranden. Barnbarnen springer efter den. Moa, Elias och lilla Sixten.
+Hatten flyger över stranden. Barnbarnen **springer** efter den. Moa, Elias och lilla Sixten.
 
 Hatten landar på ett **sandslott**. En liten pojke tittar på den. Sedan kommer vinden igen. Hatten flyger vidare.
 
 Nu springer pappa också. Och mamma. Och en hund. Alla springer efter hatten.
 
-Hatten flyger mot vattnet.
+Hatten flyger mot **vattnet**.
 
 – Nej! ropar alla.
 
@@ -298,13 +301,13 @@ Hatten landar i vattnet. Den flyter. Vågorna tar den längre ut.
 
 Elias springer ut i vattnet. Det är kallt. Han har kläderna på sig. Han simmar några tag och tar hatten.
 
-Han kommer tillbaka. Han är **blöt** från topp till tå. Han ger hatten till morfar.
+Han kommer tillbaka. Han är blöt från topp till tå. Han ger hatten till morfar.
 
 Morfar tittar på hatten. Den är blöt och full av sand. Sedan tittar han på Elias.
 
 – Du är galen, säger han. Det är bara en hatt.
 
-– Nej, säger Elias. Det är **mormors** hatt.
+– Nej, säger Elias. Det är mormors hatt.
 
 Morfar blir tyst. Han kramar Elias. Länge.
 
@@ -312,29 +315,29 @@ På kvällen hänger hatten på tork i köket. Morfar sitter och tittar på den.
 
 – Den ser ut som ny, säger han och ler.
 
-Det gör den inte. Men ingen **säger emot**.
+Det gör den inte. Men ingen säger emot.
 ---
-hatt = hat
-vågorna > våg = wave
+köpte > köpa = buy
+söndag = Sunday
+familjen > familj = family
+springer > springa = run
 sandslott = sandcastle
-blöt = wet
-mormors > mormor = grandma's (mother's mother)
-säger emot > säga emot = contradict, disagree
+vattnet > vatten = water
 
 # 78
 title: Nyårsafton
 topic: Säsonger
 context: It is New Year's Eve. Everyone is waiting for midnight and the fireworks. Not everyone likes fireworks.
 ---
-Det är **nyårsafton**. Familjen Larsson har fest hemma. Det kommer vänner och grannar. Det finns god mat och tårta.
+Det är nyårsafton. **Familjen** Larsson har fest hemma. Det kommer vänner och grannar. Det finns god mat och tårta.
 
 Barnen får vara uppe till tolv. Det är första gången för Nils. Han är sex år.
 
-Klockan elva är han trött. Men han vill inte sova. Han vill se **fyrverkerierna**.
+**Klockan** elva är han trött. Men han vill inte **sova**. Han vill se **fyrverkerierna**.
 
 Familjen har en hund. Hon heter Doris. Doris tycker inte om nyårsafton.
 
-Klockan halv tolv börjar folk skjuta raketer. Det smäller. Doris blir **rädd**. Hon skakar. Hon gömmer sig under sängen.
+Klockan halv tolv börjar folk skjuta raketer. Det smäller. Doris blir rädd. Hon skakar. Hon gömmer sig under sängen.
 
 Nils går in i sovrummet. Han ser Doris under sängen.
 
@@ -350,11 +353,11 @@ Klockan blir tolv. Alla gäster går ut på balkongen. De räknar: tio, nio, åt
 
 Mamma letar efter Nils. Hon hittar honom under sängen. Han ligger med armen runt Doris. Båda sover.
 
-Mamma tar en bild. Hon väcker inte Nils.
+Mamma tar en **bild**. Hon väcker inte Nils.
 
 Nästa morgon vaknar Nils.
 
-– Mamma! Jag missade **raketerna**!
+– Mamma! Jag missade raketerna!
 
 – Ja, säger mamma. Men du var en mycket bra **vän** i går.
 
@@ -362,10 +365,11 @@ Hon visar bilden. Nils tittar på den. Han ler.
 
 – Nästa år, säger han, ligger vi under sängen igen. Doris och jag.
 ---
-nyårsafton = New Year's Eve
+Familjen > familj = family
+Klockan > klocka = clock, watch (klockan sju = at seven o'clock)
+sova = sleep
 fyrverkerierna > fyrverkeri = fireworks
-rädd = afraid, scared
-raketerna > raket = rocket, firework
+bild = picture
 vän = friend
 
 # 79
@@ -373,9 +377,9 @@ title: Plånboken
 topic: Vardag
 context: Göran finds a wallet on the bus. It has money in it, and an old photo.
 ---
-Göran åker **buss** till jobbet. Han sitter längst bak. På sätet bredvid honom ligger en brun **plånbok**.
+Göran **åker** buss till jobbet. Han sitter längst bak. På sätet bredvid honom ligger en brun plånbok.
 
-Han tar den. Han öppnar den. Det finns pengar i den. Tvåtusen kronor. Det finns ett bankkort och ett körkort. Det står ett namn på körkortet: *Ingrid Holm, född 1946.*
+Han tar den. Han **öppnar** den. Det finns **pengar** i den. Tvåtusen kronor. Det finns ett bankkort och ett körkort. Det står ett namn på körkortet: *Ingrid Holm, född 1946.*
 
 Det finns också ett gammalt **foto**. Det är svartvitt. En ung man och en ung kvinna på en strand. De skrattar.
 
@@ -403,7 +407,7 @@ Han ger henne plånboken. Hon öppnar den inte. Hon tar bara fram fotot.
 
 – Det är min man, säger hon. Bertil. Det är det enda fotot jag har från när vi träffades. 1965.
 
-Hon vill ge Göran **pengar**. Han säger nej.
+Hon vill ge Göran pengar. Han säger nej.
 
 – Då får du kaffe, säger Ingrid. Det får du inte säga nej till.
 
@@ -411,11 +415,11 @@ Göran stannar i två timmar. Ingrid berättar om Bertil. Om stranden. Om ett l�
 
 Göran går hem. Han är **glad** hela kvällen.
 ---
-buss = bus
-plånbok = wallet
+åker > åka = go, ride
+öppnar > öppna = open
+pengar > peng = money
 foto = photo
 tappat > tappa = lose, drop
-pengar > peng = money
 glad = happy
 
 # 80
@@ -423,7 +427,7 @@ title: Ett brev till mormor
 topic: Familj
 context: Twelve-year-old Sixten writes a letter to his grandmother in a care home. It is for a school project, but it becomes something more.
 ---
-Sixten har en **läxa**. Han ska skriva ett brev till en äldre person. Med penna och papper. Inte på datorn.
+Sixten har en läxa. Han ska **skriva** ett **brev** till en äldre person. Med penna och papper. Inte på datorn.
 
 Han skriver till mormor. Hon bor på ett **äldreboende** i Ystad. Hon har svårt att gå. Hon har svårt att höra i telefon.
 
@@ -463,7 +467,8 @@ Han tar en bild och skickar till mormor. Med ett nytt brev.
 
 De skriver varje **månad** nu.
 ---
-läxa = homework
+skriva = write
+brev = letter
 äldreboende = care home (for the elderly)
 handstil = handwriting
 kärlek = love

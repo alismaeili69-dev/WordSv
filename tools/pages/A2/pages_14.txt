@@ -7,9 +7,9 @@ Mira var nio år. Hon hade aldrig sovit borta förut. Men nu hade hennes bästa 
 
 Mira packade sin väska. Pyjamas, tandborste, en bok och sin gamla **gosedjurshund** Pelle. Hon var nio år, men hon kunde inte sova utan Pelle. Det var en **hemlighet**.
 
-Kvällen var fantastisk. De bakade pizza med Alvas pappa. De byggde en koja av filtar i vardagsrummet. De tittade på film och åt popcorn. De skrattade så mycket att Alvas mamma kom in tre gånger och sa att de skulle vara tysta.
+Kvällen var fantastisk. De bakade pizza med Alvas pappa. De byggde en koja av filtar i vardagsrummet. De tittade på film och åt popcorn. De **skrattade** så mycket att Alvas mamma kom in tre gånger och sa att de skulle vara **tysta**.
 
-Klockan tio lade de sig i Alvas rum. Alva somnade nästan direkt.
+Klockan tio lade de sig i Alvas rum. Alva **somnade** nästan direkt.
 
 Mira låg vaken.
 
@@ -19,7 +19,7 @@ Hon saknade mamma. Hon saknade sitt eget rum. Hennes mage kändes konstig.
 
 Hon tittade på klockan. Halv tolv. Hon ville gå hem. Hon ville ringa mamma.
 
-Men om hon ringde nu, skulle alla vakna. Alva skulle tycka att hon var en **bebis**.
+Men om hon ringde nu, skulle alla vakna. Alva skulle tycka att hon var en bebis.
 
 Hon tog fram Pelle ur väskan. Hon höll honom hårt.
 
@@ -49,41 +49,42 @@ Hon somnade med Pelle i armarna. Alva somnade med Bulle.
 
 På morgonen åt de pannkakor. Alvas pappa frågade hur de hade sovit.
 
-– **Jättebra**, sa båda.
+– Jättebra, sa båda.
 
 Nästa månad sov Alva hos Mira. Hon tog med Bulle. Ingen behövde gömma något längre.
 ---
 övernattning = sleepover
-hemlighet = secret
-bebis = baby
-längtade > längta = long, want (längta hem = be homesick)
-jättebra = really good
 gosedjurshund = toy dog, cuddly dog
+hemlighet = secret
+skrattade > skratta = laugh
+tysta > tyst = quiet
+somnade > somna = fall asleep, drop off
+längtade > längta = long, want (längta hem = be homesick)
 
 # 87
 title: Sopsorteringen
 topic: Vardag
 context: Ahmed moves into a new flat in Uppsala. In the recycling room there are nine different bins. He has no idea where anything goes.
 ---
-Ahmed hade precis flyttat till en ny lägenhet i Uppsala. Han hade packat upp alla kartonger. Nu hade han en stor hög med **sopor**. Kartong, plast, gamla tidningar, glas och en trasig lampa.
+Ahmed hade precis flyttat till en ny lägenhet i Uppsala. Han hade packat upp alla kartonger. Nu hade han en stor hög med **sopor**. Kartong, plast, gamla tidningar, **glas** och en trasig lampa.
 
 Han tog allt och gick ner till soprummet.
 
 Han öppnade dörren och stannade.
 
-Det fanns nio olika **kärl**. Ett för papper. Ett för kartong. Ett för plast. Ett för färgat glas. Ett för ofärgat glas. Ett för metall. Ett för matavfall. Ett för batterier. Och ett för resten.
+Det fanns nio olika kärl. Ett för **papper**. Ett för kartong. Ett för plast. Ett för färgat glas. Ett för ofärgat glas. Ett för metall. Ett för matavfall. Ett för batterier. Och ett för resten.
 
 På väggen hängde en stor lapp med regler. Den var på svenska och mycket lång.
 
 Ahmed tittade på sin hög. Han tittade på kärlen. Han förstod ingenting.
 
-Var skulle mjölkpaketet ligga? Det var papper, men det hade plast inuti. Var skulle burken med tomater ligga? Den var metall, men den hade en papperslapp på sig. Och lampan?
+Var skulle **mjölkpaketet** ligga? Det var papper, men det hade plast inuti. Var skulle burken med tomater ligga? Den var metall, men den hade en papperslapp på sig. Och lampan?
 
 Han stod där i tio minuter. Sedan öppnades dörren. En äldre kvinna kom in med en liten påse.
 
 – Ny här? frågade hon.
 
-– Ja, sa Ahmed. Och jag förstår inte **systemet**.
+– Ja, sa Ahmed. Och jag förstår inte systemet.
 
 Kvinnan log.
 
@@ -114,8 +115,9 @@ Och när det kommer nya grannar till huset, är det Ahmed som visar dem soprumme
 – Ingen förstår systemet första gången, säger han.
 ---
 sopor = rubbish, garbage
-kärl = bin, container
-systemet > system = system
+glas = glass
+papper = paper
+mjölkpaketet > mjölkpaket = milk carton
 pappersförpackningar > pappersförpackning = paper packaging
 återvinningscentralen > återvinningscentral = recycling centre
 sport = sport
@@ -125,15 +127,15 @@ title: Kärleksbrevet
 topic: Kärlek
 context: Shy sixteen-year-old Oscar writes a love letter to a girl in his class. He doesn't sign it. She decides to find out who wrote it.
 ---
-Oscar hade varit kär i Tilde i två år. Hon gick i hans klass. Hon hade rött hår och skrattade högt. Hon spelade fiol i skolans orkester. Oscar hade aldrig pratat med henne. Han var för **blyg**.
+Oscar hade varit **kär** i Tilde i två år. Hon gick i hans klass. Hon hade rött **hår** och **skrattade** högt. Hon spelade fiol i skolans orkester. Oscar hade aldrig pratat med henne. Han var för blyg.
 
-En kväll skrev han ett brev. Med penna och papper. Han skrev om hennes skratt. Om hur hon spelade fiol. Om hur hon alltid hjälpte andra i klassen. Han skrev inte sitt namn.
+En kväll skrev han ett brev. Med penna och **papper**. Han skrev om hennes skratt. Om hur hon spelade fiol. Om hur hon alltid hjälpte andra i klassen. Han skrev inte sitt namn.
 
 Nästa morgon lade han brevet i hennes skåp. Hans hjärta slog så hårt att han trodde att alla kunde höra det.
 
-På lunchen såg han Tilde läsa brevet. Hon blev röd i ansiktet. Hon läste det igen. Hon visade det för sina kompisar. De skrek och skrattade.
+På **lunchen** såg han Tilde läsa brevet. Hon blev röd i ansiktet. Hon läste det igen. Hon visade det för sina kompisar. De skrek och skrattade.
 
-Oscar ville **försvinna**.
+Oscar ville försvinna.
 
 Nästa dag satt det en lapp på Tildes skåp. Alla i skolan kunde se den.
 
@@ -169,7 +171,7 @@ Han nickade. Han kunde inte prata.
 
 Tilde tittade på honom länge. Sedan log hon.
 
-– Jag hoppades att det var du, sa hon. Jag har alltid tyckt att du var **gullig**. Men du pratade aldrig med mig.
+– Jag hoppades att det var du, sa hon. Jag har alltid tyckt att du var gullig. Men du pratade aldrig med mig.
 
 – Jag pratar inte så mycket, sa Oscar.
 
@@ -179,14 +181,15 @@ De gick hem tillsammans den dagen. Och dagen efter. Och dagen efter det.
 
 Tilde har kvar brevet. Hon säger att det är det finaste hon har fått.
 
-Oscar har lärt sig att **prata**. Lite.
+Oscar har lärt sig att prata. Lite.
 ---
-blyg = shy
-försvinna = disappear
-fontänen > fontän = fountain
-gullig = sweet, cute
-prata = talk
+kär = in love
+hår = hair
+skrattade > skratta = laugh
+papper = paper
+lunchen > lunch = lunch
 ledtråd = clue, hint
+fontänen > fontän = fountain
 
 # 89
 title: Fjällstugan
@@ -195,13 +198,13 @@ context: Four friends from Malmö hike to a mountain cabin in Jämtland. A storm
 ---
 Fyra kompisar från Malmö skulle **vandra** i fjällen i Jämtland. Det var Lina, Hugo, Fatima och Gustav. De var tjugofem år och hade aldrig varit i fjällen.
 
-De hade köpt nya kängor och nya ryggsäckar. De hade planerat i månader. De skulle gå från stuga till stuga i en vecka.
+De hade köpt nya **kängor** och nya ryggsäckar. De hade planerat i månader. De skulle gå från stuga till stuga i en vecka.
 
 Första dagen var fantastisk. Solen sken. Fjällen var gröna och bruna. De såg renar. De drack vatten direkt från en bäck. Det var kallt och gott.
 
-På kvällen kom de till en **fjällstuga**. Det var en liten stuga av trä med fyra sängar, en **vedspis** och ett bord. Den var tom.
+På kvällen kom de till en **fjällstuga**. Det var en liten stuga av trä med fyra **sängar**, en **vedspis** och ett **bord**. Den var tom.
 
-På natten började det blåsa. På morgonen var det **storm**. Det snöade fast det var augusti. Man kunde inte se tio meter framför sig.
+På natten började det blåsa. På morgonen var det storm. Det snöade fast det var augusti. Man kunde inte se tio meter framför sig.
 
 – Vi kan inte gå ut i det här, sa Hugo. Det är farligt.
 
@@ -215,7 +218,7 @@ Gästboken var full av texter från andra vandrare. Några var från 1980-talet.
 
 De läste högt för varandra. De spelade kort. De berättade saker om sig själva som de aldrig hade berättat. Gustav berättade att han var rädd för att bli vuxen. Fatima berättade att hon ville byta jobb. Lina grät lite när hon berättade om sin pappa.
 
-Andra kvällen slutade stormen. De gick ut. Himlen var klar. Det var kallt och tyst. Och över fjällen dansade **norrskenet**, grönt och lila.
+Andra kvällen slutade stormen. De gick ut. Himlen var klar. Det var kallt och tyst. Och över fjällen dansade norrskenet, grönt och lila.
 
 Ingen sa något på länge.
 
@@ -223,28 +226,28 @@ Nästa morgon gick de vidare. Men innan de gick skrev de i gästboken.
 
 *Vi var fast här i två dagar. Det var de bästa dagarna på hela resan. Lina, Hugo, Fatima och Gustav. Malmö.*
 
-De går till samma stuga varje år nu. Deras text finns kvar i **boken**.
+De går till samma stuga varje år nu. Deras text finns kvar i boken.
 ---
 vandra = hike, walk
+kängor > känga = boot
 fjällstuga = mountain cabin
-storm = storm
-gästbok = guestbook
-norrskenet > norrsken = northern lights
-boken > bok = book
+sängar > säng = bed
 vedspis = wood-burning stove
+bord = table
+gästbok = guestbook
 
 # 90
 title: Läraren som sjöng
 topic: Studier
 context: Maths teacher Bengt is strict and never smiles. Then his class discovers his secret.
 ---
-Bengt var mattelärare på en högstadieskola i Göteborg. Han var femtiosex år och mycket **sträng**. Han log aldrig. Han hade alltid samma bruna kavaj. Om någon pratade på hans lektion, tittade han bara på dem. Det räckte. Alla blev tysta.
+Bengt var mattelärare på en högstadieskola i Göteborg. Han var femtiosex år och mycket sträng. Han **log** aldrig. Han hade alltid samma bruna kavaj. Om någon pratade på hans lektion, tittade han bara på dem. Det räckte. Alla blev **tysta**.
 
-Eleverna i 9C var lite rädda för honom. De kallade honom ”Isbjörnen”.
+Eleverna i 9C var lite rädda för honom. De kallade honom ”**Isbjörnen**”.
 
-En fredag i december var det **julkonsert** i en kyrka i stan. Hela 9C var där, för skolans kör skulle sjunga. Några av dem var med i **kören**.
+En fredag i december var det **julkonsert** i en kyrka i stan. Hela 9C var där, för skolans kör skulle **sjunga**. Några av dem var med i kören.
 
-Kyrkan var full. Det var mörkt och det brann ljus överallt. Kören sjöng tre sånger. Sedan kom en annan kör. Det var en kör för vuxna. Fyrtio personer i svarta kläder.
+Kyrkan var full. Det var mörkt och det brann ljus överallt. Kören sjöng tre **sånger**. Sedan kom en annan kör. Det var en kör för vuxna. Fyrtio personer i svarta kläder.
 
 – Titta, viskade Elsa. Är inte det…
 
@@ -274,7 +277,7 @@ Det blev tyst. Bengt tittade på klassen. Sedan hände något som ingen hade set
 
 Han log.
 
-– Jag har sjungit i kör i trettio år, sa han. Det är det enda som gör mig **avslappnad**. Matte är mitt jobb. Musik är mitt liv.
+– Jag har sjungit i kör i trettio år, sa han. Det är det enda som gör mig avslappnad. Matte är mitt jobb. Musik är mitt liv.
 
 Någon började applådera. Sedan alla.
 
@@ -282,11 +285,12 @@ Någon började applådera. Sedan alla.
 
 Han var lika sträng efter det. Men 9C var inte rädda längre. De visste att Isbjörnen hade ett hjärta.
 
-Och på sista dagen före jul bad de honom sjunga. Han sjöng för dem i klassrummet. Det blev deras bästa **minne** från högstadiet.
+Och på sista dagen före jul bad de honom sjunga. Han sjöng för dem i klassrummet. Det blev deras bästa minne från högstadiet.
 ---
-sträng = strict
+log > le = smile
+tysta > tyst = quiet
+Isbjörnen > isbjörn = polar bear
 julkonsert = Christmas concert
+sjunga = sing
+sånger > sång = song
 solo = solo
-avslappnad = relaxed
-minne = memory
-kören > kör = choir

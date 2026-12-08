@@ -3,15 +3,15 @@ title: Påskäggsjakten
 topic: Säsonger
 context: Every Easter, Grandpa hides a big paper egg full of sweets in the garden and draws a treasure map. This year, the grandchildren decide to trick him.
 ---
-Varje påsk gjorde morfar samma sak. Han gömde ett stort **påskägg** av papper i trädgården. Det var fullt av godis. Sedan ritade han en karta till barnbarnen. Kartan hade ledtrådar och pilar och ett stort kryss.
+Varje påsk gjorde morfar samma sak. Han **gömde** ett stort **påskägg** av papper i trädgården. Det var fullt av godis. Sedan ritade han en **karta** till barnbarnen. Kartan hade **ledtrådar** och pilar och ett stort kryss.
 
 Barnbarnen, Ines, Leo och Vilgot, älskade det. De sprang runt i trädgården i en timme och letade. Morfar satt på verandan med kaffe och skrattade åt dem.
 
-I år var Ines tolv. Hon var för gammal för att leta efter ägg, tyckte hon. Men hon hade en annan **idé**.
+I år var Ines tolv. Hon var för gammal för att leta efter ägg, tyckte hon. Men hon hade en annan idé.
 
 – I år lurar vi morfar, sa hon till de andra.
 
-De gjorde ett eget påskägg. De fyllde det med morfars favoritgodis, salt lakrits och chokladbitar med mint. Sedan ritade de en karta. Den var mycket svår. Den hade **ledtrådar** som rim.
+De gjorde ett eget påskägg. De fyllde det med morfars favoritgodis, salt **lakrits** och chokladbitar med mint. Sedan ritade de en karta. Den var mycket svår. Den hade ledtrådar som rim.
 
 *Där fåglarna äter på vintern, där börjar du.*
 *Gå tolv steg mot huset, och titta nu.*
@@ -45,14 +45,15 @@ Han öppnade det. När han såg den salta lakritsen började han skratta så myc
 
 Sedan letade barnen efter sitt eget ägg. Morfar hade gömt det i ett träd, högt upp.
 
-Det tog dem en timme att hitta det. Morfar satt på verandan, åt lakrits och var mycket **nöjd**.
+Det tog dem en timme att hitta det. Morfar satt på verandan, åt lakrits och var mycket nöjd.
 ---
+gömde > gömma = hide
 påskägg = Easter egg
-idé = idea
+karta = map
 ledtrådar > ledtråd = clue
+lakrits = liquorice
 fågelbordet > fågelbord = bird table
 smarta > smart = clever, smart
-nöjd = pleased, satisfied
 
 # 53
 title: Tjejmiddagen
@@ -61,9 +62,9 @@ context: Four old school friends meet for dinner once a year. This year, one of 
 ---
 Varje år i november hade Sanna, Moa, Tove och Jasmine en **tjejmiddag**. De hade varit bästa kompisar i gymnasiet. Nu var de trettiofem och bodde i olika städer. Men en gång om året träffades de.
 
-I år var middagen hemma hos Moa i Uppsala. Hon hade lagat lasagne. De drack vin och pratade om allt. Jobb, barn, män, föräldrar.
+I år var middagen hemma hos Moa i Uppsala. Hon hade **lagat** lasagne. De drack vin och pratade om allt. Jobb, barn, män, föräldrar.
 
-Jasmine var tyst den här gången. Hon åt nästan ingenting. De andra märkte det.
+Jasmine var **tyst** den här gången. Hon åt nästan ingenting. De andra märkte det.
 
 – Är något fel? frågade Tove.
 
@@ -71,13 +72,13 @@ Jasmine tittade ner på sin tallrik.
 
 – Jag har något att berätta, sa hon. Men jag vet inte hur ni kommer att ta det.
 
-Det blev tyst runt bordet.
+Det blev tyst runt **bordet**.
 
 – Jag har sagt upp mig från jobbet, sa Jasmine. Jag har sålt min lägenhet. Jag ska flytta till Portugal och öppna ett litet **pensionat** vid havet.
 
-Ingen sa något. Jasmine var advokat i Stockholm. Hon hade ett stort jobb och en fin lägenhet. Hon hade alltid varit den **försiktiga** i gänget.
+Ingen sa något. Jasmine var advokat i Stockholm. Hon hade ett stort jobb och en fin lägenhet. Hon hade alltid varit den försiktiga i gänget.
 
-– Jag vet att det låter galet, sa Jasmine. Jag är rädd. Jag tror att ni tycker att jag är dum.
+– Jag vet att det låter galet, sa Jasmine. Jag är **rädd**. Jag tror att ni tycker att jag är dum.
 
 Sanna var den första som sa något.
 
@@ -101,39 +102,40 @@ De satt uppe till tre på natten och planerade. Vad pensionatet skulle heta. Vil
 
 De hade den i Portugal. På en terrass vid havet, med solnedgång och nygrillad fisk. Jasmine lagade maten. Hon hade lärt sig portugisiska. Hon var solbränd och glad.
 
-– Jag var så **rädd**, sa hon. Men ni gjorde det lättare.
+– Jag var så rädd, sa hon. Men ni gjorde det lättare.
 
 – Det är det vänner är till för, sa Moa.
 
-De har **bestämt** att tjejmiddagen ska vara där varje år nu.
+De har bestämt att tjejmiddagen ska vara där varje år nu.
 ---
 tjejmiddag = girls' dinner
+lagat > laga = cook; repair
+tyst = quiet
+bordet > bord = table
 pensionat = guesthouse, B&B
-försiktiga > försiktig = careful, cautious
-arga > arg = angry
 rädd = scared
-bestämt > bestämma = decide
+arga > arg = angry
 
 # 54
 title: Grannfesten
 topic: Vardag
 context: In a block of flats in Västerås, nobody knows each other. New tenant Ibrahim puts a note in the stairwell inviting everyone to a party.
 ---
-Ibrahim hade bott i huset i en månad. Det var ett stort hus med fyrtio lägenheter. Han hade inte pratat med en enda **granne**.
+Ibrahim hade bott i huset i en månad. Det var ett stort hus med fyrtio **lägenheter**. Han hade inte pratat med en enda **granne**.
 
 Folk sa hej i trappan. Ibland. Men ingen stannade. Ingen pratade. Alla hade bråttom.
 
-I Syrien, där Ibrahim hade vuxit upp, kände alla varandra i huset. Barnen lekte tillsammans. Grannarna åt middag hos varandra. Man lånade socker och salt och ägg.
+I Syrien, där Ibrahim hade vuxit upp, kände alla varandra i huset. Barnen **lekte** tillsammans. Grannarna åt middag hos varandra. Man lånade socker och salt och ägg.
 
 Han saknade det.
 
 En dag satte han upp en lapp i **trapphuset**.
 
-*Hej grannar! Jag heter Ibrahim och bor i lägenhet 34. Jag bjuder på grannfest på gården på lördag klockan fyra. Ta med något att äta om du vill. Alla är välkomna!*
+*Hej grannar! Jag heter Ibrahim och bor i lägenhet 34. Jag bjuder på grannfest på **gården** på lördag klockan fyra. Ta med något att äta om du vill. Alla är välkomna!*
 
 Han var nervös. Tänk om ingen kom?
 
-På lördagen ställde han ut ett bord på gården. Han lagade falafel, hummus och tabbouleh. Han tog med sig sin lilla högtalare och satte på musik.
+På lördagen ställde han ut ett bord på gården. Han lagade falafel, **hummus** och tabbouleh. Han tog med sig sin lilla högtalare och satte på musik.
 
 Klockan fyra var gården tom. Klockan kvart över fyra också.
 
@@ -149,26 +151,28 @@ Klockan sex var det trettio personer på gården. Barnen lekte. Vuxna pratade. G
 
 Ibrahim gick runt och fyllde på hummus. Han log hela tiden.
 
-Det visade sig att många hade bott där i flera år utan att känna någon. Alla hade väntat på att någon annan skulle ta **initiativet**.
+Det visade sig att många hade bott där i flera år utan att känna någon. Alla hade väntat på att någon annan skulle ta initiativet.
 
 Efter festen startade en av studenterna en **gruppchatt** för huset. Där frågar folk om saker. Kan någon vattna mina blommor? Har någon en borrmaskin? Vem vill följa med på promenad?
 
 Nu har huset grannfest två gånger om året. Ibrahim lagar alltid hummus.
 
-Och Gunvor bakar alltid samma tårta. Hon säger att det är husets **tradition** nu.
+Och Gunvor bakar alltid samma tårta. Hon säger att det är husets tradition nu.
 ---
+lägenheter > lägenhet = flat, apartment
 granne = neighbour
+lekte > leka = play
 trapphuset > trapphus = stairwell
-initiativet > initiativ = initiative
+gården > gård = farm; yard
+hummus = hummus
 gruppchatt = group chat
-tradition = tradition
 
 # 55
 title: Mopeden
 topic: Vardag
 context: Fifteen-year-old Isak has saved for a moped for two years. He buys a used one. It breaks down on the first day.
 ---
-Isak hade sparat pengar i två år. Han hade jobbat på en gård på somrarna och delat ut reklam på vintrarna. Nu hade han femtontusen kronor. Han var femton år och hade tagit **körkort** för moped.
+Isak hade sparat pengar i två år. Han hade jobbat på en gård på somrarna och delat ut reklam på vintrarna. Nu hade han femtontusen kronor. Han var femton år och hade tagit körkort för **moped**.
 
 Han hittade en begagnad moped på nätet. Den var röd och såg nästan ny ut. Säljaren var en kille som hette Robin.
 
@@ -194,7 +198,7 @@ Han skruvade och tittade. Han tog ut en liten del och höll upp den.
 
 – **Tändstiftet**, sa han. Det är gammalt och smutsigt. Och **förgasaren** behöver rengöras.
 
-– Kan du laga den?
+– Kan du **laga** den?
 
 – Nej, sa morfar. Men du kan. Jag visar dig.
 
@@ -212,30 +216,30 @@ Isak tänkte på Robin, som hade lurat honom. Han var inte lika arg längre.
 
 Nu vill Isak bli mekaniker. Han har sökt till fordonsprogrammet på gymnasiet. Och varje lördag är han i morfars garage. De har köpt en gammal **veteranbil**. De ska laga den tillsammans.
 
-Det kommer att ta flera år. Ingen av dem har **bråttom**.
+Det kommer att ta flera år. Ingen av dem har bråttom.
 ---
-körkort = licence (moped/driving)
+moped = moped
 lurad > lura = trick, cheat
 mekaniker = mechanic
-förgasaren > förgasare = carburettor
-veteranbil = vintage car
-bråttom = in a hurry (ha bråttom)
 tändstiftet > tändstift = spark plug
+förgasaren > förgasare = carburettor
+laga = cook; repair
+veteranbil = vintage car
 
 # 56
 title: Första gången vid valurnan
 topic: Samhälle
 context: Eighteen-year-old Selin is voting for the first time in a Swedish election. Her grandmother, who never could vote in her old country, comes with her.
 ---
-Det var september och det var **val** i Sverige. Selin hade fyllt arton i maj. Det var första gången hon fick rösta.
+Det var september och det var val i Sverige. Selin hade fyllt arton i maj. Det var första gången hon fick rösta.
 
 Hon hade läst om partierna. Hon hade tittat på debatter på tv. Hon hade gjort tester på nätet. Hon hade diskuterat med sina kompisar. Hon visste vad hon tyckte.
 
-Hennes mormor Ayten ville följa med till **vallokalen**. Mormor var sjuttioåtta. Hon hade kommit till Sverige från Turkiet för trettio år sedan. Hon hade blivit svensk medborgare för tio år sedan.
+Hennes **mormor** Ayten ville följa med till **vallokalen**. Mormor var sjuttioåtta. Hon hade kommit till Sverige från Turkiet för trettio år sedan. Hon hade blivit svensk medborgare för tio år sedan.
 
 – Jag vill se dig rösta, sa mormor. Det är viktigt.
 
-Vallokalen var i Selins gamla skola. Det var en lång kö. Där fanns gamla och unga, familjer med barn, en man i rullstol. Alla väntade lugnt.
+Vallokalen var i Selins gamla skola. Det var en lång **kö**. Där fanns gamla och unga, familjer med barn, en man i rullstol. Alla väntade **lugnt**.
 
 När det var Selins tur visade hon sin **legitimation**. En kvinna kontrollerade hennes namn i en lista. Sedan gick Selin bakom en skärm. Där låg valsedlar för alla partier.
 
@@ -245,7 +249,7 @@ Det var allt. Det tog två minuter.
 
 Hon gick ut till mormor. Mormor hade tårar i ögonen.
 
-– Varför gråter du? frågade Selin.
+– Varför **gråter** du? frågade Selin.
 
 Mormor torkade ögonen.
 
@@ -253,7 +257,7 @@ Mormor torkade ögonen.
 
 Selin visste inte det.
 
-– Och nu står mitt barnbarn här och röstar när hon är arton, sa mormor. Det är något **stort**. Glöm aldrig det.
+– Och nu står mitt barnbarn här och röstar när hon är arton, sa mormor. Det är något stort. Glöm aldrig det.
 
 Selin tog mormors hand. De gick ut i solen.
 
@@ -263,11 +267,12 @@ Selin tänkte inte så mycket på vem som vann. Hon tänkte på mormor. Och på 
 
 Hon har röstat i varje val sedan dess. Hon har tagit med mormor varje gång, så länge mormor kunde gå.
 
-Det har blivit deras **tradition**.
+Det har blivit deras tradition.
 ---
-val = election
+mormor = grandmother (mother's mother)
 vallokalen > vallokal = polling station
+kö = queue
+lugnt > lugn = calm, quiet
 legitimation = ID (card)
 hemligt > hemlig = secret
-stort > stor = big
-tradition = tradition
+gråter > gråta = cry, weep

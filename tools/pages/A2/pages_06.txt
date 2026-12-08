@@ -3,9 +3,9 @@ title: Kollektivet
 topic: Vänner
 context: Five young people share a big old flat in Uppsala. They have a whiteboard in the kitchen with rules. Nobody follows the rules.
 ---
-I en stor gammal lägenhet i Uppsala bodde fem personer. Det var ett **kollektiv**. Alla var mellan tjugo och tjugofem år. De hade ett kök, ett badrum och en stor whiteboard på kylskåpet.
+I en stor gammal **lägenhet** i Uppsala bodde fem personer. Det var ett **kollektiv**. Alla var mellan tjugo och tjugofem år. De hade ett **kök**, ett badrum och en stor whiteboard på kylskåpet.
 
-På whiteboarden stod **reglerna**. Lukas hade skrivit dem. Han var den mest ordentliga.
+På whiteboarden stod reglerna. Lukas hade skrivit dem. Han var den mest ordentliga.
 
 *1. Diska efter dig själv.*
 *2. Ta inte andras mat.*
@@ -18,11 +18,11 @@ Disken stod i dagar. Mjölken försvann. Klara spelade gitarr klockan två på n
 
 Lukas skrev fler regler. *5. LÄS REGLERNA.* Det hjälpte inte heller.
 
-En kväll var han så **trött** på allt att han satte sig i köket och väntade. När de andra kom hem en efter en sa han:
+En kväll var han så trött på allt att han satte sig i köket och väntade. När de andra kom hem en efter en sa han:
 
 – Vi måste ha ett **husmöte**.
 
-De satte sig runt köksbordet. Lukas pratade om disken, mjölken, gitarren och badrummet. Han var arg. De andra tittade ner i bordet.
+De satte sig runt köksbordet. Lukas pratade om disken, mjölken, gitarren och badrummet. Han var **arg**. De andra tittade ner i bordet.
 
 Sedan sa Amira:
 
@@ -51,10 +51,11 @@ Och Lukas har lärt sig att det finns viktigare saker än en ren **diskbänk**.
 
 Nästan.
 ---
+lägenhet = flat, apartment
 kollektiv = shared house, collective
-reglerna > regel = rule
-trött = tired (trött på = fed up with)
+kök = kitchen
 husmöte = house meeting
+arg = angry
 slarviga > slarvig = careless, sloppy
 diskbänk = kitchen sink, counter
 
@@ -63,15 +64,15 @@ title: Midsommar inomhus
 topic: Säsonger
 context: The Berg family has planned the perfect Midsummer party in the garden. Then it starts to rain and doesn't stop.
 ---
-Familjen Berg hade planerat **midsommar** i tre veckor. Det skulle vara den bästa midsommaren någonsin. De hade bjudit tjugo gäster. De hade köpt sill, nypotatis, jordgubbar och blommor till kransarna. Pappa hade byggt en egen midsommarstång.
+Familjen Berg hade planerat midsommar i tre veckor. Det skulle vara den bästa midsommaren någonsin. De hade bjudit tjugo **gäster**. De hade köpt **sill**, nypotatis, jordgubbar och **blommor** till kransarna. Pappa hade byggt en egen **midsommarstång**.
 
-Allt skulle vara ute i trädgården.
+Allt skulle vara ute i **trädgården**.
 
 På midsommarafton vaknade mamma Linda klockan sex. Hon tittade ut genom fönstret.
 
 Det regnade.
 
-Inte lite. Mycket. Det **öste** ner. Vattnet rann på fönstret. Trädgården var en sjö.
+Inte lite. Mycket. Det öste ner. Vattnet rann på fönstret. Trädgården var en sjö.
 
 – Det går över, sa pappa Jonas. Det brukar gå över.
 
@@ -87,7 +88,7 @@ Då kom dottern Alma in i köket. Hon var elva.
 
 – Inne? Hur då?
 
-Alma hade en plan. Pappa skulle flytta in midsommarstången i vardagsrummet. Den var för hög, så han fick **såga** av toppen. Barnen skulle göra kransar vid köksbordet. Alla soffor och stolar skulle flyttas undan.
+Alma hade en plan. Pappa skulle flytta in midsommarstången i vardagsrummet. Den var för hög, så han fick såga av toppen. Barnen skulle göra kransar vid köksbordet. Alla soffor och stolar skulle flyttas undan.
 
 Gästerna kom klockan två, blöta och lite sura. Men när de kom in tittade de förvånat. Vardagsrummet var fullt av blommor och löv. Det luktade **björk**. Mitt i rummet stod en kort midsommarstång.
 
@@ -95,7 +96,7 @@ De åt sill och potatis vid ett långbord i hallen. De sjöng snapsvisor. Sedan 
 
 Ute regnade det fortfarande. Ingen brydde sig.
 
-På kvällen, när gästerna hade gått, satt Linda och Jonas i det **stökiga** vardagsrummet. Det fanns löv överallt.
+På kvällen, när gästerna hade gått, satt Linda och Jonas i det stökiga vardagsrummet. Det fanns löv överallt.
 
 – Det var den bästa midsommaren någonsin, sa Linda.
 
@@ -103,15 +104,15 @@ På kvällen, när gästerna hade gått, satt Linda och Jonas i det **stökiga**
 
 Alma låg och sov på soffan. Hon hade fortfarande blomkransen på huvudet.
 
-Nästa år får hon **bestämma** igen.
+Nästa år får hon bestämma igen.
 ---
-midsommar = Midsummer
-öste > ösa = pour (det öser ner = it's pouring)
+gäster > gäst = guest
+sill = herring
+blommor > blomma = flower
+midsommarstång = maypole
+trädgården > trädgård = garden
 väderappen > väderapp = weather app
-såga = saw
 björk = birch
-stökiga > stökig = messy
-bestämma = decide
 
 # 40
 title: Brandlarmet
@@ -120,7 +121,7 @@ context: Student Kalle tries to make popcorn in his new building in Luleå. Five
 ---
 Kalle hade precis flyttat till ett **studenthem** i Luleå. Det var hans första vecka. Han kände ingen.
 
-En kväll ville han titta på film och äta popcorn. Han hade en påse med **mikropopcorn**. Han lade den i mikron och tryckte på knappen. Sedan gick han för att hämta en filt.
+En kväll ville han titta på film och äta popcorn. Han hade en påse med **mikropopcorn**. Han lade den i **mikron** och tryckte på knappen. Sedan gick han för att hämta en filt.
 
 Han glömde tiden.
 
@@ -128,7 +129,7 @@ När han kom tillbaka var köket fullt av rök. Popcornen var svarta. Och då b�
 
 Brandlarmet.
 
-Inte bara i hans lägenhet. I hela huset. Det tjöt i alla korridorer, alla trappor, alla rum. Det var ett **högt** och fruktansvärt ljud.
+Inte bara i hans lägenhet. I hela huset. Det tjöt i alla korridorer, alla trappor, alla rum. Det var ett högt och fruktansvärt ljud.
 
 Kalle öppnade fönstret. Han viftade med en handduk. Det hjälpte inte.
 
@@ -146,9 +147,9 @@ Alla tittade på varandra.
 
 Kalle räckte upp handen. Långsamt.
 
-Sextio par ögon tittade på honom. Han ville **försvinna** ner i snön.
+Sextio par ögon tittade på honom. Han ville försvinna ner i snön.
 
-Sedan började någon skratta. En tjej i en rosa morgonrock. Sedan skrattade fler. Till slut skrattade alla, även brandmännen.
+Sedan började någon **skratta**. En tjej i en rosa morgonrock. Sedan skrattade fler. Till slut skrattade alla, även brandmännen.
 
 – Välkommen till huset, sa tjejen i morgonrocken. Jag heter Sanna. Nu vet alla vem du är.
 
@@ -162,9 +163,9 @@ I en kastrull. Och han står bredvid hela tiden.
 ---
 studenthem = student residence
 mikropopcorn = microwave popcorn
-högt > hög = loud, high
+mikron > mikro = microwave
 brandkåren > brandkår = fire brigade
-försvinna = disappear
+skratta = laugh
 kompis = friend
 popcornfest = popcorn party
 
@@ -173,15 +174,15 @@ title: Klämdagen
 topic: Jobb
 context: In Sweden, a "klämdag" is a working day squeezed between a holiday and the weekend. Everybody takes it off. Except Mikael.
 ---
-Det var torsdag och det var Kristi himmelsfärdsdag. En **röd dag**. Ingen jobbade. Nästa dag var fredag. Det var en så kallad **klämdag**, en vanlig arbetsdag mellan en röd dag och helgen.
+Det var torsdag och det var Kristi himmelsfärdsdag. En röd dag. Ingen jobbade. Nästa dag var fredag. Det var en så kallad **klämdag**, en vanlig arbetsdag mellan en röd dag och helgen.
 
-Alla på Mikaels kontor hade tagit ledigt på fredagen. Det gjorde alla i Sverige. Man fick en lång helg på fyra dagar.
+Alla på Mikaels **kontor** hade tagit **ledigt** på fredagen. Det gjorde alla i Sverige. Man fick en lång helg på fyra dagar.
 
 Mikael hade glömt att ta ledigt.
 
 Han hade börjat på företaget för två månader sedan. Han kom från Finland och visste inte riktigt hur det fungerade i Sverige. Han trodde att fredagen var en vanlig dag.
 
-Han kom till kontoret klockan åtta. Det var helt **tomt**. Inga kollegor. Inga ljud. Kaffemaskinen var avstängd.
+Han kom till kontoret klockan åtta. Det var helt **tomt**. Inga **kollegor**. Inga ljud. Kaffemaskinen var avstängd.
 
 Han tänkte att alla var sena. Han satte sig vid sin dator och började jobba.
 
@@ -193,7 +194,7 @@ Mikael förstod ingenting. Han ringde sin kollega Jenny.
 
 – Var är alla? frågade han.
 
-Jenny skrattade.
+Jenny **skrattade**.
 
 – Mikael, det är klämdag! Ingen jobbar på klämdagen!
 
@@ -215,38 +216,40 @@ Chefen skrattade. Sedan tittade han i kalendern.
 
 Mikael tog ledigt. Han åkte till Stockholm och tittade på museer.
 
-Nu har han lärt sig. Han har skrivit alla klämdagar i sin **kalender** för hela året.
+Nu har han lärt sig. Han har skrivit alla klämdagar i sin kalender för hela året.
 
 Med röd penna.
 ---
-röd dag = public holiday (red day in the calendar)
 klämdag = working day between a holiday and the weekend
+kontor = office
+ledigt > ledig = free, off work
 tomt > tom = empty
+kollegor > kollega = colleague
+skrattade > skratta = laugh
 hjältemodigt > hjältemodig = heroic
-kalender = calendar
 
 # 42
 title: Keramikkursen
 topic: Kultur
 context: Stressed lawyer Helena signs up for an evening pottery class. Her first bowl is a disaster.
 ---
-Helena var **jurist** och jobbade sextio timmar i veckan. Hon var alltid stressad. Hon sov dåligt. Hennes läkare sa att hon måste hitta något som fick henne att slappna av.
+Helena var jurist och jobbade sextio timmar i veckan. Hon var alltid stressad. Hon sov dåligt. Hennes läkare sa att hon måste hitta något som fick henne att slappna av.
 
 – En hobby, sa läkaren. Något med händerna.
 
-Helena anmälde sig till en **keramikkurs**. Den var på tisdagar klockan sex i en gammal fabrik i Norrköping.
+Helena anmälde sig till en **keramikkurs**. Den var på tisdagar klockan sex i en gammal **fabrik** i Norrköping.
 
 Första kvällen var hon nervös. Läraren hette Inger. Hon hade lera på sina kläder och i sitt grå hår.
 
 – I dag ska ni göra en skål, sa Inger. På drejskivan.
 
-Helena satte sig vid en **drejskiva**. Det är en rund skiva som snurrar. Man lägger **lera** i mitten och formar den med händerna medan den snurrar.
+Helena satte sig vid en **drejskiva**. Det är en rund skiva som snurrar. Man lägger lera i mitten och formar den med händerna medan den snurrar.
 
 Det såg lätt ut när Inger gjorde det. Leran växte upp i hennes händer som magi.
 
 Det var inte lätt när Helena gjorde det.
 
-Leran flög åt sidan. Den blev för tunn och föll ihop. Den blev sned. En gång flög en klump lera ut från skivan och landade på mannen bredvid. Han hette Gösta och var åttio år.
+Leran **flög** åt sidan. Den blev för tunn och föll ihop. Den blev sned. En gång flög en klump lera ut från skivan och landade på mannen bredvid. Han hette Gösta och var åttio år.
 
 – Det gör ingenting, sa Gösta och torkade bort leran från glasögonen. Det har hänt mig hundra gånger.
 
@@ -254,9 +257,9 @@ Helena försökte igen och igen. Efter två timmar hade hon en skål. Den var sn
 
 Men hon hade inte tänkt på jobbet en enda gång på två timmar.
 
-Hon märkte det på vägen hem. Hennes huvud var tyst. Det hade inte varit tyst på flera år.
+Hon märkte det på vägen hem. Hennes huvud var **tyst**. Det hade inte varit tyst på flera år.
 
-Hon kom tillbaka nästa tisdag. Och nästa. Hennes skålar blev bättre. Hon lärde sig göra koppar, tallrikar och en vas. Gösta blev hennes **vän**. Han hade gjort keramik i femtio år och visade henne många knep.
+Hon kom tillbaka nästa tisdag. Och nästa. Hennes skålar blev bättre. Hon lärde sig göra koppar, tallrikar och en vas. Gösta blev hennes vän. Han hade gjort keramik i femtio år och visade henne många knep.
 
 Ett år senare hade kursen en utställning. Helena ställde ut sex koppar. Två blev sålda.
 
@@ -264,32 +267,32 @@ Men hennes favorit var inte till salu. Det var den första **sneda** skålen. De
 
 När hon blir stressad tittar hon på den. Sedan andas hon **lugnt**.
 ---
-jurist = lawyer
 keramikkurs = pottery course
-lera = clay
-vän = friend
+fabrik = factory
+drejskiva = potter's wheel
+flög > flyga = fly
+tyst = quiet
 sneda > sned = crooked, lopsided
 lugnt > lugn = calmly
-drejskiva = potter's wheel
 
 # 43
 title: Älgen på vägen
 topic: Natur
 context: Driving home late at night through the forest in Västerbotten, Lina suddenly sees something huge in the headlights.
 ---
-Det var sent på kvällen i oktober. Lina körde hem från jobbet i Lycksele. Vägen gick genom skogen. Det var mörkt överallt. Bara hennes **strålkastare** lyste upp vägen framför henne.
+Det var sent på kvällen i oktober. Lina körde hem från jobbet i Lycksele. Vägen gick genom skogen. Det var **mörkt** överallt. Bara hennes **strålkastare** lyste upp vägen **framför** henne.
 
 Hon var trött. Hon hade jobbat tolv timmar på sjukhuset. Hon lyssnade på radio för att hålla sig vaken.
 
-Längs vägen fanns det **skyltar**. Gula trianglar med en svart älg. Hon hade sett dem tusen gånger. Hon tänkte inte på dem längre.
+Längs vägen fanns det skyltar. **Gula** trianglar med en svart älg. Hon hade sett dem tusen gånger. Hon tänkte inte på dem längre.
 
 Plötsligt såg hon något.
 
-Det stod mitt på vägen. Det var stort och mörkt. Det var en **älg**.
+Det stod mitt på vägen. Det var stort och mörkt. Det var en älg.
 
 Lina bromsade. Hårt. Bilen gled. Hon höll i ratten med båda händerna. Bromsarna tjöt.
 
-Bilen stannade. Älgen stod två meter framför motorhuven. Den var enorm. Den var högre än bilen. Den tittade på Lina med lugna, mörka ögon.
+Bilen stannade. Älgen stod två meter framför motorhuven. Den var enorm. Den var högre än bilen. Den tittade på Lina med **lugna**, mörka ögon.
 
 Lina andades inte. Hennes hjärta slog så hårt att det gjorde ont.
 
@@ -299,7 +302,7 @@ Ur skogen kom en liten älg. En **kalv**. Den hade långa ben och gick lite ving
 
 Sedan gick de båda, mamman och kalven, långsamt över vägen och in i skogen på andra sidan. De vände sig inte om.
 
-Lina satt kvar i bilen länge. Hennes händer skakade. Hon tänkte på vad som kunde ha hänt. En älg som väger femhundra kilo. En bil som kör nittio kilometer i timmen.
+Lina satt kvar i bilen länge. Hennes händer skakade. Hon tänkte på vad som kunde ha hänt. En älg som väger femhundra kilo. En bil som kör nittio **kilometer** i timmen.
 
 Hon tänkte också på hur vacker älgen var. Hur lugnt den hade tittat på henne. Nästan som om den sa: vänta lite, mitt barn ska bara gå över.
 
@@ -309,37 +312,38 @@ Hemma ringde hon sin pappa, som hade bott i Västerbotten hela livet.
 
 – Jag nästan körde på en älg, sa hon.
 
-– Var du ute i **skymningen**? frågade pappa.
+– Var du ute i skymningen? frågade pappa.
 
 – Ja.
 
-– Då är de ute, sa pappa. De **rör sig** när det blir mörkt.
+– Då är de ute, sa pappa. De rör sig när det blir mörkt.
 
 Nu tittar Lina på de gula skyltarna. Varje gång.
 ---
+mörkt > mörk = dark
 strålkastare = headlight
-skyltar > skylt = sign
-älg = elk, moose
+framför > framföra = present, give
+Gula > gul = yellow
+lugna > lugn = calm, quiet
 kalv = calf
-skymningen > skymning = dusk
-rör sig > röra sig = move
+kilometer = kilometre
 
 # 44
 title: Brevet från Skatteverket
 topic: Vardag
 context: Nour gets a brown envelope from the Swedish Tax Agency. She is sure something is wrong. She cannot sleep.
 ---
-Nour hade bott i Sverige i två år. Hon jobbade som undersköterska i Södertälje. Hon betalade sina räkningar i tid och hade aldrig haft några problem.
+Nour hade bott i Sverige i två år. Hon jobbade som undersköterska i Södertälje. Hon betalade sina **räkningar** i tid och hade aldrig haft några problem.
 
 En dag låg det ett brunt kuvert i brevlådan. Det stod **Skatteverket** på det.
 
 Nour blev kall i hela kroppen. Ett brev från staten. Det kunde inte vara något bra.
 
-Hon öppnade det inte. Hon lade det på köksbordet och tittade på det. Hon tänkte på allt som kunde vara fel. Hade hon gjort något fel med sin **deklaration**? Hade hon glömt att betala något? Skulle hon få **böter**?
+Hon öppnade det inte. Hon lade det på köksbordet och tittade på det. Hon tänkte på allt som kunde vara fel. Hade hon gjort något fel med sin deklaration? Hade hon glömt att betala något? Skulle hon få böter?
 
 Hon sov dåligt den natten.
 
-Nästa dag tog hon med sig kuvertet till jobbet. På lunchen visade hon det för sin kollega Ingela, som var femtio och hade jobbat där i tjugo år.
+Nästa dag tog hon med sig kuvertet till jobbet. På **lunchen** visade hon det för sin **kollega** Ingela, som var femtio och hade jobbat där i tjugo år.
 
 – Jag vågar inte öppna det, sa Nour.
 
@@ -349,13 +353,13 @@ Ingela tittade på kuvertet. Hon log.
 
 Nour nickade.
 
-Ingela öppnade kuvertet. Hon läste. Sedan skrattade hon högt.
+Ingela öppnade kuvertet. Hon läste. Sedan **skrattade** hon högt.
 
 – Nour! Du får pengar tillbaka!
 
 – Va?
 
-– Du har betalat för mycket **skatt** förra året. Du får tillbaka tretusen kronor. Det heter **skatteåterbäring**. Alla svenskar väntar på det här brevet!
+– Du har betalat för mycket skatt förra året. Du får tillbaka tretusen kronor. Det heter **skatteåterbäring**. Alla svenskar väntar på det här brevet!
 
 Nour tog papperet och läste. Det var sant. Tretusen kronor skulle komma in på hennes konto i juni.
 
@@ -371,12 +375,12 @@ I juni kom pengarna. Nour köpte tårta till hela **avdelningen**.
 
 Det stod på tårtan med glasyr: *Tack, Skatteverket!*
 
-Det var första gången någon på avdelningen hade sett någon **tacka** Skatteverket.
+Det var första gången någon på avdelningen hade sett någon tacka Skatteverket.
 ---
+räkningar > räkning = bill
 Skatteverket = the Swedish Tax Agency
-deklaration = tax return
-skatt = tax
-avdelningen > avdelning = ward, department
-tacka = thank
+lunchen > lunch = lunch
+kollega = colleague
+skrattade > skratta = laugh
 skatteåterbäring = tax refund
-böter = fine (penalty)
+avdelningen > avdelning = ward, department

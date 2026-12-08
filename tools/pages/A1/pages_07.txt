@@ -3,19 +3,19 @@ title: Vilken färg?
 topic: Vardag
 context: Johanna and Ludvig want to paint their bedroom. They cannot agree on a colour.
 ---
-Johanna och Ludvig vill **måla** sovrummet. Väggarna är vita och gamla. De vill ha en ny färg.
+Johanna och Ludvig vill måla sovrummet. Väggarna är **vita** och gamla. De vill ha en ny **färg**.
 
-På lördagen går de till en färgaffär. Där finns hundra färger. Kanske tusen.
+På **lördagen** går de till en färgaffär. Där finns hundra färger. Kanske tusen.
 
-– Jag vill ha **blått**, säger Johanna. Som havet.
+– Jag vill ha blått, säger Johanna. Som **havet**.
 
-– Jag vill ha grönt, säger Ludvig. Som skogen.
+– Jag vill ha **grönt**, säger Ludvig. Som **skogen**.
 
 De tittar på blått. Det finns ljusblått, mörkblått, himmelsblått och någonting som heter ”midnatt”.
 
 De tittar på grönt. Det finns ljusgrönt, mörkgrönt, mintgrönt och någonting som heter ”mossa”.
 
-– Blått är **lugnt**, säger Johanna.
+– Blått är lugnt, säger Johanna.
 
 – Grönt är också lugnt, säger Ludvig.
 
@@ -25,7 +25,7 @@ De diskuterar i en halvtimme. En man som jobbar i affären kommer fram.
 
 – Hon vill ha blått, säger Ludvig. Jag vill ha grönt.
 
-Mannen tänker. Sedan tar han fram en liten **burk**.
+Mannen tänker. Sedan tar han fram en liten burk.
 
 – Den här färgen heter ”Havsgrön”, säger han. Den är lite blå och lite grön.
 
@@ -39,20 +39,20 @@ De köper fyra burkar. De målar hela söndagen. De får färg på händerna, i 
 
 På kvällen ligger de i sängen och tittar på väggarna. De är havsgröna. Det är vackert.
 
-– Bra **kompromiss**, säger Johanna.
+– Bra kompromiss, säger Johanna.
 
-– Ja, säger Ludvig. Nästa gång målar vi köket. Jag vill ha **gult**.
+– Ja, säger Ludvig. Nästa gång målar vi köket. Jag vill ha gult.
 
 – Rött, säger Johanna.
 
 De skrattar. Mannen i affären får mycket att göra.
 ---
-måla = paint
-blått > blå = blue
-lugnt > lugn = calm
-burk = tin, pot
-kompromiss = compromise
-gult > gul = yellow
+vita > vit = white
+färg = colour, paint
+lördagen > lördag = Saturday
+havet > hav = sea, ocean
+grönt > grön = green
+skogen > skog = forest
 
 # 62
 title: Mamma kommer
@@ -63,9 +63,9 @@ Nasrin har bott i Göteborg i fyra år. Hon har ett jobb, en lägenhet och mång
 
 I dag kommer mamma från Iran. Hon ska bo hos Nasrin i en månad.
 
-Nasrin städar hela lägenheten. Hon köper blommor. Hon lagar mammas favoritmat, ris med saffran och kyckling.
+Nasrin städar hela lägenheten. Hon köper blommor. Hon **lagar** mammas favoritmat, **ris** med saffran och kyckling.
 
-Klockan tre åker hon till **flygplatsen**. Hon står och väntar. Hjärtat slår snabbt.
+Klockan tre **åker** hon till flygplatsen. Hon står och väntar. Hjärtat slår snabbt.
 
 Människor kommer ut. Många människor. Sedan ser hon en liten kvinna med grått hår och en stor **resväska**.
 
@@ -81,7 +81,7 @@ Nasrin skrattar. Mamma är som vanligt.
 
 Under månaden visar Nasrin mamma Göteborg. De åker spårvagn. De går i Slottsskogen. De äter räkor vid havet. Mamma tycker om havet. Hon tycker inte om vädret.
 
-– Varför regnar det **hela tiden**? frågar hon.
+– Varför regnar det hela tiden? frågar hon.
 
 – Det är Göteborg, säger Nasrin.
 
@@ -96,9 +96,10 @@ Sista dagen åker de till flygplatsen igen. De kramas länge igen.
 Hemma är lägenheten tyst. Men kylskåpet är **fullt**. Mamma har lagat mat för en vecka.
 ---
 mamma = mum, mother
-flygplatsen > flygplats = airport
+lagar > lag = team
+ris = rice
+åker > åka = go, ride
 resväska = suitcase
-hela tiden = all the time
 fullt > full = full
 
 # 63
@@ -106,13 +107,13 @@ title: Tunnelbanan
 topic: Stad
 context: Mia from a small town visits Stockholm for the first time. She takes the underground and discovers something surprising.
 ---
-Mia kommer från en liten stad i Dalarna. Där finns inga tåg under jorden. Nu är hon i Stockholm för första gången. Hon ska åka **tunnelbana**.
+Mia kommer från en liten stad i Dalarna. Där finns inga tåg under jorden. Nu är hon i Stockholm för första gången. Hon ska **åka** tunnelbana.
 
 Hon går ner för en lång rulltrappa. Den är så lång att hon blir lite yr. Längst ner är **perrongen**.
 
 Hon tittar sig omkring. Hon blir förvånad.
 
-Väggarna är inte grå. De är målade. Det finns färger överallt. Röda, blå, gröna. Det ser ut som en grotta. Taket är **blått** med gröna löv.
+Väggarna är inte grå. De är målade. Det finns färger överallt. **Röda**, blå, **gröna**. Det ser ut som en grotta. Taket är blått med gröna löv.
 
 – Wow, säger Mia högt.
 
@@ -142,9 +143,10 @@ På kvällen ringer hon sin mamma.
 
 Mamma förstår inte. Men Mia vet att hon ska åka tillbaka till Stockholm. Det finns hundra stationer. Hon har bara sett **tjugo**.
 ---
-tunnelbana = underground, metro
+åka = go, ride
 perrongen > perrong = platform
-blått > blå = blue
+Röda > röd = red
+gröna > grön = green
 konstutställning = art exhibition
 tjugo = twenty
 
@@ -153,23 +155,23 @@ title: Förskolan
 topic: Familj
 context: Three-year-old Leo starts preschool. Every morning he cries when his dad leaves. His dad finds it very hard.
 ---
-Leo är tre år. Han har börjat på **förskolan**. Det är hans första vecka.
+Leo är tre år. Han har börjat på förskolan. Det är hans första vecka.
 
-Varje morgon är det samma sak. Pappa lämnar Leo. Leo gråter. Han håller pappa i benet och säger:
+Varje morgon är det samma sak. Pappa **lämnar** Leo. Leo gråter. Han håller pappa i benet och säger:
 
 – Pappa, gå inte!
 
-Pappa vill inte gå. Han vill stanna. Han vill ta med Leo hem. Det gör ont i hjärtat.
+Pappa vill inte gå. Han vill **stanna**. Han vill ta med Leo hem. Det gör ont i hjärtat.
 
-**Förskolläraren** heter Sanna. Hon är lugn och snäll.
+**Förskolläraren** heter **Sanna**. Hon är lugn och snäll.
 
 – Säg hej då och gå, säger hon. Det blir bättre. Jag lovar.
 
-Pappa säger hej då. Han går ut. Han hör Leo gråta genom dörren. Han sitter i bilen i tio minuter. Han är **ledsen** hela dagen på jobbet.
+Pappa säger hej då. Han går ut. Han hör Leo gråta genom dörren. Han sitter i **bilen** i tio minuter. Han är ledsen hela dagen på jobbet.
 
-Klockan fyra hämtar han Leo. Leo springer mot honom. Han är glad.
+Klockan fyra hämtar han Leo. Leo **springer** mot honom. Han är glad.
 
-– Pappa! Vi har målat! Och vi har ätit fiskpinnar! Och Ella har en ny **docka**!
+– Pappa! Vi har målat! Och vi har ätit fiskpinnar! Och Ella har en ny docka!
 
 – Grät du länge? frågar pappa.
 
@@ -179,7 +181,7 @@ Sanna ler.
 
 – Han grät i två minuter, säger hon. Sedan lekte han hela dagen.
 
-Andra veckan gråter Leo bara lite. Tredje veckan gråter han inte alls. Han springer in till sina **kompisar** och glömmer att säga hej då.
+Andra veckan gråter Leo bara lite. Tredje veckan gråter han inte alls. Han springer in till sina kompisar och glömmer att säga hej då.
 
 – Leo! ropar pappa. Hej då!
 
@@ -187,14 +189,14 @@ Leo vinkar utan att titta. Han bygger ett torn av klossar med Ella.
 
 Pappa går till bilen. Han är glad. Och han är lite ledsen också. Nu är det pappa som vill gråta.
 
-Sanna vinkar till honom genom fönstret. Hon har sett det **förut**.
+Sanna vinkar till honom genom fönstret. Hon har sett det förut.
 ---
-förskolan > förskola = preschool
+lämnar > lämna = leave
+stanna = stop, stay
 förskolläraren > förskollärare = preschool teacher
-ledsen = sad
-docka = doll
-kompisar > kompis = friend
-förut = before
+Sanna > sann = true
+bilen > bil = car
+springer > springa = run
 
 # 65
 title: Matlådan
@@ -203,7 +205,7 @@ context: Every day, Henrik brings the same lunch box to work. His colleagues are
 ---
 Henrik jobbar på ett kontor i Karlstad. Varje dag tar han med sig en **matlåda**. Varje dag äter han samma sak.
 
-Ris och kyckling.
+**Ris** och kyckling.
 
 Måndag: ris och kyckling. Tisdag: ris och kyckling. Onsdag, torsdag, fredag: ris och kyckling.
 
@@ -213,15 +215,15 @@ Hans kollegor tittar på honom.
 
 – Nej, säger Henrik. Det är gott och billigt. Och jag behöver inte tänka.
 
-Maja har alltid olika mat. Lasagne, soppa, sallad, curry. Hon lagar mat varje kväll.
+Maja har alltid olika **mat**. Lasagne, soppa, sallad, curry. Hon lagar mat varje kväll.
 
-En dag glömmer Henrik sin matlåda hemma. Klockan tolv sitter han vid bordet i lunchrummet. Han har ingen mat. Han är **hungrig**.
+En dag glömmer Henrik sin matlåda hemma. Klockan tolv sitter han vid bordet i lunchrummet. Han har ingen mat. Han är hungrig.
 
 Maja tittar på honom. Hon har en stor matlåda med indisk curry.
 
-– Vill du **smaka**? frågar hon.
+– Vill du smaka? frågar hon.
 
-Henrik tittar på curryn. Den är gul och orange och luktar mycket kryddor.
+Henrik tittar på curryn. Den är gul och orange och luktar mycket **kryddor**.
 
 – Okej, säger han. Lite.
 
@@ -231,16 +233,16 @@ Han smakar. Han blundar.
 
 Maja ger honom halva matlådan.
 
-Nästa dag har Henrik med sig ris och kyckling. Men han har köpt **kryddor** också. Han har lagat curry. Den är inte lika god som Majas. Men den är inte ris och kyckling.
+Nästa dag har Henrik med sig ris och kyckling. Men han har köpt kryddor också. Han har lagat curry. Den är inte lika god som Majas. Men den är inte ris och kyckling.
 
 Nu byter de mat på fredagar. Henrik har lärt sig att laga sex nya rätter.
 
 Ris och kyckling äter han fortfarande. Men bara på **måndagar**.
 ---
 matlåda = lunch box, packed lunch
+ris = rice
 trött = tired (trött på = tired of)
-hungrig = hungry
-smaka = taste
+mat = food
 kryddor > krydda = spice
 måndagar > måndag = Monday
 
@@ -249,9 +251,9 @@ title: Vem tog kakan?
 topic: Humor
 context: Grandma has baked cookies for the weekend. Every morning there are fewer. Who is taking them?
 ---
-Farmor bakar **kakor** på fredag. Hon bakar chokladkakor till barnbarnen. De ska komma på söndag. Hon lägger kakorna i en stor **burk** i köket. Det är trettio kakor.
+Farmor bakar kakor på fredag. Hon bakar chokladkakor till barnbarnen. De ska komma på **söndag**. Hon lägger kakorna i en stor burk i köket. Det är trettio kakor.
 
-På lördag morgon räknar hon. Det är tjugofem kakor.
+På lördag morgon **räknar** hon. Det är tjugofem kakor.
 
 – Hmm, säger farmor.
 
@@ -263,17 +265,17 @@ Hon tittar på farfar. Farfar läser tidningen.
 
 På söndag morgon räknar hon igen. Det är tjugo kakor.
 
-Farmor blir **misstänksam**. Hon tittar på farfar igen.
+Farmor blir misstänksam. Hon tittar på farfar igen.
 
 – Det var inte jag, säger han.
 
-Farmor tänker. Hon har en plan. På kvällen sätter hon en liten klocka på burken. Om någon öppnar burken, ringer klockan.
+Farmor tänker. Hon har en plan. På kvällen sätter hon en liten **klocka** på burken. Om någon öppnar burken, ringer klockan.
 
 Mitt i natten hör hon något. Pling!
 
 Farmor tar sin **ficklampa**. Hon går tyst till köket. Hon tänder lampan.
 
-Där står farfar. I pyjamas. Med en kaka i munnen. Och två i handen.
+Där står farfar. I pyjamas. Med en kaka i **munnen**. Och två i handen.
 
 – Det var inte jag, säger han med munnen full.
 
@@ -285,14 +287,15 @@ Farmor tittar på honom länge. Sedan skrattar hon.
 
 På söndag kommer barnbarnen. Det finns sjutton kakor. Det räcker.
 
-Farmor har bakat en egen **burk** till farfar. Det står FARFAR på den.
+Farmor har bakat en egen burk till farfar. Det står FARFAR på den.
 
 Den är tom på måndag.
 ---
-kakor > kaka = cookie, biscuit
-burk = jar
-misstänksam = suspicious
+söndag = Sunday
+räknar > räkna = calculate, count
+klocka = clock, watch (klockan sju = at seven o'clock)
 ficklampa = torch, flashlight
+munnen > mun = mouth
 goda > god = good, tasty
 
 # 67
@@ -302,7 +305,7 @@ context: Aisha grew up in a big city. One night in the countryside, she sees the
 ---
 Aisha är tjugo år. Hon har bott i städer hela sitt liv. Först i Kairo, sedan i Stockholm. Där är det alltid **ljust**. Gatlampor, bilar, fönster, reklam.
 
-I augusti åker hon till sin kompis Elins familj. De har ett hus långt ute på landet i Hälsingland. Det finns inga andra hus i närheten. Bara skog och en sjö.
+I augusti åker hon till sin kompis Elins familj. De har ett **hus** långt **ute** på landet i Hälsingland. Det finns inga andra hus i närheten. Bara skog och en sjö.
 
 På kvällen äter de middag ute. Sedan blir det mörkt. Riktigt mörkt.
 
@@ -310,13 +313,13 @@ Elin tar Aishas hand.
 
 – Kom, säger hon.
 
-De går ner till **bryggan**. De lägger sig på rygg på bryggan.
+De går ner till bryggan. De lägger sig på rygg på bryggan.
 
 – Titta upp, säger Elin.
 
 Aisha tittar upp.
 
-Himlen är full av **stjärnor**. Tusentals. Miljoner. Det finns stora och små. Några lyser starkt. Några är svaga. Det finns ett vitt band över hela himlen.
+**Himlen** är full av stjärnor. Tusentals. Miljoner. Det finns stora och små. Några lyser starkt. Några är svaga. Det finns ett vitt band över hela himlen.
 
 – Vad är det? frågar Aisha.
 
@@ -341,8 +344,9 @@ Tillbaka i Stockholm tittar Aisha upp varje kväll. Hon ser en eller två stjär
 Det är en bra **känsla**.
 ---
 ljust > ljus = light, bright
-bryggan > brygga = jetty, pier
-stjärnor > stjärna = star
+hus = house
+ute = outside, outdoors
+Himlen > himmel = sky, heaven
 staden > stad = town, city
 känsla = feeling
 
@@ -351,7 +355,7 @@ title: Ett nytt ord
 topic: Studier
 context: Ivan from Ukraine hears one Swedish word everywhere. Nobody can explain exactly what it means.
 ---
-Ivan läser svenska på SFI. Han lär sig många ord varje vecka. Men ett ord är **svårt**. Han hör det överallt.
+Ivan läser svenska på SFI. Han lär sig många **ord** varje vecka. Men ett ord är **svårt**. Han hör det överallt.
 
 *Lagom*.
 
@@ -367,7 +371,7 @@ Ivan läser svenska på SFI. Han lär sig många ord varje vecka. Men ett ord ä
 
 – Lagom.
 
-Ivan frågar sin lärare.
+Ivan frågar sin **lärare**.
 
 – Vad **betyder** lagom?
 
@@ -383,7 +387,7 @@ Läraren tänker länge.
 
 – Nej. Inte heller.
 
-Ivan förstår inte. Han slår upp ordet i en **ordbok**. Det står: *just right, enough, in moderation*. Det hjälper lite.
+Ivan **förstår** inte. Han slår upp ordet i en ordbok. Det står: *just right, enough, in moderation*. Det hjälper lite.
 
 Han frågar sin granne Gunnar.
 
@@ -395,7 +399,7 @@ Gunnar smakar.
 
 – Perfekt, säger han. Lagom.
 
-Ivan ler. Nu förstår han. Inte med huvudet. Med **magen**.
+Ivan ler. Nu förstår han. Inte med huvudet. Med magen.
 
 Han ringer sin mamma i Ukraina.
 
@@ -407,20 +411,21 @@ Ivan tänker.
 
 Mamma förstår inte. Ivan skrattar.
 ---
+ord = word
 svårt > svår = difficult
+lärare = teacher
 betyder > betyda = mean
 rätt = right
-ordbok = dictionary
-magen > mage = stomach, gut
+förstår > förstå = understand
 
 # 69
 title: Taxin
 topic: Stad
 context: It is late at night. Sanna's last bus has left. She takes a taxi, and the driver has a story.
 ---
-Klockan är ett på natten. Sanna har varit på fest. Hon har missat den sista **bussen**. Det är kallt och det regnar.
+Klockan är ett på natten. **Sanna** har varit på fest. Hon har **missat** den sista bussen. Det är kallt och det regnar.
 
-Hon tar en **taxi**.
+Hon tar en taxi.
 
 Chauffören är en man i sextioårsåldern. Han har mustasch och en mössa. Han spelar gammal svensk musik på radion.
 
@@ -456,8 +461,8 @@ De kommer fram. Sanna **betalar**.
 
 Sanna går in. Hon tänker på chauffören och hans fru. Hon tänker att hon ska missa bussen oftare.
 ---
-bussen > buss = bus
-taxi = taxi
+Sanna > sann = true
+missat > missa = miss
 ensamt > ensam = lonely
 betalar > betala = pay
 resan > resa = trip, ride
@@ -468,17 +473,17 @@ title: Julklappen
 topic: Säsonger
 context: Every Christmas, Granny Inga knits a sweater for her grandson Albin. Every year it is a little strange.
 ---
-Varje jul får Albin en **tröja** av mormor Inga. Hon stickar den själv. Det tar henne hela hösten.
+Varje jul får Albin en tröja av mormor Inga. Hon stickar den själv. Det tar henne hela **hösten**.
 
 Mormor är åttiotvå år. Hon ser inte så bra. Tröjorna är alltid lite **konstiga**.
 
-När Albin var åtta fick han en tröja med en ren. Renen hade fem ben.
+När Albin var åtta fick han en tröja med en **ren**. Renen hade fem ben.
 
-När han var tio fick han en grön tröja. Den ena armen var längre än den andra.
+När han var tio fick han en **grön** tröja. Den ena armen var längre än den andra.
 
-När han var tolv fick han en tröja med hans namn på. Det stod ALBNI.
+När han var tolv fick han en tröja med hans **namn** på. Det stod ALBNI.
 
-Nu är Albin femton. Det är julafton. Han sitter vid granen med familjen. Mormor ger honom ett mjukt **paket**.
+Nu är Albin femton. Det är julafton. Han sitter vid granen med familjen. Mormor ger honom ett mjukt paket.
 
 Han vet vad det är. Hans kusiner tittar på honom och ler.
 
@@ -486,7 +491,7 @@ Han öppnar paketet. Det är en röd tröja. Det finns en stor tomte på framsid
 
 Alla väntar. Vad ska Albin säga? Han är femton. Han är cool.
 
-Albin tittar på mormor. Hon tittar på honom. Hon ser så **spänd** ut.
+Albin tittar på mormor. Hon tittar på honom. Hon ser så spänd ut.
 
 – Tack, mormor, säger han. Den är fin.
 
@@ -500,8 +505,9 @@ I januari går Albin till skolan i tomtetröjan. Hans kompisar skrattar. Han bry
 
 Albin svarar med ett **hjärta**.
 ---
-tröja = sweater, jumper
+hösten > höst = autumn
 konstiga > konstig = strange, odd
-paket = present, parcel
-spänd = tense, eager (waiting to see)
+ren = clean, pure
+grön = green
+namn = name
 hjärta = heart

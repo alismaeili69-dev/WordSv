@@ -5,9 +5,9 @@ context: One Sunday in September, a big street in Göteborg is closed to cars. T
 ---
 En söndag i september var Avenyn i Göteborg **avstängd** för bilar. Det var en ”bilfri dag”. Kommunen ville att folk skulle gå, cykla och **umgås** på gatan i stället.
 
-Bosse var taxichaufför. Han hade kört taxi i Göteborg i trettio år. Han var arg.
+Bosse var **taxichaufför**. Han hade kört taxi i Göteborg i trettio år. Han var **arg**.
 
-– Hur ska folk komma fram? sa han till sin fru Ingrid vid frukosten. Hur ska jag tjäna pengar? Det är **dumt**.
+– Hur ska folk komma fram? sa han till sin fru Ingrid vid **frukosten**. Hur ska jag tjäna pengar? Det är **dumt**.
 
 – Du är ledig i dag, sa Ingrid. Ska vi gå dit och titta?
 
@@ -15,9 +15,9 @@ Bosse ville inte. Men Ingrid tjatade. Till slut gick de.
 
 Avenyn såg helt annorlunda ut. Det fanns inga bilar. Inga ljud från motorer. I stället var gatan full av människor.
 
-Barn ritade med krita på asfalten. Hela gatan var full av färger. En man spelade fiol. Några unga människor dansade. Det fanns långa bord där restauranger serverade mat. Folk satt och åt mitt på gatan, där bilarna brukade köra.
+Barn ritade med **krita** på asfalten. Hela gatan var full av färger. En man spelade fiol. Några unga människor dansade. Det fanns långa bord där restauranger serverade mat. Folk satt och åt mitt på gatan, där bilarna brukade köra.
 
-Bosse gick långsamt. Han tittade på husen. Han hade kört på den här gatan tusentals gånger. Men han hade aldrig riktigt **sett** husen. De var vackra. Gamla, med detaljer och balkonger.
+Bosse gick långsamt. Han tittade på husen. Han hade kört på den här gatan tusentals gånger. Men han hade aldrig riktigt sett husen. De var vackra. Gamla, med detaljer och balkonger.
 
 – Det där huset, sa han. Har det alltid varit så fint?
 
@@ -45,25 +45,26 @@ På vägen hem var han tyst länge.
 
 – Nej, sa Ingrid och log.
 
-Nästa år var det bilfri dag igen. Bosse var där från morgonen. Han hade tagit med sig **krita**.
+Nästa år var det bilfri dag igen. Bosse var där från morgonen. Han hade tagit med sig krita.
 
-Han säger fortfarande att han är emot det. Men han missar det **aldrig**.
+Han säger fortfarande att han är emot det. Men han missar det aldrig.
 ---
 avstängd = closed (off)
-dumt > dum = stupid
-sett > se = see
-krita = chalk
-aldrig = never
 umgås = spend time together, socialise
+taxichaufför = taxi driver
+arg = angry
+frukosten > frukost = breakfast
+dumt > dum = stupid
+krita = chalk
 
 # 97
 title: Maten som blev över
 topic: Samhälle
 context: Restaurant cook Malik hates throwing away good food at the end of each day. He comes up with an idea.
 ---
-Malik var kock på en restaurang i Malmö. Restaurangen var populär och hade en stor **lunchbuffé**. Varje dag lagade de mat för tvåhundra personer.
+Malik var kock på en **restaurang** i Malmö. Restaurangen var **populär** och hade en stor **lunchbuffé**. Varje dag lagade de mat för tvåhundra personer.
 
-Men varje dag blev det mat över. Ris, grönsaker, soppa, bröd. Ibland mycket. Och varje dag slängde de det i soporna.
+Men varje dag blev det mat över. Ris, grönsaker, soppa, bröd. Ibland mycket. Och varje dag **slängde** de det i soporna.
 
 Malik hatade det. Han hade vuxit upp i Afghanistan. Där slängde man aldrig mat. Hans mamma brukade säga att varje riskorn var värdefullt.
 
@@ -75,7 +76,7 @@ Malik hatade det. Han hade vuxit upp i Afghanistan. Där slängde man aldrig mat
 
 Patrik tänkte.
 
-Malik började undersöka. Han ringde till **kommunen**. Han ringde till kyrkan i närheten. Han ringde till ett **härbärge** för hemlösa. Han läste regler om mat och hygien.
+Malik började undersöka. Han ringde till kommunen. Han ringde till kyrkan i närheten. Han ringde till ett **härbärge** för hemlösa. Han läste regler om mat och hygien.
 
 Det fanns ett sätt. Om maten kyldes ner snabbt och förvarades rätt, kunde man ge bort den samma kväll.
 
@@ -83,7 +84,7 @@ Malik gjorde en plan. Varje dag klockan tre packade han maten som blev över i l
 
 Första veckan var det tio portioner om dagen. Sedan tjugo. Sedan trettio.
 
-Folk på härbärget blev glada. En man som hette Kent skrev ett tack på en lapp. *Det är första gången på länge jag har ätit **riktig** mat. Tack till kocken.*
+Folk på härbärget blev glada. En man som hette Kent skrev ett tack på en lapp. *Det är första gången på länge jag har ätit riktig mat. Tack till kocken.*
 
 Malik satte upp lappen i köket.
 
@@ -97,34 +98,34 @@ En dag kom en journalist från en tidning och intervjuade Malik.
 
 Malik tänkte på sin mamma.
 
-– För att mat inte är **skräp**, sa han. Mat är någons middag.
+– För att mat inte är skräp, sa han. Mat är någons middag.
 
 Det blev rubriken i tidningen.
 
 Nu kastar Maliks restaurang nästan ingen mat alls. Och Patrik är stolt. Han berättar om det för alla **gäster**.
 ---
+restaurang = restaurant
+populär = popular
 lunchbuffé = lunch buffet
-kommunen > kommun = municipality, local council
+slängde > slänga = throw away
 härbärge = shelter (for homeless people)
-riktig = real, proper
-skräp = rubbish, junk
-gäster > gäst = guest
 volontär = volunteer
+gäster > gäst = guest
 
 # 98
 title: Avskedsfesten
 topic: Familj
 context: After forty years in Sweden, Mehmet and Ayşe are moving back to Turkey. Their Swedish neighbours and children throw them a farewell party.
 ---
-Mehmet och Ayşe hade bott i Sverige i fyrtio år. De hade kommit från Turkiet 1984, när de var unga. Mehmet hade jobbat på Volvo i Torslanda. Ayşe hade jobbat på en förskola. De hade fått tre barn och sju barnbarn. Alla var svenskar.
+Mehmet och Ayşe hade bott i Sverige i fyrtio år. De hade kommit från Turkiet 1984, när de var unga. Mehmet hade jobbat på Volvo i Torslanda. Ayşe hade jobbat på en **förskola**. De hade fått tre barn och sju barnbarn. Alla var svenskar.
 
-Nu var de **pensionärer**. Och de hade bestämt sig för att **flytta tillbaka**. Till en liten stad vid havet i Turkiet, där Ayşe hade vuxit upp. De ville ha sol och värme på gamla dagar.
+Nu var de **pensionärer**. Och de hade bestämt sig för att flytta tillbaka. Till en liten stad vid havet i Turkiet, där Ayşe hade vuxit upp. De ville ha sol och **värme** på gamla dagar.
 
 Barnen var ledsna. Men de förstod.
 
 – Vi har en **avskedsfest**, sa dottern Elif. En stor.
 
-Festen var i **föreningslokalen** i Biskopsgården, där Mehmet och Ayşe hade bott i trettio år. Elif hade bjudit alla. Grannar, gamla kollegor, vänner.
+**Festen** var i **föreningslokalen** i Biskopsgården, där Mehmet och Ayşe hade bott i trettio år. Elif hade bjudit alla. **Grannar**, gamla kollegor, vänner.
 
 Det kom över hundra personer.
 
@@ -138,7 +139,7 @@ Han var lärare nu.
 
 Mehmet höll också ett tal. Han hade aldrig tyckt om att prata inför folk. Hans svenska var fortfarande inte perfekt efter fyrtio år.
 
-– När vi kom hit, sa han, var vi **främlingar**. Vi förstod inte språket. Vi frös. Vi saknade vår familj.
+– När vi kom hit, sa han, var vi främlingar. Vi förstod inte språket. Vi frös. Vi saknade vår familj.
 
 Han tittade ut över salen.
 
@@ -150,14 +151,15 @@ En vecka senare flög de till Turkiet. Barnen och barnbarnen stod på flygplatse
 
 Nu ringer Ayşe till Sverige varje söndag. Och varje sommar kommer barnbarnen till huset vid havet.
 
-– Vi har två **hem**, säger Mehmet. Det är det bästa man kan ha.
+– Vi har två hem, säger Mehmet. Det är det bästa man kan ha.
 ---
-flytta tillbaka = move back
-avskedsfest = farewell party
-främlingar > främling = stranger
-hem = home
+förskola = preschool
 pensionärer > pensionär = pensioner
+värme = heat, warmth
+avskedsfest = farewell party
+Festen > fest = party
 föreningslokalen > föreningslokal = community hall
+Grannar > granne = neighbour
 
 # 99
 title: Engelska eller svenska?
@@ -166,9 +168,9 @@ context: Every time Sofia from Poland tries to speak Swedish in a shop, people a
 ---
 Sofia hade bott i Stockholm i ett år. Hon läste svenska varje kväll. Hon ville verkligen lära sig.
 
-Men hon hade ett problem. Varje gång hon pratade **svenska** med någon i en affär eller på ett kafé, svarade de på engelska.
+Men hon hade ett problem. Varje gång hon pratade svenska med någon i en **affär** eller på ett kafé, svarade de på engelska.
 
-– Hej, jag skulle vilja ha en kaffe, sa hon.
+– Hej, jag skulle vilja ha en **kaffe**, sa hon.
 
 – Of course! What size?
 
@@ -176,31 +178,31 @@ Sofia blev irriterad. Hur skulle hon lära sig om ingen ville prata svenska med 
 
 Hon pratade med sin lärare om det.
 
-– Svenskar är snälla, sa läraren. De vill **hjälpa** dig. De tror att det är lättare för dig på engelska.
+– Svenskar är snälla, sa läraren. De vill hjälpa dig. De tror att det är lättare för dig på engelska.
 
 – Men det är inte lättare! Jag vill öva!
 
 – Då måste du säga det, sa läraren. Säg att du vill prata svenska.
 
-Nästa dag gick Sofia till sitt vanliga kafé. Hon beställde på svenska. Mannen bakom disken svarade på engelska.
+Nästa dag gick Sofia till sitt vanliga kafé. Hon **beställde** på svenska. Mannen bakom disken svarade på engelska.
 
-Sofia tog ett djupt **andetag**.
+Sofia tog ett djupt andetag.
 
-– Ursäkta, sa hon. Jag lär mig svenska. Kan vi prata svenska? Även om jag gör **fel**?
+– Ursäkta, sa hon. Jag lär mig svenska. Kan vi prata svenska? Även om jag gör fel?
 
-Mannen tittade på henne. Sedan log han.
+Mannen tittade på henne. Sedan **log** han.
 
 – Självklart, sa han. Förlåt. Vad vill du ha?
 
 De pratade i fem minuter. Sofia gjorde många fel. Mannen rättade henne inte. Han pratade bara långsamt och tydligt.
 
-Sofia gjorde samma sak överallt. I affären. På apoteket. På biblioteket. *Jag lär mig svenska. Kan vi prata svenska?*
+Sofia gjorde samma sak **överallt**. I affären. På apoteket. På **biblioteket**. *Jag lär mig svenska. Kan vi prata svenska?*
 
 Nästan alla sa ja. Några var lite förvånade. Men alla var snälla.
 
 Hon gjorde en lapp och satte den på sin väska. Det stod: *Jag lär mig svenska – prata svenska med mig!* Med en liten svensk flagga.
 
-Folk såg lappen. De började prata med henne. På bussen, i kön, i parken. En gammal man berättade om sin trädgård. En ung kvinna frågade om Polen. En kassörska lärde henne tre nya ord.
+Folk såg lappen. De började prata med henne. På bussen, i kön, i parken. En gammal man berättade om sin trädgård. En ung kvinna frågade om Polen. En **kassörska** lärde henne tre nya ord.
 
 Efter sex månader pratade Sofia mycket bättre. Hon hade lärt sig mer av lappen än av alla böcker.
 
@@ -208,20 +210,21 @@ En dag satt hon på ett kafé. En ung kille kom fram till disken. Han pratade sv
 
 Sofia vände sig om.
 
-– Han vill prata svenska, sa hon till kassörskan. Det **märks**.
+– Han vill prata svenska, sa hon till kassörskan. Det märks.
 
 Killen tittade på henne. Han såg tacksam ut.
 
 Efteråt gav Sofia honom sin lapp.
 
-– Jag behöver den inte längre, sa hon. Nu är det din **tur**.
+– Jag behöver den inte längre, sa hon. Nu är det din tur.
 ---
-svenska = Swedish (language)
-hjälpa = help
-fel = mistakes, wrong
-märks > märkas = be noticeable, show
-tur = turn
-andetag = breath
+affär = shop
+kaffe = coffee
+beställde > beställa = order
+log > le = smile
+överallt = everywhere
+biblioteket > bibliotek = library
+kassörska = cashier (woman)
 
 # 100
 title: Tio år senare
@@ -234,15 +237,15 @@ En måndag i augusti kom rektorn in i hennes klassrum.
 
 – Vi har en ny lärare, sa han. Han ska jobba med dig i höst. Du får visa honom hur allt fungerar.
 
-En man kom in. Han var kanske trettiofem. Han hade glasögon och ett vänligt **leende**.
+En man kom in. Han var kanske trettiofem. Han hade glasögon och ett **vänligt** **leende**.
 
 – Hej Eva, sa han. Kommer du ihåg mig?
 
 Eva tittade på honom. Hon kände igen ögonen. Men varifrån?
 
-– Hamid, sa han. Jag satt där. Vid fönstret. För tio år sedan.
+– Hamid, sa han. Jag satt där. Vid **fönstret**. För tio år sedan.
 
-Eva kom ihåg. En ung man från Afghanistan. Tyst och blyg. Han kunde inte ett ord svenska när han kom. Han satt alltid vid fönstret. Han gjorde alltid sina **läxor**. Han frågade alltid efter lektionen om han hade förstått rätt.
+Eva kom ihåg. En ung man från Afghanistan. **Tyst** och blyg. Han kunde inte ett ord svenska när han kom. Han satt alltid vid fönstret. Han gjorde alltid sina läxor. Han frågade alltid efter lektionen om han hade förstått rätt.
 
 – Hamid! sa Eva. Hon kramade honom. Vad har hänt med dig?
 
@@ -254,13 +257,13 @@ Hamid tittade på klassrummet. Samma bänkar. Samma tavla. Samma fönster.
 
 – För att det var här allt började, sa han. Du lärde mig mitt första svenska ord. Kommer du ihåg vilket?
 
-Eva skakade på huvudet.
+Eva **skakade** på huvudet.
 
 – Välkommen, sa Hamid. Du skrev det på tavlan första dagen. Jag förstod inte vad det betydde. Men jag kände det.
 
-Eva fick tårar i ögonen. Hon hade skrivit *välkommen* på tavlan första dagen varje **termin** i tjugofem år. Hon hade aldrig tänkt på att det var viktigt.
+Eva fick tårar i ögonen. Hon hade skrivit *välkommen* på tavlan första dagen varje termin i tjugofem år. Hon hade aldrig tänkt på att det var viktigt.
 
-Några dagar senare kom de nya **eleverna**. Tjugo personer från tio länder. De var nervösa. De satt tysta och tittade på de två lärarna.
+Några dagar senare kom de nya eleverna. Tjugo personer från tio länder. De var nervösa. De satt tysta och tittade på de två lärarna.
 
 Hamid gick fram till tavlan. Han tog en penna.
 
@@ -276,11 +279,12 @@ Han log mot henne.
 
 Kvinnan tittade upp.
 
-– Det **går**, sa Hamid. Jag lovar. Det går.
+– Det går, sa Hamid. Jag lovar. Det går.
 ---
+vänligt > vänlig = friendly, kind
 leende = smile
-läxor > läxa = homework
-eleverna > elev = student, pupil
-går > gå = go; work, be possible (det går = it can be done)
+leende > le = smile
+fönstret > fönster = window
+tyst = quiet
 komvux = adult education (municipal)
-termin = term, semester
+skakade > skaka = shake

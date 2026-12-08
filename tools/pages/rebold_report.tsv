@@ -1,0 +1,3569 @@
+A1	1	drop	lägenhet	lägenhet	A2	flat, apartment
+A1	1	drop	hungrig	hungrig	B1	hungry
+A1	1	drop	affären	affär	A2	shop
+A1	1	drop	våningen	våning	B1	floor (of a building)
+A1	1	drop	frukost	frukost	A2	breakfast
+A1	1	add	hund	hund	A1	dog
+A1	1	add	rum	rum	A1	room
+A1	1	add	måndag	måndag	A1	Monday
+A1	1	add	klockan	klocka	A1	clock, watch (klockan sju = at seven o'clock)
+A1	1	add	mat	mat	A1	food
+A1	2	drop	mjölk	mjölk	B1	milk
+A1	2	add	katten	katt	A1	cat
+A1	2	add	dricker	dricka	A1	drink
+A1	3	drop	förlåt	förlåt	B1	sorry
+A1	3	add	klockan	klocka	A1	clock, watch (klockan sju = at seven o'clock)
+A1	4	drop	kudde	kudde	C1	pillow, cushion
+A1	4	drop	orolig	orolig	A2	worried
+A1	4	drop	stövlar	stövel	C1	boot
+A1	4	add	letar	leta	A1	look, search
+A1	4	add	katt	katt	A1	cat
+A1	4	add	dator	dator	A1	computer
+A1	4	add	vit	vit	A1	white
+A1	5	drop	chips	chips	B2	crisps, chips
+A1	5	drop	godis	godis	B1	sweets, candy
+A1	5	drop	kassan	kassa	A2	checkout, till
+A1	5	drop	suckar	sucka	C1	sigh
+A1	5	add	ost	ost	A1	cheese
+A1	5	add	billigt	billig	A1	cheap
+A1	5	add	kronor	krona	A1	krona (Swedish currency); crown
+A1	5	add	handla	handla	A1	shop; act
+A1	5	add	tung	tung	A1	heavy
+A1	6	drop	tråkigt	tråkig	A2	boring (ha tråkigt = be bored)
+A1	6	drop	hallen	hall	B1	hall, entrance
+A1	6	drop	stövlar	stövel	C1	boot
+A1	6	add	liv	liv	A1	life
+A1	6	add	hoppar	hoppa	A1	jump, leap
+A1	6	add	eftermiddagen	eftermiddag	A1	afternoon
+A1	6	add	spelat	spela	A1	play
+A1	7	drop	nervös	nervös	B2	nervous
+A1	7	drop	tyst	tyst	A2	quiet, quietly
+A1	7	drop	kaka	kaka	B1	cake, biscuit
+A1	7	drop	förtjänat	förtjäna	A2	earn, deserve
+A1	7	add	jobbat	jobba	A1	work
+A1	7	add	kunden	kund	A1	customer, client
+A1	7	add	pratar	prata	A1	talk
+A1	7	add	latte	latte	A1	latte
+A1	8	drop	grönsaker	grönsak	B2	vegetable
+A1	8	drop	flickvän	flickvän	B2	girlfriend
+A1	8	drop	ramlat	ramla	B1	fall (over)
+A1	8	add	ätit	äta	A1	eat
+A1	8	add	ringer	ringa	A1	call, ring
+A1	8	add	klockan	klocka	A1	clock, watch (klockan sju = at seven o'clock)
+A1	8	add	söndag	söndag	A1	Sunday
+A1	9	drop	fredagsmys	fredagsmys	A2	cosy Friday (night in with the family)
+A1	9	drop	bordet	bord	A2	table
+A1	9	drop	komedi	komedi	C1	comedy
+A1	9	drop	mysigaste	mysig	B1	cosy, nice
+A1	9	add	film	film	A1	film
+A1	9	add	fredag	fredag	A1	Friday
+A1	9	add	äter	äta	A1	eat
+A1	9	add	tacos	tacos	A1	tacos
+A1	10	drop	halsen	hals	B1	throat
+A1	10	drop	temperaturen	temperatur	A2	temperature
+A1	10	drop	feber	feber	B2	fever
+A1	10	drop	granne	granne	A2	neighbour
+A1	10	drop	soppa	soppa	C1	soup
+A1	10	add	jobbet	jobb	A1	job
+A1	10	add	ringer	ringa	A1	call, ring
+A1	10	add	datorn	dator	A1	computer
+A1	10	add	huvudet	huvud	A1	head
+A1	10	add	möte	möte	A1	meeting
+A1	11	drop	födelsedag	födelsedag	B1	birthday
+A1	11	drop	sjunger	sjunga	A2	sing
+A1	11	drop	grattis	grattis	B1	congratulations, happy birthday
+A1	11	drop	paket	paket	A2	parcel, present
+A1	11	add	klockan	klocka	A1	clock, watch (klockan sju = at seven o'clock)
+A1	11	add	rummet	rum	A1	room
+A1	11	add	ljus	ljus	A1	light, bright
+A1	11	add	fyller	fylla	A1	fill
+A1	12	drop	kontor	kontor	A2	office
+A1	12	drop	sött	söt	B1	sweet
+A1	12	drop	trädgård	trädgård	A2	garden
+A1	12	add	Klockan	klocka	A1	clock, watch (klockan sju = at seven o'clock)
+A1	12	add	reser	resa	A1	journey, travel
+A1	12	add	datorer	dator	A1	computer
+A1	13	drop	rädd	rädd	A2	afraid, scared
+A1	13	drop	viftar	vifta	B2	wag, wave
+A1	13	add	hund	hund	A1	dog
+A1	13	add	springa	springa	A1	run
+A1	13	add	spelar	spela	A1	play
+A1	14	drop	snö	snö	A2	snow
+A1	14	add	kallt	kall	A1	cold
+A1	14	add	varmt	varm	A1	hot, warm
+A1	15	drop	tåg	tåg	A2	train
+A1	15	drop	skylten	skylt	B1	sign, board
+A1	15	drop	känner igen	känna igen	A2	recognise
+A1	15	drop	station	station	B1	station
+A1	15	add	väntar	vänta	A1	wait
+A1	15	add	bok	bok	A1	book
+A1	15	add	pratar	prata	A1	talk
+A1	15	add	åka	åka	A1	go, ride
+A1	15	add	träffa	träffa	A1	meet, hit
+A1	16	drop	strumpor	strumpa	C1	sock
+A1	16	drop	snygga	snygg	A2	good-looking, smart
+A1	16	drop	storlek	storlek	A2	size
+A1	16	drop	långsamt	långsam	B1	slowly
+A1	16	drop	perfekta	perfekt	A2	perfect
+A1	16	add	Svarta	svart	A1	black
+A1	16	add	fötterna	fot	A1	foot
+A1	16	add	köpa	köpa	A1	buy
+A1	16	add	fru	fru	A1	wife
+A1	16	add	lördagen	lördag	A1	Saturday
+A1	16	add	skoaffär	skoaffär	A1	shoe shop
+A1	17	drop	hungriga	hungrig	B1	hungry
+A1	17	drop	lök	lök	C1	onion
+A1	17	add	öppnar	öppna	A1	open
+A1	17	add	ägg	ägg	A1	egg
+A1	17	add	ost	ost	A1	cheese
+A1	18	add	skriver	skriva	A1	write
+A1	19	drop	lillebror	lillebror	C1	little brother
+A1	19	drop	jobbigt	jobbig	A2	annoying, tiresome
+A1	19	add	bok	bok	A1	book
+A1	19	add	äter	äta	A1	eat
+A1	19	add	yoghurt	yoghurt	A1	yoghurt
+A1	20	drop	biblioteket	bibliotek	A2	library
+A1	20	drop	låna	låna	A2	borrow
+A1	20	add	böcker	bok	A1	book
+A1	20	add	svenska	svensk	A1	Swedish
+A1	21	drop	blommor	blomma	A2	flower
+A1	21	drop	grodor	groda	C1	frog
+A1	21	add	hoppar	hoppa	A1	jump, leap
+A1	21	add	studerar	studera	A1	study
+A1	22	drop	örat	öra	A2	ear
+A1	22	drop	vårdcentralen	vårdcentral	C1	health centre
+A1	22	drop	infektion	infektion	C1	infection
+A1	22	drop	recept	recept	B1	prescription
+A1	22	add	Tryck	trycka	A1	press, push
+A1	22	add	klockan	klocka	A1	clock, watch (klockan sju = at seven o'clock)
+A1	22	add	ringer	ringa	A1	call, ring
+A1	22	add	röst	röst	A1	voice
+A1	23	drop	cykla	cykla	B1	cycle, ride a bike
+A1	23	drop	pump	pump	C1	pump
+A1	23	drop	olja	olja	A2	oil
+A1	23	add	Klockan	klocka	A1	clock, watch (klockan sju = at seven o'clock)
+A1	23	add	jobbet	jobb	A1	job
+A1	23	add	tungt	tung	A1	heavy
+A1	23	add	lagar	lag	A1	team
+A1	24	drop	ljud	ljud	A2	sound, noise
+A1	24	drop	arg	arg	A2	angry
+A1	24	drop	glasögon	glasögon	B2	glasses
+A1	24	drop	piano	piano	C1	piano
+A1	24	drop	lära sig	lära sig	A1	learn
+A1	24	add	spelat	spela	A1	play
+A1	24	add	hör	höra	A1	hear
+A1	24	add	låter	låta	A1	sound; let
+A1	24	add	ibland	ibland	A1	sometimes
+A1	24	add	dörr	dörr	A1	door
+A1	24	add	gillar	gilla	A1	like
+A1	25	drop	väninnor	väninna	C1	(female) friend
+A1	25	drop	recept	recept	B1	recipe
+A1	25	drop	luktar	lukta	B1	smell
+A1	25	add	mat	mat	A1	food
+A1	25	add	ris	ris	A1	rice
+A1	25	add	lagar	lag	A1	team
+A1	25	add	äter	äta	A1	eat
+A1	26	drop	passagerarna	passagerare	B1	passenger
+A1	26	drop	rast	rast	B1	break
+A1	26	add	Klockan	klocka	A1	clock, watch (klockan sju = at seven o'clock)
+A1	26	add	jobbet	jobb	A1	job
+A1	26	add	kör	köra	A1	drive
+A1	27	drop	semester	semester	A2	holiday, vacation
+A1	27	drop	bada	bada	B1	swim, bathe
+A1	27	drop	fiska	fiska	B2	fish
+A1	27	drop	utomhus	utomhus	B2	outdoors
+A1	27	add	läsa	läsa	A1	read
+A1	27	add	solen	sol	A1	sun
+A1	27	add	spelar	spela	A1	play
+A1	27	add	havet	hav	A1	sea, ocean
+A1	27	add	pratar	prata	A1	talk
+A1	28	drop	telefon	telefon	A2	phone
+A1	28	drop	kylskåpet	kylskåp	C1	fridge
+A1	28	add	letar	leta	A1	look, search
+A1	28	add	hör	höra	A1	hear
+A1	29	drop	klänning	klänning	B1	dress
+A1	29	drop	sångerna	sång	A2	song
+A1	29	add	ljus	ljus	A1	light, bright
+A1	29	add	glömmer	glömma	A1	forget
+A1	30	drop	skjorta	skjorta	B2	shirt
+A1	30	drop	batteriet	batteri	C1	battery
+A1	30	drop	ger upp	ge upp	B1	give up
+A1	30	add	klockan	klocka	A1	clock, watch (klockan sju = at seven o'clock)
+A1	30	add	springer	springa	A1	run
+A1	30	add	jobb	jobb	A1	job
+A1	30	add	ringt	ringa	A1	call, ring
+A1	31	drop	frisör	frisör	C1	hairdresser
+A1	31	drop	spegeln	spegel	B2	mirror
+A1	31	drop	praktiskt	praktisk	A2	practical
+A1	31	add	pratar	prata	A1	talk
+A1	31	add	ögonen	öga	A1	eye
+A1	31	add	nästan	nästan	A1	almost
+A1	31	add	öppnar	öppna	A1	open
+A1	32	drop	garderob	garderob	B2	wardrobe
+A1	32	drop	karta	karta	A2	map
+A1	32	drop	kompis	kompis	A2	friend, mate
+A1	32	add	rummet	rum	A1	room
+A1	32	add	bilder	bild	A1	picture
+A1	32	add	grönt	grön	A1	green
+A1	33	drop	tvillingar	tvilling	C1	twin
+A1	33	drop	bråttom	bråttom	C1	in a hurry (ha bråttom)
+A1	33	drop	prov	prov	A2	test, exam
+A1	33	add	springer	springa	A1	run
+A1	33	add	läser	läsa	A1	read
+A1	33	add	svenska	svensk	A1	Swedish
+A1	34	drop	paket	paket	A2	parcel, package
+A1	34	drop	adressen	adress	A2	address
+A1	34	drop	trappa	trappa	B1	staircase, flight of stairs
+A1	34	drop	gitarr	gitarr	B1	guitar
+A1	34	add	dörren	dörr	A1	door
+A1	34	add	öppnar	öppna	A1	open
+A1	34	add	Skriv	skriva	A1	write
+A1	34	add	Spelar	spela	A1	play
+A1	34	add	ringer	ringa	A1	call, ring
+A1	35	drop	simma	simma	B1	swim
+A1	35	drop	anmäler sig	anmäla sig	A1	sign up
+A1	35	drop	långsamt	långsamt	B1	slowly
+A1	35	drop	applåderar	applådera	C1	clap, applaud
+A1	35	add	vattnet	vatten	A1	water
+A1	35	add	söner	son	A1	son
+A1	35	add	vuxna	växa	A1	grow
+A1	35	add	Måndagar	måndag	A1	Monday
+A1	35	add	sommaren	sommar	A1	summer
+A1	36	drop	turister	turist	B1	tourist
+A1	36	drop	semestern	semester	A2	holiday
+A1	36	add	trött	trött	A1	tired
+A1	36	add	träffa	träffa	A1	meet, hit
+A1	37	drop	restaurang	restaurang	A2	restaurant
+A1	37	drop	sallad	sallad	C1	salad
+A1	37	add	förstår	förstå	A1	understand
+A1	37	add	svenska	svensk	A1	Swedish
+A1	37	add	läst	läsa	A1	read
+A1	38	drop	tunna	tunn	B1	thin
+A1	38	drop	kompis	kompis	A2	friend
+A1	38	add	varma	varm	A1	hot, warm
+A1	38	add	glömt	glömma	A1	forget
+A1	39	drop	stressad	stressad	C1	stressed
+A1	39	drop	strumpa	strumpa	C1	sock
+A1	39	drop	tack för maten	tack för maten	A1	thank you for the meal
+A1	39	add	Klockan	klocka	A1	clock, watch (klockan sju = at seven o'clock)
+A1	39	add	Maten	mat	A1	food
+A1	39	add	köper	köpa	A1	buy
+A1	39	add	pratar	prata	A1	talk
+A1	40	drop	mjölk	mjölk	B1	milk
+A1	40	drop	ingången	ingång	B1	entrance
+A1	40	drop	växel	växel	B2	change (money)
+A1	40	add	kronor	krona	A1	krona (Swedish currency); crown
+A1	40	add	köpa	köpa	A1	buy
+A1	40	add	meter	meter	A1	metre
+A1	41	drop	smutsigt	smutsig	B1	dirty
+A1	41	drop	lugnare	lugn	A2	calmer, quieter
+A1	41	add	klockan	klocka	A1	clock, watch (klockan sju = at seven o'clock)
+A1	41	add	äta	äta	A1	eat
+A1	42	drop	öron	öra	A2	ear
+A1	42	drop	viftar	vifta	B2	wag
+A1	42	drop	ledsen	ledsen	B1	sad
+A1	42	add	älskar	älska	A1	love
+A1	42	add	klockan	klocka	A1	clock, watch (klockan sju = at seven o'clock)
+A1	42	add	hus	hus	A1	house
+A1	43	drop	målvakt	målvakt	B2	goalkeeper
+A1	43	add	springer	springa	A1	run
+A1	43	add	vunnit	vinna	A1	win
+A1	44	drop	glass	glass	B2	ice cream
+A1	44	drop	läppar	läpp	B1	lip
+A1	44	add	äter	äta	A1	eat
+A1	44	add	köpa	köpa	A1	buy
+A1	45	drop	tvätta	tvätta	B1	do the laundry, wash
+A1	45	drop	rosa	rosa	B1	pink
+A1	45	drop	lappen	lapp	B1	(care) label, note
+A1	45	add	kläder	kläder	A1	clothes
+A1	45	add	Vita	vit	A1	white
+A1	45	add	röda	röd	A1	red
+A1	46	drop	brevlådan	brevlåda	C1	letterbox, mailbox
+A1	46	drop	kuvert	kuvert	C1	envelope
+A1	46	drop	penna	penna	B2	pen
+A1	46	add	skriver	skriva	A1	write
+A1	46	add	brev	brev	A1	letter
+A1	46	add	hästar	häst	A1	horse
+A1	46	add	namn	namn	A1	name
+A1	47	drop	påsk	påsk	B2	Easter
+A1	47	drop	kinder	kind	B1	cheek
+A1	47	drop	kycklingar	kyckling	B2	chicken, chick
+A1	47	add	familjen	familj	A1	family
+A1	47	add	röda	röd	A1	red
+A1	47	add	dörr	dörr	A1	door
+A1	47	add	väntat	vänta	A1	wait
+A1	48	drop	sånger	sång	A2	song
+A1	48	drop	älskling	älskling	C1	darling, sweetheart
+A1	48	add	pratar	prata	A1	talk
+A1	48	add	katten	katt	A1	cat
+A1	48	add	svensk	svensk	A1	Swedish
+A1	49	drop	nyckeln	nyckel	A2	key
+A1	49	drop	uttag	uttag	C1	(electrical) socket
+A1	49	drop	norra	norra	A2	northern
+A1	49	add	bilen	bil	A1	car
+A1	49	add	möte	möte	A1	meeting
+A1	49	add	klockan	klocka	A1	clock, watch (klockan sju = at seven o'clock)
+A1	49	add	startar	starta	A1	start
+A1	50	drop	tänderna	tand	A2	tooth
+A1	50	drop	monster	monster	B2	monster
+A1	50	drop	geni	geni	C1	genius
+A1	50	add	idé	idé	A1	idea
+A1	50	add	äter	äta	A1	eat
+A1	50	add	springer	springa	A1	run
+A1	51	drop	kartonger	kartong	C1	(cardboard) box
+A1	51	drop	soffan	soffa	B1	sofa
+A1	51	drop	hiss	hiss	B2	lift, elevator
+A1	51	add	bär	bära	A1	carry, wear
+A1	51	add	rum	rum	A1	room
+A1	51	add	Böcker	bok	A1	book
+A1	51	add	kläder	kläder	A1	clothes
+A1	52	drop	kaffe	kaffe	A2	coffee
+A1	52	drop	nyttigare	nyttig	B1	healthier
+A1	52	drop	burk	burk	B2	tin, jar
+A1	52	add	älskar	älska	A1	love
+A1	52	add	svart	svart	A1	black
+A1	53	drop	kollega	kollega	A2	colleague
+A1	53	drop	otrevlig	otrevlig	B2	rude, unpleasant
+A1	53	add	jobbar	jobba	A1	work
+A1	53	add	jobbet	jobb	A1	job
+A1	53	add	fru	fru	A1	wife
+A1	54	drop	klänning	klänning	B1	dress
+A1	54	drop	nickar	nicka	B2	nod
+A1	54	add	köpa	köpa	A1	buy
+A1	54	add	jobbat	jobba	A1	work
+A1	54	add	pengar	peng	A1	coin (pengar = money)
+A1	55	drop	ryggsäck	ryggsäck	C1	backpack, rucksack
+A1	55	drop	nervös	nervös	B2	nervous
+A1	55	drop	raketer	raket	B1	rocket
+A1	55	add	klockan	klocka	A1	clock, watch (klockan sju = at seven o'clock)
+A1	55	add	hund	hund	A1	dog
+A1	55	add	föräldrar	förälder	A1	parent
+A1	56	drop	löven	löv	B2	leaf
+A1	56	drop	svamp	svamp	B2	mushroom
+A1	56	add	studerar	studera	A1	study
+A1	56	add	oktober	oktober	A1	October
+A1	58	drop	Kanelbullens dag	Kanelbullens dag	A1	Cinnamon Bun Day (4 October)
+A1	58	drop	recept	recept	B1	recipe
+A1	58	drop	degen	deg	C1	dough
+A1	58	drop	ugnen	ugn	C1	oven
+A1	58	drop	perfekta	perfekt	A2	perfect
+A1	58	drop	dubbelt	dubbelt	A2	double, twice
+A1	58	add	äter	äta	A1	eat
+A1	58	add	oktober	oktober	A1	October
+A1	58	add	jobbet	jobb	A1	job
+A1	58	add	studenter	student	A1	student
+A1	58	add	egna	egen	A1	own
+A1	58	add	nätet	nät	A1	net; the internet
+A1	59	drop	beställa	beställa	A2	order
+A1	59	add	pizzeria	pizzeria	A1	pizzeria
+A1	59	add	dricka	dricka	A1	drink
+A1	59	add	trött	trött	A1	tired
+A1	60	drop	tränar	träna	A2	train, work out
+A1	60	drop	svettig	svettig	C1	sweaty
+A1	60	drop	stolt	stolt	A2	proud
+A1	60	add	jobbar	jobba	A1	work
+A1	60	add	köper	köpa	A1	buy
+A1	60	add	lyfter	lyfta	A1	raise, take off
+A1	60	add	visar	visa	A1	show
+A1	61	drop	måla	måla	A2	paint
+A1	61	drop	blått	blå	A2	blue
+A1	61	drop	lugnt	lugn	A2	calm
+A1	61	drop	burk	burk	B2	tin, pot
+A1	61	drop	kompromiss	kompromiss	B1	compromise
+A1	61	drop	gult	gul	A2	yellow
+A1	61	add	färg	färg	A1	colour, paint
+A1	61	add	grönt	grön	A1	green
+A1	61	add	vita	vit	A1	white
+A1	61	add	lördagen	lördag	A1	Saturday
+A1	61	add	havet	hav	A1	sea, ocean
+A1	61	add	skogen	skog	A1	forest
+A1	62	drop	flygplatsen	flygplats	A2	airport
+A1	62	drop	hela tiden	hela tiden	A1	all the time
+A1	62	add	åker	åka	A1	go, ride
+A1	62	add	lagar	lag	A1	team
+A1	62	add	ris	ris	A1	rice
+A1	63	drop	tunnelbana	tunnelbana	B1	underground, metro
+A1	63	drop	blått	blå	A2	blue
+A1	63	add	åka	åka	A1	go, ride
+A1	63	add	Röda	röd	A1	red
+A1	63	add	gröna	grön	A1	green
+A1	64	drop	förskolan	förskola	A2	preschool
+A1	64	drop	ledsen	ledsen	B1	sad
+A1	64	drop	docka	docka	C1	doll
+A1	64	drop	kompisar	kompis	A2	friend
+A1	64	drop	förut	förut	A2	before
+A1	64	add	bilen	bil	A1	car
+A1	64	add	springer	springa	A1	run
+A1	64	add	Sanna	sann	A1	true
+A1	64	add	lämnar	lämna	A1	leave
+A1	64	add	stanna	stanna	A1	stop, stay
+A1	65	drop	hungrig	hungrig	B1	hungry
+A1	65	drop	smaka	smaka	A2	taste
+A1	65	add	ris	ris	A1	rice
+A1	65	add	mat	mat	A1	food
+A1	66	drop	kakor	kaka	B1	cookie, biscuit
+A1	66	drop	burk	burk	B2	jar
+A1	66	drop	misstänksam	misstänksam	C1	suspicious
+A1	66	add	söndag	söndag	A1	Sunday
+A1	66	add	räknar	räkna	A1	calculate, count
+A1	66	add	klocka	klocka	A1	clock, watch (klockan sju = at seven o'clock)
+A1	66	add	munnen	mun	A1	mouth
+A1	67	drop	bryggan	brygga	B2	jetty, pier
+A1	67	drop	stjärnor	stjärna	A2	star
+A1	67	add	Himlen	himmel	A1	sky, heaven
+A1	67	add	hus	hus	A1	house
+A1	67	add	ute	ute	A1	outside, outdoors
+A1	68	drop	ordbok	ordbok	C1	dictionary
+A1	68	drop	magen	mage	A2	stomach, gut
+A1	68	add	ord	ord	A1	word
+A1	68	add	förstår	förstå	A1	understand
+A1	68	add	lärare	lärare	A1	teacher
+A1	69	drop	bussen	buss	A2	bus
+A1	69	drop	taxi	taxi	B1	taxi
+A1	69	add	Sanna	sann	A1	true
+A1	69	add	missat	missa	A1	miss
+A1	70	drop	tröja	tröja	B1	sweater, jumper
+A1	70	drop	paket	paket	A2	present, parcel
+A1	70	drop	spänd	spänd	B2	tense, eager (waiting to see)
+A1	70	add	ren	ren	A1	clean, pure
+A1	70	add	grön	grön	A1	green
+A1	70	add	hösten	höst	A1	autumn
+A1	70	add	namn	namn	A1	name
+A1	71	drop	kram	kram	B1	hug
+A1	71	drop	påse	påse	B1	bag
+A1	71	add	lördagar	lördag	A1	Saturday
+A1	71	add	familj	familj	A1	family
+A1	71	add	äter	äta	A1	eat
+A1	72	drop	stuga	stuga	B1	cottage, cabin
+A1	72	add	familjen	familj	A1	family
+A1	73	drop	lägenhet	lägenhet	A2	flat, apartment
+A1	73	drop	våningen	våning	B1	floor
+A1	73	add	drar	dra	A1	pull
+A1	73	add	hus	hus	A1	house
+A1	73	add	staden	stad	A1	town, city
+A1	74	drop	hemifrån	hemifrån	B2	from home
+A1	74	drop	ryggen	rygg	A2	back
+A1	74	drop	övningar	övning	A2	exercise
+A1	74	drop	personlig tränare	personlig tränare	A1	personal trainer
+A1	74	add	klocka	klocka	A1	clock, watch (klockan sju = at seven o'clock)
+A1	74	add	jobbar	jobba	A1	work
+A1	74	add	köksbordet	köksbord	A1	kitchen table
+A1	74	add	dator	dator	A1	computer
+A1	74	add	sova	sova	A1	sleep
+A1	75	drop	hissen	hiss	B2	lift, elevator
+A1	75	drop	stelt	stel	C1	stiff, awkward
+A1	75	drop	kakor	kaka	B1	cookie
+A1	75	drop	gratulerar	gratulera	B2	congratulate
+A1	75	drop	fika	fika	B2	coffee break
+A1	75	add	pratar	prata	A1	talk
+A1	75	add	tjej	tjej	A1	girl
+A1	75	add	trycker	trycka	A1	press, push
+A1	75	add	berättar	berätta	A1	tell
+A1	75	add	fredag	fredag	A1	Friday
+A1	76	drop	bänk	bänk	B2	bench
+A1	76	drop	lycklig	lycklig	A2	happy
+A1	76	drop	orolig	orolig	A2	worried
+A1	76	drop	matar	mata	B2	feed
+A1	76	add	jobbet	jobb	A1	job
+A1	76	add	grön	grön	A1	green
+A1	76	add	ibland	ibland	A1	sometimes
+A1	76	add	måndag	måndag	A1	Monday
+A1	77	drop	hatt	hatt	B2	hat
+A1	77	drop	vågorna	våg	A2	wave
+A1	77	drop	blöt	blöt	B2	wet
+A1	77	drop	mormors	mormor	B1	grandma's (mother's mother)
+A1	77	drop	säger emot	säga emot	B2	contradict, disagree
+A1	77	add	springer	springa	A1	run
+A1	77	add	vattnet	vatten	A1	water
+A1	77	add	köpte	köpa	A1	buy
+A1	77	add	söndag	söndag	A1	Sunday
+A1	77	add	familjen	familj	A1	family
+A1	78	drop	nyårsafton	nyårsafton	C1	New Year's Eve
+A1	78	drop	rädd	rädd	A2	afraid, scared
+A1	78	drop	raketerna	raket	B1	rocket, firework
+A1	78	add	Klockan	klocka	A1	clock, watch (klockan sju = at seven o'clock)
+A1	78	add	Familjen	familj	A1	family
+A1	78	add	sova	sova	A1	sleep
+A1	78	add	bild	bild	A1	picture
+A1	79	drop	buss	buss	A2	bus
+A1	79	drop	plånbok	plånbok	B1	wallet
+A1	79	add	öppnar	öppna	A1	open
+A1	79	add	åker	åka	A1	go, ride
+A1	80	drop	läxa	läxa	B2	homework
+A1	80	add	skriva	skriva	A1	write
+A1	80	add	brev	brev	A1	letter
+A1	81	drop	baka	baka	B2	bake
+A1	81	drop	ugnen	ugn	C1	oven
+A1	81	drop	lukten	lukt	C1	smell
+A1	81	drop	grannen	granne	A2	neighbour
+A1	81	add	Hårt	hård	A1	hard
+A1	81	add	lördag	lördag	A1	Saturday
+A1	81	add	nästan	nästan	A1	almost
+A1	81	add	Svenskt	svensk	A1	Swedish
+A1	82	drop	bio	bio	B2	cinema
+A1	82	drop	hemlighet	hemlighet	A2	secret
+A1	82	drop	scenen	scen	A2	scene
+A1	82	add	film	film	A1	film
+A1	82	add	köper	köpa	A1	buy
+A1	82	add	hund	hund	A1	dog
+A1	82	add	popcorn	popcorn	A1	popcorn
+A1	83	drop	myra	myra	C1	ant
+A1	84	drop	kaffe	kaffe	A2	coffee
+A1	84	add	vänder	vända	A1	turn
+A1	84	add	flyttade	flytta	A1	move (house)
+A1	85	drop	bokhylla	bokhylla	B2	bookshelf
+A1	85	drop	instruktion	instruktion	B1	instruction(s)
+A1	85	drop	stolt	stolt	A2	proud
+A1	85	add	lutar	luta	A1	lean
+A1	85	add	bok	bok	A1	book
+A1	85	add	läsa	läsa	A1	read
+A1	86	drop	lillasyster	lillasyster	C1	little sister
+A1	86	drop	söt	söt	B1	cute, sweet
+A1	86	drop	arg	arg	A2	angry
+A1	86	drop	finger	finger	A2	finger
+A1	86	drop	simma	simma	B1	swim
+A1	86	add	fantastisk	fantastisk	A1	fantastic
+A1	86	add	bilder	bild	A1	picture
+A1	86	add	besök	besöka	A1	visit
+A1	86	add	röd	röd	A1	red
+A1	86	add	ansiktet	ansikte	A1	face
+A1	86	add	sover	sova	A1	sleep
+A1	87	drop	arenan	arena	B1	arena
+A1	87	drop	utvisning	utvisning	B2	penalty (sent off for a time)
+A1	87	drop	stämningen	stämning	A2	atmosphere
+A1	87	add	Matchen	match	A1	match, game
+A1	87	add	förstår	förstå	A1	understand
+A1	87	add	hoppar	hoppa	A1	jump, leap
+A1	87	add	folk	folk	A1	people
+A1	88	drop	stil	stil	A2	style
+A1	88	drop	second hand	second hand	A1	second-hand shop
+A1	88	add	använder	använda	A1	use
+A1	88	add	söndagen	söndag	A1	Sunday
+A1	89	drop	rädd	rädd	A2	afraid
+A1	89	drop	skakar	skaka	A2	shake
+A1	89	drop	nästa	nästa	A1	next
+A1	89	add	onsdag	onsdag	A1	Wednesday
+A1	89	add	klockan	klocka	A1	clock, watch (klockan sju = at seven o'clock)
+A1	89	add	datorn	dator	A1	computer
+A1	90	drop	grönsaker	grönsak	B2	vegetable
+A1	90	drop	söta	söt	B1	sweet
+A1	90	add	lördag	lördag	A1	Saturday
+A1	90	add	gurka	gurka	A1	cucumber
+A1	90	add	kilo	kilo	A1	kilo, kilogram
+A1	91	drop	trädgård	trädgård	A2	garden
+A1	91	drop	plantor	planta	C1	seedling, young plant
+A1	91	drop	söt	söt	B1	sweet
+A1	91	add	gröna	grön	A1	green
+A1	91	add	äter	äta	A1	eat
+A1	91	add	familjen	familj	A1	family
+A1	92	drop	attraktioner	attraktion	C1	ride, attraction
+A1	92	drop	rädd	rädd	A2	scared
+A1	92	add	åker	åka	A1	go, ride
+A1	92	add	Läraren	lärare	A1	teacher
+A1	92	add	äta	äta	A1	eat
+A1	93	drop	kär	kär	A2	in love
+A1	93	drop	sms	sms	B1	text message
+A1	93	drop	månen	måne	B1	moon
+A1	93	drop	glädje	glädje	A2	joy
+A1	93	add	gillar	gilla	A1	like
+A1	93	add	skicka	skicka	A1	send, forward
+A1	93	add	klass	klass	A1	class
+A1	93	add	skriver	skriva	A1	write
+A1	93	add	Hjälp	hjälpa	A1	help
+A1	94	drop	mörkt	mörk	A2	dark
+A1	94	drop	ledsen	ledsen	B1	sad
+A1	94	drop	mysigt	mysig	B1	cosy
+A1	94	add	december	december	A1	December
+A1	94	add	klockan	klocka	A1	clock, watch (klockan sju = at seven o'clock)
+A1	94	add	augusti	augusti	A1	August
+A1	94	add	Solen	sol	A1	sun
+A1	95	drop	stipendium	stipendium	C1	scholarship
+A1	95	add	studerar	studera	A1	study
+A1	96	drop	klappa	klappa	C1	pat, stroke
+A1	96	drop	kon	ko	B1	cow
+A1	96	drop	bonde	bonde	A2	farmer
+A1	96	add	händer	hand	A1	hand (ta hand om = take care of)
+A1	96	add	åker	åka	A1	go, ride
+A1	96	add	häst	häst	A1	horse
+A1	97	drop	kock	kock	C1	cook, chef
+A1	97	drop	deckare	deckare	C1	crime novel
+A1	97	drop	bredvid	bredvid	A2	next to
+A1	97	add	läser	läsa	A1	read
+A1	97	add	bok	bok	A1	book
+A1	97	add	klockan	klocka	A1	clock, watch (klockan sju = at seven o'clock)
+A1	98	drop	kurs	kurs	A2	course
+A1	98	drop	bror	bror	A2	brother
+A1	98	drop	drömmar	dröm	A2	dream
+A1	98	drop	löfte	löfte	A2	vow, promise
+A1	98	add	svenska	svensk	A1	Swedish
+A1	98	add	pratar	prata	A1	talk
+A1	98	add	ryska	rysk	A1	Russian
+A1	98	add	engelska	engelsk	A1	English
+A1	98	add	språk	språk	A1	language
+A1	99	drop	läxor	läxa	B2	homework
+A1	99	drop	provet	prov	A2	test, exam
+A1	99	drop	godkänd	godkänd	A2	passed, approved
+A1	99	add	läst	läsa	A1	read
+A1	99	add	svenska	svensk	A1	Swedish
+A1	99	add	nästan	nästan	A1	almost
+A1	100	drop	perfekt	perfekt	A2	perfect
+A1	100	drop	vänjer	vänja sig	A1	get used to
+A1	100	drop	grannar	granne	A2	neighbour
+A1	100	add	svenska	svensk	A1	Swedish
+A1	100	add	prata	prata	A1	talk
+A1	100	add	lista	lista	A1	list
+A2	1	drop	slagit igen	slå igen	A2	slam shut
+A2	1	drop	bråkade	bråka	B2	argue, quarrel
+A2	1	add	telefon	telefon	A2	phone
+A2	1	add	syster	syster	A2	sister
+A2	1	add	extranyckel	extranyckel	A2	spare key
+A2	2	drop	luktar	lukta	B1	smell
+A2	2	drop	rörd	rörd	A1	moved, touched
+A2	2	drop	ingrediensen	ingrediens	B2	ingredient
+A2	2	add	laga	laga	A2	cook; repair
+A2	2	add	smaka	smaka	A2	taste
+A2	2	add	middag	middag	A2	dinner
+A2	2	add	skrattade	skratta	A2	laugh
+A2	3	drop	säkert	säker	A1	safe
+A2	3	drop	förnuft	förnuft	B1	reason, common sense
+A2	3	drop	hand	hand	A1	hand (ta hand om = take care of)
+A2	3	add	godkänd	godkänna	A2	approve
+A2	3	add	lagad	laga	A2	cook; repair
+A2	3	add	sjungit	sjunga	A2	sing
+A2	3	add	mil	mil	A2	Swedish mile (10 km)
+A2	4	drop	konstig	konstig	A1	strange, weird
+A2	4	drop	blyg	blyg	A1	shy
+A2	4	drop	kanelbulle	kanelbulle	A1	cinnamon bun
+A2	4	drop	prick	prick	C1	dot, spot
+A2	4	drop	torr	torr	B1	dry
+A2	4	add	fikarasterna	fikarast	A2	coffee break
+A2	4	add	hörn	hörn	A2	corner
+A2	4	add	receptionen	reception	A2	reception
+A2	4	add	duktig	duktig	A2	good, capable
+A2	4	add	Patienterna	patient	A2	patient
+A2	4	add	lugn	lugn	A2	calm, quiet
+A2	4	add	kollegorna	kollega	A2	colleague
+A2	5	drop	hängande	hängande	A1	hanging, droopy
+A2	5	drop	kopplet	koppel	A1	lead, leash
+A2	5	drop	strategi	strategi	A1	strategy
+A2	5	drop	viftade	vifta	B2	wag
+A2	5	drop	ställe	ställe	A1	place, spot
+A2	5	add	promenad	promenad	A2	walk
+A2	5	add	lockade	locka	A2	tempt, attract
+A2	5	add	boll	boll	A2	ball
+A2	5	add	kaffe	kaffe	A2	coffee
+A2	5	add	öron	öra	A2	ear
+A2	5	add	säng	säng	A2	bed
+A2	6	drop	bröllop	bröllop	B1	wedding
+A2	6	drop	panik	panik	B1	panic
+A2	6	drop	internationellt	internationell	A1	international
+A2	6	drop	tal	tal	A1	speech
+A2	6	drop	finare	fin	A1	nicer, prettier
+A2	6	add	blå	blå	A2	blue
+A2	6	add	flygplatsen	flygplats	A2	airport
+A2	6	add	skor	sko	A2	shoe
+A2	6	add	hotellet	hotell	A2	hotel
+A2	6	add	tomt	tom	A2	empty
+A2	6	add	kontor	kontor	A2	office
+A2	7	drop	lada	lada	A1	barn
+A2	7	drop	hända	hända	A1	happen
+A2	7	add	bror	bror	A2	brother
+A2	7	add	framför	framföra	A2	present, give
+A2	7	add	arabiska	arabisk	A2	Arabic, Arab
+A2	8	drop	tvätta händerna	tvätta händerna	A2	wash your hands
+A2	8	drop	pinsammaste	pinsam	B1	embarrassing
+A2	8	drop	skönt	skön	A1	nice, pleasant
+A2	8	add	lakan	lakan	A2	sheet (on a bed)
+A2	8	add	frisk	frisk	A2	healthy
+A2	8	add	vaknade	vakna	A2	wake up
+A2	8	add	sängen	säng	A2	bed
+A2	8	add	förskolan	förskola	A2	preschool
+A2	9	drop	tavla	tavla	B1	painting, picture
+A2	9	drop	signatur	signatur	B2	signature
+A2	9	drop	besviken	besviken	B1	disappointed
+A2	9	drop	letar	leta	A1	look, search
+A2	9	add	lägenhet	lägenhet	A2	flat, apartment
+A2	9	add	hörn	hörn	A2	corner
+A2	9	add	expert	expert	A2	expert
+A2	9	add	cykeln	cykel	A2	bicycle, cycle
+A2	9	add	förut	förut	A2	before
+A2	10	drop	bostadsområde	bostadsområde	B2	residential area
+A2	10	drop	hastigheten	hastighet	B1	speed
+A2	10	drop	körkort	körkort	B2	driving licence
+A2	10	add	höger	höger	A2	right
+A2	10	add	magen	mage	A2	stomach
+A2	10	add	provet	prov	A2	test, exam
+A2	10	add	affären	affär	A2	shop
+A2	11	drop	schemat	schema	B2	timetable, schedule
+A2	11	drop	handen	hand	A1	hand
+A2	11	add	bord	bord	A2	table
+A2	11	add	skrattande	skratta	A2	laugh
+A2	11	add	knän	knä	A2	knee, lap (i knät = on one's lap)
+A2	12	drop	studenten	studenten	A1	graduation celebration (upper secondary school)
+A2	12	drop	tradition	tradition	A1	tradition
+A2	12	drop	fyra	fyra	A1	four
+A2	12	drop	bästa	bäst	A1	best
+A2	12	drop	blandning	blandning	B1	mix
+A2	12	add	blommor	blomma	A2	flower
+A2	12	add	sjunger	sjunga	A2	sing
+A2	12	add	gymnasiet	gymnasium	A2	upper secondary school, high school
+A2	12	add	ballonger	ballong	A2	balloon
+A2	12	add	skrek	skrika	A2	scream, shout
+A2	13	drop	skidor	skida	B2	ski
+A2	13	drop	varm choklad	varm choklad	A2	hot chocolate
+A2	13	drop	medalj	medalj	C1	medal
+A2	13	drop	säkerhets	säkerhet	A1	safety (för säkerhets skull = just to be safe)
+A2	13	add	kollegor	kollega	A2	colleague
+A2	13	add	sexåring	sexåring	A2	six-year-old
+A2	13	add	södra	södra	A2	southern
+A2	13	add	vintern	vinter	A2	winter
+A2	13	add	hyrde	hyra	A2	rent
+A2	14	drop	avundsjuk	avundsjuk	A1	jealous
+A2	14	add	granne	granne	A2	neighbour
+A2	14	add	nyckel	nyckel	A2	key
+A2	14	add	glasskål	glasskål	A2	bowl of ice cream
+A2	15	drop	optimistisk	optimistisk	C1	optimistic
+A2	15	drop	hyra ut	hyra ut	A2	rent out, let
+A2	15	drop	hopplöst	hopplös	C1	hopeless
+A2	15	drop	bilder	bild	A1	picture
+A2	15	add	lägenhet	lägenhet	A2	flat, apartment
+A2	15	add	fönster	fönster	A2	window
+A2	15	add	blommor	blomma	A2	flower
+A2	15	add	jobbigt	jobbig	A2	annoying, tiresome
+A2	15	add	dam	dam	A2	lady
+A2	16	drop	inbjudan	inbjudan	B2	invitation
+A2	16	drop	sög	suga	B1	suck
+A2	16	add	sånger	sång	A2	song
+A2	16	add	skrattade	skratta	A2	laugh
+A2	16	add	sjunga	sjunga	A2	sing
+A2	17	drop	mobiler	mobil	B1	mobile phone
+A2	17	drop	orättvist	orättvis	B1	unfair
+A2	17	add	telefon	telefon	A2	phone
+A2	17	add	skolgården	skolgård	A2	schoolyard
+A2	17	add	protestera	protestera	A2	protest
+A2	18	drop	garaget	garage	C1	garage
+A2	18	drop	värd	värd	A1	worth
+A2	18	add	cykel	cykel	A2	bicycle, cycle
+A2	18	add	laga	laga	A2	cook; repair
+A2	18	add	blå	blå	A2	blue
+A2	19	drop	uttråkad	uttråkad	C1	bored
+A2	19	drop	envis	envis	B2	stubborn
+A2	19	drop	framåt	framåt	A1	forward, ahead
+A2	19	add	fotboll	fotboll	A2	football
+A2	19	add	Benet	ben	A2	leg; bone
+A2	19	add	klubb	klubb	A2	club
+A2	19	add	bollen	boll	A2	ball
+A2	20	drop	försiktig	försiktig	B1	careful
+A2	20	drop	alla	alla	A1	everybody
+A2	20	drop	regeln	regel	A1	rule
+A2	20	add	sjöar	sjö	A2	lake
+A2	20	add	camping	camping	A2	campsite
+A2	20	add	kilometer	kilometer	A2	kilometre
+A2	20	add	plocka	plocka	A2	pick, gather
+A2	21	drop	ojämna	ojämn	C1	uneven
+A2	21	drop	mycket	mycket	A1	much, a lot
+A2	21	add	lagat	laga	A2	cook; repair
+A2	21	add	Kursen	kurs	A2	course
+A2	21	add	middag	middag	A2	dinner
+A2	21	add	smakade	smaka	A2	taste
+A2	22	drop	historia	historia	A1	story
+A2	22	add	fest	fest	A2	party
+A2	22	add	skratta	skratta	A2	laugh
+A2	22	add	vin	vin	A2	wine
+A2	23	drop	ensam	ensam	A1	lonely
+A2	23	drop	bästa	bäst	A1	best
+A2	23	add	golvet	golv	A2	floor
+A2	23	add	laga	laga	A2	cook; repair
+A2	23	add	sekunder	sekund	A2	second
+A2	24	drop	kläder	kläder	A1	clothes
+A2	24	drop	dokumentär	dokumentär	B1	documentary
+A2	24	drop	tålamod	tålamod	B1	patience
+A2	24	drop	sälja	sälja	A1	sell
+A2	24	drop	fel	fel	A1	wrong (ha fel = be wrong)
+A2	24	drop	bästa	bäst	A1	best
+A2	24	add	tillverkas	tillverka	A2	make, manufacture
+A2	24	add	fabriker	fabrik	A2	factory
+A2	24	add	slängs	slänga	A2	throw away
+A2	24	add	favoritaffärer	favoritaffär	A2	favourite shop
+A2	24	add	fönstren	fönster	A2	window
+A2	24	add	perfekt	perfekt	A2	perfect
+A2	25	drop	spårvagnen	spårvagn	B2	tram
+A2	25	drop	Botaniska trädgården	Botaniska trädgården	A2	the Botanical Garden (in Göteborg)
+A2	25	drop	hållplats	hållplats	A1	stop
+A2	25	drop	ingång	ingång	B1	entrance
+A2	25	add	karta	karta	A2	map
+A2	25	add	klev	kliva	A2	step, climb
+A2	25	add	trädgården	trädgård	A2	garden
+A2	25	add	öronen	öra	A2	ear
+A2	25	add	fönstret	fönster	A2	window
+A2	26	drop	liv	liv	A1	life
+A2	26	add	sjunger	sjunga	A2	sing
+A2	26	add	äng	äng	A2	meadow
+A2	27	drop	konserten	konsert	B1	concert
+A2	27	drop	pinsamt	pinsam	B1	embarrassing
+A2	27	add	saga	saga	A2	fairy tale
+A2	27	add	sjunga	sjunga	A2	sing
+A2	27	add	dansa	dansa	A2	dance
+A2	27	add	tåget	tåg	A2	train
+A2	27	add	kiosk	kiosk	A2	kiosk
+A2	28	drop	Blocket	Blocket	B1	Blocket (Swedish second-hand marketplace)
+A2	28	drop	upptagna	upptagen	B1	busy
+A2	28	add	lägenhet	lägenhet	A2	flat, apartment
+A2	28	add	säng	säng	A2	bed
+A2	28	add	bord	bord	A2	table
+A2	29	drop	strömmen	ström	B1	electricity, power
+A2	29	drop	göra	göra	A1	do
+A2	29	drop	effektiv	effektiv	A1	efficient
+A2	29	drop	ljus	ljus	A1	candle
+A2	29	drop	brunn	brunn	C1	well (water)
+A2	29	add	Telefonerna	telefon	A2	phone
+A2	29	add	eld	eld	A2	fire
+A2	29	add	grannen	granne	A2	neighbour
+A2	29	add	blåste	blåsa	A2	blow
+A2	29	add	skakade	skaka	A2	shake
+A2	29	add	mörkt	mörk	A2	dark
+A2	30	drop	sommarjobb	sommarjobb	A1	summer job
+A2	30	drop	rytm	rytm	C1	rhythm
+A2	30	drop	lön	lön	A1	pay, wages
+A2	30	add	plockar	plocka	A2	pick, gather
+A2	30	add	knä	knä	A2	knee, lap (i knät = on one's lap)
+A2	30	add	ryggen	rygg	A2	back
+A2	30	add	smakar	smaka	A2	taste
+A2	31	drop	kontakt	kontakt	A1	contact
+A2	31	drop	slickade	slicka	C1	lick
+A2	31	drop	viftar	vifta	B2	wag
+A2	31	drop	deckare	deckare	C1	crime story
+A2	31	add	hörnet	hörn	A2	corner
+A2	31	add	säng	säng	A2	bed
+A2	31	add	lugnt	lugn	A2	calm, quiet
+A2	31	add	golvet	golv	A2	floor
+A2	31	add	smal	smal	A2	thin, narrow
+A2	32	drop	punktering	punktering	A1	puncture, flat tyre
+A2	32	drop	fyr	fyr	C1	lighthouse
+A2	32	add	kilometer	kilometer	A2	kilometre
+A2	32	add	knäna	knä	A2	knee, lap (i knät = on one's lap)
+A2	32	add	skrattar	skratta	A2	laugh
+A2	33	drop	utslag	utslag	B2	rash
+A2	33	drop	mobilen	mobil	B1	mobile phone
+A2	33	drop	app	app	A1	app
+A2	33	drop	modern	modern	A1	modern
+A2	33	add	doktor	doktor	A2	doctor
+A2	33	add	armen	arm	A2	arm
+A2	33	add	kameran	kamera	A2	camera
+A2	33	add	telefon	telefon	A2	phone
+A2	34	drop	bedrägeri	bedrägeri	B2	fraud, scam
+A2	34	drop	hjälte	hjälte	B1	hero
+A2	34	add	papperen	papper	A2	paper
+A2	34	add	kassan	kassa	A2	checkout, till
+A2	34	add	kontoret	kontor	A2	office
+A2	34	add	telefon	telefon	A2	phone
+A2	35	drop	föräldrar	förälder	A1	parent
+A2	35	drop	stel	stel	C1	stiff, awkward
+A2	35	drop	garaget	garage	C1	garage
+A2	35	drop	överraskad	överraskad	B2	surprised
+A2	35	drop	längsta	lång	A1	longest
+A2	35	add	lagat	laga	A2	cook; repair
+A2	35	add	Vädret	väder	A2	weather
+A2	35	add	kollegor	kollega	A2	colleague
+A2	35	add	Blommor	blomma	A2	flower
+A2	35	add	skorna	sko	A2	shoe
+A2	35	add	tåg	tåg	A2	train
+A2	36	drop	risken	risk	A1	risk
+A2	36	drop	grattis	grattis	B1	congratulations
+A2	36	drop	överraskningen	överraskning	B1	surprise
+A2	36	add	Ballonger	ballong	A2	balloon
+A2	36	add	cykel	cykel	A2	bicycle, cycle
+A2	36	add	fest	fest	A2	party
+A2	36	add	tyst	tyst	A2	quiet
+A2	37	drop	ring	ring	A1	ring
+A2	37	drop	dagen	dag	A1	day
+A2	37	drop	fria	fria	A1	propose (marriage)
+A2	37	add	snön	snö	A2	snow
+A2	37	add	grävde	gräva	A2	dig
+A2	37	add	topp	topp	A2	top
+A2	37	add	knä	knä	A2	knee, lap (i knät = on one's lap)
+A2	38	drop	reglerna	regel	A1	rule
+A2	38	drop	trött	trött	A1	tired (trött på = fed up with)
+A2	38	add	kök	kök	A2	kitchen
+A2	38	add	lägenhet	lägenhet	A2	flat, apartment
+A2	38	add	arg	arg	A2	angry
+A2	39	drop	midsommar	midsommar	B2	Midsummer
+A2	39	drop	öste	ösa	A1	pour (det öser ner = it's pouring)
+A2	39	drop	såga	såga	B2	saw
+A2	39	drop	stökiga	stökig	C1	messy
+A2	39	drop	bestämma	bestämma	A1	decide
+A2	39	add	gäster	gäst	A2	guest
+A2	39	add	midsommarstång	midsommarstång	A2	maypole
+A2	39	add	sill	sill	A2	herring
+A2	39	add	blommor	blomma	A2	flower
+A2	39	add	trädgården	trädgård	A2	garden
+A2	40	drop	högt	hög	A1	loud, high
+A2	40	drop	försvinna	försvinna	A1	disappear
+A2	40	add	skratta	skratta	A2	laugh
+A2	40	add	mikron	mikro	A2	microwave
+A2	41	drop	röd dag	röd dag	A2	public holiday (red day in the calendar)
+A2	41	drop	kalender	kalender	C1	calendar
+A2	41	add	ledigt	ledig	A2	free, off work
+A2	41	add	kontor	kontor	A2	office
+A2	41	add	kollegor	kollega	A2	colleague
+A2	41	add	skrattade	skratta	A2	laugh
+A2	42	drop	jurist	jurist	B1	lawyer
+A2	42	drop	lera	lera	C1	clay
+A2	42	drop	vän	vän	A1	friend
+A2	42	add	flög	flyga	A2	fly
+A2	42	add	tyst	tyst	A2	quiet
+A2	42	add	fabrik	fabrik	A2	factory
+A2	43	drop	skyltar	skylt	B1	sign
+A2	43	drop	älg	älg	B2	elk, moose
+A2	43	drop	skymningen	skymning	C1	dusk
+A2	43	drop	rör sig	röra sig	A2	move
+A2	43	add	mörkt	mörk	A2	dark
+A2	43	add	framför	framföra	A2	present, give
+A2	43	add	Gula	gul	A2	yellow
+A2	43	add	lugna	lugn	A2	calm, quiet
+A2	43	add	kilometer	kilometer	A2	kilometre
+A2	44	drop	deklaration	deklaration	B1	tax return
+A2	44	drop	skatt	skatt	A1	tax
+A2	44	drop	tacka	tacka	A1	thank
+A2	44	drop	böter	böter	B1	fine (penalty)
+A2	44	add	skrattade	skratta	A2	laugh
+A2	44	add	kollega	kollega	A2	colleague
+A2	44	add	räkningar	räkning	A2	bill
+A2	44	add	lunchen	lunch	A2	lunch
+A2	45	drop	svamp	svamp	B2	mushroom
+A2	45	drop	kontrollerat	kontrollera	A1	check
+A2	45	drop	giftig	giftig	B2	poisonous
+A2	45	add	plockat	plocka	A2	pick, gather
+A2	45	add	granne	granne	A2	neighbour
+A2	45	add	affären	affär	A2	shop
+A2	45	add	gula	gul	A2	yellow
+A2	46	drop	utanför	utanför	A1	outside, left out
+A2	46	add	förskolor	förskola	A2	preschool
+A2	46	add	armen	arm	A2	arm
+A2	47	drop	kaoset	kaos	B1	chaos
+A2	47	drop	glass	glass	B2	ice cream
+A2	47	drop	meddelande	meddelande	A1	message
+A2	47	add	tänderna	tand	A2	tooth
+A2	47	add	köket	kök	A2	kitchen
+A2	47	add	middagen	middag	A2	dinner
+A2	47	add	grät	gråta	A2	cry, weep
+A2	48	drop	springa	springa	A1	run
+A2	48	drop	nybörjare	nybörjare	C1	beginner
+A2	48	drop	lättare	lätt	A1	easier
+A2	48	drop	tempo	tempo	B1	pace
+A2	48	add	kilometer	kilometer	A2	kilometre
+A2	48	add	gömt	gömma	A2	hide
+A2	48	add	skrattade	skratta	A2	laugh
+A2	48	add	andas	anda	A2	spirit, atmosphere; breath
+A2	48	add	ben	ben	A2	leg; bone
+A2	49	drop	kudden	kudde	C1	pillow
+A2	49	drop	glömt	glömma	A1	forget
+A2	49	drop	brev	brev	A1	letter
+A2	49	drop	påminnelse	påminnelse	B2	reminder
+A2	49	add	somna	somna	A2	fall asleep, drop off
+A2	49	add	karta	karta	A2	map
+A2	49	add	skrek	skrika	A2	scream, shout
+A2	49	add	stolt	stolt	A2	proud
+A2	49	add	hålet	hål	A2	hole
+A2	50	drop	uppsats	uppsats	B1	essay
+A2	50	drop	hårddisken	hårddisk	B2	hard drive
+A2	50	drop	molnet	moln	B1	cloud (the cloud)
+A2	50	drop	överdrivet	överdriven	B1	exaggerated, over the top
+A2	50	add	kopplade	koppla	A2	connect
+A2	50	add	vikingarna	viking	A2	Viking
+A2	50	add	ljud	ljud	A2	sound, noise
+A2	50	add	data	data	A2	data
+A2	50	add	kaffe	kaffe	A2	coffee
+A2	51	drop	beslut	beslut	A1	decision
+A2	51	add	skrek	skrika	A2	scream, shout
+A2	51	add	blåste	blåsa	A2	blow
+A2	51	add	fotboll	fotboll	A2	football
+A2	52	drop	idé	idé	A1	idea
+A2	52	drop	nöjd	nöjd	A1	pleased, satisfied
+A2	52	add	karta	karta	A2	map
+A2	52	add	gömde	gömma	A2	hide
+A2	52	add	lakrits	lakrits	A2	liquorice
+A2	53	drop	försiktiga	försiktig	B1	careful, cautious
+A2	53	drop	bestämt	bestämma	A1	decide
+A2	53	add	tyst	tyst	A2	quiet
+A2	53	add	lagat	laga	A2	cook; repair
+A2	53	add	bordet	bord	A2	table
+A2	54	drop	initiativet	initiativ	A1	initiative
+A2	54	drop	tradition	tradition	A1	tradition
+A2	54	add	gården	gård	A2	farm; yard
+A2	54	add	hummus	hummus	A2	hummus
+A2	54	add	lägenheter	lägenhet	A2	flat, apartment
+A2	54	add	lekte	leka	A2	play
+A2	55	drop	körkort	körkort	B2	licence (moped/driving)
+A2	55	drop	bråttom	bråttom	C1	in a hurry (ha bråttom)
+A2	55	add	moped	moped	A2	moped
+A2	55	add	laga	laga	A2	cook; repair
+A2	56	drop	val	val	A1	election
+A2	56	drop	stort	stor	A1	big
+A2	56	drop	tradition	tradition	A1	tradition
+A2	56	add	lugnt	lugn	A2	calm, quiet
+A2	56	add	gråter	gråta	A2	cry, weep
+A2	56	add	mormor	mormor	B1	grandmother (mother's mother)
+A2	56	add	kö	kö	B1	queue
+A2	57	drop	halt	halt	B2	slippery
+A2	57	drop	ambulans	ambulans	C1	ambulance
+A2	57	add	sjukhuset	sjukhus	A2	hospital
+A2	58	drop	hyresvärden	hyresvärd	C1	landlord
+A2	58	drop	sallad	sallad	C1	salad
+A2	58	drop	gå sönder	gå sönder	A2	break (down)
+A2	58	drop	akuta	akut	B1	urgent, emergency
+A2	58	drop	ärenden	ärende	A1	matter, errand
+A2	58	add	gården	gård	A2	farm; yard
+A2	58	add	grannarna	granne	A2	neighbour
+A2	58	add	öl	öl	A2	beer
+A2	58	add	kött	kött	A2	meat, flesh
+A2	58	add	fisk	fisk	A2	fish
+A2	59	drop	rytmen	rytm	C1	rhythm
+A2	59	drop	lök	lök	C1	onion
+A2	59	drop	kock	kock	C1	cook, chef
+A2	59	add	restaurang	restaurang	A2	restaurant
+A2	59	add	skrek	skrika	A2	scream, shout
+A2	59	add	Köket	kök	A2	kitchen
+A2	59	add	fisk	fisk	A2	fish
+A2	60	drop	England	England	A1	England
+A2	60	drop	rättade	rätta	A1	correct
+A2	60	add	framför	framföra	A2	present, give
+A2	60	add	väggen	vägg	A2	wall
+A2	60	add	telefon	telefon	A2	phone
+A2	60	add	hälften	hälft	A2	half
+A2	61	drop	upptäckter	upptäckt	A1	discovery
+A2	61	drop	sommar	sommar	A1	summer
+A2	61	drop	brytning	brytning	C1	accent (foreign)
+A2	61	add	sjöar	sjö	A2	lake
+A2	61	add	krokodiler	krokodil	A2	crocodile
+A2	61	add	vintern	vinter	A2	winter
+A2	61	add	snö	snö	A2	snow
+A2	62	drop	svenskar	svensk	A1	Swede
+A2	62	drop	förvirrad	förvirrad	B1	confused
+A2	62	add	smal	smal	A2	thin, narrow
+A2	62	add	närheten	närhet	A2	neighbourhood, vicinity
+A2	62	add	kamera	kamera	A2	camera
+A2	63	drop	nyttigt	nyttig	B1	healthy
+A2	63	drop	soppa	soppa	C1	soup
+A2	63	drop	variation	variation	B1	variety
+A2	63	drop	recept	recept	B1	recipe
+A2	63	add	kollega	kollega	A2	colleague
+A2	63	add	broccoli	broccoli	A2	broccoli
+A2	63	add	laga	laga	A2	cook; repair
+A2	63	add	lunch	lunch	A2	lunch
+A2	63	add	telefon	telefon	A2	phone
+A2	64	drop	fjällen	fjäll	C1	mountain (in Scandinavia)
+A2	64	drop	värt	värd	A1	worth
+A2	64	drop	byar	by	A1	village
+A2	64	add	västkusten	västkusten	A2	the west coast
+A2	64	add	kilometer	kilometer	A2	kilometre
+A2	64	add	hotell	hotell	A2	hotel
+A2	64	add	smalare	smal	A2	thin, narrow
+A2	65	drop	frusit	frysa	B1	freeze
+A2	65	drop	isen	is	A1	ice
+A2	65	drop	tunn	tunn	B1	thin
+A2	65	drop	räddade	rädda	A1	save, rescue
+A2	65	add	Sjön	sjö	A2	lake
+A2	65	add	stenarna	sten	A2	stone
+A2	65	add	glas	glas	A2	glass
+A2	65	add	Oliver	oliv	A2	olive
+A2	65	add	skridskor	skridskor	A2	(ice) skates
+A2	66	drop	kommentera	kommentera	A1	comment
+A2	66	drop	notiser	notis	B2	notification
+A2	66	drop	dagen	dag	A1	day
+A2	66	add	lunch	lunch	A2	lunch
+A2	66	add	ordentligt	ordentligt	A2	properly
+A2	66	add	fest	fest	A2	party
+A2	66	add	hår	hår	A2	hair
+A2	67	drop	trasig	trasig	B2	broken
+A2	67	drop	gammaldags	gammaldags	C1	old-fashioned
+A2	67	drop	pratet	prat	B2	chat, talk
+A2	67	add	kaffe	kaffe	A2	coffee
+A2	67	add	Maskinen	maskin	A2	machine
+A2	67	add	köket	kök	A2	kitchen
+A2	67	add	kontoret	kontor	A2	office
+A2	68	drop	äldreboendet	äldreboende	A1	care home
+A2	68	drop	meningen	mening	A1	sentence
+A2	68	drop	två	två	A1	two
+A2	68	add	sjöng	sjunga	A2	sing
+A2	68	add	Tomtarnas	tomte	A2	Santa; elf; gnome
+A2	68	add	förskolan	förskola	A2	preschool
+A2	68	add	sånger	sång	A2	song
+A2	69	drop	sprickan	spricka	B2	crack
+A2	69	drop	snickare	snickare	C1	carpenter
+A2	69	add	laga	laga	A2	cook; repair
+A2	69	add	jul	jul	A2	Christmas
+A2	69	add	torget	torg	A2	square
+A2	70	drop	varm choklad	varm choklad	A2	hot chocolate
+A2	70	drop	schema	schema	B2	schedule, rota
+A2	70	add	spadar	spade	A2	spade
+A2	70	add	klagade	klaga	A2	complain
+A2	70	add	överallt	överallt	A2	everywhere
+A2	71	drop	arkiv	arkiv	B1	archive
+A2	71	drop	finaste	fin	A1	finest, nicest
+A2	71	drop	letar	leta	A1	look, search
+A2	71	add	fönstren	fönster	A2	window
+A2	71	add	dammsög	dammsuga	A2	vacuum, hoover
+A2	71	add	sängarna	säng	A2	bed
+A2	71	add	mörkt	mörk	A2	dark
+A2	72	drop	farlig	farlig	A1	dangerous
+A2	72	drop	högsta	hög	A1	highest
+A2	72	add	prov	prov	A2	test, exam
+A2	72	add	hatade	hata	A2	loathe, detest
+A2	72	add	svenskprov	svenskprov	A2	Swedish test
+A2	73	drop	Får jag lov	Får jag lov	A2	May I have this dance?
+A2	73	drop	övat	öva	A1	practise
+A2	73	drop	trampat	trampa	B1	step, tread
+A2	73	add	dansat	dansa	A2	dance
+A2	73	add	fest	fest	A2	party
+A2	73	add	grät	gråta	A2	cry, weep
+A2	73	add	gäster	gäst	A2	guest
+A2	74	drop	instruktion	instruktion	B1	instructions
+A2	74	drop	mysigaste	mysig	B1	cosiest
+A2	74	add	regnet	regn	A2	rain
+A2	74	add	prova	prova	A2	try out, test
+A2	74	add	sjö	sjö	A2	lake
+A2	75	drop	tränare	tränare	B1	coach, trainer
+A2	75	drop	turnering	turnering	B1	tournament
+A2	75	add	hörnet	hörn	A2	corner
+A2	75	add	Bollen	boll	A2	ball
+A2	75	add	pingisbord	pingisbord	A2	ping-pong table
+A2	76	drop	lott	lott	C1	lottery ticket
+A2	76	drop	vunnit	vinna	A1	win
+A2	76	drop	nästa	nästa	A1	next
+A2	76	drop	miljon	miljon	A1	million
+A2	76	drop	dragningen	dragning	C1	(lottery) draw
+A2	76	add	skratta	skratta	A2	laugh
+A2	76	add	datumet	datum	A2	date
+A2	76	add	tyst	tyst	A2	quiet
+A2	76	add	drömma	drömma	A2	dream
+A2	76	add	framför	framföra	A2	present, give
+A2	76	add	andas	anda	A2	spirit, atmosphere; breath
+A2	77	drop	stolthet	stolthet	B1	pride
+A2	77	drop	försiktig	försiktig	B1	careful
+A2	77	add	säng	säng	A2	bed
+A2	77	add	skratta	skratta	A2	laugh
+A2	77	add	lagade	laga	A2	cook; repair
+A2	78	add	log	le	A2	smile
+A2	79	drop	hosta	hosta	C1	cough
+A2	79	drop	presentation	presentation	B1	presentation
+A2	79	add	förskolan	förskola	A2	preschool
+A2	79	add	rinnande	rinna	A2	flow, run
+A2	79	add	frisk	frisk	A2	healthy
+A2	80	drop	kappan	kappa	C1	(woman's) coat
+A2	80	drop	trevligt	trevlig	A1	nice, pleasant
+A2	80	drop	finare	fin	A1	nicer, finer
+A2	80	add	butiken	butik	A2	shop
+A2	80	add	kaffe	kaffe	A2	coffee
+A2	80	add	tyger	tyg	A2	fabric, cloth
+A2	81	drop	teater	teater	B1	theatre (spela teater = put on a play)
+A2	81	drop	roll	roll	A1	part, role
+A2	81	drop	applåderade	applådera	C1	applaud
+A2	81	drop	orättvist	orättvis	B1	unfair
+A2	81	add	replik	replik	A2	line (in a film or play)
+A2	81	add	scenen	scen	A2	scene
+A2	81	add	armarna	arm	A2	arm
+A2	81	add	trädet	träd	A2	tree
+A2	81	add	hemlighet	hemlighet	A2	secret
+A2	82	drop	sant	sann	A1	true
+A2	82	drop	takt	takt	A1	rhythm, time (i takt = in time)
+A2	82	add	hyrt	hyra	A2	rent
+A2	82	add	sjöar	sjö	A2	lake
+A2	82	add	skrattade	skratta	A2	laugh
+A2	83	drop	bryggan	brygga	B2	jetty, pier
+A2	83	drop	nog	nog	A1	enough
+A2	83	drop	boende	boende	A1	care home, residence
+A2	83	add	fisk	fisk	A2	fish
+A2	83	add	sjön	sjö	A2	lake
+A2	83	add	nycklarna	nyckel	A2	key
+A2	83	add	hälsade	hälsa	A2	say hello, greet; health
+A2	84	drop	besviken	besviken	B1	disappointed
+A2	84	drop	känner igen	känna igen	A2	recognise
+A2	84	drop	stallet	stall	B1	stable
+A2	84	add	Gubben	gubbe	A2	old man
+A2	84	add	ponny	ponny	A2	pony
+A2	84	add	ridläraren	ridlärare	A2	riding teacher
+A2	84	add	rädd	rädd	A2	afraid, scared
+A2	85	drop	ingenjör	ingenjör	B2	engineer
+A2	85	drop	intervju	intervju	A1	interview
+A2	85	drop	fritiden	fritid	B1	free time, spare time
+A2	85	drop	entusiastisk	entusiastisk	C1	enthusiastic
+A2	85	add	dansar	dansa	A2	dance
+A2	85	add	samba	samba	A2	samba
+A2	85	add	förberedde	förbereda	A2	prepare
+A2	85	add	lugnare	lugn	A2	calm, quiet
+A2	85	add	ana	ana	A2	sense, suspect
+A2	86	drop	bebis	bebis	C1	baby
+A2	86	drop	jättebra	jättebra	B1	really good
+A2	86	add	somnade	somna	A2	fall asleep, drop off
+A2	86	add	skrattade	skratta	A2	laugh
+A2	86	add	tysta	tyst	A2	quiet
+A2	87	drop	kärl	kärl	C1	bin, container
+A2	87	drop	systemet	system	A1	system
+A2	87	add	glas	glas	A2	glass
+A2	87	add	papper	papper	A2	paper
+A2	87	add	mjölkpaketet	mjölkpaket	A2	milk carton
+A2	88	drop	blyg	blyg	A1	shy
+A2	88	drop	försvinna	försvinna	A1	disappear
+A2	88	drop	gullig	gullig	A1	sweet, cute
+A2	88	drop	prata	prata	A1	talk
+A2	88	add	skrattade	skratta	A2	laugh
+A2	88	add	kär	kär	A2	in love
+A2	88	add	hår	hår	A2	hair
+A2	88	add	papper	papper	A2	paper
+A2	88	add	lunchen	lunch	A2	lunch
+A2	89	drop	storm	storm	B1	storm
+A2	89	drop	norrskenet	norrsken	A1	northern lights
+A2	89	drop	boken	bok	A1	book
+A2	89	add	kängor	känga	A2	boot
+A2	89	add	sängar	säng	A2	bed
+A2	89	add	bord	bord	A2	table
+A2	90	drop	sträng	sträng	B1	strict
+A2	90	drop	avslappnad	avslappnad	C1	relaxed
+A2	90	drop	minne	minne	A1	memory
+A2	90	drop	kören	kör	A1	choir
+A2	90	add	sjunga	sjunga	A2	sing
+A2	90	add	log	le	A2	smile
+A2	90	add	tysta	tyst	A2	quiet
+A2	90	add	sånger	sång	A2	song
+A2	90	add	Isbjörnen	isbjörn	A2	polar bear
+A2	91	drop	källaren	källare	B2	basement, cellar
+A2	91	drop	bra	bra	A1	good
+A2	91	drop	musiken	musik	A1	music
+A2	91	drop	nålen	nål	C1	needle
+A2	91	add	cykel	cykel	A2	bicycle, cycle
+A2	91	add	tyst	tyst	A2	quiet
+A2	91	add	meddelanden	meddelande	A2	message
+A2	91	add	kassan	kassa	A2	checkout, till
+A2	91	add	lugn	lugn	A2	calm, quiet
+A2	92	drop	tradition	tradition	A1	tradition
+A2	92	add	Trädet	träd	A2	tree
+A2	92	add	äppelmos	äppelmos	A2	apple sauce
+A2	93	drop	grav	grav	B1	grave
+A2	93	drop	vackraste	vacker	A1	most beautiful
+A2	93	add	blommor	blomma	A2	flower
+A2	93	add	bröd	bröd	A2	bread
+A2	93	add	hinken	hink	A2	bucket
+A2	94	drop	hem	hem	A1	home
+A2	94	drop	adopterad	adoptera	B2	adopt
+A2	94	drop	personal	personal	A1	staff
+A2	94	drop	katt	katt	A1	cat
+A2	94	add	Grannarna	granne	A2	neighbour
+A2	94	add	lägenhet	lägenhet	A2	flat, apartment
+A2	94	add	rädd	rädd	A2	afraid, scared
+A2	94	add	ägare	ägare	A2	owner
+A2	95	drop	framsteg	framsteg	B2	progress
+A2	95	drop	uppvisning	uppvisning	C1	show, display
+A2	95	add	dansat	dansa	A2	dance
+A2	95	add	kursen	kurs	A2	course
+A2	95	add	salsa	salsa	A2	salsa
+A2	96	drop	sett	se	A1	see
+A2	96	drop	aldrig	aldrig	A1	never
+A2	96	add	taxichaufför	taxichaufför	A2	taxi driver
+A2	96	add	arg	arg	A2	angry
+A2	96	add	frukosten	frukost	A2	breakfast
+A2	97	drop	kommunen	kommun	A1	municipality, local council
+A2	97	drop	riktig	riktig	A1	real, proper
+A2	97	drop	skräp	skräp	B2	rubbish, junk
+A2	97	add	restaurang	restaurang	A2	restaurant
+A2	97	add	slängde	slänga	A2	throw away
+A2	97	add	populär	populär	A2	popular
+A2	98	drop	flytta tillbaka	flytta tillbaka	A2	move back
+A2	98	drop	främlingar	främling	B2	stranger
+A2	98	drop	hem	hem	A1	home
+A2	98	add	förskola	förskola	A2	preschool
+A2	98	add	Grannar	granne	A2	neighbour
+A2	98	add	värme	värme	A2	heat, warmth
+A2	98	add	Festen	fest	A2	party
+A2	99	drop	svenska	svenska	A1	Swedish (language)
+A2	99	drop	hjälpa	hjälpa	A1	help
+A2	99	drop	fel	fel	A1	mistakes, wrong
+A2	99	drop	märks	märkas	A1	be noticeable, show
+A2	99	drop	tur	tur	A1	turn
+A2	99	drop	andetag	andetag	C1	breath
+A2	99	add	kassörska	kassörska	A2	cashier (woman)
+A2	99	add	affär	affär	A2	shop
+A2	99	add	kaffe	kaffe	A2	coffee
+A2	99	add	beställde	beställa	A2	order
+A2	99	add	log	le	A2	smile
+A2	99	add	överallt	överallt	A2	everywhere
+A2	99	add	biblioteket	bibliotek	A2	library
+A2	100	drop	läxor	läxa	B2	homework
+A2	100	drop	eleverna	elev	A1	student, pupil
+A2	100	drop	går	gå	A1	go; work, be possible (det går = it can be done)
+A2	100	drop	termin	termin	B2	term, semester
+A2	100	add	fönstret	fönster	A2	window
+A2	100	add	leende	le	A2	smile
+A2	100	add	tyst	tyst	A2	quiet
+A2	100	add	vänligt	vänlig	A2	friendly, kind
+A2	100	add	skakade	skaka	A2	shake
+B1	1	drop	mardröm	mardröm	B2	nightmare
+B1	1	drop	känslig	känslig	A2	sensitive
+B1	1	drop	initiativet	initiativ	A1	initiative
+B1	1	drop	kunder	kund	A1	customer, client
+B1	1	drop	sakna	sakna	A1	miss
+B1	1	add	tunn	tunn	B1	thin
+B1	1	add	soffan	soffa	B1	sofa
+B1	1	add	hemifrån	hemifrån	B2	from home
+B1	1	add	trängsel	trängsel	B2	crowding, crush
+B1	1	add	spårvagnen	spårvagn	B2	tram
+B1	2	drop	nervös	nervös	B2	nervous
+B1	2	drop	start	start	A2	start
+B1	2	drop	värsta	värst	A1	worst
+B1	2	drop	lösa	lös	A1	loose
+B1	2	drop	med flit	med flit	B1	on purpose
+B1	2	add	Förlåt	förlåta	B1	forgive
+B1	2	add	dejtingapp	dejtingapp	B1	dating app
+B1	2	add	snubblade	snubbla	B1	trip, stumble
+B1	2	add	ramla	ramla	B1	fall (over)
+B1	2	add	brunt	brun	B1	brown
+B1	3	drop	sälja	sälja	A1	sell
+B1	3	drop	främling	främling	B2	stranger, outsider
+B1	3	drop	hemma	hemma	A1	(like) home
+B1	3	add	segla	segla	B1	sail
+B1	3	add	makrill	makrill	B1	mackerel
+B1	3	add	tonåringar	tonåring	B1	teenager
+B1	4	drop	tydligt	tydlig	A1	clearly, clear
+B1	4	drop	högt	hög	A1	loud(ly)
+B1	4	drop	fånge	fånge	A2	prisoner
+B1	4	add	lapp	lapp	B1	note, label
+B1	4	add	toaletten	toalett	B1	WC, toilet
+B1	4	add	trappa	trappa	B1	staircase, flight of stairs
+B1	5	drop	speciell	speciell	A1	special
+B1	5	drop	nöjt	nöjd	A1	contentedly, contented
+B1	5	drop	recension	recension	A2	review
+B1	5	drop	avslöjade	avslöja	A2	give away, reveal
+B1	5	add	soffan	soffa	B1	sofa
+B1	5	add	lappar	lapp	B1	note, label
+B1	5	add	profil	profil	B1	profile
+B1	5	add	tjänare	tjänare	B1	servant
+B1	6	drop	deprimerad	deprimerad	C1	depressed, down
+B1	6	drop	rolig	rolig	A1	funny, fun
+B1	6	drop	festa	festa	C1	party
+B1	6	add	skämdes	skämmas	B1	be ashamed, be embarrassed
+B1	6	add	tågkort	tågkort	B1	rail card
+B1	6	add	månen	mån	B1	extent (i viss mån = to some extent)
+B1	7	drop	värde	värde	A1	worth, value
+B1	7	drop	gränser	gräns	A1	limit, boundary
+B1	7	add	meningslöst	meningslös	B1	pointless
+B1	7	add	halvtimme	halvtimme	B1	half-hour, half an hour
+B1	8	drop	spännande	spännande	A1	exciting, interesting
+B1	8	drop	perfekt	perfekt	A2	perfect
+B1	8	drop	smaka av	smaka av	B1	taste (to check seasoning)
+B1	8	drop	förhandla	förhandla	B2	negotiate
+B1	8	drop	investeringen	investering	A2	investment
+B1	8	add	recept	recept	B1	recipe
+B1	8	add	fänkål	fänkål	B1	fennel
+B1	8	add	pasta	pasta	B1	pasta
+B1	8	add	färsk	färsk	B1	fresh, new
+B1	8	add	häfte	häfte	B1	booklet, exercise book
+B1	9	drop	förslag	förslag	A1	proposal
+B1	9	drop	protestera	protestera	A2	protest
+B1	9	drop	förening	förening	A1	association
+B1	9	drop	varandra	varandra	A1	each other
+B1	9	drop	synpunkter	synpunkt	A2	view, comment
+B1	9	drop	beslutat	besluta	A1	decide
+B1	9	add	Hundägarna	hundägare	B1	dog owner
+B1	9	add	lapp	lapp	B1	note, label
+B1	9	add	ritade	rita	B1	draw, design
+B1	9	add	teckningar	teckning	B1	drawing
+B1	9	add	lokaltidningen	lokaltidning	B1	local newspaper
+B1	9	add	cykla	cykla	B1	cycle, ride a bike
+B1	10	drop	utmaning	utmaning	B2	challenge
+B1	10	drop	notiser	notis	B2	notification
+B1	10	drop	någonting	någonting	A1	anything, something
+B1	10	drop	väckarklocka	väckarklocka	A1	alarm clock
+B1	10	drop	erkänna	erkänna	A1	admit
+B1	10	drop	stirrade	stirra	B2	stare
+B1	10	add	mobil	mobil	B1	mobile phone
+B1	10	add	skämdes	skämmas	B1	be ashamed, be embarrassed
+B1	10	add	låda	låda	B1	box
+B1	10	add	fickan	ficka	B1	pocket
+B1	10	add	rasten	rast	B1	break
+B1	10	add	fantasyroman	fantasyroman	B1	fantasy novel
+B1	11	drop	beslutet	beslut	A1	decision
+B1	11	drop	snickare	snickare	C1	carpenter
+B1	11	drop	förklara	förklara	A1	explain
+B1	11	drop	verkstad	verkstad	B2	workshop
+B1	11	drop	stoltare	stolt	A2	prouder
+B1	11	drop	studie- och yrkesvägledare	studie- och yrkesvägledare	B1	careers adviser
+B1	11	add	slöjdlärare	slöjdlärare	B1	woodwork teacher
+B1	11	add	bokhylla	bokhylla	B2	bookshelf
+B1	11	add	skrivbord	skrivbord	B2	desk
+B1	11	add	examina	examen	B2	degree, examination
+B1	11	add	naturvetenskapsprogrammet	naturvetenskapsprogram	B2	natural science programme (school)
+B1	11	add	läkarprogrammet	läkarprogram	B2	medical programme
+B1	12	drop	uttråkad	uttråkad	C1	bored
+B1	12	drop	gladaste	glad	A1	happiest
+B1	12	drop	bästa	bäst	A1	the best (things)
+B1	12	drop	öste	ösa	A1	pour
+B1	12	add	bröllop	bröllop	B1	wedding
+B1	12	add	fotograferat	fotografera	B1	photograph, take pictures
+B1	12	add	kramarna	kram	B1	hug
+B1	12	add	regna	regna	B1	rain
+B1	13	drop	konstigt	konstig	A1	strange, awkward
+B1	13	drop	ensamma	ensam	A1	alone, lonely
+B1	13	drop	frivillig	frivillig	A2	volunteer
+B1	13	drop	medlidande	medlidande	C1	pity, sympathy
+B1	13	drop	skilt sig	skilja sig	B1	divorce
+B1	13	add	godis	godis	B1	sweets, candy
+B1	13	add	låtsades	låtsas	B1	pretend
+B1	13	add	grått	grå	B1	grey
+B1	13	add	soffan	soffa	B1	sofa
+B1	13	add	skylt	skylt	B1	sign
+B1	13	add	pluggade	plugga	B1	study (informal)
+B1	13	add	granen	gran	B1	spruce, Christmas tree
+B1	14	drop	revisor	revisor	C1	accountant, auditor
+B1	14	drop	generade	generad	A2	embarrassed
+B1	14	drop	själv	själv	A1	oneself
+B1	14	add	örn	örn	B1	eagle
+B1	14	add	grått	grå	B1	grey
+B1	14	add	vilt	vild	B1	wild
+B1	15	drop	tråkig	tråkig	A2	boring
+B1	15	drop	rörd	rörd	A1	moved, touched
+B1	15	drop	val	val	A1	choice
+B1	15	drop	älskade	älska	A1	love
+B1	15	drop	modig	modig	B2	brave
+B1	15	add	mormor	mormor	B1	grandmother (mother's mother)
+B1	15	add	tavla	tavla	B1	painting, picture
+B1	15	add	kyrkokören	kyrkokör	B1	church choir
+B1	15	add	städa	städa	B1	clean, tidy up
+B1	15	add	byrålåda	byrålåda	B1	drawer (of a chest of drawers)
+B1	16	drop	romantiska	romantisk	B2	romantic
+B1	16	drop	filter	filter	C1	filter
+B1	16	drop	misstag	misstag	A2	mistake
+B1	16	drop	vänjer	vänja sig	A1	get used to
+B1	16	drop	buller	buller	C1	noise
+B1	16	add	luktade	lukta	B1	smell
+B1	16	add	odla	odla	B1	grow (plants), cultivate
+B1	16	add	brunt	brun	B1	brown
+B1	16	add	frös	frysa	B1	freeze
+B1	16	add	smälte	smälta	B1	melt, smelt
+B1	17	drop	gemenskapen	gemenskap	A1	community, fellowship
+B1	17	drop	mållinjen	mållinje	A2	finish line
+B1	17	drop	tillbaka	tillbaka	A1	back
+B1	17	add	energisk	energisk	B1	energetic
+B1	17	add	tempo	tempo	B1	pace
+B1	17	add	uppförsbacke	uppförsbacke	B1	uphill slope
+B1	17	add	skylt	skylt	B1	sign
+B1	18	drop	stela	stel	C1	stiff, awkward
+B1	18	drop	fantastiskt	fantastisk	A1	fantastic
+B1	18	drop	mig	mig	A1	me
+B1	18	drop	schackets	schack	C1	chess
+B1	18	drop	reserverad	reserverad	C1	reserved
+B1	18	add	nigeriansk	nigeriansk	B1	Nigerian
+B1	18	add	städade	städa	B1	clean, tidy up
+B1	18	add	luktade	lukta	B1	smell
+B1	18	add	recept	recept	B1	recipe
+B1	18	add	långsamt	långsamt	B1	slowly
+B1	19	drop	fokuserad	fokuserad	A2	focused
+B1	19	drop	roligt	rolig	A1	fun
+B1	19	drop	påminnas	påminna	A2	remind (påminnas = be reminded)
+B1	19	drop	undvika	undvika	B2	avoid
+B1	19	add	långsam	långsam	B1	slow
+B1	19	add	tränaren	tränare	B1	coach, trainer
+B1	19	add	Förlåt	förlåta	B1	forgive
+B1	20	drop	juridik	juridik	B2	law
+B1	20	drop	fattas	fattas	A1	be missing, be short
+B1	20	drop	skulden	skuld	A2	debt
+B1	20	add	Biljetterna	biljett	B1	ticket
+B1	20	add	skärmen	skärm	B1	screen
+B1	20	add	plånbok	plånbok	B1	wallet
+B1	20	add	sovvagn	sovvagn	B1	sleeping car
+B1	21	drop	anstränga	anstränga sig	B1	make an effort
+B1	21	drop	känslan	känsla	A1	feeling
+B1	21	add	pasta	pasta	B1	pasta
+B1	21	add	recept	recept	B1	recipe
+B1	22	drop	sagt upp mig	säga upp sig	B1	resign, quit
+B1	22	drop	tomhet	tomhet	C1	emptiness
+B1	22	drop	kompetens	kompetens	A2	competence, skills
+B1	22	drop	sent	sent	A1	late
+B1	22	drop	uppgifter	uppgift	A1	task, duty
+B1	22	add	upptagen	upptagen	B1	busy
+B1	22	add	jättebra	jättebra	B1	really good
+B1	22	add	sms	sms	B1	text message
+B1	22	add	mittemellan	mittemellan	B1	in the middle, halfway
+B1	23	drop	valp	valp	B2	puppy
+B1	23	drop	trött	trött	A1	tired
+B1	23	drop	schema	schema	B2	schedule, rota
+B1	23	drop	kvällarna	kväll	A1	evening
+B1	23	drop	tjatat	tjata	B2	nag, go on about
+B1	23	drop	gav med sig	ge med sig	B1	give in
+B1	23	add	bet	bita	B1	bite
+B1	23	add	städade	städa	B1	clean, tidy up
+B1	23	add	hallen	hall	B1	hall
+B1	23	add	retriever	retriever	B1	retriever (dog)
+B1	23	add	döpte	döpa	B1	baptise
+B1	23	add	magiska	magisk	B1	magic, magical
+B1	24	drop	snitt	snitt	A2	cut
+B1	24	drop	problem	problem	A1	problem
+B1	24	drop	tack	tack	A1	thanks
+B1	24	add	kniven	kniv	B1	knife
+B1	24	add	gled	glida	B1	slide, slip
+B1	24	add	pekfingret	pekfinger	B1	index finger
+B1	25	drop	uttal	uttal	C1	pronunciation
+B1	25	drop	grammatiken	grammatik	C1	grammar
+B1	25	drop	svar	svar	A1	answer, reply
+B1	25	add	lektionen	lektion	B1	lesson, class
+B1	25	add	fruktansvärt	fruktansvärd	B1	terrible
+B1	25	add	elakt	elak	B1	mean, nasty
+B1	25	add	långsam	långsam	B1	slow
+B1	26	drop	plåga	plåga	B2	torment
+B1	26	drop	förlåtelse	förlåtelse	B2	forgiveness
+B1	26	drop	lättnad	lättnad	B2	relief
+B1	26	drop	föreställt	föreställa sig	B1	imagine
+B1	26	add	elak	elak	B1	mean, nasty
+B1	26	add	Förlåt	förlåta	B1	forgive
+B1	26	add	arkitekt	arkitekt	B1	architect
+B1	26	add	toalett	toalett	B1	WC, toilet
+B1	27	drop	vänligt	vänlig	A2	friendly, kind
+B1	27	drop	entusiasm	entusiasm	B2	enthusiasm
+B1	27	drop	lättnad	lättnad	B2	relief
+B1	27	drop	redovisa	redovisa	A2	present (at school)
+B1	27	drop	misslyckas	misslyckas	A2	fail
+B1	27	add	presentation	presentation	B1	presentation
+B1	27	add	manus	manus	B1	manuscript
+B1	27	add	designat	designa	B1	design
+B1	27	add	livrädd	livrädd	B1	terrified
+B1	27	add	sambo	sambo	B1	cohabiting partner
+B1	27	add	andades	andas	B1	breathe
+B1	28	drop	reserv	reserv	C1	reserve, backup
+B1	28	drop	tillsammans	tillsammans	A1	together
+B1	28	drop	spänt	spänd	B2	tense
+B1	28	drop	obekvämt	obekväm	B2	uncomfortable, awkward
+B1	28	drop	anklagade	anklaga	A2	accuse
+B1	28	add	mormor	mormor	B1	grandmother (mother's mother)
+B1	28	add	coolt	cool	B1	cool
+B1	28	add	julklapp	julklapp	B1	Christmas present
+B1	28	add	soffan	soffa	B1	sofa
+B1	28	add	presenter	present	B1	present
+B1	28	add	ritade	rita	B1	draw, design
+B1	29	drop	bjuder	bjuda	A1	treat, pay for (others)
+B1	29	drop	sedel	sedel	B2	banknote
+B1	29	drop	kontanter	kontanter	C1	cash
+B1	29	add	plånboken	plånbok	B1	wallet
+B1	29	add	taxi	taxi	B1	taxi
+B1	29	add	Förlåt	förlåta	B1	forgive
+B1	30	drop	semester	semester	A2	holiday
+B1	30	drop	bestämde	bestämma	A1	decide
+B1	30	add	sextonåriga	sextonårig	B1	sixteen-year-old
+B1	30	add	turister	turist	B1	tourist
+B1	31	drop	sponsra	sponsra	C1	sponsor
+B1	31	drop	spelade in	spela in	B1	record
+B1	31	drop	avsnitt	avsnitt	A2	episode
+B1	31	add	fiske	fiske	B1	fishing
+B1	31	add	öring	öring	B1	trout
+B1	31	add	frys	frysa	B1	freeze
+B1	31	add	gäddfiske	gäddfiske	B1	pike fishing
+B1	32	drop	stökigaste	stökig	C1	most unruly, rowdiest
+B1	32	drop	desperat	desperat	B2	desperate
+B1	32	drop	budskapet	budskap	A1	message
+B1	32	drop	sedda	se	A1	see (bli sedd = be seen, noticed)
+B1	32	add	halvår	halvår	B1	half a year, six months
+B1	32	add	pluggade	plugga	B1	study (informal)
+B1	32	add	mellanstadieklasser	mellanstadieklass	B1	middle-school class
+B1	32	add	gymnasieklasser	gymnasieklass	B1	upper-secondary class
+B1	33	drop	tyst	tyst	A2	quiet, silent
+B1	33	drop	längre	längre	A1	any more, any longer
+B1	33	drop	övar	öva	A1	practise
+B1	33	add	plugga	plugga	B1	study (informal)
+B1	33	add	packa	packa	B1	pack
+B1	33	add	bråk	bråk	B1	row, trouble
+B1	33	add	skratt	skratt	B1	laugh, laughter
+B1	34	drop	utsikten	utsikt	A2	view
+B1	34	drop	fälla	fälla	A2	fell, cut down
+B1	34	drop	aska	aska	B2	ashes
+B1	34	add	änka	änka	B1	widow
+B1	34	add	mormor	mormor	B1	grandmother (mother's mother)
+B1	34	add	annanstans	annanstans	B1	elsewhere
+B1	35	drop	stoppet	stopp	A2	stop
+B1	35	drop	räckvidd	räckvidd	C1	range
+B1	35	add	älv	älv	B1	river
+B1	35	add	långsamt	långsamt	B1	slowly
+B1	36	drop	gäddan	gädda	A1	pike
+B1	36	drop	himlade	himla med ögonen	B1	roll one's eyes
+B1	36	drop	vik	vik	A1	bay, cove
+B1	36	add	abborrar	abborre	B1	perch
+B1	36	add	fisket	fiske	B1	fishing
+B1	36	add	instruktioner	instruktion	B1	instruction(s)
+B1	36	add	simmade	simma	B1	swim
+B1	37	drop	hjälp	hjälp	A1	help
+B1	37	drop	förvånat	förvånad	A2	surprised(ly)
+B1	37	drop	välkommen	välkommen	A2	welcome
+B1	37	add	mormor	mormor	B1	grandmother (mother's mother)
+B1	37	add	recept	recept	B1	recipe
+B1	37	add	glutenfritt	glutenfri	B1	gluten-free
+B1	38	drop	hastigt	hastig	C1	hastily, quick
+B1	38	add	stationen	station	B1	station
+B1	38	add	grått	grå	B1	grey
+B1	39	drop	frisör	frisör	C1	hairdresser
+B1	39	drop	kund	kund	A1	customer
+B1	39	drop	hjälpte	hjälpa	A1	help
+B1	39	drop	sorger	sorg	A2	sorrow, grief
+B1	39	drop	mottagning	mottagning	C1	clinic, practice
+B1	39	add	klipper	klippa	B1	cut
+B1	39	add	grå	grå	B1	grey
+B1	39	add	tröja	tröja	B1	jumper, sweater
+B1	39	add	axlar	axel	B1	shoulder
+B1	39	add	kopp	kopp	B1	cup
+B1	40	drop	skärgården	skärgård	B2	archipelago
+B1	40	drop	nät	nät	A1	(fishing) net
+B1	40	drop	bästa	bäst	A1	best
+B1	40	add	seglade	segla	B1	sail
+B1	40	add	mormor	mormor	B1	grandmother (mother's mother)
+B1	40	add	sur	sur	B1	grumpy; sour
+B1	40	add	brunbränd	brunbränd	B1	suntanned
+B1	41	drop	bro	bro	A2	bridge
+B1	41	drop	slöseri	slöseri	C1	waste
+B1	41	drop	utforskade	utforska	B2	explore
+B1	41	drop	belastning	belastning	B2	load
+B1	41	add	skärm	skärm	B1	screen
+B1	41	add	farmor	farmor	B1	grandmother
+B1	41	add	bågar	båge	B1	bow (for arrows); arch
+B1	41	add	stuga	stuga	B1	cottage, cabin
+B1	42	drop	midsommar	midsommar	B2	Midsummer
+B1	42	drop	principen	princip	A1	principle
+B1	42	drop	genialt	genial	C1	brilliant
+B1	42	drop	spelar ingen roll	spelar ingen roll	B1	doesn't matter
+B1	42	drop	förnya	förnya	B2	renew, update
+B1	42	drop	tog ställning	ta ställning	C1	take sides, take a stand
+B1	42	drop	röror	röra	A1	(mixed) spread, salad
+B1	42	add	sill-tapas	sill-tapas	B1	herring tapas
+B1	42	add	varannat	varannat	B1	every other (ett-words)
+B1	42	add	Tonåringarna	tonåring	B1	teenager
+B1	42	add	chockad	chockad	B1	shocked
+B1	42	add	bråket	bråk	B1	row, trouble
+B1	43	drop	mysterium	mysterium	C1	mystery
+B1	43	add	skärm	skärm	B1	screen
+B1	43	add	lamporna	lampa	B1	lamp
+B1	44	drop	veterinär	veterinär	C1	vet
+B1	44	drop	praktik	praktik	A1	work placement, internship
+B1	44	drop	blodet	blod	A2	blood
+B1	44	add	djurklinik	djurklinik	B1	animal clinic, vet's
+B1	44	add	halvtimme	halvtimme	B1	half-hour, half an hour
+B1	44	add	munskydd	munskydd	B1	face mask
+B1	45	drop	visselpipa	visselpipa	A2	whistle
+B1	45	drop	allvarligt	allvarlig	A1	seriously
+B1	45	drop	i lä	i lä	B1	in the shelter (from the wind)
+B1	45	add	vandrare	vandrare	B1	hiker
+B1	45	add	tält	tält	B1	tent
+B1	45	add	frös	frysa	B1	freeze
+B1	46	drop	muta	muta	C1	bribe
+B1	46	drop	otrevlig	otrevlig	B2	unfriendly, rude
+B1	46	drop	klok	klok	A2	wise
+B1	46	drop	stå ut med	stå ut med	B2	put up with
+B1	46	add	team	team	B1	team
+B1	46	add	skämt	skämt	B1	joke, jest
+B1	46	add	present	present	B1	present
+B1	46	add	födelsedag	födelsedag	B1	birthday
+B1	46	add	axlarna	axel	B1	shoulder
+B1	46	add	kopp	kopp	B1	cup
+B1	47	drop	val	val	A1	choice
+B1	47	drop	ögonen	öga	A1	eye
+B1	47	drop	intryck	intryck	A2	impression
+B1	47	drop	sofistikerade	sofistikerad	C1	sophisticated
+B1	47	drop	slappnade av	slappna av	B1	relax
+B1	47	add	luktade	lukta	B1	smell
+B1	47	add	vinbutik	vinbutik	B1	wine shop
+B1	47	add	låtsats	låtsas	B1	pretend
+B1	47	add	intressera	intressera	B1	interest
+B1	47	add	fnissade	fnissa	B1	giggle
+B1	48	drop	bostadskön	bostadskö	A2	housing queue
+B1	48	drop	budget	budget	A2	budget
+B1	48	drop	påminnelse	påminnelse	B2	reminder
+B1	48	drop	stolt	stolt	A2	proud
+B1	48	drop	avgift	avgift	A2	fee, charge
+B1	48	add	tvättade	tvätta	B1	do the laundry, wash
+B1	48	add	diskhon	diskho	B1	sink
+B1	48	add	lukta	lukta	B1	smell
+B1	48	add	flaska	flaska	B1	bottle
+B1	48	add	lagret	lager	B1	stock, storeroom
+B1	48	add	elakt	elak	B1	mean, nasty
+B1	49	drop	korg	korg	C1	basket
+B1	49	drop	jobb	jobb	A1	job
+B1	49	add	kö	kö	B1	queue
+B1	49	add	färskt	färsk	B1	fresh, new
+B1	49	add	färdigmat	färdigmat	B1	ready meals
+B1	49	add	påse	påse	B1	bag
+B1	50	drop	volontärer	volontär	A2	volunteer
+B1	50	drop	byggt	bygga	A1	build
+B1	50	drop	broar	bro	A2	bridge
+B1	50	add	matte	matte	B1	maths
+B1	50	add	sur	sur	B1	grumpy; sour
+B1	50	add	ritade	rita	B1	draw, design
+B1	51	drop	nervös	nervös	B2	nervous
+B1	51	drop	gåva	gåva	A2	gift
+B1	51	drop	förlåtelse	förlåtelse	B2	forgiveness
+B1	51	add	mormor	mormor	B1	grandmother (mother's mother)
+B1	51	add	skylt	skylt	B1	sign
+B1	51	add	teckningar	teckning	B1	drawing
+B1	51	add	fotografier	fotografi	B1	photograph
+B1	52	drop	försöka	försöka	A1	try
+B1	52	drop	februari	februari	A1	February
+B1	52	drop	glömt	glömma	A1	forget
+B1	52	drop	högtid	högtid	B2	festival, special occasion
+B1	52	drop	förbannelse	förbannelse	C1	curse
+B1	52	add	långsamt	långsamt	B1	slowly
+B1	52	add	barnbarn	barnbarn	B1	grandchild
+B1	52	add	rymden	rymd	B1	space
+B1	52	add	bakning	bakning	B1	baking
+B1	53	drop	trädgården	trädgård	A2	garden
+B1	53	drop	lugnare	lugn	A2	calmer
+B1	53	drop	damm	damm	B2	pond
+B1	53	add	potatis	potatis	B1	potato
+B1	53	add	vilda	vild	B1	wild
+B1	53	add	rensa	rensa	B1	clean out, clear
+B1	54	drop	problemet	problem	A1	problem
+B1	54	add	vaken	vaken	B1	awake
+B1	54	add	koppar	kopp	B1	cup
+B1	55	drop	Norge	Norge	A1	Norway
+B1	55	drop	befordrad	befordra	C1	promote
+B1	55	drop	dialekt	dialekt	B2	dialect
+B1	55	add	elakt	elak	B1	mean, nasty
+B1	55	add	halvår	halvår	B1	half a year, six months
+B1	56	drop	trött	trött	A1	tired
+B1	56	drop	konst	konst	A1	art
+B1	56	drop	ställde upp	ställa upp	B1	help out, be there for someone
+B1	56	drop	pass	pass	A2	shift
+B1	56	add	kassör	kassör	B1	cashier, treasurer
+B1	56	add	plåtar	plåt	B1	sheet metal; baking tray
+B1	56	add	experiment	experiment	B1	experiment
+B1	56	add	vattna	vattna	B1	water
+B1	57	drop	nervös	nervös	B2	nervous
+B1	57	drop	faster	faster	C1	aunt (father's sister)
+B1	57	add	Bröllopet	bröllop	B1	wedding
+B1	57	add	kusin	kusin	B1	cousin
+B1	58	drop	bästa	bäst	A1	best
+B1	58	drop	diket	dike	C1	ditch
+B1	58	drop	kopplingen	koppling	A2	clutch
+B1	58	add	motorn	motor	B1	engine, motor
+B1	58	add	mustasch	mustasch	B1	moustache
+B1	58	add	söder	söder	B1	south
+B1	59	drop	gemenskap	gemenskap	A1	togetherness, community
+B1	59	drop	knep	knep	C1	trick
+B1	59	drop	dagsljuset	dagsljus	C1	daylight
+B1	59	add	grått	grå	B1	grey
+B1	59	add	regnade	regna	B1	rain
+B1	59	add	badade	bada	B1	swim, bathe
+B1	60	drop	förtroende	förtroende	B2	trust
+B1	60	drop	otrogen	otrogen	C1	unfaithful
+B1	60	drop	litade	lita på	B1	trust
+B1	60	add	soffan	soffa	B1	sofa
+B1	60	add	Förlåt	förlåta	B1	forgive
+B1	60	add	vibrerade	vibrera	B1	vibrate
+B1	60	add	koden	kod	B1	code
+B1	61	drop	busschaufför	busschaufför	A1	bus driver
+B1	61	drop	dolma	dolma	A2	dolma (stuffed vine leaves)
+B1	61	drop	berättelse	berättelse	A1	story
+B1	61	drop	amatörer	amatör	C1	amateur
+B1	61	drop	domare	domare	A2	judge
+B1	61	add	biryanin	biryani	B1	biryani (rice dish)
+B1	61	add	hemmakock	hemmakock	B1	home cook
+B1	61	add	vinblad	vinblad	B1	vine leaf
+B1	61	add	svärmor	svärmor	B1	mother-in-law
+B1	61	add	matlagningsprogram	matlagningsprogram	B1	cookery programme
+B1	62	drop	blyg	blyg	A1	shy
+B1	62	drop	smak	smak	A2	taste
+B1	62	drop	uppdraget	uppdrag	A1	mission, task
+B1	62	drop	översättare	översättare	C1	translator
+B1	62	drop	slutfört	slutförd	B2	completed
+B1	62	add	Förlåt	förlåta	B1	forgive
+B1	62	add	soffa	soffa	B1	sofa
+B1	62	add	påse	påse	B1	bag
+B1	62	add	halvtimme	halvtimme	B1	half-hour, half an hour
+B1	62	add	gräset	gräs	B1	grass
+B1	63	drop	frågade	fråga	A1	ask
+B1	63	drop	dikter	dikt	A2	poem
+B1	63	drop	mapp	mapp	C1	folder
+B1	63	add	axlarna	axel	B1	shoulder
+B1	63	add	matte	matte	B1	maths
+B1	63	add	hugga	hugga	B1	chop
+B1	63	add	bröstet	bröst	B1	chest, breast
+B1	64	drop	best man	best man	B1	best man
+B1	64	drop	kombination	kombination	A2	combination
+B1	64	drop	skulder	skuld	A2	debt
+B1	64	drop	struntade	strunta i	B1	not care about, ignore
+B1	64	add	vänskap	vänskap	B1	friendship
+B1	64	add	bröllop	bröllop	B1	wedding
+B1	64	add	hyran	hyra	B1	rent
+B1	64	add	försiktigt	försiktig	B1	careful
+B1	65	drop	värt	värd	A1	worth
+B1	65	drop	trana	trana	A2	crane (bird)
+B1	65	drop	väckarklocka	väckarklocka	A1	alarm clock; wake-up call
+B1	65	add	fiske	fiske	B1	fishing
+B1	65	add	anteckningar	anteckning	B1	note
+B1	65	add	marginalen	marginal	B1	margin
+B1	66	drop	oro	oro	A2	worry, anxiety
+B1	66	drop	varnade	varna	A2	warn
+B1	66	drop	översvämningar	översvämning	B2	flood
+B1	66	drop	åker	åker	A1	field
+B1	66	drop	rimligt	rimlig	A1	reasonable
+B1	66	add	smältande	smälta	B1	melt, smelt
+B1	66	add	cyklade	cykla	B1	cycle, ride a bike
+B1	66	add	vaken	vaken	B1	awake
+B1	66	add	plugga	plugga	B1	study (informal)
+B1	66	add	regnar	regna	B1	rain
+B1	67	drop	pass	pass	A2	(mountain) pass
+B1	67	drop	effektiv	effektiv	A1	efficient
+B1	67	drop	hoppades	hoppas	A1	hope
+B1	67	drop	leden	led	A1	trail
+B1	67	drop	brant	brant	B2	steep
+B1	67	add	bråk	bråk	B1	row, trouble
+B1	67	add	födelsedagar	födelsedag	B1	birthday
+B1	67	add	stugan	stuga	B1	cottage, cabin
+B1	67	add	stationen	station	B1	station
+B1	67	add	söderut	söderut	B1	southwards
+B1	68	drop	uttag	uttag	C1	(power) socket
+B1	68	drop	förslag	förslag	A1	suggestion
+B1	68	drop	plan	plan	A1	plan
+B1	68	drop	vakt	vakt	A2	guard
+B1	68	add	konsert	konsert	B1	concert
+B1	68	add	gitarr	gitarr	B1	guitar
+B1	68	add	Stationen	station	B1	station
+B1	68	add	barer	bar	B1	bar
+B1	68	add	sjuksköterskor	sjuksköterska	B1	nurse
+B1	69	drop	ensam	ensam	A1	lonely, alone
+B1	69	drop	en	en	A1	one
+B1	69	drop	nyfikenhet	nyfikenhet	B2	curiosity
+B1	69	drop	termin	termin	B2	term, semester
+B1	69	add	sjal	sjal	B1	shawl, scarf
+B1	69	add	rasten	rast	B1	break
+B1	69	add	axlarna	axel	B1	shoulder
+B1	69	add	mjölk	mjölk	B1	milk
+B1	69	add	näsan	näsa	B1	nose
+B1	69	add	matte	matte	B1	maths
+B1	70	drop	legitimation	legitimation	A2	ID (card)
+B1	70	drop	visningar	visning	A2	view (online)
+B1	70	add	flaskor	flaska	B1	bottle
+B1	70	add	plånboken	plånbok	B1	wallet
+B1	70	add	sprit	sprit	B1	spirits, alcohol
+B1	71	drop	tysta	tyst	A2	quiet
+B1	71	drop	katastrof	katastrof	A2	disaster
+B1	71	drop	tangentbordet	tangentbord	C1	keyboard
+B1	71	drop	hanterar	hantera	B2	handle, deal with
+B1	71	add	skärmen	skärm	B1	screen
+B1	71	add	Förlåt	förlåta	B1	forgive
+B1	71	add	halvtimme	halvtimme	B1	half-hour, half an hour
+B1	71	add	skratt	skratt	B1	laugh, laughter
+B1	71	add	naken	naken	B1	naked
+B1	72	drop	vass	vass	B2	sharp
+B1	72	drop	äldreboende	äldreboende	A1	care home
+B1	72	drop	fantastiskt	fantastisk	A1	fantastic
+B1	72	drop	pigg	pigg	B2	lively, alert
+B1	72	add	mormor	mormor	B1	grandmother (mother's mother)
+B1	72	add	barnbarn	barnbarn	B1	grandchild
+B1	72	add	barnbarnsbarn	barnbarnsbarn	B1	great-grandchild
+B1	72	add	frusit	frysa	B1	freeze
+B1	72	add	presenter	present	B1	present
+B1	73	drop	tyst	tyst	A2	quiet
+B1	73	drop	fisken	fisk	A2	fish
+B1	73	drop	heligt	helig	A1	sacred
+B1	73	add	våningen	våning	B1	floor (of a building)
+B1	73	add	badade	bada	B1	swim, bathe
+B1	73	add	luktade	lukta	B1	smell
+B1	73	add	högljutt	högljudd	B1	loud
+B1	74	drop	repetitionen	repetition	A2	rehearsal
+B1	74	drop	sprack	spricka	B2	crack, break
+B1	74	add	gitarr	gitarr	B1	guitar
+B1	74	add	festival	festival	B1	festival
+B1	74	add	rektor	rektor	B1	head teacher
+B1	75	drop	spara	spara	A1	save (money)
+B1	75	drop	budget	budget	A2	budget
+B1	75	drop	vanorna	vana	A2	habit
+B1	75	add	prylar	pryl	B1	thing, gadget
+B1	75	add	anime	anime	B1	anime (Japanese animation)
+B1	75	add	chockerande	chockerande	B1	shocking
+B1	76	drop	dansa	dansa	A2	dance
+B1	76	drop	föra	föra	A1	lead (in dancing)
+B1	76	drop	med	med	A1	with
+B1	76	add	mormor	mormor	B1	grandmother (mother's mother)
+B1	76	add	trampade	trampa	B1	step, tread
+B1	76	add	dansband	dansband	B1	dance band (Swedish popular music)
+B1	76	add	glittriga	glittrig	B1	glittery
+B1	77	drop	ensam	ensam	A1	lonely
+B1	77	drop	obekväm	obekväm	B2	uncomfortable
+B1	77	drop	volontär	volontär	A2	volunteer
+B1	77	drop	sammanhang	sammanhang	B2	sense of belonging; context
+B1	77	drop	erkänna	erkänna	A1	admit
+B1	77	add	klätterklubb	klätterklubb	B1	climbing club
+B1	77	add	quizlaget	quizlag	B1	quiz team
+B1	77	add	röka	röka	B1	smoke
+B1	77	add	klättra	klättra	B1	climb
+B1	77	add	packade	packa	B1	pack
+B1	78	drop	möblerna	möbel	B2	(piece of) furniture
+B1	78	drop	röra	röra	A1	mess
+B1	78	drop	kompromissa	kompromissa	B2	compromise
+B1	78	drop	samma	samma	A1	the same
+B1	78	drop	krånglig	krånglig	B2	complicated, fussy
+B1	78	add	soffa	soffa	B1	sofa
+B1	78	add	ärvt	ärva	B1	inherit
+B1	78	add	mormor	mormor	B1	grandmother (mother's mother)
+B1	78	add	grå	grå	B1	grey
+B1	78	add	arbetsrummet	arbetsrum	B1	study, home office
+B1	78	add	sur	sur	B1	grumpy; sour
+B1	79	drop	lösenordet	lösenord	B2	password
+B1	79	drop	hackat	hacka	B2	hack
+B1	79	drop	säkerhet	säkerhet	A1	security, safety
+B1	79	add	lektion	lektion	B1	lesson, class
+B1	79	add	sms	sms	B1	text message
+B1	79	add	plånbok	plånbok	B1	wallet
+B1	80	drop	lugna	lugn	A2	calm
+B1	80	drop	nöjd	nöjd	A1	pleased, satisfied
+B1	80	drop	ångan	ånga	C1	steam
+B1	80	add	badade	bada	B1	swim, bathe
+B1	80	add	trä	trä	B1	wood
+B1	80	add	elektrisk	elektrisk	B1	electric, electrical
+B1	81	drop	noggrann	noggrann	B2	meticulous, careful
+B1	81	drop	hemlighet	hemlighet	A2	secret
+B1	81	drop	misstänker	misstänka	A2	suspect
+B1	81	add	klippte	klippa	B1	cut
+B1	81	add	gräset	gräs	B1	grass
+B1	81	add	trappan	trappa	B1	staircase, flight of stairs
+B1	81	add	sjuksköterska	sjuksköterska	B1	nurse
+B1	81	add	regnade	regna	B1	rain
+B1	82	drop	tolk	tolk	C1	interpreter
+B1	82	drop	regeln	regel	A1	rule
+B1	82	drop	nätverk	nätverk	A2	network
+B1	82	drop	domstolar	domstol	A1	court
+B1	82	drop	myndigheter	myndighet	B2	(government) authority
+B1	82	drop	berörd	berörd	A2	moved, affected
+B1	82	add	barnläkare	barnläkare	B1	paediatrician
+B1	82	add	myndigheter	myndighet	B2	(government) authority
+B1	82	add	skilsmässor	skilsmässa	B2	divorce
+B1	82	add	feber	feber	B2	fever
+B1	82	add	lättnad	lättnad	B2	relief
+B1	82	add	hanterar	hantera	B2	handle, deal with
+B1	83	drop	estetiskt	estetisk	B2	arts (programme), aesthetic
+B1	83	add	ritade	rita	B1	draw, design
+B1	83	add	rappade	rappa	B1	rap
+B1	84	drop	fyr	fyr	C1	lighthouse
+B1	84	drop	körde på grund	köra på grund	B1	run aground
+B1	84	drop	drunknat	drunkna	C1	drown
+B1	84	add	gräs	gräs	B1	grass
+B1	84	add	tände	tända	B1	light, ignite
+B1	84	add	sjuksköterska	sjuksköterska	B1	nurse
+B1	85	drop	marknad	marknad	A1	market
+B1	85	drop	stolt	stolt	A2	proudly, proud
+B1	85	add	béarnaise	béarnaise	B1	béarnaise sauce
+B1	85	add	turister	turist	B1	tourist
+B1	85	add	trångt	trång	B1	narrow, tight
+B1	86	drop	bondgård	bondgård	A1	farm
+B1	86	add	höet	hö	B1	hay
+B1	86	add	villa	villa	B1	detached house
+B1	87	drop	bråka	bråka	B2	argue, quarrel
+B1	87	drop	klämma	klämma	B2	squeeze
+B1	87	drop	äktenskap	äktenskap	A2	marriage
+B1	87	drop	sorgen	sorg	A2	grief
+B1	87	drop	slösa	slösa	B2	waste
+B1	87	add	lukta	lukta	B1	smell
+B1	87	add	grått	grå	B1	grey
+B1	87	add	frisyr	frisyr	B1	hairstyle
+B1	87	add	cancer	cancer	B1	cancer
+B1	88	drop	misslyckats	misslyckas	A2	fail
+B1	88	drop	funktion	funktion	A1	feature, function
+B1	88	drop	samarbeta	samarbeta	A2	cooperate, work together
+B1	88	drop	lanserades	lanseras	A2	be launched
+B1	88	drop	satsning	satsning	A2	venture, investment, effort
+B1	88	drop	anställda	anställd	A2	employee
+B1	88	add	pluggat	plugga	B1	study (informal)
+B1	88	add	skämt	skämt	B1	joke, jest
+B1	88	add	långsamt	långsamt	B1	slowly
+B1	88	add	inköp	inköp	B1	purchase
+B1	88	add	otroliga	otrolig	B1	incredible
+B1	89	drop	julkonsert	julkonsert	A2	Christmas concert
+B1	89	drop	nervös	nervös	B2	nervous
+B1	89	drop	gjorde det ändå	göra det ändå	B1	do it anyway
+B1	89	drop	mardrömmar	mardröm	B2	nightmare
+B1	89	drop	modigare	modig	B2	braver
+B1	89	add	konserten	konsert	B1	concert
+B1	89	add	mormor	mormor	B1	grandmother (mother's mother)
+B1	89	add	lektionerna	lektion	B1	lesson, class
+B1	89	add	torr	torr	B1	dry
+B1	89	add	blundade	blunda	B1	shut one's eyes
+B1	89	add	tunn	tunn	B1	thin
+B1	90	drop	mysterium	mysterium	C1	mystery
+B1	90	drop	fånge	fånge	A2	prisoner
+B1	90	drop	anledning	anledning	A1	reason
+B1	90	drop	upprörd	upprörd	B2	upset
+B1	90	add	skomakare	skomakare	B1	shoemaker, cobbler
+B1	90	add	arkiv	arkiv	B1	archive
+B1	90	add	forska	forska	B1	research, do research
+B1	90	add	ritade	rita	B1	draw, design
+B1	91	drop	måltid	måltid	B2	meal
+B1	91	add	glänste	glänsa	B1	shine
+B1	91	add	rasten	rast	B1	break
+B1	91	add	elakt	elak	B1	mean, nasty
+B1	92	drop	radion	radio	A2	radio
+B1	92	drop	kontakter	kontakt	A1	contact
+B1	92	drop	tack	tack	A1	thank you
+B1	92	drop	programledaren	programledare	B2	presenter, host
+B1	92	drop	lyssnarna	lyssnare	C1	listener
+B1	92	drop	änkling	änkling	A1	widower
+B1	92	add	kvarter	kvarter	B1	block, neighbourhood
+B1	92	add	stilla	stilla	B1	still
+B1	92	add	mormor	mormor	B1	grandmother (mother's mother)
+B1	92	add	Programledaren	programledare	B2	presenter, host
+B1	92	add	balkong	balkong	B2	balcony
+B1	92	add	pelargonier	pelargon	B2	geranium
+B1	92	add	bakar	baka	B2	bake
+B1	93	drop	plats	plats	A1	place
+B1	93	add	gitarr	gitarr	B1	guitar
+B1	93	add	coolt	cool	B1	cool
+B1	94	drop	val	val	A1	choice
+B1	94	drop	stelt	stel	C1	stiff, awkward
+B1	94	drop	bidra	bidra	B2	contribute
+B1	94	drop	succé	succé	B2	success, hit
+B1	94	add	bröllop	bröllop	B1	wedding
+B1	94	add	barnbarn	barnbarn	B1	grandchild
+B1	94	add	biluthyrning	biluthyrning	B1	car hire
+B1	94	add	station	station	B1	station
+B1	94	add	skärmarna	skärm	B1	screen
+B1	95	drop	dörr	dörr	A1	door
+B1	95	drop	farligt	farlig	A1	dangerous
+B1	95	drop	löfte	löfte	A2	promise
+B1	95	drop	rum	rum	A1	room
+B1	95	add	tavla	tavla	B1	painting, picture
+B1	95	add	lådor	låda	B1	box
+B1	95	add	skick	skick	B1	condition, shape
+B1	95	add	trädörr	trädörr	B1	wooden door
+B1	96	drop	sårad	sårad	C1	hurt (feelings)
+B1	96	drop	finaste	fin	A1	nicest
+B1	96	drop	kompromissat	kompromissa	B2	compromise
+B1	96	add	potatis	potatis	B1	potato
+B1	96	add	linsgryta	linsgryta	B1	lentil stew
+B1	96	add	köttbutik	köttbutik	B1	butcher's
+B1	97	drop	flytta	flytta	A1	move
+B1	97	drop	normalt	normal	A2	normal
+B1	97	drop	glida isär	glida isär	B1	drift apart
+B1	97	add	bada	bada	B1	swim, bathe
+B1	97	add	tält	tält	B1	tent
+B1	97	add	taxi	taxi	B1	taxi
+B1	97	add	björnar	björn	B1	bear
+B1	97	add	halvår	halvår	B1	half a year, six months
+B1	98	drop	både och	både och	B1	both
+B1	98	drop	rättigheter	rättighet	A1	right
+B1	98	drop	skyldigheter	skyldighet	A2	duty, obligation
+B1	98	add	nationaldagen	nationaldagen	B1	National Day (6 June)
+B1	98	add	afghan	afghan	B1	Afghan (person)
+B1	98	add	stadshuset	stadshus	B1	city hall
+B1	99	drop	intervju	intervju	A1	interview
+B1	99	drop	hopplös	hopplös	C1	hopeless
+B1	99	drop	chans	chans	A1	chance
+B1	99	add	lapp	lapp	B1	note, label
+B1	99	add	stöld	stöld	B1	theft
+B1	99	add	lager	lager	B1	stock, storeroom
+B1	99	add	luktade	lukta	B1	smell
+B1	100	drop	lärare	lärare	A1	teacher
+B1	100	drop	historia	historia	A1	story
+B1	100	drop	elever	elev	A1	student, pupil
+B1	100	drop	starkare	stark	A2	stronger
+B1	100	drop	förlust	förlust	A2	loss
+B1	100	add	tavlan	tavla	B1	painting, picture
+B1	100	add	kusin	kusin	B1	cousin
+B1	100	add	moln	moln	B1	cloud
+B1	100	add	frysa	frysa	B1	freeze
+B1	100	add	tunna	tunn	B1	thin
+B2	1	drop	lediga	ledig	A2	free, available
+B2	1	drop	granskade	granska	A2	examine closely, scrutinise
+B2	1	drop	korrekt	korrekt	A2	correct, proper
+B2	1	drop	pinsam	pinsam	B1	awkward, embarrassing
+B2	1	drop	anmäld	anmäla	A1	report (to an authority)
+B2	1	drop	löfte	löfte	A2	promise
+B2	1	drop	samhälle	samhälle	A1	society, community
+B2	1	add	ludd	ludd	B2	fluff, lint
+B2	1	add	källaren	källare	B2	basement, cellar
+B2	1	add	ståldörr	ståldörr	B2	steel door
+B2	1	add	plastcylindrar	plastcylinder	B2	plastic cylinder
+B2	1	add	vardagsrum	vardagsrum	B2	living room
+B2	2	drop	övertygad	övertygad	A2	convinced
+B2	2	drop	delaktiga	delaktig	B1	involved, taking part
+B2	2	drop	konflikter	konflikt	A1	conflict
+B2	2	drop	perspektiv	perspektiv	A1	perspective, point of view
+B2	2	drop	återkomma	återkomma	A2	get back (to someone)
+B2	2	drop	överens	överens	A1	in agreement
+B2	2	drop	eniga	enig	B1	unanimous, agreed
+B2	2	drop	ana	ana	A2	sense, suspect
+B2	2	add	nickade	nicka	B2	nod
+B2	2	add	spegeln	spegel	B2	mirror
+B2	2	add	skjorta	skjorta	B2	shirt
+B2	2	add	hällde	hälla	B2	pour
+B2	2	add	teamledare	teamledare	B2	team leader
+B2	2	add	novembermörkret	novembermörker	B2	November darkness
+B2	2	add	avslappnad	avslappnad	C1	relaxed
+B2	2	add	skägg	skägg	C1	beard
+B2	3	drop	blyg	blyg	A1	shy
+B2	3	drop	recept	recept	B1	recipe
+B2	3	drop	attackera	attackera	A2	attack
+B2	3	drop	godkännande	godkännande	A2	approval
+B2	3	drop	rekord	rekord	B1	record
+B2	3	add	nickade	nicka	B2	nod
+B2	3	add	knutar	knut	B2	corner (of a timber house)
+B2	3	add	kramade	krama	B2	hug, squeeze
+B2	3	add	lax	lax	B2	salmon
+B2	3	add	senapssill	senapssill	B2	mustard herring
+B2	3	add	förvåning	förvåning	B2	surprise
+B2	4	drop	trött	trött	A1	tired
+B2	4	drop	överlevnad	överlevnad	B1	survival
+B2	4	drop	ensamt	ensam	A1	lonely, alone
+B2	4	drop	fantastisk	fantastisk	A1	fantastic, amazing
+B2	4	drop	prognos	prognos	A2	forecast
+B2	4	drop	ljus	ljus	A1	candle; light
+B2	4	add	horisonten	horisont	B2	skyline, horizon
+B2	4	add	blek	blek	B2	pale
+B2	4	add	inredning	inredning	B2	interior, furnishings
+B2	4	add	promenerade	promenera	B2	walk, stroll
+B2	4	add	blåaktiga	blåaktig	B2	bluish
+B2	4	add	knarrade	knarra	B2	creak
+B2	5	drop	förklarade	förklara	A1	explain
+B2	5	drop	förstod	förstå	A1	understand
+B2	5	drop	upplevelse	upplevelse	A2	experience
+B2	5	drop	håller	hålla	A1	last, hold
+B2	5	add	skyddsfodral	skyddsfodral	B2	protective case
+B2	5	add	medelålders	medelålder	B2	middle age
+B2	5	add	nickade	nicka	B2	nod
+B2	5	add	Resenärer	resenär	B2	traveller
+B2	5	add	tvekade	tveka	B2	hesitate
+B2	6	drop	förskott	förskott	C1	advance (payment)
+B2	6	drop	misstänksam	misstänksam	C1	suspicious
+B2	6	drop	dum	dum	A2	stupid
+B2	6	drop	hyresvärden	hyresvärd	C1	landlord
+B2	6	drop	kontrakt	kontrakt	A2	contract
+B2	6	drop	äkta	äkta	A2	genuine, real
+B2	6	add	balkong	balkong	B2	balcony
+B2	6	add	dusch	dusch	B2	shower
+B2	6	add	bevakning	bevakning	B2	surveillance, guarding
+B2	6	add	bostadssajter	bostadssajt	B2	property website
+B2	6	add	obestämd	obestämd	B2	indefinite, uncertain
+B2	6	add	stirrade	stirra	B2	stare
+B2	6	add	mejlet	mejl	B2	email
+B2	7	drop	misstag	misstag	A2	mistake
+B2	7	drop	katastrof	katastrof	A2	disaster
+B2	7	drop	generad	generad	A2	embarrassed
+B2	7	drop	allvarlig	allvarlig	A1	serious
+B2	7	drop	intresserad	intresserad	A1	interested
+B2	7	drop	charmiga	charmig	B1	charming
+B2	7	add	krama	krama	B2	hug, squeeze
+B2	7	add	mössa	mössa	B2	hat, beanie
+B2	7	add	reklambyrå	reklambyrå	B2	advertising agency
+B2	7	add	soligt	solig	B2	sunny
+B2	7	add	spårvagnen	spårvagn	B2	tram
+B2	7	add	kaféet	kafé	C1	café
+B2	7	add	kopp	kopp	B1	cup
+B2	8	drop	bestämt	bestämd	A1	firm, determined
+B2	8	drop	ofattbart	ofattbar	C1	incredible, unbelievable
+B2	8	drop	befriande	befriande	B1	liberating
+B2	8	drop	lovar	lova	A1	promise
+B2	8	drop	bevis	bevis	A1	proof
+B2	8	add	Hattar	hatt	B2	hat
+B2	8	add	inomhus	inomhus	B2	indoors
+B2	8	add	främlingar	främling	B2	stranger
+B2	8	add	fika	fika	B2	coffee break
+B2	8	add	kalas	kalas	B2	party
+B2	8	add	västerbottenpaj	västerbottenpaj	B2	Västerbotten cheese pie
+B2	8	add	hummer	hummer	B2	lobster
+B2	9	drop	möjligt	möjlig	A1	possible
+B2	9	drop	skada	skada	A1	injury
+B2	9	drop	besviken	besviken	B1	disappointed
+B2	9	drop	vården	vård	A1	health care
+B2	9	add	blindtarmen	blindtarm	B2	appendix
+B2	9	add	muskelsträckning	muskelsträckning	B2	pulled muscle
+B2	9	add	hiss	hiss	B2	lift, elevator
+B2	9	add	tummen	tumme	B2	thumb
+B2	9	add	envis	envis	B2	stubborn
+B2	10	drop	tomt	tomt	A2	plot (of land), property
+B2	10	add	släck	släcka	B2	extinguish, put out
+B2	10	add	gräsplätt	gräsplätt	B2	patch of grass
+B2	10	add	snett	snett	B2	crooked, askew
+B2	11	drop	förstående	förstående	A1	understanding (sympathetic)
+B2	11	drop	diplom	diplom	A1	diploma
+B2	11	drop	menade	mena	A1	mean
+B2	11	drop	nummer	nummer	A1	number
+B2	11	drop	besök	besök	A1	visit
+B2	11	add	tillfällig	tillfällig	B2	temporary
+B2	11	add	Gymmet	gym	B2	gym
+B2	11	add	löneavdelningen	löneavdelning	B2	payroll department
+B2	11	add	förmögenhet	förmögenhet	B2	fortune, wealth
+B2	11	add	balkongen	balkong	B2	balcony
+B2	11	add	glasögon	glasögon	B2	glasses
+B2	12	drop	intensiv	intensiv	A2	intense
+B2	12	add	brygga	brygga	B2	jetty, pier
+B2	12	add	bänken	bänk	B2	bench
+B2	12	add	konstverk	konstverk	B2	work of art
+B2	13	drop	entusiastisk	entusiastisk	C1	enthusiastic
+B2	13	drop	mystiskt	mystisk	B1	mysterious
+B2	13	drop	fortsätta	fortsätta	A1	continue
+B2	13	add	batteridrivna	batteridriven	B2	battery-powered
+B2	13	add	nickade	nicka	B2	nod
+B2	13	add	konsultfirman	konsultfirma	B2	consultancy firm
+B2	13	add	Ekonomichefen	ekonomichef	B2	finance director
+B2	14	drop	anklagande	anklagande	A2	accusing
+B2	14	drop	kamp	kamp	A1	struggle, fight
+B2	14	drop	lånar	låna	A2	borrow
+B2	14	drop	osynlig	osynlig	B1	invisible
+B2	14	drop	saknad	saknad	A1	longing, sense of loss
+B2	14	drop	besvär	besvär	B1	trouble, bother
+B2	14	drop	arrangemanget	arrangemang	B1	arrangement
+B2	14	add	ambulansman	ambulansman	B2	paramedic
+B2	14	add	hissen	hiss	B2	lift, elevator
+B2	14	add	nickade	nicka	B2	nod
+B2	14	add	bår	bår	B2	stretcher
+B2	14	add	blek	blek	B2	pale
+B2	14	add	envisa	envis	B2	stubborn
+B2	14	add	skilsmässa	skilsmässa	B2	divorce
+B2	14	add	bänken	bänk	B2	bench
+B2	15	drop	stressad	stressad	C1	stressed
+B2	15	drop	definitivt	definitivt	A2	definitely
+B2	15	drop	poängen	poäng	A1	point
+B2	15	drop	fuktiga	fuktig	C1	damp, moist
+B2	15	drop	orolig	orolig	A2	worried
+B2	15	drop	hemligheter	hemlighet	A2	secret
+B2	15	add	morfar	morfar	B2	grandfather
+B2	15	add	telefonsamtal	telefonsamtal	B2	phone call
+B2	15	add	förhandlade	förhandla	B2	negotiate
+B2	15	add	dunkade	dunka	B2	thump, pound
+B2	15	add	nervösa	nervös	B2	nervous
+B2	15	add	farbror	farbror	B2	uncle
+B2	15	add	flaket	flak	B2	flatbed (of a truck); floe
+B2	16	drop	fel	fel	A1	wrong
+B2	16	drop	heligt	helig	A1	sacred, holy
+B2	16	drop	register	register	B1	register, records
+B2	16	drop	förnekade	förneka	A2	deny
+B2	16	drop	minsta	minst	A1	smallest
+B2	16	add	bokhyllan	bokhylla	B2	bookshelf
+B2	16	add	möbler	möbel	B2	(piece of) furniture
+B2	16	add	källare	källare	B2	basement, cellar
+B2	16	add	blyerts	blyerts	B2	pencil lead; pencil
+B2	16	add	gulnat	gulna	B2	turn yellow
+B2	16	add	insidan	insida	B2	inside
+B2	16	add	pirrade	pirra	B2	tingle, have butterflies
+B2	17	drop	konstig	konstig	A1	strange, weird
+B2	17	drop	meningslöst	meningslös	B1	pointless
+B2	17	drop	seger	seger	A2	victory
+B2	17	add	skrivbord	skrivbord	B2	desk
+B2	17	add	midjan	midja	B2	waist
+B2	17	add	småprat	småprat	B2	small talk
+B2	17	add	hemifrån	hemifrån	B2	from home
+B2	17	add	Nackdelen	nackdel	B2	disadvantage
+B2	18	drop	historia	historia	A1	story; history
+B2	18	drop	brytning	brytning	C1	(foreign) accent
+B2	18	drop	yrke	yrke	A2	profession, job
+B2	18	drop	nationella	nationell	A1	national
+B2	18	drop	godkänt	godkänd	A2	passed, approved
+B2	18	drop	tiga	tiga	A1	keep quiet
+B2	18	drop	ögonblick	ögonblick	A2	moment
+B2	18	add	ingenjörer	ingenjör	B2	engineer
+B2	18	add	terminen	termin	B2	term, semester
+B2	18	add	noggrann	noggrann	B2	careful, thorough
+B2	18	add	bak	bak	B2	at the back, behind
+B2	18	add	glass	glass	B2	ice cream
+B2	18	add	nervös	nervös	B2	nervous
+B2	18	add	pennan	penna	B2	pen
+B2	18	add	glasögonen	glasögon	B2	glasses
+B2	19	drop	vackraste	vacker	A1	beautiful
+B2	19	drop	skydd	skydd	A1	protection, shelter
+B2	19	drop	förberedelser	förberedelse	B1	preparation
+B2	19	drop	räddade	rädda	A1	save, rescue
+B2	19	add	choklad	choklad	B2	chocolate
+B2	19	add	sken	sken	B2	light, glow
+B2	19	add	råttor	råtta	B2	rat
+B2	19	add	högtryck	högtryck	B2	high pressure (weather)
+B2	19	add	blanka	blank	B2	shiny
+B2	19	add	nickade	nicka	B2	nod
+B2	20	drop	flykting	flykting	A2	fugitive; refugee
+B2	20	drop	gemenskap	gemenskap	A1	fellowship, sense of community
+B2	20	drop	ifrågasätta	ifrågasätta	C1	question, challenge
+B2	20	drop	Systemet	Systemet	A1	the state liquor shop (Systembolaget)
+B2	20	add	smällde	smälla	B2	slam
+B2	20	add	desperata	desperat	B2	desperate
+B2	20	add	whiskyhyllan	whiskyhylla	B2	whisky shelf
+B2	20	add	succé	succé	B2	success, hit
+B2	20	add	undvek	undvika	B2	avoid
+B2	21	drop	avslöja	avslöja	A2	reveal, give away
+B2	21	drop	orättvis	orättvis	B1	unfair
+B2	21	drop	protesterade	protestera	A2	protest
+B2	21	add	öronskydd	öronskydd	B2	ear defenders
+B2	21	add	stelnade	stelna	B2	stiffen, freeze
+B2	21	add	löven	löv	B2	leaf
+B2	21	add	överväga	överväga	B2	consider
+B2	21	add	mjuknade	mjukna	B2	soften
+B2	21	add	ingenjör	ingenjör	B2	engineer
+B2	22	drop	illusion	illusion	B1	illusion
+B2	22	drop	triumf	triumf	C1	triumph
+B2	22	drop	behövd	behövd	A1	needed
+B2	22	drop	avundsjuk	avundsjuk	A1	jealous, envious
+B2	22	drop	viktigaste	viktig	A1	important
+B2	22	add	baka	baka	B2	bake
+B2	22	add	sele	sele	B2	harness
+B2	22	add	sovrutiner	sovrutiner	B2	sleep routines
+B2	22	add	sprickor	spricka	B2	crack
+B2	22	add	smakportioner	smakportion	B2	taster portion
+B2	22	add	löv	löv	B2	leaf
+B2	22	add	vingliga	vinglig	B2	wobbly
+B2	23	drop	ljud	ljud	A2	noise, sound
+B2	23	drop	märker	märka	A1	notice
+B2	23	drop	mod	mod	A2	courage
+B2	23	add	burk	burk	B2	tin, jar
+B2	23	add	hissen	hiss	B2	lift, elevator
+B2	23	add	köksluckor	kökslucka	B2	kitchen cupboard door
+B2	23	add	badrum	badrum	B2	bathroom
+B2	23	add	grotta	grotta	B2	cave
+B2	24	drop	välgörenhet	välgörenhet	C1	charity
+B2	24	drop	skillnad	skillnad	A1	difference
+B2	24	drop	svårare	svår	A1	difficult, hard
+B2	24	add	burk	burk	B2	tin, jar
+B2	24	add	jackan	jacka	B2	jacket
+B2	24	add	bitterhet	bitterhet	B2	bitterness
+B2	24	add	tomhänt	tomhänt	C1	empty-handed
+B2	24	add	kappa	kappa	C1	coat
+B2	25	drop	skrämmande	skrämmande	A2	frightening, scary
+B2	25	drop	charmen	charm	C1	charm
+B2	25	drop	is	is	A1	ice
+B2	25	add	skämtade	skämta	B2	joke, jest
+B2	25	add	föreslog	föreslå	B2	suggest, propose
+B2	25	add	mössor	mössa	B2	hat, beanie
+B2	25	add	Andedräkten	andedräkt	B2	breath
+B2	25	add	korv	korv	B2	sausage
+B2	26	drop	onödigt	onödig	A2	unnecessary
+B2	26	drop	kedja	kedja	B1	chain
+B2	26	drop	kedjan	kedja	B1	chain
+B2	26	add	bryggan	brygga	B2	jetty, pier
+B2	26	add	taxibåt	taxibåt	B2	water taxi
+B2	26	add	klippor	klippa	B2	cut
+B2	26	add	glass	glass	B2	ice cream
+B2	26	add	skärgården	skärgård	B2	archipelago
+B2	27	drop	testamentet	testamente	A2	will (legal document)
+B2	27	drop	förstörd	förstörd	A2	ruined, destroyed
+B2	27	drop	respekt	respekt	A2	respect
+B2	27	drop	viktigaste	viktig	A1	important
+B2	27	drop	anteckning	anteckning	B1	note
+B2	27	add	morfars	morfar	B2	grandfather
+B2	27	add	presenning	presenning	B2	tarpaulin
+B2	27	add	fiskade	fiska	B2	fish
+B2	27	add	sprucket	spricka	B2	crack
+B2	27	add	slipar	slipa	B2	sand, sharpen
+B2	27	add	blyerts	blyerts	B2	pencil lead; pencil
+B2	28	drop	exemplaret	exemplar	B1	copy
+B2	28	drop	hitta	hitta	A1	find
+B2	28	add	fiskade	fiska	B2	fish
+B2	28	add	främling	främling	B2	stranger
+B2	28	add	spårvagn	spårvagn	B2	tram
+B2	28	add	farbror	farbror	B2	uncle
+B2	28	add	byxorna	byxa	B2	trousers
+B2	29	drop	glömt	glömma	A1	forget
+B2	29	drop	legendarisk	legendarisk	C1	legendary
+B2	29	drop	överdrivet	överdriven	B1	over the top, excessive
+B2	29	drop	rykte	rykte	A2	reputation; rumour
+B2	29	drop	lärdomen	lärdom	B1	lesson
+B2	29	add	ekonomiavdelningen	ekonomiavdelning	B2	finance department
+B2	29	add	kalaset	kalas	B2	party
+B2	29	add	choklad	choklad	B2	chocolate
+B2	29	add	reparera	reparera	B2	repair, mend
+B2	29	add	tårta	tårta	C1	cake, gateau
+B2	29	add	oskrivna	oskriven	C1	unwritten
+B2	29	add	faktura	faktura	C1	invoice
+B2	30	drop	rättighet	rättighet	A1	right
+B2	30	drop	provisoriskt	provisorisk	C1	temporary, makeshift
+B2	30	drop	allvar	allvar	A1	seriousness
+B2	30	add	ledningsgruppen	ledningsgrupp	B2	management team
+B2	30	add	mejl	mejl	B2	email
+B2	30	add	rosiga	rosig	B2	rosy
+B2	30	add	glansiga	glansig	B2	glossy, shiny
+B2	31	drop	förtvivlat	förtvivlad	C1	despairing, desperate
+B2	31	drop	personligen	personligen	A2	personally
+B2	31	add	fläck	fläck	B2	spot
+B2	31	add	mejl	mejl	B2	email
+B2	31	add	arbetsdagar	arbetsdag	B2	work day, working day
+B2	32	drop	drabbades	drabbas	A1	be hit by, be struck by
+B2	32	drop	komplex	komplex	B1	complex
+B2	32	drop	gemenskap	gemenskap	A1	community, togetherness
+B2	32	add	burkarna	burk	B2	tin, jar
+B2	32	add	utomhus	utomhus	B2	outdoors
+B2	32	add	tunnbröd	tunnbröd	B2	thin flatbread
+B2	32	add	skämtade	skämta	B2	joke, jest
+B2	32	add	mandelpotatis	mandelpotatis	B2	almond potato (northern Swedish variety)
+B2	32	add	förhistoriskt	förhistorisk	B2	prehistoric
+B2	33	drop	beslut	beslut	A1	decision
+B2	33	drop	värt	värt	A1	worth
+B2	33	drop	högtidliga	högtidlig	C1	solemn, ceremonial
+B2	33	add	inomhus	inomhus	B2	indoors
+B2	33	add	blöta	blöt	B2	wet
+B2	33	add	hemmabyggda	hemmabyggd	B2	home-built
+B2	33	add	studentkåren	studentkår	B2	student union
+B2	33	add	genomförs	genomföra	B2	carry out
+B2	34	drop	volontär	volontär	A2	volunteer
+B2	34	drop	uppriktigt	uppriktig	C1	sincere, honest
+B2	34	drop	märkligt	märklig	A2	strange, remarkable
+B2	34	drop	stolthet	stolthet	B1	pride
+B2	34	add	motorsågar	motorsåg	B2	chainsaw
+B2	34	add	ingenjör	ingenjör	B2	engineer
+B2	34	add	källare	källare	B2	basement, cellar
+B2	34	add	tandläkare	tandläkare	B2	dentist
+B2	34	add	konstruerade	konstruera	B2	design
+B2	34	add	såga	såga	B2	saw
+B2	34	add	guldmönster	guldmönster	B2	gold pattern
+B2	35	drop	öppna	öppen	A1	open
+B2	35	drop	blåst	blåst	A2	wind (windy weather)
+B2	35	drop	integritet	integritet	A2	privacy, integrity
+B2	35	add	livshistoria	livshistoria	B2	life story
+B2	35	add	disken	disk	B2	washing-up; counter
+B2	35	add	tungan	tunga	B2	tongue
+B2	35	add	bak	bak	B2	at the back, behind
+B2	35	add	apoteket	apotek	B2	pharmacy, chemist's
+B2	35	add	bänk	bänk	B2	bench
+B2	36	drop	löjligt	löjlig	B1	ridiculous
+B2	36	drop	rekord	rekord	B1	record
+B2	36	drop	miljövänligt	miljövänlig	B1	eco-friendly
+B2	36	drop	värdigt	värdig	A2	dignified
+B2	36	add	susa	susa	B2	whizz; rustle
+B2	36	add	Spårvagnen	spårvagn	B2	tram
+B2	36	add	kostym	kostym	B2	suit
+B2	36	add	flugor	fluga	B2	fly
+B2	36	add	brådska	brådska	B2	hurry, haste
+B2	37	drop	tal	tal	A1	speech
+B2	37	drop	tålamod	tålamod	B1	patience
+B2	37	drop	konkreta	konkret	A2	concrete, specific
+B2	37	drop	dölja	dölja	A2	hide, conceal
+B2	37	add	bak	bak	B2	at the back, behind
+B2	37	add	pensionerades	pensionera	B2	retire, pension off
+B2	37	add	vägnar	vägnar	B2	on behalf of, on account of
+B2	37	add	stirrade	stirra	B2	stare
+B2	37	add	lönekontoret	lönekontor	B2	payroll office
+B2	37	add	matsalen	matsal	C1	dining room, canteen
+B2	37	add	Platschefen	platschef	C1	site manager
+B2	38	drop	experimentera	experimentera	C1	experiment
+B2	38	drop	lagom	lagom	B1	just right, just enough
+B2	38	drop	legendariska	legendarisk	C1	legendary
+B2	38	drop	överdrift	överdrift	C1	exaggeration
+B2	38	add	bakade	baka	B2	bake
+B2	38	add	smör	smör	B2	butter
+B2	38	add	spretig	spretig	B2	sticking out, scattered
+B2	38	add	tumme	tumme	B2	thumb
+B2	38	add	spricka	spricka	B2	crack
+B2	39	drop	förstå	förstå	A1	understand
+B2	39	drop	tradition	tradition	A1	tradition
+B2	39	drop	alldeles	alldeles	A1	completely
+B2	39	drop	absurt	absurd	B1	absurd
+B2	39	drop	repliker	replik	A2	line (in a film or play)
+B2	39	add	julafton	julafton	B2	Christmas eve
+B2	39	add	svåger	svåger	B2	brother-in-law
+B2	39	add	vardagsrummet	vardagsrum	B2	living room
+B2	39	add	släckte	släcka	B2	extinguish, put out
+B2	39	add	dubbade	dubba	B2	dub (a film)
+B2	39	add	sammanhang	sammanhang	B2	context
+B2	40	drop	uppmuntrande	uppmuntrande	A2	encouraging
+B2	40	drop	utformade	utforma	A2	design, shape
+B2	40	drop	prestation	prestation	B1	achievement, performance
+B2	40	add	vårrus	vårrus	B2	spring fever
+B2	40	add	skämtade	skämta	B2	joke, jest
+B2	40	add	nyår	nyår	B2	New Year
+B2	40	add	garderoben	garderob	B2	wardrobe
+B2	40	add	mössa	mössa	B2	hat, beanie
+B2	40	add	schema	schema	B2	timetable, schedule
+B2	41	drop	roman	roman	A2	novel
+B2	41	drop	skamset	skamsen	B1	ashamed
+B2	41	drop	styrelse	styrelse	A1	board (of an association)
+B2	41	drop	mönster	mönster	A2	pattern
+B2	41	drop	texten	text	A1	text
+B2	41	drop	principens	princip	A1	principle
+B2	41	add	fika	fika	B2	coffee break
+B2	41	add	skällde	skälla	B2	bark
+B2	41	add	pensionerad	pensionera	B2	retire, pension off
+B2	41	add	tystlåtna	tystlåten	B2	quiet, taciturn
+B2	41	add	nobelpristagare	nobelpristagare	B2	Nobel laureate
+B2	41	add	bakat	baka	B2	bake
+B2	41	add	tvekade	tveka	B2	hesitate
+B2	42	drop	hållplats	hållplats	A1	(bus) stop
+B2	42	drop	orolig	orolig	A2	worried
+B2	42	drop	märka	märka	A1	notice
+B2	42	drop	reglerna	regel	A1	rule
+B2	42	add	mössa	mössa	B2	hat, beanie
+B2	42	add	bak	bak	B2	at the back, behind
+B2	42	add	stirrade	stirra	B2	stare
+B2	42	add	sken	sken	B2	light, glow
+B2	42	add	sjukhusköket	sjukhuskök	B2	hospital kitchen
+B2	43	drop	brådskande	brådskande	C1	urgent
+B2	43	drop	övertygande	övertygande	B1	convincing
+B2	43	drop	instämmande	instämmande	B1	in agreement, approvingly
+B2	43	add	transaktioner	transaktion	B2	transaction
+B2	43	add	nickat	nicka	B2	nod
+B2	43	add	pensionärsföreningens	pensionärsförening	B2	pensioners' association
+B2	43	add	bluff	bluff	B2	bluff
+B2	44	drop	äventyr	äventyr	B1	adventure
+B2	44	drop	tystnaden	tystnad	A2	silence
+B2	44	drop	upptäckte	upptäcka	A1	discover
+B2	44	drop	utedasset	utedass	A1	outhouse
+B2	44	drop	täckning	täckning	C1	(phone) coverage, signal
+B2	44	add	ved	ved	B2	firewood, wood
+B2	44	add	fotogenlampa	fotogenlampa	B2	paraffin lamp
+B2	44	add	psykolog	psykolog	B2	psychologist
+B2	44	add	föreslog	föreslå	B2	suggest, propose
+B2	44	add	notiserna	notis	B2	notification
+B2	44	add	it-konsult	it-konsult	B2	IT consultant
+B2	44	add	puls	puls	B2	pulse
+B2	44	add	badrum	badrum	B2	bathroom
+B2	45	drop	gemenskapen	gemenskap	A1	togetherness, fellowship
+B2	45	drop	analyserade	analysera	A2	analyse
+B2	45	drop	strategi	strategi	A1	strategy
+B2	45	drop	kaos	kaos	B1	chaos
+B2	45	drop	pinsamt	pinsam	B1	embarrassing
+B2	45	add	målvakt	målvakt	B2	goalkeeper
+B2	45	add	mittplan	mittplan	B2	centre of the pitch
+B2	45	add	försäkringsbolaget	försäkringsbolag	B2	insurance company
+B2	45	add	försäkringsproblem	försäkringsproblem	B2	insurance problem
+B2	45	add	mittback	mittback	B2	centre back (football)
+B2	45	add	flinade	flina	B2	grin, smirk
+B2	46	drop	ihop	ihop	A1	together
+B2	46	drop	mirakel	mirakel	C1	miracle
+B2	46	drop	främmande	främmande	A2	foreign, strange
+B2	46	add	linbanan	linbana	B2	cable car, zip line
+B2	46	add	horisonten	horisont	B2	skyline, horizon
+B2	46	add	korridoren	korridor	B2	corridor
+B2	46	add	turiststationen	turiststation	B2	tourist station (mountain lodge)
+B2	46	add	kanjonen	kanjon	B2	canyon
+B2	46	add	klippor	klippa	B2	cut
+B2	47	drop	besvikelse	besvikelse	B1	disappointment
+B2	47	drop	stökig	stökig	C1	rowdy, messy
+B2	47	drop	uppsats	uppsats	B1	essay (school)
+B2	47	drop	avgörande	avgörande	A1	decisive, crucial
+B2	47	drop	recensionen	recension	A2	review
+B2	47	add	korridoren	korridor	B2	corridor
+B2	47	add	axelvaddar	axelvaddar	B2	shoulder pads
+B2	47	add	klassrummet	klassrum	B2	classroom
+B2	47	add	matsalspersonalen	matsalspersonal	B2	canteen staff
+B2	47	add	kostym	kostym	B2	suit
+B2	47	add	gulnad	gulna	B2	turn yellow
+B2	47	add	mödan	möda	B2	pains, toil
+B2	48	drop	offra	offra	B1	sacrifice
+B2	48	drop	rättvist	rättvis	A2	fair
+B2	48	drop	nybörjare	nybörjare	C1	beginner
+B2	48	drop	deras	deras	A1	theirs
+B2	48	add	arkitektkontor	arkitektkontor	B2	architect's office
+B2	48	add	bråkade	bråka	B2	argue, quarrel
+B2	48	add	balkong	balkong	B2	balcony
+B2	48	add	nostalgins	nostalgi	B2	nostalgia
+B2	48	add	fika	fika	B2	coffee break
+B2	48	add	tröttsamt	tröttsam	B2	tiresome
+B2	49	drop	pinsamt	pinsam	B1	embarrassing
+B2	49	drop	solidaritet	solidaritet	A2	solidarity
+B2	49	drop	olika	olika	A1	different
+B2	49	add	häcksax	häcksax	B2	hedge trimmer
+B2	49	add	korv	korv	B2	sausage
+B2	49	add	knackade	knacka	B2	knock
+B2	49	add	motorsåg	motorsåg	B2	chainsaw
+B2	49	add	krympt	krympa	B2	shrink
+B2	50	drop	rapporten	rapport	A1	report, handover
+B2	50	drop	längtan	längtan	B1	longing
+B2	50	drop	effektivt	effektiv	A1	efficient
+B2	50	add	sal	sal	B2	hall, room
+B2	50	add	personalingången	personalingång	B2	staff entrance
+B2	50	add	feber	feber	B2	fever
+B2	50	add	korridorens	korridor	B2	corridor
+B2	50	add	intensiven	intensiven	B2	intensive care (informal)
+B2	51	drop	uttråkad	uttråkad	C1	bored
+B2	51	drop	protestera	protestera	A2	protest
+B2	51	add	spårvagnen	spårvagn	B2	tram
+B2	51	add	läxor	läxa	B2	homework
+B2	51	add	spanade	spana	B2	keep a lookout
+B2	51	add	viftade	vifta	B2	wag, wave
+B2	52	drop	panik	panik	B1	panic
+B2	52	drop	förebild	förebild	B1	role model
+B2	52	drop	osäkert	osäker	A2	uncertain, hesitant
+B2	52	drop	idiot	idiot	B1	idiot
+B2	52	add	garderoben	garderob	B2	wardrobe
+B2	52	add	salen	sal	B2	hall, room
+B2	52	add	farfar	farfar	B2	grandfather
+B2	52	add	plåga	plåga	B2	torment
+B2	52	add	skilsmässan	skilsmässa	B2	divorce
+B2	52	add	tummarna	tumme	B2	thumb
+B2	53	drop	hemlighet	hemlighet	A2	secret
+B2	53	drop	ärver	ärva	B1	inherit
+B2	53	add	morfar	morfar	B2	grandfather
+B2	53	add	kantarellställe	kantarellställe	B2	chanterelle spot
+B2	53	add	löven	löv	B2	leaf
+B2	53	add	pojkvän	pojkvän	B2	boyfriend
+B2	53	add	doftande	doftande	B2	fragrant
+B2	54	drop	stelt	stel	C1	stiff, awkward
+B2	54	drop	koncentrerat	koncentrerad	A2	concentrated, focused
+B2	54	drop	utmattade	utmattad	B1	exhausted
+B2	54	drop	fria	fria	A1	propose (marriage)
+B2	54	add	flickvän	flickvän	B2	girlfriend
+B2	54	add	julafton	julafton	B2	Christmas eve
+B2	54	add	gruvan	gruva	B2	mine
+B2	54	add	högtalarrösten	högtalarröst	B2	voice over the loudspeaker
+B2	54	add	stön	stön	B2	groan, moan
+B2	54	add	norrut	norrut	B2	towards the north, northwards
+B2	55	drop	kampanj	kampanj	A2	(sales) promotion, campaign
+B2	55	drop	betyg	betyg	A2	reference (from an employer); grade
+B2	55	drop	övervakar	övervaka	B1	supervise, watch over
+B2	55	add	glass	glass	B2	ice cream
+B2	55	add	skopade	skopa	B2	scoop
+B2	55	add	callcenter	callcenter	B2	call centre
+B2	55	add	lunchrusningen	lunchrusning	B2	lunch rush
+B2	55	add	sken	sken	B2	light, glow
+B2	55	add	växel	växel	B2	change (money)
+B2	56	drop	nyfiken	nyfiken	A2	curious
+B2	56	drop	mönster	mönster	A2	pattern
+B2	56	drop	generat	generad	A2	embarrassed, shy
+B2	56	add	disken	disk	B2	washing-up; counter
+B2	56	add	blyerts	blyerts	B2	pencil lead; pencil
+B2	56	add	modigt	modig	B2	brave
+B2	56	add	bläddrade	bläddra	B2	browse through, turn the pages
+B2	56	add	främling	främling	B2	stranger
+B2	57	drop	möten	möte	A1	meeting
+B2	57	drop	beslut	beslut	A1	decision
+B2	57	drop	ålder	ålder	A1	age
+B2	57	add	bakat	baka	B2	bake
+B2	57	add	designavdelningen	designavdelning	B2	design department
+B2	57	add	startup	startup	B2	start-up (company)
+B2	57	add	Medelåldern	medelålder	B2	middle age
+B2	57	add	workshops	workshop	B2	workshop
+B2	58	drop	förtvivlad	förtvivlad	C1	desperate, distraught
+B2	58	drop	märkligt	märklig	A2	oddly, strangely
+B2	58	drop	kvitto	kvitto	C1	receipt
+B2	58	drop	betydligt	betydligt	A1	considerably
+B2	58	drop	begagnad	begagnad	A2	second-hand, used
+B2	58	add	farfar	farfar	B2	grandfather
+B2	58	add	silvertejp	silvertejp	B2	duct tape
+B2	58	add	lappad	lappad	B2	patched
+B2	58	add	nervös	nervös	B2	nervous
+B2	58	add	jacka	jacka	B2	jacket
+B2	58	add	tjuv	tjuv	B2	thief
+B2	58	add	obekväm	obekväm	B2	uncomfortable, awkward
+B2	59	drop	minne	minne	A1	memory
+B2	59	drop	ordna	ordna	A2	arrange, organise
+B2	59	drop	picknick	picknick	A1	picnic
+B2	59	drop	perfekt	perfekt	A2	perfect
+B2	59	add	midsommar	midsommar	B2	Midsummer
+B2	59	add	bärsele	bärsele	B2	baby carrier (sling)
+B2	59	add	telegram	telegram	B2	telegram
+B2	59	add	knackade	knacka	B2	knock
+B2	59	add	karavan	karavan	B2	caravan, procession
+B2	59	add	slottsruinen	slottsruin	B2	castle ruin
+B2	60	drop	skönt	skön	A1	lovely, pleasant
+B2	60	drop	smärta	smärta	A2	pain
+B2	60	add	mössa	mössa	B2	hat, beanie
+B2	60	add	skrivbordet	skrivbord	B2	desk
+B2	60	add	teknikföretag	teknikföretag	B2	tech company
+B2	61	drop	villkor	villkor	A1	condition, term
+B2	61	drop	allvar	allvar	A1	seriousness
+B2	61	drop	kort	kort	A1	briefly, curtly
+B2	61	drop	sant	sann	A1	true
+B2	61	drop	förhör	förhör	B1	interrogation
+B2	61	add	lacken	lack	B2	paint (of a car)
+B2	61	add	körkort	körkort	B2	driving licence
+B2	61	add	välskött	välskött	B2	well-kept
+B2	61	add	ratten	ratt	B2	steering wheel
+B2	61	add	Instrumentbrädan	instrumentbräda	B2	dashboard
+B2	62	drop	bestämmer	bestämma	A1	decide, be in charge
+B2	62	drop	kontroll	kontroll	A1	control
+B2	62	drop	bevis	bevis	A1	proof
+B2	62	add	tandläkaren	tandläkare	B2	dentist
+B2	62	add	nervös	nervös	B2	nervous
+B2	62	add	hemifrån	hemifrån	B2	from home
+B2	62	add	dunkande	dunka	B2	thump, pound
+B2	62	add	glasögon	glasögon	B2	glasses
+B2	63	drop	skådespel	skådespel	C1	play, spectacle
+B2	63	drop	förening	förening	A1	association, club
+B2	63	add	sy	sy	B2	sew, stitch
+B2	63	add	stirra	stirra	B2	stare
+B2	63	add	hätta	hätta	B2	hood
+B2	63	add	övertalat	övertala	B2	persuade
+B2	64	drop	annorlunda	annorlunda	A2	different
+B2	64	drop	skyldig	skyldig	A2	guilty
+B2	64	drop	vänner	vän	A1	friend
+B2	64	drop	tillräckligt	tillräcklig	A2	enough, sufficient
+B2	64	drop	svek	svek	B1	betrayal
+B2	64	add	sorgsna	sorgsen	B2	sad, sorrowful
+B2	64	add	tragedi	tragedi	B2	tragedy
+B2	64	add	Grönsaker	grönsak	B2	vegetable
+B2	64	add	pizza	pizza	B2	pizza
+B2	64	add	obekvämt	obekväm	B2	uncomfortable, awkward
+B2	64	add	ände	ände	B2	end
+B2	65	drop	sjukskriven	sjukskriven	B1	on sick leave
+B2	65	drop	försvinna	försvinna	A1	disappear
+B2	65	drop	ensam	ensam	A1	lonely, single
+B2	65	drop	städningen	städning	C1	cleaning
+B2	65	add	lina	lina	B2	rope, line
+B2	65	add	kramade	krama	B2	hug, squeeze
+B2	65	add	flickvän	flickvän	B2	girlfriend
+B2	65	add	fläckar	fläck	B2	spot
+B2	65	add	disk	disk	B2	washing-up; counter
+B2	65	add	sovrummet	sovrum	B2	bedroom
+B2	66	drop	spår	spår	A1	trace, track
+B2	66	drop	anmälan	anmälan	B1	report
+B2	66	drop	behandling	behandling	A1	treatment
+B2	66	drop	praktiskt	praktisk	A2	practical
+B2	66	add	bokhyllan	bokhylla	B2	bookshelf
+B2	66	add	alfabetisk	alfabetisk	B2	alphabetical
+B2	66	add	skrivbordet	skrivbord	B2	desk
+B2	66	add	oskadat	oskadd	B2	unharmed, undamaged
+B2	66	add	vikarie	vikarie	B2	substitute, supply teacher
+B2	67	drop	förtjänade	förtjäna	A2	deserve
+B2	67	drop	effektivare	effektiv	A1	more efficient
+B2	67	drop	identitet	identitet	A2	identity
+B2	67	add	skåpet	skåp	B2	cupboard
+B2	67	add	hemifrån	hemifrån	B2	from home
+B2	67	add	bryggaren	bryggare	B2	brewer
+B2	67	add	smöret	smör	B2	butter
+B2	68	drop	ogräs	ogräs	B1	weeds
+B2	68	drop	instruktioner	instruktion	B1	instruction
+B2	68	drop	förstörd	förstörd	A2	ruined, destroyed
+B2	68	drop	odlar	odla	B1	grow (plants), cultivate
+B2	68	add	mejlet	mejl	B2	email
+B2	68	add	garderob	garderob	B2	wardrobe
+B2	68	add	blåställ	blåställ	B2	blue overalls
+B2	68	add	plantskola	plantskola	B2	plant nursery
+B2	68	add	Fröer	frö	B2	seed
+B2	68	add	grönsakerna	grönsak	B2	vegetable
+B2	69	drop	premiären	premiär	B1	premiere, opening night
+B2	69	drop	skrämmande	skrämmande	A2	frightening
+B2	69	drop	synlig	synlig	B1	visible
+B2	69	drop	självförtroende	självförtroende	B1	self-confidence
+B2	69	drop	uppsättning	uppsättning	B1	production (of a play)
+B2	69	add	amatörteatern	amatörteater	B2	amateur theatre
+B2	69	add	stadsmiljö	stadsmiljö	B2	urban environment
+B2	69	add	träskivor	träskiva	B2	wooden board
+B2	69	add	halkade	halka	B2	slip
+B2	69	add	vers	vers	B2	verse
+B2	69	add	salen	sal	B2	hall, room
+B2	70	drop	jobbig	jobbig	A2	annoying, tiresome
+B2	70	drop	beskedet	besked	A2	news, notice, message
+B2	70	drop	praktik	praktik	A1	work placement, internship
+B2	70	add	Pennor	penna	B2	pen
+B2	70	add	yrkesutbildning	yrkesutbildning	B2	vocational training
+B2	70	add	klassrum	klassrum	B2	classroom
+B2	70	add	Modigt	modig	B2	brave
+B2	70	add	snurrade	snurra	B2	whirl, spin
+B2	71	drop	pass	pass	A2	passport
+B2	71	drop	förändrade	förändra	A1	change
+B2	71	drop	orättvisa	orättvis	B1	unfair
+B2	71	add	bråka	bråka	B2	argue, quarrel
+B2	71	add	tågluffen	tågluff	B2	Interrail trip
+B2	71	add	innerfickan	innerficka	B2	inside pocket
+B2	71	add	pizza	pizza	B2	pizza
+B2	71	add	glass	glass	B2	ice cream
+B2	72	drop	tävlingsinriktat	tävlingsinriktad	B1	competitive
+B2	72	drop	bevis	bevis	A1	proof, evidence
+B2	72	drop	sjuka	sjuk	A1	sick; (colloquial) crazy
+B2	72	drop	imponerad	imponerad	B1	impressed
+B2	72	drop	resten	rest	A1	the rest
+B2	72	drop	enhälligt	enhällig	B1	unanimous
+B2	72	add	Förrädaren	förrädare	B2	traitor
+B2	72	add	chips	chips	B2	crisps, chips
+B2	72	add	manipulerat	manipulera	B2	manipulate, rig
+B2	72	add	statistiskt	statistisk	B2	statistical
+B2	72	add	bråkar	bråka	B2	argue, quarrel
+B2	72	add	vardagsrummet	vardagsrum	B2	living room
+B2	73	drop	ömsesidig	ömsesidig	B1	mutual
+B2	73	drop	hörn	hörn	A2	corner
+B2	73	drop	utbildning	utbildning	A1	training, course
+B2	73	add	skrivbord	skrivbord	B2	desk
+B2	73	add	konsult	konsult	B2	consultant
+B2	73	add	skåp	skåp	B2	cupboard
+B2	73	add	koncentration	koncentration	B2	concentration
+B2	74	drop	längtade	längta	A2	long, yearn
+B2	74	drop	förtvivlad	förtvivlad	C1	despairing, desperate
+B2	74	drop	uttal	uttal	C1	pronunciation
+B2	74	drop	rymmas	rymmas	A2	fit, have room
+B2	74	add	examen	examen	B2	degree, examination
+B2	74	add	rosenvatten	rosenvatten	B2	rose water
+B2	74	add	balkongerna	balkong	B2	balcony
+B2	74	add	jackan	jacka	B2	jacket
+B2	74	add	kramade	krama	B2	hug, squeeze
+B2	74	add	burk	burk	B2	tin, jar
+B2	75	drop	beslutsamhet	beslutsamhet	C1	determination
+B2	75	drop	kompromiss	kompromiss	B1	compromise
+B2	75	drop	vana	vana	A2	habit
+B2	75	add	SLÄCK	släcka	B2	extinguish, put out
+B2	75	add	elpriserna	elpris	B2	electricity price
+B2	75	add	mössa	mössa	B2	hat, beanie
+B2	75	add	blek	blek	B2	pale
+B2	76	drop	koll	koll	A2	control, overview (ha koll = have things under control)
+B2	76	drop	förmodligen	förmodligen	A1	probably
+B2	76	drop	imponerad	imponerad	B1	impressed
+B2	76	drop	anlitar	anlita	B1	hire, engage
+B2	76	add	fiskdamm	fiskdamm	B2	lucky dip (fishing game)
+B2	76	add	kalaset	kalas	B2	party
+B2	76	add	ensamstående	ensamstående	B2	single
+B2	76	add	girlanger	girlang	B2	garland, paper chain
+B2	76	add	bakade	baka	B2	bake
+B2	76	add	horn	horn	B2	horn, antler
+B2	77	drop	svenskt	svensk	A1	Swedish
+B2	77	drop	rörd	rörd	A1	moved, touched
+B2	77	add	nickade	nicka	B2	nod
+B2	77	add	penna	penna	B2	pen
+B2	77	add	gymnasieåldern	gymnasieåldern	B2	upper-secondary school age
+B2	77	add	staty	staty	B2	statue
+B2	78	drop	feg	feg	B1	cowardly
+B2	78	drop	tjockt	tjock	B1	thick
+B2	78	add	påsk	påsk	B2	Easter
+B2	78	add	knackade	knacka	B2	knock
+B2	78	add	förrådet	förråd	B2	storeroom, supply
+B2	78	add	kycklingar	kyckling	B2	chicken
+B2	79	drop	hopplöst	hopplös	C1	hopeless
+B2	79	drop	hemsk	hemsk	A2	terrible
+B2	79	drop	hållbarhet	hållbarhet	C1	sustainability
+B2	79	drop	stolt	stolt	A2	proud
+B2	79	add	farfar	farfar	B2	grandfather
+B2	79	add	bråkade	bråka	B2	argue, quarrel
+B2	79	add	miljövetenskap	miljövetenskap	B2	environmental science
+B2	79	add	mjölkgård	mjölkgård	B2	dairy farm
+B2	79	add	opererat	operera	B2	operate
+B2	80	drop	fas	fas	B1	phase
+B2	80	drop	tomhet	tomhet	C1	emptiness
+B2	80	drop	nappar	nappa	A1	bite (of fish)
+B2	80	drop	abborre	abborre	A2	perch (fish)
+B2	80	add	julafton	julafton	B2	Christmas eve
+B2	80	add	blank	blank	B2	shiny
+B2	80	add	blänkande	blänkande	B2	gleaming, shining
+B2	80	add	tårna	tå	B2	toe
+B2	80	add	kraxade	kraxa	B2	caw, croak
+B2	80	add	andedräkt	andedräkt	B2	breath
+B2	81	drop	fruktad	fruktad	B1	feared
+B2	81	drop	stjärna	stjärna	A2	star
+B2	81	drop	hyllad	hyllad	A2	acclaimed, praised
+B2	81	drop	notan	nota	B1	the bill
+B2	81	add	disken	disk	B2	washing-up; counter
+B2	81	add	bleka	blek	B2	pale
+B2	81	add	hummersoppa	hummersoppa	B2	lobster soup
+B2	81	add	recensera	recensera	B2	review
+B2	81	add	immiga	immig	B2	steamed up
+B2	82	drop	medlidande	medlidande	C1	pity, sympathy
+B2	82	drop	upprätthålla	upprätthålla	A2	maintain, keep up
+B2	82	drop	enda	enda	A1	only
+B2	82	drop	inlägg	inlägg	A1	post (on social media)
+B2	82	drop	avskuren	avskuren	B1	cut off
+B2	82	add	reparationsbutik	reparationsbutik	B2	repair shop
+B2	82	add	lösenord	lösenord	B2	password
+B2	82	add	events	event	B2	event
+B2	82	add	notiser	notis	B2	notification
+B2	82	add	solnedgångar	solnedgång	C1	sunset
+B2	82	add	medlidande	medlidande	C1	pity, sympathy
+B2	82	add	kafé	kafé	C1	café
+B2	83	drop	potential	potential	B1	potential
+B2	83	drop	onödigt	onödig	A2	unnecessary
+B2	83	drop	mäklaren	mäklare	C1	estate agent
+B2	83	add	adresserat	adressera	B2	address (a letter)
+B2	83	add	renoverats	renovera	B2	renovate
+B2	83	add	läckte	läcka	B2	leak
+B2	83	add	träpanelen	träpanel	B2	wood panelling
+B2	83	add	gulnat	gulna	B2	turn yellow
+B2	84	drop	pinsammaste	pinsam	B1	embarrassing
+B2	84	drop	rykte	rykte	A2	reputation
+B2	84	add	elektronika	elektronika	B2	electronica (music)
+B2	84	add	pop	pop	B2	pop
+B2	84	add	musikhistoria	musikhistoria	B2	music history
+B2	84	add	studiemedel	studiemedel	B2	student finance
+B2	85	drop	kort	kort	A1	briefly
+B2	85	drop	ansökan	ansökan	A2	application
+B2	85	drop	lunginflammation	lunginflammation	A1	pneumonia
+B2	85	drop	beviljad	beviljad	A2	granted, approved
+B2	85	add	obekvämt	obekväm	B2	uncomfortable, awkward
+B2	85	add	nickade	nicka	B2	nod
+B2	85	add	mjuknade	mjukna	B2	soften
+B2	85	add	spårvagnen	spårvagn	B2	tram
+B2	85	add	blekare	blek	B2	pale
+B2	86	drop	lat	lat	B1	lazy
+B2	86	drop	osäker	osäker	A2	unsure, insecure
+B2	86	drop	cirklar	cirkel	B1	circle
+B2	86	drop	gnäggar	gnägga	A2	neigh
+B2	86	add	galopp	galopp	B2	gallop
+B2	86	add	travade	trava	B2	trot
+B2	86	add	galopperade	galoppera	B2	gallop
+B2	86	add	matchande	matcha	B2	match
+B2	86	add	jeans	jeans	B2	jeans
+B2	87	drop	varsel	varsel	C1	notice of redundancies
+B2	87	drop	arbetsförmedlingen	Arbetsförmedlingen	B1	the Public Employment Service
+B2	87	drop	kompetens	kompetens	A2	competence, skills
+B2	87	drop	facket	fack	A2	trade union
+B2	87	drop	orten	ort	A1	town, locality
+B2	87	add	lastpall	lastpall	B2	pallet
+B2	87	add	huslån	huslån	B2	mortgage
+B2	87	add	mekade	meka	B2	tinker (with engines)
+B2	87	add	pizzor	pizza	B2	pizza
+B2	87	add	passerkort	passerkort	B2	key card
+B2	87	add	coach	coach	B2	coach
+B2	87	add	uppsagda	uppsagd	B2	laid off, dismissed
+B2	88	drop	heligt	helig	A1	sacred, holy
+B2	88	drop	stämningen	stämning	A2	atmosphere, mood
+B2	88	add	fika	fika	B2	coffee break
+B2	88	add	tidsplanen	tidsplan	B2	schedule
+B2	88	add	betongarbetare	betongarbetare	B2	concrete worker
+B2	88	add	skämta	skämta	B2	joke, jest
+B2	89	drop	vedspisar	vedspis	A2	wood-burning stove
+B2	89	add	vardagsrummet	vardagsrum	B2	living room
+B2	89	add	ved	ved	B2	firewood, wood
+B2	89	add	elledningarna	elledning	B2	power line
+B2	90	drop	trist	trist	B1	dreary, dull
+B2	90	drop	yrkar	yrka	A2	move, propose (at a meeting)
+B2	90	drop	omröstning	omröstning	A2	vote
+B2	90	drop	kompromiss	kompromiss	B1	compromise
+B2	90	drop	frågor	fråga	A1	question, matter
+B2	90	drop	fullmakter	fullmakt	C1	proxy, power of attorney
+B2	90	drop	stadgarna	stadgar	B1	statutes, by-laws
+B2	90	add	föreslår	föreslå	B2	suggest, propose
+B2	90	add	pizza	pizza	B2	pizza
+B2	90	add	långsidan	långsida	B2	long side
+B2	90	add	snett	snett	B2	crooked, askew
+B2	90	add	noggrann	noggrann	B2	careful, thorough
+B2	90	add	pensionerad	pensionera	B2	retire, pension off
+B2	90	add	viskning	viskning	B2	whisper
+B2	91	drop	skillnad	skillnad	A1	difference
+B2	91	drop	mjukare	mjuk	B1	soft
+B2	91	drop	generad	generad	A2	embarrassed
+B2	91	add	föreslog	föreslå	B2	suggest, propose
+B2	91	add	pensionärsdans	pensionärsdans	B2	pensioners' dance
+B2	91	add	bridgeklubb	bridgeklubb	B2	bridge club
+B2	91	add	beväpnade	beväpnad	B2	armed
+B2	92	drop	rättvisan	rättvisa	A2	justice
+B2	92	drop	sträng	sträng	B1	strict
+B2	92	drop	försörja	försörja	B1	support, provide for
+B2	92	add	juridik	juridik	B2	law
+B2	92	add	nickade	nicka	B2	nod
+B2	92	add	sjöstad	sjöstad	B2	lakeside town
+B2	92	add	mentorsgrupp	mentorsgrupp	B2	mentor group (class)
+B2	92	add	bak	bak	B2	at the back, behind
+B2	92	add	kursare	kursare	B2	coursemate
+B2	93	drop	manus	manus	B1	manuscript
+B2	93	drop	skärpa	skärpa	B1	sharpness
+B2	93	drop	bestämt	bestämd	A1	firmly, determined
+B2	93	drop	tillägnad	tillägnad	C1	dedicated (to someone)
+B2	93	drop	förlag	förlag	A2	publisher
+B2	93	add	klinik	klinik	B2	clinic
+B2	93	add	skrivbord	skrivbord	B2	desk
+B2	93	add	seriemördare	seriemördare	B2	serial killer
+B2	93	add	utkast	utkast	B2	draft
+B2	93	add	polisarbete	polisarbete	B2	police work
+B2	93	add	stirrade	stirra	B2	stare
+B2	93	add	deckarserier	deckarserie	B2	crime series
+B2	94	drop	lögnen	lögn	A2	lie
+B2	94	drop	tradition	tradition	A1	tradition
+B2	94	drop	freden	fred	A1	peace
+B2	94	drop	avseenden	avseende	A1	respect, regard (i alla avseenden = in every respect)
+B2	94	add	derbyt	derby	B2	derby (local match)
+B2	94	add	övervägde	överväga	B2	consider
+B2	94	add	förtjust	förtjust	B2	delighted (förtjust i = fond of)
+B2	94	add	vrålade	vråla	B2	roar
+B2	94	add	slank	slank	B2	slim
+B2	94	add	vardagsrummet	vardagsrum	B2	living room
+B2	95	drop	avancerad	avancerad	A2	advanced
+B2	95	drop	oskyldig	oskyldig	A2	innocent
+B2	95	drop	förbjuden	förbjuden	A2	forbidden, banned
+B2	95	add	tjuv	tjuv	B2	thief
+B2	95	add	säljavdelningen	säljavdelning	B2	sales department
+B2	95	add	burk	burk	B2	tin, jar
+B2	95	add	kontorschefens	kontorschef	B2	office manager, branch manager
+B2	96	drop	slagfält	slagfält	C1	battlefield
+B2	96	drop	allvarligt	allvarlig	A1	seriously
+B2	96	drop	tradition	tradition	A1	tradition
+B2	96	drop	samförstånd	samförstånd	C1	mutual understanding
+B2	96	drop	bekräftade	bekräfta	A2	confirm
+B2	96	add	korridoren	korridor	B2	corridor
+B2	96	add	schema	schema	B2	timetable, schedule
+B2	96	add	disk	disk	B2	washing-up; counter
+B2	96	add	skåpet	skåp	B2	cupboard
+B2	96	add	nervös	nervös	B2	nervous
+B2	96	add	ekonomitenta	ekonomitenta	B2	economics exam
+B2	96	add	bakade	baka	B2	bake
+B2	97	drop	helvete	helvete	A2	hell
+B2	97	drop	uppgivet	uppgiven	B1	resigned, defeated
+B2	97	drop	förstående	förstående	A1	understanding
+B2	97	add	ögondroppar	ögondroppar	B2	eye drops
+B2	97	add	inomhus	inomhus	B2	indoors
+B2	97	add	björkpollen	björkpollen	B2	birch pollen
+B2	97	add	löv	löv	B2	leaf
+B2	98	drop	besvärlig	besvärlig	B1	difficult, troublesome
+B2	98	drop	hopplösa	hopplös	C1	hopeless
+B2	98	drop	psalmen	psalm	C1	hymn
+B2	98	drop	blyg	blyg	A1	shy
+B2	98	add	bak	bak	B2	at the back, behind
+B2	98	add	bänkarna	bänk	B2	bench
+B2	98	add	Organisten	organist	B2	organist
+B2	98	add	skjortor	skjorta	B2	shirt
+B2	98	add	läxor	läxa	B2	homework
+B2	98	add	farfar	farfar	B2	grandfather
+B2	99	drop	deltagare	deltagare	A2	participant
+B2	99	drop	navigera	navigera	C1	navigate
+B2	99	drop	bäst	bäst	A1	best
+B2	99	drop	änka	änka	B1	widow
+B2	99	add	distans	distans	B2	distance
+B2	99	add	explodera	explodera	B2	explode
+B2	99	add	svepa	svepa	B2	sweep, wrap
+B2	99	add	lösenord	lösenord	B2	password
+B2	99	add	ingenjör	ingenjör	B2	engineer
+B2	99	add	korridoren	korridor	B2	corridor
+B2	100	drop	främmande	främmande	A2	foreign, like a stranger
+B2	100	drop	bevis	bevis	A1	proof
+B2	100	drop	början	början	A1	beginning
+B2	100	drop	läser	läsa	A1	read
+B2	100	add	vardagsrummet	vardagsrum	B2	living room
+B2	100	add	persisk	persisk	B2	Persian
+B2	100	add	apotekare	apotekare	B2	pharmacist
+B2	100	add	bokhyllan	bokhylla	B2	bookshelf
+C1	1	drop	utplåna	utplåna	B2	wipe out, obliterate
+C1	1	drop	vittnesbörd	vittnesbörd	B1	testimony
+C1	1	add	tårta	tårta	C1	cake, gateau
+C1	2	drop	själ	själ	A2	soul
+C1	2	drop	insändare	insändare	B1	letter to the editor
+C1	2	drop	insats	insats	A1	(membership) contribution, stake
+C1	2	add	bokhandel	bokhandel	C1	bookshop
+C1	2	add	bokhandelskedja	bokhandelskedja	C1	bookshop chain
+C1	3	drop	intrång	intrång	B1	intrusion
+C1	3	drop	envisa	envis	B2	stubborn
+C1	3	drop	försoning	försoning	B2	reconciliation
+C1	3	drop	anade	ana	A2	suspect, sense
+C1	3	drop	anklagelser	anklagelse	B1	accusation
+C1	3	add	kuvert	kuvert	C1	envelope
+C1	3	add	skymningen	skymning	C1	dusk
+C1	3	add	signerad	signera	C1	sign
+C1	3	add	irriterade	irritera	C1	irritate, annoy
+C1	3	add	Mäklaren	mäklare	C1	estate agent
+C1	4	drop	säkerhet	säkerhet	A1	safety
+C1	4	drop	redogörelse	redogörelse	B2	account, report
+C1	4	drop	framkom	framkomma	B1	emerge, come to light
+C1	4	add	sprinklersystemet	sprinklersystem	C1	sprinkler system
+C1	4	add	kvartalsrapporten	kvartalsrapport	C1	quarterly report
+C1	5	drop	ömhet	ömhet	B2	tenderness
+C1	5	drop	decennier	decennium	A2	decade
+C1	5	add	gräl	gräl	C1	quarrel
+C1	5	add	vinkat	vinka	C1	wave
+C1	6	drop	stagnation	stagnation	C1	stagnation
+C1	7	drop	översättning	översättning	A2	translation
+C1	7	drop	ömhet	ömhet	B2	tenderness
+C1	7	drop	komplimang	komplimang	B1	compliment
+C1	7	drop	utgåvan	utgåva	B2	edition
+C1	7	add	farväl	farväl	C1	farewell, goodbye
+C1	7	add	vardagligheten	vardaglighet	C1	ordinariness, everydayness
+C1	7	add	högtidligt	högtidlig	C1	solemn, ceremonial
+C1	8	drop	objektiv	objektiv	B1	objective
+C1	8	drop	mönster	mönster	A2	pattern
+C1	8	drop	brist	brist	A1	flaw, shortcoming
+C1	8	drop	anhöriga	anhörig	A2	relative, next of kin
+C1	8	drop	fördomar	fördom	B2	prejudice
+C1	8	add	rekryteringsverktyget	rekryteringsverktyg	C1	recruitment tool
+C1	8	add	entusiastisk	entusiastisk	C1	enthusiastic
+C1	8	add	effektivisera	effektivisera	C1	make more efficient, streamline
+C1	8	add	jublade	jubla	C1	celebrate, cheer
+C1	9	drop	slarvig	slarvig	A2	careless, sloppy
+C1	9	drop	misstanke	misstanke	B1	suspicion
+C1	9	add	försäkringsmäklare	försäkringsmäklare	C1	insurance broker
+C1	10	drop	prioriteringar	prioritering	B1	prioritisation
+C1	10	drop	tyngden	tyngd	B2	weight
+C1	10	add	ambulansintaget	ambulansintag	C1	ambulance entrance
+C1	11	drop	avfärda	avfärda	B1	dismiss
+C1	11	drop	eftertänksam	eftertänksam	B2	thoughtful, pensive
+C1	11	drop	generat	generad	A2	embarrassed
+C1	11	add	lönestatistik	lönestatistik	C1	salary statistics
+C1	11	add	verkstadsföretag	verkstadsföretag	C1	engineering company
+C1	12	drop	förvalta	förvalta	B1	manage (property, assets)
+C1	12	drop	andäktig	andäktig	B2	reverent, awestruck
+C1	13	drop	kompromiss	kompromiss	B1	compromise
+C1	13	drop	fientligt	fientlig	B2	hostile
+C1	13	drop	befintliga	befintlig	A2	existing
+C1	13	add	nyans	nyans	C1	shade, nuance
+C1	13	add	arbetskultur	arbetskultur	C1	work culture
+C1	14	drop	knotigt	knotig	A2	gnarled, knobbly
+C1	14	drop	minnen	minne	A1	memory
+C1	14	drop	hållbara	hållbar	B2	durable, lasting
+C1	14	drop	utantill	utantill	B2	by heart
+C1	14	add	applådera	applådera	C1	clap, applaud
+C1	14	add	ändlösa	ändlös	C1	endless
+C1	14	add	snickare	snickare	C1	carpenter
+C1	15	drop	debattartikel	debattartikel	B1	opinion piece, op-ed
+C1	15	drop	replik	replik	A2	rejoinder, reply
+C1	15	drop	riktlinjer	riktlinje	A2	guideline
+C1	15	add	totalförbud	totalförbud	C1	total ban
+C1	16	drop	osynlig	osynlig	B1	invisible
+C1	16	drop	passera	passera	A2	pass (through)
+C1	16	drop	omsorg	omsorg	A2	care
+C1	16	drop	delägare	delägare	B2	partner (in a firm)
+C1	16	add	halvvägs	halvvägs	C1	halfway, midway
+C1	16	add	insisterade	insistera	C1	insist
+C1	17	drop	omdöme	omdöme	B1	judgement
+C1	17	drop	perfekt	perfekt	A2	perfect
+C1	17	drop	paranoid	paranoid	B1	paranoid
+C1	17	drop	bevisen	bevis	A1	evidence, proof
+C1	17	drop	förenliga	förenlig	B1	consistent, compatible
+C1	17	add	Duken	duk	C1	tablecloth, cloth
+C1	17	add	pigmenten	pigment	C1	pigment
+C1	18	drop	dokumenterat	dokumentera	B2	document
+C1	18	drop	förgäves	förgäves	B2	in vain
+C1	19	drop	bevara	bevara	A2	preserve
+C1	19	drop	frö	frö	B2	seed
+C1	19	drop	fria	fria	A1	propose (marriage)
+C1	19	add	spisen	spis	C1	stove, cooker
+C1	20	drop	osynlig	osynlig	B1	invisible
+C1	20	drop	ironi	ironi	B2	irony
+C1	20	drop	ensamt	ensam	A1	lonely
+C1	20	drop	genombrottet	genombrott	B2	breakthrough
+C1	20	drop	manuset	manus	B1	manuscript
+C1	20	add	diskret	diskret	C1	discreet
+C1	20	add	memoarer	memoarer	C1	memoirs
+C1	20	add	affischerna	affisch	C1	poster
+C1	20	add	yrkesstolthet	yrkesstolthet	C1	professional pride
+C1	21	drop	katastrofal	katastrofal	B2	catastrophic
+C1	21	drop	torra	torr	B1	dry (humour)
+C1	21	drop	överväldigad	överväldigad	B2	overwhelmed
+C1	21	drop	baksida	baksida	B1	downside, flip side
+C1	21	drop	kuliss	kuliss	B2	facade, stage set
+C1	21	add	spisen	spis	C1	stove, cooker
+C1	21	add	bråttom	bråttom	C1	in a hurry (ha bråttom)
+C1	21	add	lök	lök	C1	onion
+C1	21	add	naturvin	naturvin	C1	natural wine
+C1	22	drop	syrligt	syrlig	A2	sour, tart
+C1	22	drop	bekant	bekant	A2	familiar
+C1	22	drop	eko	eko	B2	echo
+C1	22	drop	uppväxten	uppväxt	B2	upbringing, childhood
+C1	22	drop	surfplatta	surfplatta	A2	tablet (computer)
+C1	22	add	yalanji	yalanji	C1	yalanji (stuffed vine leaves in olive oil)
+C1	22	add	tomat	tomat	C1	tomato
+C1	22	add	misslyckade	misslyckad	C1	unsuccessful
+C1	22	add	kruka	kruka	C1	pot
+C1	22	add	ugnen	ugn	C1	oven
+C1	23	drop	befriande	befriande	B1	liberating
+C1	23	drop	hjärtklappning	hjärtklappning	C1	palpitations
+C1	24	drop	ansträngd	ansträngd	B2	strained, tight
+C1	24	drop	levande	levande	A1	vivid(ly), alive
+C1	24	drop	investering	investering	A2	investment
+C1	24	drop	loppis	loppis	A2	flea market
+C1	24	add	kafé	kafé	C1	café
+C1	24	add	dyrtider	dyrtider	C1	times of high prices
+C1	24	add	snabblån	snabblån	C1	payday loan
+C1	24	add	lossnade	lossna	C1	come loose
+C1	25	drop	stämningar	stämning	A2	lawsuit
+C1	25	drop	säkerhetskopior	säkerhetskopia	A2	backup
+C1	25	add	Kvitton	kvitto	C1	receipt
+C1	26	drop	erfarenhet	erfarenhet	A1	experience
+C1	26	drop	handläggare	handläggare	B2	case officer, administrator
+C1	26	drop	näringslivet	näringsliv	A2	business sector, private sector
+C1	26	add	omorganisationer	omorganisation	C1	reorganisation
+C1	27	drop	tystnad	tystnad	A2	silence
+C1	27	drop	museum	museum	A2	museum
+C1	27	drop	tillräckligt	tillräcklig	A2	enough, sufficient
+C1	27	drop	fronten	front	B1	(battle) front
+C1	27	drop	främling	främling	B2	stranger
+C1	27	drop	bevittnade	bevittna	B2	witness
+C1	27	add	insisterade	insistera	C1	insist
+C1	27	add	viskat	viska	C1	whisper
+C1	28	drop	samtycket	samtycke	B2	(informed) consent
+C1	28	drop	frivilliga	frivillig	A2	volunteer
+C1	28	drop	övervakade	övervaka	B1	monitor
+C1	28	drop	avgörande	avgörande	A1	crucial, decisive
+C1	28	add	tabletter	tablett	C1	tablet, pill
+C1	28	add	klinisk	klinisk	C1	clinical
+C1	28	add	laboratorier	laboratorium	C1	laboratory
+C1	29	drop	gemensamma	gemensam	A1	common, shared
+C1	29	drop	smickrande	smickrande	C1	flattering
+C1	30	drop	kompromiss	kompromiss	B1	compromise
+C1	30	drop	tradition	tradition	A1	tradition
+C1	30	drop	motpart	motpart	B2	counterpart, opposing party
+C1	30	drop	konkurrenskraftigt	konkurrenskraftig	B2	competitive
+C1	30	add	skiftlag	skiftlag	C1	shift team
+C1	30	add	underlagen	underlag	C1	supporting data, basis
+C1	31	drop	isolerad	isolerad	B1	isolated, cut off
+C1	31	drop	farbar	farbar	C1	passable
+C1	32	drop	egendom	egendom	A2	property
+C1	33	drop	ärende	ärende	A1	errand; here: purpose, message
+C1	33	drop	repliker	replik	A2	line (in a play)
+C1	33	drop	sågade	såga	B2	pan (a review), slate
+C1	33	add	kafé	kafé	C1	café
+C1	33	add	garaget	garage	C1	garage
+C1	34	drop	dilemma	dilemma	B2	dilemma
+C1	34	drop	utsläpp	utsläpp	A2	emissions
+C1	34	drop	koldioxid	koldioxid	B1	carbon dioxide
+C1	34	add	grälen	gräl	C1	quarrel
+C1	34	add	klimatrörelsen	klimatrörelse	C1	climate movement
+C1	35	drop	erfarenhet	erfarenhet	A1	experience
+C1	36	drop	överläggningen	överläggning	B2	deliberation
+C1	36	drop	målvakter	målvakt	B2	goalkeeper; here: money mule
+C1	36	drop	avsky	avsky	B2	disgust
+C1	36	drop	rättvis	rättvis	A2	fair, just
+C1	36	drop	tingsrätten	tingsrätt	A2	district court
+C1	36	add	brottslig	brottslig	C1	criminal
+C1	36	add	garaget	garage	C1	garage
+C1	37	drop	manipulerat	manipulera	B2	manipulate, rig
+C1	37	drop	demens	demens	A2	dementia
+C1	37	drop	diagnosen	diagnos	B1	diagnosis
+C1	37	drop	vinna	vinna	A1	win
+C1	37	drop	skede	skede	A2	stage, phase
+C1	37	add	schacket	schack	C1	chess
+C1	37	add	giftermål	giftermål	C1	marriage
+C1	38	drop	upprörd	upprörd	B2	upset, agitated
+C1	38	drop	ersättning	ersättning	A1	compensation
+C1	38	drop	tackor	tacka	A1	ewe
+C1	38	drop	besiktning	besiktning	A2	inspection
+C1	38	drop	åtaganden	åtagande	B1	commitment, obligation
+C1	38	add	lamm	lamm	C1	lamb
+C1	38	add	vargstammen	vargstam	C1	wolf population
+C1	38	add	leran	lera	C1	clay
+C1	39	drop	förödmjukad	förödmjukad	B2	humiliated
+C1	39	drop	dörr	dörr	A1	door
+C1	39	drop	recension	recension	A2	review
+C1	39	drop	inlevelse	inlevelse	B2	empathy, feeling (in performance)
+C1	39	drop	glömskan	glömska	B2	forgetfulness, oblivion
+C1	39	add	psalmer	psalm	C1	hymn
+C1	39	add	turnéteatrar	turnéteater	C1	touring theatre
+C1	39	add	helgon	helgon	C1	saint
+C1	40	drop	envis	envis	B2	stubborn
+C1	40	drop	försoning	försoning	B2	reconciliation
+C1	40	drop	tiger	tiga	A1	be silent, keep quiet
+C1	40	drop	dödsannonsen	dödsannons	B2	death notice, obituary
+C1	40	add	mager	mager	C1	thin, skinny
+C1	40	add	gräl	gräl	C1	quarrel
+C1	40	add	möbelsnickeri	möbelsnickeri	C1	furniture workshop
+C1	41	drop	valuta	valuta	A2	currency
+C1	41	drop	siffra	siffra	A1	figure, digit
+C1	41	drop	granskningar	granskning	A2	review, inspection
+C1	41	drop	prestera	prestera	B1	perform, achieve
+C1	41	drop	överklagade	överklaga	B1	appeal
+C1	41	drop	komvux	komvux	A2	municipal adult education
+C1	41	add	betygssättningen	betygssättning	C1	grading
+C1	41	add	välformulerat	välformulerad	C1	well-phrased
+C1	41	add	välstrukturerade	välstrukturerad	C1	well-structured
+C1	41	add	betygsjakten	betygsjakt	C1	chase for top grades
+C1	42	drop	rykte	rykte	A2	rumour; reputation
+C1	42	drop	journalistik	journalistik	B1	journalism
+C1	42	drop	uppges	uppge	A2	state, report (uppges = is reported)
+C1	42	drop	omständigheterna	omständighet	A2	circumstance
+C1	42	add	diket	dike	C1	ditch
+C1	42	add	nyhetsdesken	nyhetsdesk	C1	news desk
+C1	42	add	nattredaktör	nattredaktör	C1	night editor
+C1	43	drop	käpp	käpp	A2	walking stick
+C1	43	add	tvillingar	tvilling	C1	twin
+C1	44	drop	normal	normal	A2	normal
+C1	44	drop	måste	måste	A1	must
+C1	44	drop	svek	svek	B1	betrayal
+C1	44	add	vårdcentralen	vårdcentral	C1	health centre
+C1	45	drop	ansträngande	ansträngande	B2	tiring, demanding
+C1	45	drop	aktivitetsbaserat	aktivitetsbaserad	B2	activity-based (office)
+C1	45	drop	envis	envis	B2	stubborn, persistent
+C1	45	drop	tillvaro	tillvaro	A2	existence, life
+C1	45	drop	undvika	undvika	B2	avoid
+C1	45	drop	flock	flock	B2	pack, flock
+C1	45	add	programmerare	programmerare	C1	programmer
+C1	45	add	fokusrum	fokusrum	C1	quiet room (in an office)
+C1	45	add	tämjs	tämjas	C1	be tamed
+C1	45	add	ansträngande	anstränga	B2	strain, exert
+C1	45	add	marknadsavdelningen	marknadsavdelning	B2	marketing department
+C1	46	drop	förändring	förändring	A1	change
+C1	46	drop	invändningar	invändning	B1	objection
+C1	46	drop	underrättelsetjänst	underrättelsetjänst	B2	intelligence service
+C1	46	drop	stadgarna	stadgar	B1	statutes, bylaws
+C1	46	drop	klyftan	klyfta	B1	gap, divide
+C1	46	drop	inneboende	inneboende	B1	inherent
+C1	46	drop	utvärdera	utvärdera	B1	evaluate
+C1	46	add	åttasidigt	åttasidig	C1	eight-page
+C1	46	add	säkerhetsaspekter	säkerhetsaspekt	C1	safety aspect
+C1	46	add	opålitlighet	opålitlighet	C1	unreliability
+C1	46	add	brevlådor	brevlåda	C1	letterbox, mailbox
+C1	46	add	triumferande	triumferande	C1	triumphant
+C1	47	drop	vardag	vardag	A2	everyday life
+C1	47	drop	främsta	främst	A1	foremost, finest
+C1	47	drop	tomt	tomt	A2	plot (of land)
+C1	47	drop	terrängen	terräng	B2	terrain
+C1	47	add	läroböcker	lärobok	C1	textbook
+C1	47	add	skogsmaskinförare	skogsmaskinförare	C1	forest-machine operator
+C1	47	add	referensbilder	referensbild	C1	reference picture
+C1	48	drop	bonus	bonus	B1	bonus
+C1	48	drop	förlängning	förlängning	B1	extra time (in sport)
+C1	48	drop	skilsmässan	skilsmässa	B2	divorce
+C1	48	drop	änkeman	änkeman	A1	widower
+C1	48	drop	grundläggande	grundläggande	A1	fundamental
+C1	48	add	väninnor	väninna	C1	(female) friend
+C1	48	add	brandman	brandman	C1	firefighter
+C1	48	add	kysste	kyssa	C1	kiss
+C1	49	drop	bluff	bluff	B2	fraud, impostor
+C1	49	drop	tillgång	tillgång	B2	asset
+C1	50	drop	strategi	strategi	A1	strategy
+C1	50	drop	skolkade	skolka	B2	skip school, play truant
+C1	50	drop	smällde	smälla	B2	slam
+C1	50	add	kylskåpet	kylskåp	C1	fridge
+C1	50	add	snickare	snickare	C1	carpenter
+C1	50	add	bräda	bräda	C1	board, plank
+C1	51	drop	utnyttjande	utnyttjande	A1	exploitation
+C1	51	drop	komplicerad	komplicerad	A2	complicated
+C1	51	drop	namn	namn	A1	name
+C1	51	drop	förband	förband	B2	dressing, bandage
+C1	51	drop	insynen	insyn	B1	transparency, oversight
+C1	51	drop	insändare	insändare	B1	letter to the editor
+C1	51	add	bären	bär	C1	berry
+C1	51	add	bärföretag	bärföretag	C1	berry company
+C1	51	add	blödande	blöda	C1	bleed
+C1	52	drop	rolig	rolig	A1	funny (Swedish); calm (Danish)
+C1	52	drop	toastmaster	toastmaster	A2	master of ceremonies
+C1	52	drop	hemligheten	hemlighet	A2	secret
+C1	52	drop	böjd	böjd	B2	bent, stooped
+C1	52	drop	sundet	sund	A2	strait, sound
+C1	52	add	tårtan	tårta	C1	cake, gateau
+C1	52	add	kylskåpet	kylskåp	C1	fridge
+C1	52	add	färjan	färja	C1	ferry
+C1	52	add	avslappnat	avslappnad	C1	relaxed
+C1	53	drop	giltig	giltig	B1	valid
+C1	53	drop	utrymme	utrymme	A2	room, scope, leeway
+C1	53	drop	fångad	fångad	A2	trapped, caught
+C1	53	drop	perrongen	perrong	A1	(railway) platform
+C1	53	drop	kurator	kurator	B1	school counsellor
+C1	53	drop	oskriven	oskriven	B2	unwritten
+C1	53	add	suckade	sucka	C1	sigh
+C1	53	add	uniform	uniform	C1	uniform
+C1	53	add	spottat	spotta	C1	spit
+C1	53	add	ryggsäck	ryggsäck	C1	backpack, rucksack
+C1	53	add	kuvert	kuvert	C1	envelope
+C1	54	drop	avveckla	avveckla	B1	wind up, close down
+C1	54	drop	loge	loge	B1	barn
+C1	54	add	lärarhuset	lärarhus	C1	teacher's house
+C1	55	drop	svaghet	svaghet	B1	weakness
+C1	55	drop	forskarens	forskare	A1	researcher
+C1	55	drop	avhandlingen	avhandling	B1	(doctoral) thesis
+C1	55	drop	urval	urval	B1	sample, selection
+C1	55	drop	begränsning	begränsning	A2	limitation
+C1	55	add	registerdata	registerdata	C1	register data
+C1	55	add	Doktoranden	doktorand	C1	PhD student
+C1	55	add	geografi	geografi	C1	geography
+C1	56	drop	leda	leda	A1	tedium, ennui
+C1	56	drop	väsentligt	väsentlig	A2	essential
+C1	57	drop	generöst	generös	B2	generous
+C1	57	drop	omsättningen	omsättning	B2	turnover
+C1	57	drop	bilaga	bilaga	A2	appendix, attachment
+C1	57	drop	andelar	andel	A1	share, stake
+C1	57	add	investmentbolag	investmentbolag	C1	investment company
+C1	57	add	irriterat	irritera	C1	irritate, annoy
+C1	58	drop	kränkt	kränkt	B1	violated, offended
+C1	58	drop	integritet	integritet	A2	privacy, integrity
+C1	58	drop	koreograferad	koreograferad	B2	choreographed
+C1	58	drop	fnissade	fnissa	B1	giggle
+C1	58	add	revisor	revisor	C1	auditor
+C1	58	add	Parkeringen	parkering	C1	parking
+C1	59	drop	övertygande	övertygande	B1	convincing
+C1	59	drop	avstängd	avstängd	A2	suspended
+C1	59	drop	frånvaron	frånvaro	B1	absence
+C1	59	drop	makthavare	makthavare	B1	person in power
+C1	59	add	hopplösa	hopplös	C1	hopeless
+C1	59	add	artificiell	artificiell	C1	artificial
+C1	59	add	efterlikna	efterlikna	C1	imitate, mimic
+C1	60	drop	glänta	glänta	B2	clearing (in a forest)
+C1	60	drop	trakten	trakt	B1	area, district
+C1	61	drop	mästare	mästare	B1	master (craftsman)
+C1	61	drop	arv	arv	A2	inheritance, legacy
+C1	62	drop	ära	ära	A2	honour
+C1	62	drop	manuset	manus	B1	script
+C1	62	drop	pretentiöst	pretentiös	B2	pretentious
+C1	62	drop	skottade	skotta	A2	shovel (snow)
+C1	62	drop	övertalade	övertala	B2	persuade
+C1	62	drop	lokalvårdare	lokalvårdare	B2	cleaner (official term)
+C1	62	add	tillgjort	tillgjord	C1	affected, artificial
+C1	62	add	parkeringen	parkering	C1	parking
+C1	62	add	mikrofonen	mikrofon	C1	microphone
+C1	62	add	tomater	tomat	C1	tomato
+C1	63	drop	distansförhållande	distansförhållande	B2	long-distance relationship
+C1	63	drop	offra	offra	B1	sacrifice
+C1	63	drop	gemensamt	gemensam	A1	joint, shared
+C1	63	drop	signalfel	signalfel	B2	signal failure
+C1	63	drop	avgångar	avgång	B2	departure
+C1	63	drop	delägare	delägare	B2	partner (in a firm)
+C1	63	add	ironiskt	ironisk	C1	ironic
+C1	63	add	försenade	försena	C1	delay
+C1	63	add	prestigefyllt	prestigefylld	C1	prestigious
+C1	63	add	avgångar	avgång	B2	departure
+C1	63	add	undvika	undvika	B2	avoid
+C1	64	drop	trakasserier	trakasseri	B2	harassment
+C1	64	drop	omklädningsrummet	omklädningsrum	B1	changing room
+C1	64	add	darra	darra	C1	tremble, shake
+C1	65	drop	missnöjd	missnöjd	B1	dissatisfied, displeased
+C1	65	drop	begagnat	begagnad	A2	second-hand, used
+C1	66	drop	förklädet	förkläde	A1	apron
+C1	66	add	matsal	matsal	C1	dining room, canteen
+C1	67	drop	vänskapen	vänskap	B1	friendship
+C1	67	drop	orimligt	orimlig	B1	unreasonable
+C1	67	add	matsalen	matsal	C1	dining room, canteen
+C1	68	drop	vana	vana	A2	habit
+C1	68	drop	tvivlande	tvivla	B1	doubt (de tvivlande = the doubters)
+C1	68	drop	övernaturligt	övernaturlig	B2	supernatural
+C1	68	add	programmerare	programmerare	C1	programmer
+C1	68	add	irriterad	irritera	C1	irritate, annoy
+C1	69	drop	främmande	främmande	A2	strange, foreign; estranged
+C1	69	drop	förklaring	förklaring	A1	explanation
+C1	69	drop	vanliga	vanlig	A1	common, usual
+C1	69	drop	ömsesidigt	ömsesidig	B1	mutual
+C1	69	drop	vemodigt	vemodig	B2	wistful, melancholy
+C1	69	add	gräl	gräl	C1	quarrel
+C1	69	add	otrogen	otrogen	C1	unfaithful
+C1	69	add	stelt	stel	C1	stiff, awkward
+C1	69	add	snickare	snickare	C1	carpenter
+C1	70	drop	förlåtelse	förlåtelse	B2	forgiveness
+C1	70	drop	dolda	dold	A2	hidden
+C1	70	drop	upplösning	upplösning	B2	resolution
+C1	70	drop	gestalt	gestalt	B2	figure
+C1	70	drop	svikit	svika	B1	betray, let down
+C1	70	add	specialiserat	specialisera	C1	specialize
+C1	70	add	artificiell	artificiell	C1	artificial
+C1	70	add	återskapa	återskapa	C1	recreate
+C1	71	drop	misstag	misstag	A2	mistake
+C1	71	drop	original	original	B1	original
+C1	71	drop	legend	legend	B2	legend
+C1	71	drop	kallelsen	kallelse	B2	notice of meeting
+C1	71	drop	dagordningen	dagordning	B2	agenda
+C1	71	add	kvitton	kvitto	C1	receipt
+C1	71	add	projektsamordnare	projektsamordnare	C1	project coordinator
+C1	72	drop	märklig	märklig	A2	remarkable, strange
+C1	72	drop	närvarande	närvarande	A2	present
+C1	72	drop	släppt	släppa	A1	let go, loosen
+C1	72	drop	seg	seg	B2	tough, wiry
+C1	72	add	ryggsäck	ryggsäck	C1	backpack, rucksack
+C1	72	add	bäck	bäck	C1	brook, stream
+C1	72	add	Fjällen	fjäll	C1	mountain (in the Nordic fells)
+C1	73	drop	inriktning	inriktning	A2	specialisation, programme
+C1	73	drop	begrepp	begrepp	A1	concept, term
+C1	73	drop	angriper	angripa	A2	attack, approach (a problem)
+C1	73	add	kafé	kafé	C1	café
+C1	73	add	linjär	linjär	C1	linear
+C1	74	drop	beredskap	beredskap	B2	preparedness, readiness
+C1	74	drop	relationer	relation	A1	relationship
+C1	74	drop	elementen	element	A2	radiator
+C1	74	add	broschyren	broschyr	C1	brochure
+C1	75	drop	gåtan	gåta	B2	riddle, mystery
+C1	75	drop	grannarna	granne	A2	neighbour
+C1	75	drop	änkling	änkling	A1	widower
+C1	75	drop	påkommet	påkommen	A2	caught (in the act)
+C1	75	add	snöat	snöa	C1	snow
+C1	75	add	brevlådorna	brevlåda	C1	letterbox, mailbox
+C1	76	drop	skyfall	skyfall	B1	cloudburst
+C1	76	drop	dimensionerade	dimensionerad	C1	designed (for a capacity)
+C1	77	drop	bekämpade	bekämpa	A2	fight, combat
+C1	78	drop	tillsammans	tillsammans	A1	together
+C1	78	drop	strutar	strut	A1	paper cone
+C1	78	drop	ideella	ideell	B1	non-profit, voluntary
+C1	78	add	biografen	biograf	C1	cinema
+C1	79	drop	legitimationer	legitimation	A2	(professional) licence; ID
+C1	79	drop	intyg	intyg	B2	certificate
+C1	79	drop	underläkare	underläkare	C1	junior doctor
+C1	80	drop	regionalt	regional	A1	regional
+C1	80	drop	källan	källa	A1	source
+C1	80	drop	upplaga	upplaga	B1	edition
+C1	80	drop	missförstånd	missförstånd	B2	misunderstanding
+C1	80	drop	ödmjukt	ödmjuk	B2	humble
+C1	80	drop	avsnitt	avsnitt	A2	section
+C1	80	add	snöblind	snöblind	C1	snow-blind (in a northern dialect: playing so long in the snow you forget the cold)
+C1	80	add	ordböcker	ordbok	C1	dictionary
+C1	80	add	poetisk	poetisk	C1	poetic
+C1	80	add	debattinlägg	debattinlägg	C1	contribution to a debate
+C1	81	drop	förstod	förstå	A1	understand
+C1	81	drop	granruskor	granruska	C1	spruce marker branch
+C1	81	drop	utsträckning	utsträckning	A2	extent
+C1	82	drop	respektive	respektive	A2	partner (spouse or cohabitant)
+C1	82	drop	knutar	knut	B2	corner (of a timber house)
+C1	82	drop	splittras	splittras	B2	split up, break apart
+C1	82	add	marknadspriset	marknadspris	C1	market price
+C1	82	add	delägda	delägd	C1	co-owned
+C1	83	drop	tvåstegsverifiering	tvåstegsverifiering	B1	two-factor authentication
+C1	83	drop	fingeravtryck	fingeravtryck	C1	fingerprint
+C1	83	drop	gavel	gavel	C1	gable end
+C1	83	drop	tystlåten	tystlåten	C1	quiet, taciturn
+C1	84	drop	sista	sista	A1	last
+C1	84	drop	gemenskap	gemenskap	A1	community, fellowship
+C1	84	drop	befälhavare	befälhavare	B2	captain, master (of a ship)
+C1	84	drop	besättningen	besättning	B1	crew
+C1	84	drop	uppståndelse	uppståndelse	B2	fuss, commotion
+C1	84	drop	värkar	värk	B2	contraction (labour pain)
+C1	84	add	Färjan	färja	C1	ferry
+C1	84	add	förlossningar	förlossning	C1	childbirth, delivery
+C1	84	add	ambulansen	ambulans	C1	ambulance
+C1	85	drop	smärtsamt	smärtsam	B2	painful
+C1	85	drop	jobbigare	jobbig	A2	hard, tough, annoying
+C1	85	drop	kontrollerande	kontrollerande	A1	controlling
+C1	85	drop	vass	vass	B2	reeds
+C1	85	drop	fören	för	A1	bow (of a boat)
+C1	85	drop	brast	brista	B1	burst, break
+C1	85	drop	usla	usel	B1	lousy, terrible
+C1	85	add	grälen	gräl	C1	quarrel
+C1	85	add	broschyr	broschyr	C1	brochure
+C1	85	add	brevlådan	brevlåda	C1	letterbox, mailbox
+C1	86	drop	dynamisk	dynamisk	B1	dynamic
+C1	86	drop	kriterium	kriterium	A2	criterion
+C1	86	drop	meriter	merit	B2	qualification
+C1	86	drop	genomsnittliga	genomsnittlig	B1	average
+C1	86	drop	mångfald	mångfald	A2	diversity
+C1	86	add	utvecklarna	utvecklare	C1	developer
+C1	87	drop	förnekande	förnekande	A2	denial
+C1	87	drop	prassla	prassla	C1	rustle
+C1	87	drop	öronbedövande	öronbedövande	C1	deafening
+C1	88	drop	konflikten	konflikt	A1	conflict
+C1	88	drop	redaktörerna	redaktör	B1	editor
+C1	88	drop	uppmärksammad	uppmärksammad	A2	high-profile, much-discussed
+C1	88	drop	avslöjanden	avslöjande	A2	revelation
+C1	88	drop	intäkterna	intäkt	B1	revenue, income
+C1	88	add	höstprogram	höstprogram	C1	autumn list (of a publisher)
+C1	88	add	förlagsbranschen	förlagsbransch	C1	publishing industry
+C1	88	add	debut	debut	C1	debut
+C1	89	drop	sittbrunnen	sittbrunn	C1	cockpit (of a sailing boat)
+C1	89	drop	förtöjd	förtöjd	B2	moored
+C1	89	drop	pentry	pentry	C1	galley, kitchenette
+C1	89	drop	pålstek	pålstek	C1	bowline (knot)
+C1	90	drop	återvinningscentral	återvinningscentral	A2	recycling centre
+C1	90	drop	sentimental	sentimental	B2	sentimental
+C1	90	drop	byrå	byrå	B1	chest of drawers
+C1	90	drop	sörjde	sörja	B1	grieve, mourn
+C1	90	drop	skamsen	skamsen	B1	ashamed
+C1	90	drop	utspridda	utspridd	B2	scattered, spread out
+C1	90	drop	blivande	blivande	B1	future, prospective
+C1	90	add	avslappnad	avslappnad	C1	relaxed
+C1	90	add	gräl	gräl	C1	quarrel
+C1	90	add	midnatt	midnatt	C1	midnight
+C1	90	add	källare	källare	B2	basement, cellar
+C1	90	add	tömma	tömma	B2	empty
+C1	90	add	schema	schema	B2	timetable, schedule
+C1	91	drop	ärliga	ärlig	A2	honest
+C1	91	drop	konstigaste	konstig	A1	strange
+C1	91	drop	tidsskillnaden	tidsskillnad	B1	time difference
+C1	91	drop	behärskade	behärska	B2	master, have command of
+C1	91	drop	löjlig	löjlig	B1	ridiculous
+C1	91	drop	växlar	växla	B2	switch, alternate
+C1	91	add	gräl	gräl	C1	quarrel
+C1	91	add	skilsmässa	skilsmässa	B2	divorce
+C1	91	add	smöret	smör	B2	butter
+C1	91	add	fraser	fras	B2	phrase
+C1	92	drop	upphovsrätt	upphovsrätt	A2	copyright
+C1	92	drop	förhandla	förhandla	B2	negotiate
+C1	92	drop	maskot	maskot	B1	mascot
+C1	93	drop	identitet	identitet	A2	identity
+C1	93	drop	tecken	tecken	A1	character (in text)
+C1	94	drop	katastrof	katastrof	A2	catastrophe, disaster
+C1	94	drop	friheten	frihet	A1	freedom
+C1	94	drop	uttalade	uttala	A2	express, say aloud
+C1	94	drop	medelålders	medelålders	B2	middle-aged
+C1	94	drop	nackdelar	nackdel	B2	disadvantage
+C1	94	drop	lastar	lasta	B2	load
+C1	94	add	väninna	väninna	C1	(female) friend
+C1	94	add	kaféer	kafé	C1	café
+C1	94	add	förälskade	förälskad	C1	in love
+C1	94	add	särbopar	särbopar	C1	couple living apart
+C1	95	drop	glasskiosken	glasskiosk	A1	ice-cream kiosk
+C1	95	drop	stamkunders	stamkund	B1	regular customer
+C1	95	drop	avståndet	avstånd	A2	distance
+C1	95	add	rytm	rytm	C1	rhythm
+C1	95	add	fiskare	fiskare	C1	fisherman
+C1	96	drop	kommunfullmäktige	kommunfullmäktige	B1	municipal council
+C1	96	drop	utredning	utredning	A1	inquiry, report
+C1	96	drop	behörighet	behörighet	B1	qualification, certification
+C1	96	drop	sammanträdet	sammanträde	B1	meeting, session
+C1	96	add	centralorten	centralort	C1	main town (of a municipality)
+C1	97	drop	tekniken	teknik	A1	technology
+C1	97	drop	evighet	evighet	B1	eternity
+C1	97	drop	gripande	gripande	A2	moving, touching
+C1	97	drop	stötta	stötta	A2	support
+C1	97	add	topplistan	topplista	C1	chart, top list
+C1	97	add	husdjur	husdjur	C1	pet
+C1	98	drop	noggrant	noggrann	B2	meticulous, careful
+C1	98	drop	nyfikenhet	nyfikenhet	B2	curiosity
+C1	98	drop	avslöjades	avslöjas	A2	be revealed
+C1	99	drop	lucka	lucka	B1	gap, opening
+C1	100	drop	uttala	uttala	A2	pronounce
+C1	100	drop	modersmål	modersmål	B2	mother tongue
+C1	100	drop	fördragna	fördragen	A2	drawn (curtains)
+C1	100	drop	omslag	omslag	B1	cover
+C1	100	drop	nuvarande	nuvarande	A1	current
+C1	100	drop	knä	knä	A2	lap; knee
+C1	100	add	blanketter	blankett	C1	form
+C1	100	add	vårdcentralen	vårdcentral	C1	health centre
+C1	100	add	Gardinerna	gardin	C1	drapery, curtain
+C1	100	add	tårta	tårta	C1	cake, gateau

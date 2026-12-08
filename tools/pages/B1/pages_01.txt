@@ -3,11 +3,11 @@ title: Hemmakontoret
 topic: Jobb
 context: Since the pandemic, Linus and Emma both work from home in their small flat in Göteborg. They love each other. They are starting to hate each other's work habits.
 ---
-När Linus och Emma började jobba hemifrån tyckte de att det var en dröm. Inga tidiga morgnar. Ingen trängsel på spårvagnen. Lunch tillsammans varje dag.
+När Linus och Emma började jobba **hemifrån** tyckte de att det var en dröm. Inga tidiga morgnar. Ingen **trängsel** på **spårvagnen**. Lunch tillsammans varje dag.
 
-Det var två år sedan. Nu var drömmen på väg att bli en **mardröm**.
+Det var två år sedan. Nu var drömmen på väg att bli en mardröm.
 
-Problemet var lägenheten. Den var på femtiofem kvadratmeter. Två rum och kök. Linus satt vid köksbordet. Emma satt vid ett litet skrivbord i sovrummet. Mellan dem fanns bara en tunn vägg.
+Problemet var lägenheten. Den var på femtiofem kvadratmeter. Två rum och kök. Linus satt vid köksbordet. Emma satt vid ett litet skrivbord i sovrummet. Mellan dem fanns bara en **tunn** vägg.
 
 Linus jobbade med försäljning. Han pratade i telefon hela dagen. Högt. Han gick fram och tillbaka och **gestikulerade**, och ibland skrattade han så att hela huset skakade.
 
@@ -15,7 +15,7 @@ Emma var programmerare. Hon behövde tystnad för att kunna koncentrera sig. Hon
 
 – Kan du prata lite tystare? frågade hon för tionde gången en tisdag.
 
-– Jag pratar normalt, sa Linus. Det är du som är **känslig**.
+– Jag pratar normalt, sa Linus. Det är du som är känslig.
 
 Det blev tyst resten av dagen. På riktigt tyst. Ingen pratade med någon.
 
@@ -23,7 +23,7 @@ Men Linus hade också sina klagomål. Emma lämnade kaffekoppar överallt. Hon �
 
 Efter ett tag märkte de båda att de inte längre såg fram emot lunchen tillsammans. De åt var för sig, framför sina datorer.
 
-En söndag satt de i soffan och pratade om det. Det var Emma som tog **initiativet**.
+En söndag satt de i **soffan** och pratade om det. Det var Emma som tog initiativet.
 
 – Jag älskar dig, sa hon. Men jag kan inte jobba med dig.
 
@@ -37,50 +37,50 @@ De gjorde en plan. Linus skulle hyra en plats på ett **kontorshotell** tre daga
 
 – Fredagar är våra, sa Linus. Då jobbar vi hemma. Tillsammans. Och vi äter lunch på riktigt. Utan datorer.
 
-Det fungerade bättre än de hade trott. Linus trivdes på kontorshotellet. Han träffade nya människor och fick nya **kunder**. Emma blev mer effektiv än hon någonsin hade varit. Och när de träffades på kvällen hade de saker att berätta för varandra.
+Det fungerade bättre än de hade trott. Linus trivdes på kontorshotellet. Han träffade nya människor och fick nya kunder. Emma blev mer effektiv än hon någonsin hade varit. Och när de träffades på kvällen hade de saker att berätta för varandra.
 
 Fredagarna blev veckans höjdpunkt. De lagade lunch tillsammans och satt länge vid bordet.
 
-– Vet du vad, sa Emma en fredag. Jag tror att vi behövde **sakna** varandra lite.
+– Vet du vad, sa Emma en fredag. Jag tror att vi behövde sakna varandra lite.
 
 Linus nickade. Sedan tog han hennes kaffekopp från bordet och ställde den i diskmaskinen.
 
 Det var hans sätt att säga att han höll med.
 ---
-mardröm = nightmare
+hemifrån = from home
+trängsel = crowding, crush
+spårvagnen > spårvagn = tram
+tunn = thin
 gestikulerade > gestikulera = gesture, gesticulate
-känslig = sensitive
-initiativet > initiativ = initiative
+soffan > soffa = sofa
 kontorshotell = coworking space, serviced office
-kunder > kund = customer, client
-sakna = miss
 
 # 2
 title: Första dejten
 topic: Kärlek
 context: Jonna has met Viktor on a dating app. Their first date is at a café in Uppsala. Everything goes wrong, which turns out to be a good thing.
 ---
-Jonna hade chattat med Viktor i två veckor. De hade matchat på en dejtingapp och skrivit till varandra varje kväll. Han var rolig, smart och verkade snäll. Han gillade böcker och vandring och hade en hund som hette Pelle.
+Jonna hade chattat med Viktor i två veckor. De hade matchat på en **dejtingapp** och skrivit till varandra varje kväll. Han var rolig, smart och verkade snäll. Han gillade böcker och vandring och hade en hund som hette Pelle.
 
 Nu skulle de ses för första gången. På ett kafé i Uppsala, en lördag klockan två.
 
-Jonna var **nervös**. Hon bytte kläder tre gånger. Hon övade på vad hon skulle säga. Hon kom fram tio minuter för tidigt och satte sig vid ett bord vid fönstret.
+Jonna var nervös. Hon bytte kläder tre gånger. Hon övade på vad hon skulle säga. Hon kom fram tio minuter för tidigt och satte sig vid ett bord vid fönstret.
 
 Klockan två kom Viktor in. Han såg ut som på bilderna. Han log. Hon log. Han gick fram mot bordet.
 
-Och snubblade på en stol.
+Och **snubblade** på en stol.
 
-Han tappade balansen och tog tag i bordet för att inte ramla. Bordet välte. Jonnas kaffe hamnade i hennes knä. Hela kaféet tittade på dem.
+Han tappade balansen och tog tag i bordet för att inte **ramla**. Bordet välte. Jonnas kaffe hamnade i hennes knä. Hela kaféet tittade på dem.
 
-– Åh nej, sa Viktor. Förlåt! Förlåt, förlåt!
+– Åh nej, sa Viktor. **Förlåt**! Förlåt, förlåt!
 
-Jonna satt med kaffe på sina vita byxor. Det var varmt och brunt och **pinsamt**. Hon visste inte om hon skulle skratta eller gråta.
+Jonna satt med kaffe på sina vita byxor. Det var varmt och **brunt** och **pinsamt**. Hon visste inte om hon skulle skratta eller gråta.
 
 Hon skrattade.
 
 Viktor tittade på henne. Sedan började han också skratta. De skrattade så mycket att de fick tårar i ögonen. Personalen kom med servetter och en ny kaffe.
 
-– Det var en bra **start**, sa Jonna.
+– Det var en bra start, sa Jonna.
 
 – Jag lovar att jag inte brukar välta bord, sa Viktor. Bara när jag är nervös.
 
@@ -90,7 +90,7 @@ Viktor tittade på henne. Sedan började han också skratta. De skrattade så my
 
 Det kändes skönt att höra. Jonna hade trott att hon var den enda.
 
-Efter det blev det lättare. All den där **nervositeten** var borta. De hade redan gjort det **värsta** som kunde hända. Nu kunde de bara vara sig själva.
+Efter det blev det lättare. All den där **nervositeten** var borta. De hade redan gjort det värsta som kunde hända. Nu kunde de bara vara sig själva.
 
 De pratade i tre timmar. Om böcker, om resor, om sina familjer. Viktor berättade om en gång när han hade gått vilse i fjällen. Jonna berättade om sin galna mormor som spelade poker varje torsdag. De hade samma humor. Samma sätt att se på världen.
 
@@ -98,20 +98,20 @@ När kaféet stängde gick de en promenad längs ån. Det var kallt, och Jonna f
 
 – Vill du ses igen? frågade han när de stod vid hennes buss.
 
-– Ja, sa Jonna. Men nästa gång väljer jag ett ställe utan **lösa** möbler.
+– Ja, sa Jonna. Men nästa gång väljer jag ett ställe utan lösa möbler.
 
 Det har gått två år nu. De bor tillsammans. Pelle bor också med dem.
 
-När folk frågar hur de träffades berättar de alltid historien om kaffet. Viktor säger att han gjorde det **med flit**, för att bryta isen.
+När folk frågar hur de träffades berättar de alltid historien om kaffet. Viktor säger att han gjorde det med flit, för att bryta isen.
 
 Jonna vet att det inte är sant. Men hon låter honom tro att hon tror på det.
 ---
-nervös = nervous
+dejtingapp = dating app
+snubblade > snubbla = trip, stumble
+ramla = fall (over)
+Förlåt > förlåta = forgive
+brunt > brun = brown
 pinsamt > pinsam = embarrassing
-start = start
-värsta > värst = worst
-lösa > lös = loose
-med flit = on purpose
 nervositeten > nervositet = nervousness
 
 # 3
@@ -121,11 +121,11 @@ context: After their parents die, three siblings inherit the family's summer hou
 ---
 När mamma dog i februari, två år efter pappa, **ärvde** de tre syskonen sommarhuset. Det låg på en klippa vid havet utanför Lysekil. Ett gammalt vitt trähus med blå fönster och en trädgård full av rosor.
 
-Där hade de tillbringat varje sommar i hela sin barndom. Där hade de lärt sig simma, fiska och segla. Där hade pappa grillat makrill varje lördag och mamma läst högt på verandan.
+Där hade de tillbringat varje sommar i hela sin barndom. Där hade de lärt sig simma, fiska och **segla**. Där hade pappa grillat **makrill** varje lördag och mamma läst högt på verandan.
 
 Nu måste de bestämma vad de skulle göra med det.
 
-Anna, den äldsta, ville **sälja**. Hon bodde i Stockholm och hade två tonåringar som inte ville åka till västkusten. Huset behövde nytt tak och nya fönster. Det skulle kosta hundratusentals kronor.
+Anna, den äldsta, ville sälja. Hon bodde i Stockholm och hade två **tonåringar** som inte ville åka till västkusten. Huset behövde nytt tak och nya fönster. Det skulle kosta hundratusentals kronor.
 
 – Vi har inte råd, sa hon. Och vi har inte tid. Det är bara **realistiskt**.
 
@@ -133,7 +133,7 @@ Mattias, mellanbarnet, ville behålla det. Han bodde i Göteborg, bara en timme 
 
 – Det är vår familjs historia, sa han. Man säljer inte sin historia.
 
-Lisa, den yngsta, sa ingenting. Hon bodde i Berlin och kom bara hem ibland. Hon kände sig som en **främling** i diskussionen.
+Lisa, den yngsta, sa ingenting. Hon bodde i Berlin och kom bara hem ibland. Hon kände sig som en främling i diskussionen.
 
 De bråkade i flera månader. Via mejl, i telefon, på video. Det blev värre och värre. Gamla konflikter kom upp. Anna sa att Mattias alltid hade varit mammas favorit. Mattias sa att Anna aldrig hade brytt sig om familjen. Lisa slutade svara på mejlen.
 
@@ -159,22 +159,22 @@ Och varje år i augusti grillar Mattias makrill på lördagen. Precis som pappa.
 
 – Det smakar inte riktigt som hans, säger Anna varje gång.
 
-– Nej, säger Mattias. Men det smakar **hemma**.
+– Nej, säger Mattias. Men det smakar hemma.
 ---
-sälja = sell
+ärvde > ärva = inherit
+segla = sail
+makrill = mackerel
+tonåringar > tonåring = teenager
 realistiskt > realistisk = realistic
-främling = stranger, outsider
 fotoalbum = photo album
 kompromiss = compromise
-hemma = (like) home
-ärvde > ärva = inherit
 
 # 4
 title: Grannen som klagade
 topic: Vardag
 context: Every week, Kalle finds an angry note from his downstairs neighbour. He has never met her. One day he decides to knock on her door.
 ---
-Det började med en lapp i Kalles brevlåda.
+Det började med en **lapp** i Kalles brevlåda.
 
 *Det är mycket ljud från din lägenhet på kvällarna. Snälla, tänk på grannarna. /Lägenhet 1102*
 
@@ -188,9 +188,9 @@ Kalle köpte inte tofflor. Han tyckte att det var **löjligt**.
 
 Lapparna fortsatte. En i veckan. De handlade om allt. Om när han duschade sent. Om när han dammsög på söndagen. Om när han hade fest och fem kompisar kom på middag. Lapparna blev längre och argare.
 
-Kalle började bli **paranoid**. Han gick på tå i sin egen lägenhet. Han tittade på klockan innan han spolade på toaletten. Han kände sig som en **fånge**.
+Kalle började bli **paranoid**. Han gick på tå i sin egen lägenhet. Han tittade på klockan innan han spolade på **toaletten**. Han kände sig som en fånge.
 
-Till slut fick han nog. En lördag gick han ner en trappa och knackade på dörren till 1102.
+Till slut fick han nog. En lördag gick han ner en **trappa** och knackade på dörren till 1102.
 
 Han hade förberett vad han skulle säga. Att han hade rätt att leva i sin egen lägenhet. Att hon inte kunde bestämma över honom.
 
@@ -206,7 +206,7 @@ Kvinnan tittade på honom. Han hade väntat sig att hon skulle bli arg. I ställ
 
 Han gick in. Hon hette Margit och var åttiosju år. Hennes man hade dött för ett år sedan. Hon gick nästan aldrig ut. Hon sov dåligt. Varje ljud från ovanför väckte henne.
 
-– Jag vet att det inte är ditt fel, sa hon. Det är bara det att det är så tyst här nu. Och då hörs allt så **tydligt**.
+– Jag vet att det inte är ditt fel, sa hon. Det är bara det att det är så tyst här nu. Och då hörs allt så tydligt.
 
 Kalle satt i hennes kök och drack kaffe i en timme. Hon berättade om sin man, om sina barn som bodde i Australien och om hur det var att bo i huset på sextiotalet. Han berättade om sitt jobb och om sin familj i Luleå.
 
@@ -220,15 +220,15 @@ Men en dag, efter flera månader, låg det en ny lapp i hans brevlåda.
 
 *Det var alldeles för tyst i går. Jag blev orolig. Lev lite, är du snäll. /Margit*
 
-Kalle skrattade högt. Sedan satte han på musik. Lagom **högt**.
+Kalle skrattade högt. Sedan satte han på musik. Lagom högt.
 ---
+lapp = note, label
+tofflor > toffel = slipper
 löjligt > löjlig = ridiculous
 paranoid = paranoid
+toaletten > toalett = WC, toilet
+trappa = staircase, flight of stairs
 skamsen = ashamed
-tydligt > tydlig = clearly, clear
-högt > hög = loud(ly)
-fånge = prisoner
-tofflor > toffel = slipper
 
 # 5
 title: Hundvakten
@@ -239,13 +239,13 @@ Amir studerade ekonomi i Lund och behövde pengar. Hans studiemedel räckte inte
 
 Då fick han en idé. Han älskade hundar. Han hade haft en hund hemma i Libanon när han var liten. Varför inte bli **hundvakt**?
 
-Han satte upp lappar på anslagstavlor i stan. Han gjorde en profil på en app. *Pålitlig student tar hand om din hund. Promenader, lek och kärlek.*
+Han satte upp **lappar** på anslagstavlor i stan. Han gjorde en **profil** på en app. *Pålitlig student tar hand om din hund. Promenader, lek och kärlek.*
 
 Den första kunden ringde efter tre dagar. Det var en kvinna som hette Agneta. Hon skulle åka på en konferens i en vecka och behövde någon som tog hand om hennes hund.
 
-– Han heter Kung Gustav, sa hon. Han är lite **speciell**.
+– Han heter Kung Gustav, sa hon. Han är lite speciell.
 
-Kung Gustav var en tax. Han var liten, lång och mycket säker på sin egen betydelse. När Amir kom till Agnetas lägenhet satt Gustav i soffan och tittade på honom som om Amir var en tjänare.
+Kung Gustav var en tax. Han var liten, lång och mycket säker på sin egen betydelse. När Amir kom till Agnetas lägenhet satt Gustav i **soffan** och tittade på honom som om Amir var en **tjänare**.
 
 – Han äter bara kycklingfilé, sa Agneta. Kokad, inte stekt. Han går bara promenad i parken, inte på gatan. Och han sover i min säng.
 
@@ -263,7 +263,7 @@ Amir var nära att ge upp. Han satte sig på golvet i hallen och suckade.
 
 Gustav kom fram. Han tittade på honom länge. Sedan lade han sig i hans knä.
 
-Amir blev så förvånad att han inte rörde sig. Han klappade Gustav försiktigt. Gustav suckade **nöjt**.
+Amir blev så förvånad att han inte rörde sig. Han klappade Gustav försiktigt. Gustav suckade nöjt.
 
 Efter det var allt annorlunda. Gustav gick ut. Han åt sin kyckling. Han lät Amirs skor vara ifred. Och på kvällen kom han och lade sig bredvid Amir i soffan, i stället för i sängen.
 
@@ -271,7 +271,7 @@ När Agneta kom hem blev hon chockad.
 
 – Han har aldrig gjort så med någon, sa hon. Inte ens med min man.
 
-Hon skrev en **recension** i appen. Fem stjärnor. *Amir har förstått Kung Gustav. Det har ingen annan gjort.*
+Hon skrev en recension i appen. Fem stjärnor. *Amir har förstått Kung Gustav. Det har ingen annan gjort.*
 
 Efter det fick Amir många kunder. Han tjänade mer pengar än han hade fått på något kafé. Han lärde sig mycket om hundar. Och om människor.
 
@@ -279,12 +279,12 @@ Men Kung Gustav var alltid hans favorit. Agneta anlitade honom fyra gånger om �
 
 Och varje gång han kom satt Gustav vid dörren och väntade. Han **låtsades** inte bry sig.
 
-Men hans svans **avslöjade** honom.
+Men hans svans avslöjade honom.
 ---
 hundvakt = dog-sitter
-speciell = special
-nöjt > nöjd = contentedly, contented
-recension = review
-låtsades > låtsas = pretend
-avslöjade > avslöja = give away, reveal
+lappar > lapp = note, label
+profil = profile
+soffan > soffa = sofa
+tjänare = servant
 djurplågare = animal abuser
+låtsades > låtsas = pretend

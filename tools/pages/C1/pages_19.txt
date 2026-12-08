@@ -3,17 +3,17 @@ title: Ett annat språk
 topic: Kärlek
 context: Swedish teacher Henrik falls in love with Valentina from Colombia. They first share only broken English, and learning each other's languages becomes part of their love story.
 ---
-De träffades på ett **vandrarhem** i Lissabon. Henrik var fyrtio och hade rest dit ensam efter en skilsmässa. Valentina var trettiosex och var på en konferens för arkitekter. De hamnade bredvid varandra vid frukostbordet. Hon frågade om han kunde skicka smöret. Han förstod inte riktigt hennes engelska. Hon förstod inte riktigt hans.
+De träffades på ett **vandrarhem** i Lissabon. Henrik var fyrtio och hade rest dit ensam efter en **skilsmässa**. Valentina var trettiosex och var på en konferens för arkitekter. De hamnade bredvid varandra vid frukostbordet. Hon frågade om han kunde skicka **smöret**. Han förstod inte riktigt hennes engelska. Hon förstod inte riktigt hans.
 
 De skrattade. Och sedan pratade de i tre timmar.
 
 Det var en märklig sorts samtal. De hade engelska som gemensamt språk, men ingen av dem talade det särskilt bra. Henrik hade lärt sig det i skolan i Västerås. Valentina hade lärt sig det på universitetet i Medellín. De letade efter ord. De ritade på **servetter**. De använde händerna. Ibland gav de upp och bara tittade på varandra.
 
-Det var, tänkte Henrik senare, det mest **ärliga** samtal han hade haft på flera år. När man inte har många ord måste man välja dem noga. Det finns inget utrymme för fraser eller **artighetsfloskler**. Man säger det man menar.
+Det var, tänkte Henrik senare, det mest ärliga samtal han hade haft på flera år. När man inte har många ord måste man välja dem noga. Det finns inget utrymme för **fraser** eller **artighetsfloskler**. Man säger det man menar.
 
 De tillbringade resten av veckan tillsammans. Sedan åkte hon hem till Colombia och han till Sverige.
 
-De skrev till varandra varje dag. På engelska, som blev lite bättre för varje vecka. De pratade i videosamtal. **Tidsskillnaden** var sju timmar, så han ringde tidigt på morgonen och hon sent på kvällen.
+De skrev till varandra varje dag. På engelska, som blev lite bättre för varje vecka. De pratade i videosamtal. Tidsskillnaden var sju timmar, så han ringde tidigt på morgonen och hon sent på kvällen.
 
 Efter ett halvår bestämde de sig för att träffas igen. Han åkte till Medellín. Det var hans första resa till Sydamerika.
 
@@ -23,13 +23,13 @@ Det var då han bestämde sig för att lära sig spanska.
 
 Han började när han kom hem. Han läste en kurs på kvällstid. Han lyssnade på spanska poddar på väg till jobbet. Han tittade på colombianska tv-serier med **undertexter**. Han övade med Valentina i videosamtalen, och hon rättade honom tålmodigt och skrattade när han sa fel.
 
-Valentina började lära sig svenska samtidigt. Hon tyckte att det var det **konstigaste** språket hon hade hört. Varför fanns det två ord för ”the”, *en* och *ett*, utan någon logik? Varför lät ”sju” som ett ljud man gjorde när man var sjuk? Varför var det så många ord för snö?
+Valentina började lära sig svenska samtidigt. Hon tyckte att det var det konstigaste språket hon hade hört. Varför fanns det två ord för ”the”, *en* och *ett*, utan någon logik? Varför lät ”sju” som ett ljud man gjorde när man var sjuk? Varför var det så många ord för snö?
 
 Det blev ett slags lek mellan dem. De lärde varandra ord. Hon lärde honom *sobremesa*, tiden man sitter kvar vid bordet efter maten och pratar. Det fanns inget svenskt ord för det, trots att det var något svenskar också gjorde. Han lärde henne *lagom*, *fika* och *mysig*. Hon tyckte att *mysig* var det finaste ordet hon hade hört.
 
 Efter två år flyttade Valentina till Sverige. Hon fick jobb på ett arkitektkontor i Stockholm. Hennes svenska var fortfarande enkel, men den blev bättre fort. Henriks spanska var fortfarande dålig, men han fortsatte.
 
-Det var inte alltid lätt. Det fanns missförstånd. Ibland grälade de, och det var svårt att gräla på ett språk som ingen av dem **behärskade**. Orden räckte inte. De blev frustrerade. En gång slutade ett gräl med att Valentina skrek på spanska och Henrik skrek på svenska och ingen av dem förstod ett ord. Sedan började de skratta. Det var svårt att vara arg när man lät så **löjlig**.
+Det var inte alltid lätt. Det fanns missförstånd. Ibland grälade de, och det var svårt att gräla på ett språk som ingen av dem behärskade. Orden räckte inte. De blev frustrerade. En gång slutade ett **gräl** med att Valentina skrek på spanska och Henrik skrek på svenska och ingen av dem förstod ett ord. Sedan började de skratta. Det var svårt att vara arg när man lät så löjlig.
 
 Henrik har funderat mycket på vad det betyder att älska någon på ett annat språk. Han säger att det finns delar av Valentina som han aldrig riktigt kommer att nå. Skämt från hennes barndom. Sånger hennes mormor sjöng. Ord som bara finns på spanska och som bär på hela hennes uppväxt. Och han vet att det finns delar av honom som hon aldrig kommer att förstå fullt ut.
 
@@ -37,7 +37,7 @@ Men han säger också att det har gjort deras kärlek starkare.
 
 – När man inte kan ta språket för givet, säger han, kan man inte ta varandra för givet heller. Man måste anstränga sig för att förstå. Varje dag.
 
-De har en dotter nu. Hon heter Sofía med accent, och hon pratar både svenska och spanska. Hon **växlar** mellan språken utan att tänka på det. Hon rättar båda sina föräldrar.
+De har en dotter nu. Hon heter Sofía med accent, och hon pratar både svenska och spanska. Hon växlar mellan språken utan att tänka på det. Hon rättar båda sina föräldrar.
 
 För ett år sedan hände något som Henrik aldrig kommer att glömma. Han vaknade en morgon och insåg att han hade drömt på spanska. Det var en enkel dröm. Han hade suttit vid ett bord med Valentinas familj i Medellín och pratat. Och han hade förstått allt.
 
@@ -49,17 +49,15 @@ De har en tradition nu. Efter middagen på söndagar sitter de kvar vid bordet. 
 
 De kallar det *sobremesa*. Henrik säger att det är det svenskaste han vet.
 ---
-ärliga > ärlig = honest
-konstigaste > konstig = strange
 vandrarhem = hostel
+skilsmässa = divorce
+smöret > smör = butter
 servetter > servett = napkin
+fraser > fras = phrase
 artighetsfloskler > artighetsfloskel = polite cliché
-tidsskillnaden > tidsskillnad = time difference
 oavbrutet = continuously, non-stop
 undertexter > undertext = subtitle
-behärskade > behärska = master, have command of
-löjlig = ridiculous
-växlar > växla = switch, alternate
+gräl = quarrel
 
 # 92
 title: Frilansaren
@@ -86,13 +84,13 @@ Hon läste mejlet tre gånger. Sedan ringde hon sin mamma och skrek.
 
 Men när avtalet kom var det inte lika roligt.
 
-Nora läste det noga. Hon hade lärt sig att göra det. Och längst in, i en paragraf om **upphovsrätt**, hittade hon något som fick henne att stanna.
+Nora läste det noga. Hon hade lärt sig att göra det. Och längst in, i en paragraf om upphovsrätt, hittade hon något som fick henne att stanna.
 
 Företaget ville köpa alla rättigheter till figurerna. För all framtid. I alla medier, i hela världen. De skulle få ändra dem, använda dem till vad de ville och tjäna pengar på dem utan att Nora fick något mer. Hon skulle inte ens få nämnas som skapare. Hon skulle inte heller få använda figurerna i sin egen portfolio.
 
 Det kallades ett **totalförvärv**. Det var vanligt i branschen, förstod hon. Men det var inte rättvist.
 
-Hon tänkte på det i flera dagar. Hon pratade med andra illustratörer. De flesta hade varit med om liknande avtal. Några hade skrivit under och ångrat sig. En vän berättade om en figur han hade skapat för ett företag för femtontusen kronor. Den hade blivit en **maskot** som användes i hela Norden i tio år. Företaget hade tjänat miljoner. Han hade aldrig fått en krona till.
+Hon tänkte på det i flera dagar. Hon pratade med andra illustratörer. De flesta hade varit med om liknande avtal. Några hade skrivit under och ångrat sig. En vän berättade om en figur han hade skapat för ett företag för femtontusen kronor. Den hade blivit en maskot som användes i hela Norden i tio år. Företaget hade tjänat miljoner. Han hade aldrig fått en krona till.
 
 – Skriv inte under, sa han. De utnyttjar att vi är rädda.
 
@@ -120,7 +118,7 @@ Det visade sig vara ett bra beslut. Figurerna blev populära. Två år senare vi
 
 Nora är fortfarande frilansare. Hon har fortfarande dåliga månader. Men hon har lärt sig något som hon önskar att hon hade vetat från början.
 
-– Det farligaste med att vara frilansare är inte osäkerheten, säger hon till yngre illustratörer. Det är att man blir så rädd för att förlora uppdrag att man glömmer att man har något värt att **förhandla** om.
+– Det farligaste med att vara frilansare är inte osäkerheten, säger hon till yngre illustratörer. Det är att man blir så rädd för att förlora uppdrag att man glömmer att man har något värt att förhandla om.
 
 Hon har en lapp på sitt ritbord. Den är skriven med **tusch**, i hennes egen stil, med en liten katt i hörnet.
 
@@ -128,13 +126,10 @@ Hon har en lapp på sitt ritbord. Den är skriven med **tusch**, i hennes egen s
 ---
 frilansande > frilansa = freelance
 oregelbunden = irregular
-upphovsrätt = copyright
-förhandla = negotiate
 tjänstepension = occupational pension
 sjuklön = sick pay
 animerade > animerad = animated
 totalförvärv = buyout (of all rights)
-maskot = mascot
 arvode = fee
 tusch = ink (marker)
 finstilta > det finstilta = the small print
@@ -144,7 +139,7 @@ title: Gårdagens hjältar
 topic: Kultur
 context: Young sports journalist Alva is sent to write a short piece about a small-town bandy team that won the Swedish championship in 1971. The old players have a lot more to say than she expected.
 ---
-Alva hade jobbat på lokaltidningen i sex månader när hon fick uppdraget. Det var inte det mest spännande. Hennes redaktör ville ha en kort artikel om att det var femtiofem år sedan ortens bandylag vann SM-guld. Femtonhundra **tecken**, en bild, klart till fredag.
+Alva hade jobbat på lokaltidningen i sex månader när hon fick uppdraget. Det var inte det mest spännande. Hennes redaktör ville ha en kort artikel om att det var femtiofem år sedan ortens bandylag vann SM-guld. Femtonhundra tecken, en bild, klart till fredag.
 
 Alva visste nästan ingenting om bandy. Hon visste att det var som ishockey fast med en boll och att det spelades utomhus på stora isbanor. Hon visste att det var populärt i vissa delar av Sverige, särskilt i små bruksorter. Det var ungefär allt.
 
@@ -164,7 +159,7 @@ Men de berättade också om annat. Det var det som fick Alva att lägga undan si
 
 De hade inte varit proffs. De hade jobbat på bruket hela veckan. De tränade på kvällarna efter skiftet, i mörker och kyla. De fick inte betalt för att spela. De fick ledigt från jobbet för matcherna, men bara om **förmannen** var på gott humör. Utrustningen hade de köpt själva eller ärvt av äldre spelare.
 
-– Vi spelade för orten, sa en annan, Rune. För att bruket och laget var samma sak. Det var vår **identitet**.
+– Vi spelade för orten, sa en annan, Rune. För att bruket och laget var samma sak. Det var vår identitet.
 
 De berättade vad som hände sedan. Bruket lades ner 1984. Hälften av invånarna flyttade. Laget föll ner genom divisionerna. Isbanan **förföll**. Nu spelades det ingen bandy alls i orten.
 
@@ -196,16 +191,14 @@ Alva arbetar inte på lokaltidningen längre. Hon jobbar på en stor tidning i S
 
 Åke dog i höstas. Han hade bett att få begravas med sin guldmedalj. Barnen från bandyskolan stod **hedersvakt** vid kyrkan, i sina små hjälmar och med klubborna i händerna.
 ---
-identitet = identity
-arbetarkultur = working-class culture
-bandylaget > bandylag = bandy team
-tecken = character (in text)
 trevande = tentative, hesitant
 snövallarna > snövall = snowbank
 förmannen > förman = foreman
 förföll > förfalla = decay, fall into disrepair
+arbetarkultur = working-class culture
 uppslag = (two-page) spread
 spolade > spola = flood (an ice rink)
+bandylaget > bandylag = bandy team
 hedersvakt = guard of honour
 
 # 94
@@ -215,13 +208,13 @@ context: Recently in love, fifty-year-olds Malin and Patrik each have teenagers 
 ---
 När Malin och Patrik berättade för sina vänner att de hade bestämt sig för att inte flytta ihop blev det tyst runt middagsbordet.
 
-– Men ni har varit tillsammans i två år, sa Malins väninna Lotta. Älskar ni inte varandra?
+– Men ni har varit tillsammans i två år, sa Malins **väninna** Lotta. Älskar ni inte varandra?
 
 – Jo, sa Malin. Det är därför.
 
 De var båda femtioett år. De hade båda varit gifta förut. Malin hade två tonåringar, sexton och arton. Patrik hade tre, fjorton, sjutton och nitton. Båda hade **varannanveckasboende** med sina ex. Båda bodde i Uppsala, men i olika delar av stan.
 
-De hade träffats på en kurs i italienska. De hade skrattat åt samma saker, gått på samma kaféer efteråt och till slut förstått att de var förälskade. Det var oväntat. Ingen av dem hade trott att de skulle bli kära igen.
+De hade träffats på en kurs i italienska. De hade skrattat åt samma saker, gått på samma **kaféer** efteråt och till slut förstått att de var **förälskade**. Det var oväntat. Ingen av dem hade trott att de skulle bli kära igen.
 
 Efter ett år började de prata om att flytta ihop. Det var vad man gjorde, tänkte de. Det var nästa steg.
 
@@ -231,7 +224,7 @@ Det var då problemen började bli synliga.
 
 Fem tonåringar under samma tak. Fem tonåringar med olika vanor, olika regler och olika åsikter om vem som skulle få det största rummet. Malins barn var vana vid att äta middag klockan sex och att alla hjälpte till med disken. Patriks barn åt när de var hungriga och tyckte att disk var något som diskmaskinen skötte. Malins dotter ville ha tyst för att plugga. Patriks äldste son spelade trummor.
 
-De försökte ha en gemensam middag med alla barnen för att testa. Det blev en **katastrof**. Patriks yngsta och Malins son bråkade om en **dataspelskonsol**. Malins dotter satt tyst och tittade på sin telefon hela kvällen. Patriks mellanbarn frågade högt om de verkligen behövde vara där.
+De försökte ha en gemensam middag med alla barnen för att testa. Det blev en katastrof. Patriks yngsta och Malins son bråkade om en **dataspelskonsol**. Malins dotter satt tyst och tittade på sin telefon hela kvällen. Patriks mellanbarn frågade högt om de verkligen behövde vara där.
 
 Efteråt satt Malin och Patrik ensamma i köket bland disken.
 
@@ -241,13 +234,13 @@ Patrik var tyst länge. Sedan sa han:
 
 – Kanske inte. Men vi kanske inte behöver flytta ihop för att vara tillsammans.
 
-Det var första gången någon av dem **uttalade** tanken. Och det kändes som en lättnad.
+Det var första gången någon av dem uttalade tanken. Och det kändes som en lättnad.
 
-De började läsa om **särbos**. Det var ett svenskt ord, förklarade Patrik för sina italienska vänner, för par som var tillsammans men bodde var för sig. Det hade blivit vanligare, särskilt bland **medelålders** och äldre. Det fanns hundratusentals särbopar i Sverige.
+De började läsa om **särbos**. Det var ett svenskt ord, förklarade Patrik för sina italienska vänner, för par som var tillsammans men bodde var för sig. Det hade blivit vanligare, särskilt bland medelålders och äldre. Det fanns hundratusentals **särbopar** i Sverige.
 
 Det fanns fördelar. Man behövde inte blanda ihop två familjer med olika rutiner. Barnen fick behålla sina hem. Man fick tid för sig själv. Man kunde ses när man ville vara tillsammans, inte för att man var tvungen.
 
-Men det fanns också **nackdelar**. Det var dyrare att ha två hem. Det var mer **logistik**. Och det fanns de som inte förstod.
+Men det fanns också nackdelar. Det var dyrare att ha två hem. Det var mer **logistik**. Och det fanns de som inte förstod.
 
 Patriks mamma, som var åttio, tyckte att det var konstigt.
 
@@ -271,29 +264,27 @@ Malin brukar säga att de har det bästa av två världar. Hon får vara ensam n
 
 Patrik håller med. Men han har också en mer praktisk förklaring.
 
-– Jag älskar henne, säger han. Men jag älskar också att ingen klagar på hur jag **lastar** diskmaskinen.
+– Jag älskar henne, säger han. Men jag älskar också att ingen klagar på hur jag lastar diskmaskinen.
 
 Barnen är äldre nu. Två av dem har flyttat hemifrån. Någon gång kanske Malin och Patrik flyttar ihop, när det bara är de två kvar.
 
-Eller så gör de inte det. De har bestämt att de inte behöver bestämma. Det är, säger Malin, den största **friheten** av alla.
+Eller så gör de inte det. De har bestämt att de inte behöver bestämma. Det är, säger Malin, den största friheten av alla.
 ---
-katastrof = catastrophe, disaster
-särbos > särbo = partner living apart (LAT relationship)
-friheten > frihet = freedom
+väninna = (female) friend
 varannanveckasboende = alternate-week living arrangement (shared custody)
+kaféer > kafé = café
+förälskade > förälskad = in love
 dataspelskonsol = games console
-uttalade > uttala = express, say aloud
-medelålders = middle-aged
-nackdelar > nackdel = disadvantage
+särbos > särbo = partner living apart (LAT relationship)
+särbopar = couple living apart
 logistik = logistics
-lastar > lasta = load
 
 # 95
 title: Sista sommaren
 topic: Familj
 context: Eighteen-year-old Ebba spends her last summer before university working at an ice-cream kiosk by the sea in Skåne, with her best friends and her grandfather, who owns it.
 ---
-**Glasskiosken** låg vid stranden i en liten fiskeby på Österlen. Den var målad i ljusblått och vitt och hade en randig **markis**. Ebbas morfar, Bertil, hade ägt den sedan 1979. Varje sommar sedan hon var fjorton hade Ebba arbetat där.
+Glasskiosken låg vid stranden i en liten fiskeby på Österlen. Den var målad i ljusblått och vitt och hade en randig **markis**. Ebbas morfar, Bertil, hade ägt den sedan 1979. Varje sommar sedan hon var fjorton hade Ebba arbetat där.
 
 Det här var den sista sommaren.
 
@@ -303,9 +294,9 @@ Det låg i luften hela sommaren. En sorts **vemod** blandat med glädje.
 
 De jobbade tillsammans i kiosken. Bertil hade anställt alla tre. Han var åttiotvå och orkade inte stå där hela dagarna längre, men han satt i en **solstol** utanför och pratade med kunderna och åt mer glass än han borde.
 
-Dagarna hade en rytm. De öppnade klockan tio. Det var lugnt på förmiddagen. Pensionärer som köpte en kaffe och en kanelbulle och satt på bänken och tittade på havet. Vid lunch kom barnfamiljerna. På eftermiddagen var det kö hela tiden. Tonåringar, turister från Tyskland och Danmark, fiskare som kom in från havet med salt i håret.
+Dagarna hade en **rytm**. De öppnade klockan tio. Det var lugnt på förmiddagen. Pensionärer som köpte en kaffe och en kanelbulle och satt på bänken och tittade på havet. Vid lunch kom barnfamiljerna. På eftermiddagen var det kö hela tiden. Tonåringar, turister från Tyskland och Danmark, **fiskare** som kom in från havet med salt i håret.
 
-De lärde sig alla **stamkunders** vanor. Den gamle mannen som alltid köpte en strut med **pistage** och sa att det var den bästa glassen i Skåne. Den lilla flickan som kom varje dag med sin mamma och alltid valde jordgubb men alltid ångrade sig. Paret från Tyskland som hade kommit till byn varje sommar i tjugo år.
+De lärde sig alla stamkunders vanor. Den gamle mannen som alltid köpte en strut med **pistage** och sa att det var den bästa glassen i Skåne. Den lilla flickan som kom varje dag med sin mamma och alltid valde jordgubb men alltid ångrade sig. Paret från Tyskland som hade kommit till byn varje sommar i tjugo år.
 
 På kvällarna, när kiosken hade stängt, satt de på bryggan. De badade i det svala vattnet. De pratade om allt. Om framtiden, om rädslan, om vad de skulle sakna. Om vad som skulle hända med dem.
 
@@ -337,7 +328,7 @@ Han log.
 
 Han lade sin hand på hennes.
 
-– Du ska åka, Ebba. Du ska se allt du vill se och bli allt du vill bli. Och sedan ska du komma tillbaka när du vill, inte för att du måste. Det här stället kommer att finnas kvar. Och de som älskar dig kommer att finnas kvar. Det är inte **avståndet** som avgör.
+– Du ska åka, Ebba. Du ska se allt du vill se och bli allt du vill bli. Och sedan ska du komma tillbaka när du vill, inte för att du måste. Det här stället kommer att finnas kvar. Och de som älskar dig kommer att finnas kvar. Det är inte avståndet som avgör.
 
 Den sista kvällen innan Ebba skulle åka ordnade Bertil en fest vid kiosken. Han bjöd in alla stamkunder. Mannen med pistageglassen kom. Den lilla flickan och hennes mamma. Paret från Tyskland. Saga och Hugo. Ebbas föräldrar och syskon.
 
@@ -363,13 +354,12 @@ De skrattade åt hur unga de hade varit. De grät också. Men mest satt de bara 
 
 Bertil hade haft rätt. Det var inte avståndet som avgjorde.
 ---
-vemod = melancholy, wistfulness
-glasskiosken > glasskiosk = ice-cream kiosk
 markis = awning
 lumpen = military service (colloquial)
+vemod = melancholy, wistfulness
 solstol = deckchair
+rytm = rhythm
+fiskare = fisherman
 pistage = pistachio
-stamkunders > stamkund = regular customer
 glida isär = drift apart
-avståndet > avstånd = distance
 månskenet > månsken = moonlight
