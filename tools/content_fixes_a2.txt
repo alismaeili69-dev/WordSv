@@ -1,0 +1,340 @@
+# A2 translations: the everyday meaning first, rare and repeated senses dropped, missing main meanings added.
+# Checked by hand against Folkets lexikon and Svensk ordbok (svenska.se).
+
+kelly-1407 | en | course; rate (exchange rate)
+kelly-1411 | en | shop, store; deal, business; affair
+kelly-1416 | en | episode; section, part
+kelly-1419 | en | tempt, attract; call (animals)
+kelly-1420 | en | report, present, account for
+kelly-1423 | en | pair, match; mate
+kelly-1424 | en | disturb, bother, interrupt
+kelly-1425 | en | (komma ihåg) remember
+kelly-1429 | en | hardly, barely; just under
+kelly-1440 | en | commit (a crime, a mistake)
+kelly-1442 | en | institution; (university) department
+kelly-1445 | en | found, establish; base (on)
+kelly-1446 | en | past, by
+kelly-1452 | en | fulfil, meet (requirements)
+kelly-1453 | en | be careful with, look after (akta dig! = watch out!)
+kelly-1455 | en | aim (at), refer (to)
+kelly-1459 | en | writing, publication; script
+kelly-1465 | en | just over, a little more than (drygt 100 = just over 100)
+kelly-1471 | en | pick (up)
+kelly-1477 | en | centre, town centre
+kelly-1483 | en | until, before (inte förrän = not until)
+kelly-1485 | en | take (measures: vidta åtgärder)
+kelly-1489 | en | urge, call on, encourage
+kelly-1491 | en | suffer
+kelly-1500 | en | race; course (under årets lopp = during the year)
+kelly-1503 | en | hope; jump
+kelly-1506 | en | detail
+kelly-1510 | en | sense, suspect, have a feeling
+kelly-1511 | en | attitude; setting
+kelly-1516 | en | recommend
+kelly-1518 | en | point of view, opinion; (synpunkter) comments, feedback
+kelly-1520 | en | concerning, regarding
+kelly-1524 | en | home, housing, place to live
+kelly-1525 | en | weekday; everyday life
+kelly-1528 | en | prove
+kelly-1531 | en | pronounce; (uttala sig) comment, give one's view
+kelly-1533 | en | celebrate
+kelly-1534 | en | sales, sale
+kelly-1540 | en | before, in the past (förr i tiden)
+kelly-1542 | en | strong
+kelly-1543 | en | remind; (påminna om) resemble
+kelly-1549 | en | affect, concern; touch (emotionally)
+kelly-1555 | en | adapt, adjust
+kelly-1558 | en | somewhat, a little
+kelly-1562 | en | use, benefit (till nytta = useful)
+kelly-1564 | en | limit, restrict
+kelly-1565 | en | sight; (i sikte) in view
+kelly-1566 | en | good-looking, nice, neat
+kelly-1572 | en | guilty; owing (skyldig pengar = owe money)
+kelly-1578 | en | charge (a battery), load; (ladda ner) download
+kelly-1580 | en | badly, poorly
+kelly-1582 | en | pass
+kelly-1583 | en | gentleman, man; lord, master
+kelly-1588 | en | probably
+kelly-1599 | en | (ju ... desto) the ... the: ju fler desto bättre = the more the better
+kelly-1603 | en | victory, win
+kelly-1605 | en | loss
+kelly-1606 | en | soul
+kelly-1610 | en | cease, stop, end
+kelly-1613 | en | dinner; noon
+kelly-1622 | en | debt; guilt, blame
+kelly-1627 | en | written test, exam; wording
+kelly-1628 | en | claim, demand, motion
+kelly-1632 | en | bus
+kelly-1635 | en | husband, spouse; (maken till) equal, match
+kelly-1638 | en | style
+kelly-1648 | en | bid, offer; messenger, courier; commandment
+kelly-1650 | en | (vare sig ... eller) either ... or; whether
+kelly-1652 | en | coarse, rough; thick; serious (grovt brott = serious crime)
+kelly-1670 | en | towards, in relation to
+kelly-1673 | en | approve, accept; pass (a student)
+kelly-1674 | en | incorrect, wrong
+kelly-1675 | en | dialogue
+kelly-1676 | en | worry, anxiety, concern; unrest
+kelly-1680 | en | theme
+kelly-1682 | en | investment, initiative, push
+kelly-1685 | en | reasoning, argument
+kelly-1688 | en | along
+kelly-1689 | en | fix, sort out, arrange
+kelly-1692 | en | health care, medical care
+kelly-1708 | en | fix, repair; cook, make (laga mat = cook)
+kelly-1712 | en | trust, rely on (lita på)
+kelly-1716 | en | shit, crap (vulgar); dirt, rubbish
+kelly-1719 | en | use, custom; mill, works
+kelly-1721 | en | examine, scrutinize, review
+kelly-1723 | en | confirm
+kelly-1725 | en | obstacle
+kelly-1728 | en | track, course; (sports) lane
+kelly-1729 | en | advertising, adverts
+kelly-1737 | en | shop, store
+kelly-1739 | en | remain, stay
+kelly-1742 | en | spiritual
+kelly-1748 | en | kind, nice; well-behaved
+kelly-1752 | en | speed
+kelly-1753 | en | (older) lady, woman
+kelly-1756 | en | healthy, well; fresh
+kelly-1761 | en | good (at something), clever, capable
+kelly-1767 | en | familiar, known; (en bekant) acquaintance
+kelly-1770 | en | step (träda i kraft = come into force)
+kelly-1771 | en | sink, fall, go down
+kelly-1772 | en | object, item
+kelly-1775 | en | false, fake; insincere
+kelly-1780 | en | correspond to, be equivalent to
+kelly-1783 | en | serious, reputable
+kelly-1785 | en | strong, powerful; heavy, sharp (kraftig ökning = sharp rise)
+kelly-1800 | en | punishment, sentence; penalty (kick)
+kelly-1808 | en | well, good (sova gott = sleep well)
+kelly-1809 | en | pressure, strain; press
+kelly-1814 | en | grade, mark; (school) report; reference
+kelly-1822 | en | arrest; seize, grab; move (emotionally)
+kelly-1824 | en | eternal, everlasting
+kelly-1825 | en | representative; predecessor
+kelly-1829 | en | post (a letter); post (online)
+kelly-1832 | en | prepare; (bereda plats) make room
+kelly-1833 | en | notice; draw attention to; mark, celebrate
+kelly-1835 | en | surface; area
+kelly-1841 | en | hunt, hunting; chase
+kelly-1846 | en | present, put forward; perform
+kelly-1847 | en | around
+kelly-1853 | en | exercise, exert (power); practise
+kelly-1856 | en | industry, line of business
+kelly-1860 | en | ready, finished, done
+kelly-1870 | en | scream, shout
+kelly-1871 | en | point in time, time
+kelly-1874 | en | calm, quiet
+kelly-1875 | en | state, report
+kelly-1876 | en | participant
+kelly-1878 | en | determined, firm; fixed, definite
+kelly-1889 | en | order; book
+kelly-1891 | en | paper; documents
+kelly-1898 | en | guideline
+kelly-1902 | en | focus, direction, orientation
+kelly-1910 | en | complain
+kelly-1911 | en | pay tax; estimate; (skatta sig lycklig) consider oneself lucky
+kelly-1912 | en | establish, set up; draw up (a document)
+kelly-1918 | en | brand, make; mark; badge
+kelly-1924 | en | reply, line (in a play)
+kelly-1925 | en | connection, link; clutch
+kelly-1926 | en | average (i snitt = on average); cut
+kelly-1928 | en | at all
+kelly-1930 | en | answer, message, word (få besked = be told)
+kelly-1931 | en | ease, lighten; lift (fog); take off
+kelly-1933 | en | respect, regard (i detta avseende = in this respect)
+kelly-1940 | en | lake; sea
+kelly-1966 | en | connect, link; (koppla av) relax
+kelly-1967 | en | form, shape
+kelly-1968 | en | Bible
+kelly-1971 | en | throw; throw away
+kelly-1973 | en | refuse, deny
+kelly-1980 | en | tone, tint; (tona ner) tone down
+kelly-1990 | en | produce, make; present, portray
+kelly-1993 | en | beach, shore
+kelly-2015 | en | stick, prick, sting; knit; (informal) leave, go
+kelly-2016 | en | measure
+kelly-2019 | en | agriculture, farming
+kelly-2020 | en | company; society, club
+kelly-2028 | en | west; waistcoat, vest
+kelly-2030 | en | try, try on, test
+kelly-2032 | en | stupid; mean, nasty
+kelly-2034 | en | hard, tough, tiring; annoying
+kelly-2046 | en | hunt; chase
+kelly-2050 | en | bump, knock; (stöta på) come across; offend
+kelly-2062 | en | foreign, strange, unknown
+kelly-2067 | en | performance, show; idea, notion
+kelly-2069 | en | obey; read, go (of a text)
+kelly-2072 | en | height
+kelly-2087 | en | lie
+kelly-2091 | en | doctor
+kelly-2099 | en | connect, join (ansluta sig till)
+kelly-2100 | en | base; bass; boss, foreman
+kelly-2101 | en | lane; file; (filmjölk) soured milk
+kelly-2102 | en | prefer
+kelly-2109 | en | share, stock
+kelly-2116 | en | bill, invoice; counting, arithmetic
+kelly-2118 | en | reputation; rumour
+kelly-2119 | en | comparison
+kelly-2121 | en | honour
+kelly-2123 | en | smart, clever
+kelly-2142 | en | draw; sign (a contract), take out (insurance)
+kelly-2143 | en | angry
+kelly-2144 | en | secure, ensure
+kelly-2155 | en | job, employment
+kelly-2159 | en | spirit, atmosphere; breath (hålla andan = hold one's breath)
+kelly-2160 | en | crazy, mad
+kelly-2162 | en | hate
+kelly-2163 | en | guess
+kelly-2167 | en | take into account, consider
+kelly-2171 | en | river
+kelly-2174 | en | limitation, restriction
+kelly-2175 | en | heat, warmth; heating
+kelly-2179 | en | lady, woman; queen (cards, chess)
+kelly-2181 | en | motive, reason; motif, subject
+kelly-2189 | en | visitor
+kelly-2192 | en | complete, full
+kelly-2193 | en | powerful; impressive; (of food) rich
+kelly-2198 | en | pattern
+kelly-2202 | en | have (a meal), take; take up (a position); occupy
+kelly-2203 | en | worried, anxious; restless
+kelly-2206 | en | justify, give reasons for; motivate
+kelly-2208 | en | carefully, closely
+kelly-2211 | en | convey, pass on; arrange
+kelly-2212 | en | harbour, port
+kelly-2219 | en | check, control (ha koll på = keep track of, know about)
+kelly-2220 | en | length; height (of a person)
+kelly-2232 | en | poem
+kelly-2234 | en | stretch; (sträcka sig) extend, reach
+kelly-2236 | en | desire, wish (ha lust att = feel like)
+kelly-2237 | en | checkout, till; cash
+kelly-2243 | en | shine, be lit
+kelly-2245 | en | inspect, examine closely
+kelly-2253 | en | serve
+kelly-2260 | en | vicinity, proximity (i närheten = nearby); closeness
+kelly-2261 | en | holiday, vacation
+kelly-2265 | en | favourite
+kelly-2268 | en | actual, real
+kelly-2270 | en | soon, in a moment; just (strax efter = just after)
+kelly-2271 | en | fight; (strida mot) go against, conflict with
+kelly-2272 | en | urgent, important; eager
+kelly-2275 | en | engage, involve; (engagera sig) get involved
+kelly-2291 | en | proper, substantial, decent; big
+kelly-2293 | en | measure, measurement
+kelly-2294 | en | chamber
+kelly-2312 | en | hike, walk, wander
+kelly-2314 | en | argue
+kelly-2315 | en | kitchen; cuisine
+kelly-2318 | en | prayer; plea
+kelly-2319 | en | facility, plant
+kelly-2325 | en | pain
+kelly-2336 | en | straight; direct, honest
+kelly-2341 | en | burn
+kelly-2345 | en | represent, show; (föreställa sig) imagine
+kelly-2351 | en | employ, hire
+kelly-2355 | en | next to, beside
+kelly-2356 | en | (syssla med) do, work with, be busy with
+kelly-2363 | en | mental, psychological
+kelly-2364 | en | a few, a small number (ett fåtal)
+kelly-2367 | en | stop
+kelly-2369 | en | test, exam; sample
+kelly-2371 | en | grief, sorrow
+kelly-2381 | en | fool, trick, deceive
+kelly-2387 | en | inheritance, heritage
+kelly-2391 | en | passport; pass; shift (at work)
+kelly-2406 | en | contract
+kelly-2407 | en | different, separate; divorced
+kelly-2408 | en | daily, everyday
+kelly-2420 | en | free, off (work); available, vacant; casual
+kelly-2425 | en | taste, flavour
+kelly-2439 | en | courage
+kelly-2444 | en | get stuck, get caught
+kelly-2448 | en | counteract, work against
+kelly-2450 | en | (trade) union; compartment
+kelly-2451 | en | complement, supplement, add to
+kelly-2469 | en | connection, link; relations
+kelly-2472 | en | fairy tale, story; saga
+kelly-2474 | en | bike, bicycle
+kelly-2478 | en | western, west
+kelly-2481 | en | ugly
+kelly-2483 | en | cut, slice
+kelly-2487 | en | wave; scales
+kelly-2490 | en | fair, just
+kelly-2491 | en | occupation, profession, job
+kelly-2493 | en | grant, funding; notice (poster)
+kelly-2495 | en | hide
+kelly-2496 | en | genuine, real, authentic
+kelly-2500 | en | relatives, family; related (släkt med)
+kelly-2502 | en | perform, appear; behave
+kelly-2504 | en | hot
+kelly-2510 | en | fund
+kelly-2513 | en | fall asleep
+kelly-2518 | en | (trade) union
+kelly-2524 | en | arrive
+kelly-2526 | en | clear; reveal, give away
+kelly-2527 | en | opposite; contrast
+kelly-2529 | en | factory
+kelly-2534 | en | clean, purify
+kelly-2538 | en | round; batch, set
+kelly-2540 | en | be added; come into being; be due to (someone)
+kelly-2542 | en | push, force; squeeze
+kelly-2554 | en | hold, have room for; escape, run away
+kelly-2558 | en | take (a long) time, be delayed; wait
+kelly-2559 | en | interrupt; stop, cancel
+kelly-2561 | en | iron; stroke; cross out
+kelly-2575 | en | mark, indicate; highlight
+kelly-2576 | en | shake
+kelly-2578 | en | carriage, car (on a train); cart; pram
+kelly-2580 | en | terrible, awful
+kelly-2586 | en | testify; (vittna om) show, bear witness to
+kelly-2588 | en | be responsible (for)
+kelly-2590 | en | like it, be happy, feel at home (trivas på jobbet)
+kelly-2598 | en | (school) holiday; permission
+kelly-2600 | en | tie; (knyta an) link
+kelly-2608 | en | data; computer
+kelly-2622 | en | gas; accelerator
+kelly-2623 | en | give a tip, recommend; tip off
+kelly-2625 | en | book
+kelly-2639 | en | claim
+kelly-2640 | en | conflict, contradiction
+kelly-2641 | en | change, exchange, switch; loot, prey
+kelly-2648 | en | authority, body; (court) instance
+kelly-2649 | en | business owner, entrepreneur
+kelly-2656 | en | long, look forward to (längta efter)
+kelly-2663 | en | smoke; (informal) be lost, go
+kelly-2666 | en | parcel, package
+kelly-2670 | en | kind, friendly
+kelly-2677 | en | step, climb (kliva på = get on)
+kelly-2679 | en | seat (in parliament); mandate
+kelly-2686 | en | benefit, perk
+kelly-2690 | en | undergo, go through
+kelly-2691 | en | grace, mercy
+kelly-2701 | en | view; prospect
+kelly-2702 | en | defeat, beat
+kelly-2715 | en | even, level; (of numbers) even
+kelly-2716 | en | exchange; benefit (få utbyte av)
+kelly-2720 | en | toil, work hard; wear out; tear
+kelly-2727 | en | core, heart; seed, pip; nucleus
+kelly-2729 | en | run
+kelly-2730 | en | leaf; sheet; blade
+kelly-2734 | en | lap, round, turn; shipyard
+kelly-2738 | en | occasional, single, a few
+kelly-2739 | en | flight, plane; aviation (med flyg = by air)
+kelly-2741 | en | excitement, suspense; tension; voltage
+kelly-2743 | en | draw up, prepare, work out
+kelly-2744 | en | scare, frighten
+kelly-2747 | en | guarantee, warranty
+kelly-2749 | en | appoint; add
+kelly-2759 | en | reject, turn down; deport
+kelly-2763 | en | exit, way out; end, outcome
+kelly-2765 | en | immediate
+kelly-2772 | en | spend time together, socialize
+kelly-2774 | en | element; radiator
+kelly-2780 | en | press, squeeze; pressure
+kelly-2785 | en | bring down, topple; convict; drop, shed
+kelly-2786 | en | taste (smaka bra = taste good)
+kelly-2787 | en | next (näst störst = second biggest)
+kelly-2796 | en | distribute, divide, share out
+kelly-2803 | en | relative, next of kin
+kelly-2804 | en | anxiety, anguish

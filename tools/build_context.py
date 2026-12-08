@@ -77,13 +77,41 @@ def load(path):
     return idx, verbs
 
 
-def pick(idx, lemma, pos):
+ALSO = {"conjunction": {"sn", "kn"}, "conj": {"sn", "kn"}, "determiner": {"pn", "dt"}, "pronoun": {"pn", "hp"},
+        "adjective": {"jj", "pc"}, "particle": {"ab", "pl"}}
+STOPW = {"to", "a", "an", "the", "be", "one", "oneself", "something", "someone", "sb", "sth"}
+
+
+def words_of(text):
+    return {w[:-1] if len(w) > 4 and w.endswith("s") else w
+            for w in re.findall(r"[a-z']+", re.sub(r"\(.*?\)", " ", (text or "").lower())) if w not in STOPW}
+
+
+# where the dictionary lists the rarer sense first under the same English word, name the sense to use
+PREFER = {"kelly-922": "företag som lånar ut pengar", "kelly-2205": "uppfattning om"}
+
+
+def pick(idx, lemma, pos, en="", wid=""):
+    """The Folkets entry for this word: same word class, and the one whose translations share most with
+    the app's English (its first meaning counts most), so lag = law and lag = team each get their own."""
     cands = idx.get(lemma.lower()) or idx.get(re.sub(r"\s*\(.*?\)", "", lemma).strip().lower()) or []
-    want = CLASS.get(pos, "")
+    if not cands:
+        return None
     for w in cands:
-        if want and w.get("class") == want:
+        d = w.find("definition")
+        if wid in PREFER and d is not None and clean(d.get("value")).startswith(PREFER[wid]):
             return w
-    return cands[0] if cands else None
+    want = ALSO.get(pos) or ({CLASS[pos]} if CLASS.get(pos) else set())
+    first = words_of(re.split(r"[;,]", en)[0]) if en else set()
+    allw = words_of(en)
+    def score(item):
+        i, w = item
+        ts = set().union(set(), *[words_of(clean(t.get("value"))) for t in w.findall("translation")])
+        hit = bool(ts & first)
+        # same class first; then an entry that has the app's first meaning, the earliest one in the
+        # dictionary (usually the commonest); failing that, the one sharing most of the other meanings
+        return (w.get("class") in want, hit, 0 if hit else len(ts & allw), -i)
+    return max(enumerate(cands), key=score)[1]
 
 
 def entry(w, word, verbs):
@@ -99,8 +127,9 @@ def entry(w, word, verbs):
         notes.append(NOTES[comment])
     for t in w.findall("translation"):
         c = clean(t.get("comment"))
-        if c and c not in notes and len(c) < 90:
-            notes.append(c[0].upper() + c[1:] + ("" if c.endswith(".") else "."))
+        note = c[0].upper() + c[1:] + ("" if c.endswith(".") else ".") if c else ""
+        if c and note not in notes and len(c) < 90:
+            notes.append(note)
             break
     if notes:
         out["n"] = " ".join(notes)
@@ -144,7 +173,7 @@ def main(folkets, out_path, *banks):
             words += 1
             if word.get("pack") == "slang":  # Folkets would give the standard sense (fett = fat); the pack has its own notes
                 continue
-            w = pick(idx, word["sv"], word.get("pos", ""))
+            w = pick(idx, word["sv"], word.get("pos", ""), word.get("en", ""), word["id"])
             if w is None:
                 continue
             e = entry(w, word, verbs)

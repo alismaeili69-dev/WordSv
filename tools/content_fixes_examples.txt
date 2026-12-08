@@ -1,0 +1,489 @@
+# Everyday examples for the main meaning, where a word only had set phrases or a rare sense,
+# and examples that didn't contain the word at all. New examples go first, after the informal/formal pair.
+
+# --- A1 ---
+kelly-22 | ex- | Vi köpte en hela vin till festen.
+kelly-22 | ex- | Sprit säljs i flaskor om 70 centiliter, så kallade helor.
+kelly-22 | ex- | Helan går ("sång när man tar första supen")
+kelly-22 | ex+ | Jag har jobbat hela dagen. = I've worked all day.
+kelly-22 | ex+ | Hela familjen var där. = The whole family was there.
+kelly-57 | ex+ | Min syster är sjutton år. = My sister is seventeen.
+kelly-180 | ex- | Kom hit!
+kelly-180 | ex+ | Jag är här, kom hit! = I'm here, come over!
+kelly-191 | ex+ | Jag gjorde det själv. = I did it myself.
+kelly-201 | ex- | Det är ännu inte känt hur många som berörs.
+kelly-201 | ex+ | Ingen vet ännu hur många som berörs. = Nobody knows yet how many people are affected.
+kelly-236 | ex+ | Jag stannar hemma eftersom jag är sjuk. = I'm staying at home because I'm ill.
+kelly-339 | ex+ | Hon lämnade rummet utan att säga något. = She left the room without saying anything.
+kelly-345 | ex+ | Det var väldigt kallt i går. = It was very cold yesterday.
+kelly-355 | ex+ | Jag vet faktiskt inte. = I actually don't know.
+kelly-361 | ex- | han brukade fädernegården i många år
+kelly-361 | ex+ | Jag brukar cykla till jobbet. = I usually cycle to work.
+kelly-410 | ex+ | Vi åt middag tillsammans. = We had dinner together.
+kelly-442 | ex+ | Alla pratade samtidigt. = Everyone was talking at the same time.
+kelly-443 | ex+ | Jag har inget emot det. = I don't mind.
+kelly-486 | ex+ | Båda mina bröder bor i Malmö. = Both my brothers live in Malmö.
+kelly-520 | ex+ | Vad vill du jobba med i framtiden? = What do you want to do for a living in the future?
+kelly-542 | ex+ | Sveriges ekonomi växer igen. = Sweden's economy is growing again.
+kelly-548 | ex+ | Vi satt på första raden. = We sat in the front row.
+kelly-551 | ex+ | Skriv en mening med ordet. = Write a sentence with the word.
+kelly-551 | ex+ | Vad är meningen med det här? = What's the point of this?
+kelly-564 | ex+ | Vi träffas på kaféet klockan tre. = We're meeting at the café at three.
+kelly-567 | ex+ | Hon driver ett eget företag. = She runs her own business.
+kelly-587 | ex- | Dom kommer vid sju.
+kelly-587 | ex- | Jag träffade dom igår.
+kelly-587 | ex+ | Domen kom efter två veckor. = The verdict came after two weeks.
+kelly-645 | ex+ | Kan jag be om hjälp? = Can I ask for help?
+kelly-664 | ex+ | Alla elever ska delta i lektionen. = All pupils must take part in the lesson.
+kelly-680 | ex+ | Hon kommer säkert snart. = She'll probably be here soon.
+kelly-692 | ex+ | Det beror på vädret. = It depends on the weather.
+kelly-726 | ex+ | Vi gick i lugn takt. = We walked at a relaxed pace.
+kelly-729 | ex+ | Meningen består av två satser. = The sentence consists of two clauses.
+kelly-735 | ex- | måtte han komma!
+kelly-735 | ex+ | Hur mår du? – Jag mår bra, tack. = How are you? – I'm fine, thanks.
+kelly-735 | ex+ | Jag mår inte så bra i dag. = I'm not feeling very well today.
+kelly-751 | ex+ | Passar det på fredag? = Does Friday suit you?
+kelly-751 | ex+ | Byxorna passar perfekt. = The trousers fit perfectly.
+kelly-764 | ex+ | Vi såg matchen på tv. = We watched the match on TV.
+kelly-786 | ex+ | Laget består av elva spelare. = The team consists of eleven players.
+kelly-804 | ex+ | Det finns många arter av fåglar i parken. = There are many species of birds in the park.
+kelly-851 | ex- | lösa någon ur fångenskap
+kelly-851 | ex+ | Vi måste lösa problemet. = We have to solve the problem.
+kelly-866 | ex+ | Min fru heter Anna. = My wife's name is Anna.
+kelly-873 | ex+ | Räcker det med två liter mjölk? = Will two litres of milk be enough?
+kelly-873 | ex+ | Nu räcker det! = That's enough now!
+kelly-928 | ex+ | Hon jobbar på ett statligt företag. = She works at a state-owned company.
+kelly-952 | ex- | få stånd
+kelly-952 | ex+ | Han var inte i stånd att svara. = He wasn't able to answer.
+kelly-977 | ex+ | Sådana fel förekommer ibland. = Mistakes like that occur sometimes.
+kelly-978 | ex- | stoppa strumpor
+kelly-978 | ex+ | Polisen stoppade bilen. = The police stopped the car.
+kelly-986 | ex+ | Han spelar gitarr i ett band. = He plays guitar in a band.
+kelly-997 | ex+ | Sätt dig på stolen. = Sit on the chair.
+kelly-1058 | ex+ | Vi äter resten i morgon. = We'll eat the rest tomorrow.
+kelly-1093 | ex+ | Vilken skön stol! = What a comfortable chair!
+kelly-1093 | ex+ | Det är skönt att vara hemma. = It's nice to be home.
+kelly-1114 | ex+ | Hon lärde sig rida när hon var sju. = She learnt to ride when she was seven.
+kelly-1162 | ex+ | Hej! Hur är det? = Hi! How are you?
+kelly-1191 | ex+ | Min chef är på semester. = My boss is on holiday.
+kelly-1203 | ex+ | Läs kapitel tre till i morgon. = Read chapter three for tomorrow.
+kelly-1241 | ex+ | Jag har dåligt minne för namn. = I have a bad memory for names.
+kelly-1252 | ex+ | Tåget går från spår 4. = The train leaves from platform 4.
+kelly-1263 | ex+ | Det svenska riket var stort på 1600-talet. = The Swedish realm was large in the 17th century.
+kelly-1272 | ex+ | Hon är student vid Göteborgs universitet. = She is a student at the University of Gothenburg.
+kelly-1300 | exen | Hallands län = Halland County
+kelly-1300 | ex+ | Sverige är indelat i 21 län. = Sweden is divided into 21 counties.
+kelly-1319 | ex+ | Hon har en egen häst. = She has her own horse.
+kelly-1328 | ex+ | Jag tappade mobilen i golvet. = I dropped my phone on the floor.
+kelly-1331 | ex+ | Jag måste köpa nya kläder. = I need to buy new clothes.
+kelly-1362 | ex+ | Mina nycklar är borta! = My keys are gone!
+
+# --- translations that the examples showed were incomplete ---
+kelly-2870 | en | neck; throat
+kelly-2830 | en | healthy, good for you; useful
+kelly-2856 | en | sad; sorry (jag är ledsen = I'm sorry)
+kelly-4319 | en | ask for, call for; (police) appeal for, want (a suspect)
+kelly-2818 | en | registration, application; report (to the police)
+kelly-4162 | en | scent, smell, fragrance
+kelly-4162 | ex+ | Jag älskar doften av nybakat bröd. = I love the smell of freshly baked bread.
+kelly-4308 | en | veil; headscarf
+kelly-4276 | en | construct, design, build
+kelly-3560 | en | element, part, stage (of a course or process)
+kelly-3560 | ex- | paragraf 3, mom. 1
+kelly-3560 | ex+ | Kursen består av tre moment. = The course consists of three parts.
+kelly-3727 | en | space (outer space)
+kelly-3727 | ex- | tidrymd ("tidsavsnitt")
+kelly-3727 | ex+ | Hon drömmer om att åka ut i rymden. = She dreams of going into space.
+kelly-5402 | en | alarm
+kelly-5402 | ex- | stridslarm
+kelly-5402 | ex+ | Larmet gick mitt i natten. = The alarm went off in the middle of the night.
+kelly-2734 | ex- | toppvarv
+kelly-3126 | ex- | Vi mös framför brasan hela kvällen.
+kelly-3126 | ex+ | Vi hade en mysig kväll framför brasan. = We had a cosy evening in front of the fire.
+kelly-3617 | ex- | Fasen, nu missade vi bussen.
+kelly-3617 | ex+ | Fan också, nu missade vi bussen! = Damn it, now we've missed the bus!
+kelly-2331 | ex- | Låt mig vara i fred!
+kelly-2331 | ex+ | Hon somnade in i frid. = She passed away peacefully.
+kelly-4375 | ex- | Han är helt ute och spanar på tjejer.
+
+# --- A2 ---
+kelly-1622 | ex+ | Han har stora skulder efter studierna. = He has large debts after his studies.
+kelly-1625 | ex+ | Kan du ge en beskrivning av mannen? = Can you give a description of the man?
+kelly-1626 | ex+ | Pengar är inte allt, lycka är viktigare. = Money isn't everything, happiness is more important.
+kelly-1631 | ex+ | Receptionen hänvisade mig till andra våningen. = Reception directed me to the second floor.
+kelly-1639 | ex+ | Hon är med i ett fackförbund. = She is a member of a trade union.
+kelly-1641 | ex+ | Utöver lönen får hon en bonus. = In addition to her salary, she gets a bonus.
+kelly-1682 | ex+ | Regeringen gör en stor satsning på skolan. = The government is making a big investment in schools.
+kelly-1692 | ex+ | Hon jobbar inom sjukvården. = She works in health care.
+kelly-1696 | ex+ | Du har fått ett nytt meddelande. = You've got a new message.
+kelly-1728 | ex+ | Vi springer fem varv på banan. = We're running five laps of the track.
+kelly-1730 | ex+ | Det är mycket trafik på morgonen. = There's a lot of traffic in the morning.
+kelly-1756 | ex+ | Är du frisk nu? = Are you well again now?
+kelly-1767 | ex+ | Hon är en gammal bekant till mig. = She's an old acquaintance of mine.
+kelly-1767 | ex+ | Det låter bekant. = That sounds familiar.
+kelly-1774 | ex+ | Hunden gick till attack mot brevbäraren. = The dog attacked the postman.
+kelly-1778 | ex+ | Hur hög är avgiften för kursen? = How much is the fee for the course?
+kelly-1784 | ex+ | Kom hit omedelbart! = Come here immediately!
+kelly-1800 | ex+ | Han fick ett hårt straff. = He got a harsh punishment.
+kelly-1804 | ex+ | Vilken konstig grej! = What a strange thing!
+kelly-1824 | ex+ | De lovade varandra evig kärlek. = They promised each other eternal love.
+kelly-1872 | ex+ | Sverige avskaffade dödsstraffet i fredstid 1921. = Sweden abolished the death penalty in peacetime in 1921.
+kelly-1878 | ex+ | Hon har en bestämd åsikt om det. = She has a firm opinion about it.
+kelly-1879 | ex+ | Resan gav mig nya insikter. = The trip gave me new insights.
+kelly-1887 | ex+ | Det finns en stor likhet mellan bröderna. = There's a strong likeness between the brothers.
+kelly-1889 | ex+ | Vi beställde pizza. = We ordered pizza.
+kelly-1911 | ex+ | Alla som jobbar måste skatta. = Everyone who works has to pay tax.
+kelly-1926 | ex+ | Hon sover i snitt sju timmar per natt. = She sleeps seven hours a night on average.
+kelly-1963 | ex+ | Hon har blå ögon. = She has blue eyes.
+kelly-2000 | ex+ | Har du tagit din medicin? = Have you taken your medicine?
+kelly-2057 | ex+ | Partiet har fem kandidater i valet. = The party has five candidates in the election.
+kelly-2077 | ex+ | Kontakta oss om du har frågor. = Contact us if you have any questions.
+kelly-2092 | ex+ | Det är olagligt att köra bil utan körkort. = It is illegal to drive without a licence.
+kelly-2101 | ex+ | Kör i vänster fil. = Drive in the left lane.
+kelly-2101 | ex+ | Spara filen på datorn. = Save the file on the computer.
+kelly-2102 | ex+ | Jag föredrar te framför kaffe. = I prefer tea to coffee.
+kelly-2109 | ex+ | Hon köpte aktier i företaget. = She bought shares in the company.
+kelly-2142 | ex+ | Barnen tecknade djur. = The children drew animals.
+kelly-2142 | ex+ | Vi tecknade en hemförsäkring. = We took out home insurance.
+kelly-2148 | ex+ | Hon fick en gåva av sin farmor. = She got a gift from her grandmother.
+kelly-2171 | ex+ | Floden rinner genom staden. = The river runs through the city.
+kelly-2198 | ex+ | Tröjan har ett fint mönster. = The jumper has a nice pattern.
+kelly-2212 | ex+ | Båten ligger i hamnen. = The boat is in the harbour.
+kelly-2215 | ex+ | Kan du visa mig på kartan? = Can you show me on the map?
+kelly-2219 | ex+ | Jag har koll på läget. = I've got things under control.
+kelly-2220 | ex+ | Kursens längd är tio veckor. = The course is ten weeks long.
+kelly-2237 | ex+ | Betala i kassan, tack. = Please pay at the checkout.
+kelly-2240 | ex+ | Vilken avdelning jobbar du på? = Which department do you work in?
+kelly-2263 | en | breed (of animal); race
+kelly-2263 | ex- | den vita rasen
+kelly-2263 | ex+ | Vilken ras är din hund? = What breed is your dog?
+kelly-2308 | ex+ | Det var god stämning på festen. = There was a great atmosphere at the party.
+kelly-2315 | ex+ | Vi äter i köket. = We eat in the kitchen.
+kelly-2381 | ex+ | Han lurade mig! = He tricked me!
+kelly-2402 | ex+ | Efterhand blev det lättare. = Gradually it got easier.
+kelly-2436 | ex+ | Han bär ett kors runt halsen. = He wears a cross round his neck.
+kelly-2459 | ex+ | En bra kost är viktig för hälsan. = A good diet is important for your health.
+kelly-2510 | ex+ | Hon sparar pengar i en fond. = She saves money in a fund.
+kelly-2561 | ex+ | Jag måste stryka skjortan. = I need to iron the shirt.
+kelly-2598 | ex+ | Barnen har lov hela veckan. = The children are off school all week.
+kelly-2667 | ex+ | Han betedde sig väldigt konstigt. = He behaved very strangely.
+kelly-2698 | ex+ | Skeppet sjönk till botten. = The ship sank to the bottom.
+kelly-2726 | ex+ | Vi hyr en lägenhet i centrum. = We rent a flat in the centre.
+kelly-2736 | ex+ | Får jag lov till en dans? = May I have this dance?
+kelly-2763 | ex+ | Var är utgången? = Where's the exit?
+kelly-2772 | ex+ | Vi umgås mycket med grannarna. = We spend a lot of time with the neighbours.
+kelly-2777 | ex+ | En gammal gubbe satt på bänken. = An old man was sitting on the bench.
+kelly-2801 | ex+ | Kan du kopiera dokumentet åt mig? = Can you copy the document for me?
+kelly-2805 | ex+ | Vakten stod vid dörren. = The guard stood at the door.
+kelly-2807 | ex+ | Jag kan inte koncentrera mig. = I can't concentrate.
+
+# --- B1: translations ---
+kelly-2909 | en | set aside (money, time); remove from office
+kelly-2959 | en | call, urging, request
+kelly-2967 | en | unclear
+kelly-2970 | en | stock; warehouse; layer
+kelly-3021 | en | role model
+kelly-3034 | en | authority, power(s)
+kelly-3074 | en | so-so; like that; about (sådär en timme)
+kelly-3117 | en | pad (of paper); block; (political) bloc
+kelly-3133 | en | effect, influence
+kelly-3146 | en | really, awfully (informal)
+kelly-3161 | en | angry, furious (informal); damned
+kelly-3164 | en | qualified, eligible; authorized
+kelly-3172 | en | cover (of a book); change; compress
+kelly-3175 | en | stairs, staircase
+kelly-3183 | en | proper; tidy, orderly
+kelly-3232 | en | head teacher, headmaster, principal
+kelly-3284 | en | equivalent, counterpart
+kelly-3288 | en | quite a few, several, a good deal of
+kelly-3302 | en | square, box; (window) pane
+kelly-3326 | en | lid; curl (of hair)
+kelly-3334 | en | stock exchange; purse
+kelly-3335 | en | regret, be sorry about; (beklaga sig) complain
+kelly-3339 | en | propose (marriage); acquit
+kelly-3407 | en | located, situated
+kelly-3430 | en | gap, divide; (of fruit) segment, clove
+kelly-3461 | en | insight, transparency (into); view
+kelly-3546 | en | dense, thick; tight; frequent
+kelly-3579 | en | dislike, disapprove of; (law) dismiss
+kelly-3583 | en | painting, picture; board
+kelly-3600 | en | skilful, skilled
+kelly-3617 | en | the devil; damn (swear word)
+kelly-3679 | en | fantastically; incredibly
+kelly-3683 | en | lack, absence
+kelly-3697 | en | just over (en dryg timme); (of people) arrogant, stuck-up; ample
+kelly-3705 | en | toilet
+kelly-3706 | en | swim, bathe; have a bath
+kelly-3715 | en | refer (to); report, summarize
+kelly-3722 | en | cottage, cabin
+kelly-3729 | en | bath; swim
+kelly-3736 | en | clip (video); cut; bargain (göra ett klipp)
+kelly-3838 | en | being; fuss, noise (göra väsen av sig)
+kelly-3844 | en | area, region, neighbourhood
+kelly-3846 | en | restaurant, pub, bar
+kelly-3867 | en | full (after eating)
+kelly-3876 | en | smooth, convenient; supple, flexible
+kelly-3881 | en | past (det förflutna = the past)
+kelly-3922 | en | blow up, blast; burst
+kelly-3935 | en | hungry
+kelly-3940 | en | hatch, little door; gap
+kelly-3942 | en | meeting
+kelly-3948 | en | custom
+kelly-3957 | en | tax return; declaration
+kelly-3958 | en | turn, bend; (ta en sväng) a quick trip
+kelly-4013 | en | fighting, trouble, row; fuss
+kelly-4018 | en | thing, gadget; (prylar) stuff
+kelly-4037 | en | move, initiative (in politics)
+kelly-4043 | en | do one's tax return; declare
+
+# --- B1: everyday examples ---
+kelly-2849 | ex+ | Vi bor i huset intill. = We live in the house next door.
+kelly-2857 | ex+ | Grattis! Vad roligt! = Congratulations! That's great!
+kelly-3021 | ex+ | Min mamma är min förebild. = My mum is my role model.
+kelly-3052 | ex+ | Vi cyklade en lång sträcka. = We cycled a long way.
+kelly-3055 | ex+ | En bomb exploderade i centrum. = A bomb exploded in the centre.
+kelly-3078 | ex+ | Hon har varit blind sedan födseln. = She has been blind since birth.
+kelly-3099 | ex+ | Kameror övervakar parkeringen. = Cameras monitor the car park.
+kelly-3117 | ex+ | Skriv det i ditt block. = Write it in your notepad.
+kelly-3142 | ex+ | Vilken underlig kille! = What a strange guy!
+kelly-3144 | ex+ | Vi seglade i skärgården hela sommaren. = We sailed in the archipelago all summer.
+kelly-3146 | ex+ | Det var himla kul! = It was really fun!
+kelly-3161 | ex+ | Hon blev förbannad på mig. = She got really angry with me.
+kelly-3175 | ex+ | Han ramlade i trappan. = He fell on the stairs.
+kelly-3183 | ex+ | Ät en ordentlig frukost! = Eat a proper breakfast!
+kelly-3232 | ex+ | Rektorn pratade med eleverna. = The head teacher talked to the pupils.
+kelly-3302 | ex+ | Kryssa i rätt ruta. = Tick the right box.
+kelly-3326 | ex+ | Lägg på locket på kastrullen. = Put the lid on the saucepan.
+kelly-3339 | ex+ | Han friade till henne på julafton. = He proposed to her on Christmas Eve.
+kelly-3553 | ex+ | Jag har väntat en evighet! = I've been waiting for ages!
+kelly-3583 | ex+ | Det hänger en fin tavla på väggen. = There's a nice painting on the wall.
+kelly-3695 | ex+ | Jag ramlade och slog mig. = I fell and hurt myself.
+kelly-3705 | ex+ | Var är toaletten? = Where's the toilet?
+kelly-3722 | ex+ | Vi har en stuga vid sjön. = We have a cottage by the lake.
+kelly-3729 | ex+ | Ett varmt bad är skönt efter jobbet. = A hot bath is nice after work.
+kelly-3844 | ex+ | Bor du här i trakten? = Do you live around here?
+kelly-3846 | ex+ | Hon jobbar som kock på en krog i Göteborg. = She works as a chef at a restaurant in Gothenburg.
+kelly-3867 | ex+ | Tack, jag är mätt. = Thanks, I'm full.
+kelly-3888 | ex+ | Jag får torra läppar på vintern. = My lips get dry in winter.
+kelly-3935 | ex+ | Jag är så hungrig! = I'm so hungry!
+kelly-3957 | ex+ | Deklarationen ska vara inne i början av maj. = The tax return is due at the beginning of May.
+kelly-3958 | ex+ | Kör försiktigt i svängen. = Drive carefully round the bend.
+kelly-3999 | ex+ | Vill du ha en påse? = Would you like a bag?
+kelly-4013 | ex+ | Det blev bråk på skolgården. = There was a fight in the playground.
+kelly-4043 | ex+ | Har du deklarerat än? = Have you done your tax return yet?
+kelly-4112 | ex+ | Stek löken i en panna. = Fry the onion in a pan.
+kelly-4114 | ex+ | Hon har bruna ögon. = She has brown eyes.
+kelly-4197 | ex+ | Har du några mynt till parkeringen? = Do you have any coins for the parking?
+kelly-4208 | ex+ | Vill du ha en kaka till kaffet? = Would you like a biscuit with your coffee?
+
+# --- B2: translations ---
+kelly-4226 | en | light, glow; appearance (ge sken av = give the impression of)
+kelly-4296 | en | (på förhand) in advance, beforehand
+kelly-4371 | en | fellow human being
+kelly-4377 | en | connect, link; bandage; (förbinda sig) commit oneself
+kelly-4416 | en | instruction(s), directions
+kelly-4420 | en | and others (m.fl.)
+kelly-4428 | en | bend; inflect (grammar); (böja sig) bow, give in
+kelly-4440 | en | humane; (of prices) reasonable
+kelly-4453 | en | drink (heavily), booze
+kelly-4466 | en | shady, dodgy, suspicious; dim
+kelly-4485 | en | imbalance
+kelly-4492 | en | shiny, glossy; blank
+kelly-4531 | en | tongue
+kelly-4591 | en | ball; bullet; marble
+kelly-4602 | en | found, establish; make (laws)
+kelly-4608 | en | order; booking
+kelly-4653 | en | dishes, washing-up; counter
+kelly-4662 | en | built-in
+kelly-4752 | en | happily, cheerfully
+kelly-4758 | en | öre (1/100 krona); penny
+kelly-4771 | en | advocate, supporter
+kelly-4781 | en | unpleasant, rude
+kelly-4821 | en | (small) box; ash (tree)
+kelly-4828 | en | remedy, cure; (böter) fine
+kelly-4833 | en | screw; turn (up, down)
+kelly-4842 | en | trigger, set off
+kelly-4891 | en | short news item; (ta notis om) take notice of
+kelly-4929 | en | consistent, throughout; recurring
+kelly-4950 | en | take office, take up (a post); take possession of
+kelly-4989 | en | far, widely (vida bättre = far better)
+kelly-5015 | en | hall; ward; room
+kelly-5052 | en | qualification, merit; plus
+kelly-5053 | en | skin; leather; fur
+kelly-5079 | en | ruin, downfall; end (of the world); underpass
+kelly-5107 | en | tip over, knock over; overturn
+kelly-5131 | en | rash; result, outcome; expression (ett utslag av)
+kelly-5144 | en | revise; audit
+kelly-5215 | en | dispute, contest; (bestrida kostnaden) pay, cover
+kelly-5217 | en | (springa ikapp, hinna ikapp) catch up (with)
+kelly-5225 | en | wave; (of a dog) wag
+kelly-5234 | en | chop; hack
+kelly-5239 | en | luggage; packing; gasket
+kelly-5252 | en | attribute; (hänföra sig till) relate to; (hänförd) delighted
+kelly-5294 | en | neck (back of the neck)
+kelly-5304 | en | harvest; claim (victims)
+kelly-5309 | pos | noun
+kelly-5311 | en | the public; publicity
+kelly-5326 | en | mushroom; fungus; sponge
+kelly-5328 | en | mutual; among themselves
+kelly-5355 | en | markedly, noticeably
+kelly-5356 | en | drop, abolish, scrap
+kelly-5362 | en | all around (runtom i landet = all over the country)
+kelly-5387 | en | dye, colour
+kelly-5446 | en | bang; smack; (ta smällen) take the hit
+kelly-5464 | en | pale
+kelly-5474 | en | change, vary; shift
+kelly-5475 | en | (informal) kronor: tio spänn = ten kronor; (på spänn) tense
+kelly-5477 | en | slip; skid
+kelly-5532 | en | party (especially a children's or birthday party)
+kelly-5545 | en | change (money); gear; switchboard
+
+# --- B2: everyday examples ---
+kelly-4226 | ex+ | I skenet från lampan såg jag hans ansikte. = In the light of the lamp I saw his face.
+kelly-4421 | ex+ | Svara omgående, tack. = Please reply immediately.
+kelly-4422 | ex+ | Han dömdes för bedrägeri. = He was convicted of fraud.
+kelly-4428 | ex+ | Böj på knäna! = Bend your knees!
+kelly-4440 | ex+ | Restaurangen har humana priser. = The restaurant has reasonable prices.
+kelly-4466 | ex+ | Det är något skumt med honom. = There's something fishy about him.
+kelly-4476 | ex+ | Resans höjdpunkt var Paris. = The highlight of the trip was Paris.
+kelly-4527 | ex+ | Det var en miss av mig. = That was my mistake.
+kelly-4531 | ex+ | Räck ut tungan! = Stick your tongue out!
+kelly-4589 | ex+ | Han bromsade för sent. = He braked too late.
+kelly-4591 | ex+ | Kulan träffade honom i benet. = The bullet hit him in the leg.
+kelly-4593 | ex+ | Katten har vassa klor. = The cat has sharp claws.
+kelly-4608 | ex+ | Kan jag ta er beställning? = Can I take your order?
+kelly-4643 | ex+ | Barnen hade masker på festen. = The children wore masks at the party.
+kelly-4650 | ex+ | Hon är väldigt modig. = She's very brave.
+kelly-4653 | ex+ | Kan du ta disken i kväll? = Can you do the dishes tonight?
+kelly-4662 | ex+ | Kylskåpet är inbyggt. = The fridge is built in.
+kelly-4697 | ex+ | Han högg ved med yxan. = He chopped wood with the axe.
+kelly-4706 | ex+ | Han har på sig en vit skjorta. = He's wearing a white shirt.
+kelly-4713 | ex+ | Har du gjort läxan? = Have you done your homework?
+kelly-4731 | ex+ | Vi tog en runda i parken. = We went for a walk round the park.
+kelly-4752 | ex+ | Hon hälsade glatt på alla. = She greeted everyone cheerfully.
+kelly-4781 | ex+ | Han var otrevlig mot mig. = He was rude to me.
+kelly-4821 | ex+ | Hon köpte en ask choklad. = She bought a box of chocolates.
+kelly-4836 | ex+ | Vi hörde ett eko i grottan. = We heard an echo in the cave.
+kelly-4873 | ex+ | Militären tog makten i en kupp. = The military took power in a coup.
+kelly-4891 | ex+ | Det stod en liten notis i tidningen. = There was a short item in the paper.
+kelly-4903 | ex+ | Jag fick en kallelse från tandläkaren. = I got an appointment letter from the dentist.
+kelly-4951 | ex+ | Vi satt på en bänk i parken. = We sat on a bench in the park.
+kelly-4956 | ex+ | Spelaren blev utvisad. = The player was sent off.
+kelly-4956 | ex+ | Han utvisades ur landet. = He was deported from the country.
+kelly-5015 | ex+ | Föreläsningen är i sal 3. = The lecture is in room 3.
+kelly-5131 | ex+ | Jag fick utslag av krämen. = The cream gave me a rash.
+kelly-5195 | ex+ | Har du feber? = Do you have a temperature?
+kelly-5206 | ex+ | Det låg aska i kaminen. = There was ash in the stove.
+kelly-5229 | ex+ | Vi åt lax med potatis. = We had salmon with potatoes.
+kelly-5237 | ex+ | Min farbror bor i Kiruna. = My uncle lives in Kiruna.
+kelly-5239 | ex+ | Glöm inte packningen! = Don't forget your luggage!
+kelly-5246 | ex+ | Dörren smällde igen. = The door slammed shut.
+kelly-5271 | ex+ | Vi grillade korv. = We grilled sausages.
+kelly-5294 | ex+ | Jag har ont i nacken. = My neck hurts.
+kelly-5309 | ex+ | Han har skägg på hakan. = He has a beard on his chin.
+kelly-5326 | ex+ | Vi plockade svamp i skogen. = We picked mushrooms in the forest.
+kelly-5348 | ex+ | Hon sjunger i en kör. = She sings in a choir.
+kelly-5464 | ex+ | Du ser blek ut. = You look pale.
+kelly-5477 | ex+ | Jag halkade på isen. = I slipped on the ice.
+kelly-5532 | ex+ | Vi ska på kalas hos Emma på lördag. = We're going to Emma's party on Saturday.
+kelly-5545 | ex+ | Har du växel? = Do you have any change?
+
+# --- C1: translations ---
+kelly-5691 | en | seizure (lägga beslag på = seize); fitting, mount
+kelly-5700 | en | click; knob, dollop (of butter); clique
+kelly-5715 | en | possession
+kelly-5716 | en | horror, terror
+kelly-5756 | en | tricky
+kelly-5785 | en | cheer (on) (heja Sverige! = come on, Sweden!)
+kelly-5853 | en | qualifier (sports); agony
+kelly-5882 | en | line, dash; (ett streck i räkningen) a spanner in the works
+kelly-5896 | en | decay, fall into disrepair; fall due
+kelly-5972 | en | hedge; hurdle; (informal) backside
+kelly-5975 | en | drunk, intoxicated
+kelly-5992 | en | pat, stroke; clap
+kelly-6003 | en | alternate, mix; lap
+kelly-6029 | en | float, hover
+kelly-6045 | en | (phone) receiver; nap; (stå på lur) lie in wait
+kelly-6053 | en | suit (women's), costume, outfit
+kelly-6058 | en | erode, undermine; hollow out
+kelly-6060 | en | blow, cut, stab; stabbing pain
+kelly-6244 | en | showing solidarity; equitable
+kelly-6250 | en | frog; blunder
+kelly-6259 | en | please, appeal to
+kelly-6268 | en | sound, ring; connotation
+kelly-6275 | en | tablecloth, cloth; screen
+kelly-6285 | en | fry; roast
+kelly-6314 | en | acquaintance
+kelly-6376 | en | doll; puppet
+kelly-6404 | en | promote; transport, send
+kelly-6410 | en | sincere, honest, frank
+kelly-6416 | en | overweight, obesity; excess weight; majority
+kelly-6417 | en | collapse
+kelly-6421 | en | make-up
+kelly-6449 | en | gap; mouth (of an animal)
+kelly-6475 | en | dismiss, fire
+kelly-6490 | en | solemn, formal
+kelly-6498 | en | dirt, filth
+kelly-6510 | en | grain; barley
+kelly-6512 | en | institution; prison
+kelly-6546 | en | chilly, cool
+kelly-6557 | en | farewell, goodbye; dismissal
+kelly-6605 | en | care, maintenance
+kelly-6615 | en | painter (decorator or artist)
+kelly-6662 | en | ham; (informal) buttock
+kelly-6680 | en | well
+kelly-6693 | en | bun
+kelly-6714 | en | resort to; steal
+kelly-6768 | en | market, sales outlet; provision (finance)
+kelly-6783 | en | quick, sudden, hasty
+kelly-6815 | en | cheeky, impudent; (informal) cool
+kelly-6872 | en | joke, pun; point (vitsen med = the point of)
+kelly-6884 | en | diligence, hard work; (med flit) on purpose
+kelly-6888 | en | of age, adult; authoritative
+kelly-6892 | en | sting, smart
+kelly-6894 | en | grind; (informal) go on (about)
+kelly-6899 | en | recycling
+kelly-6926 | en | tight; strict, austere
+kelly-6953 | en | tense; tight
+kelly-6974 | en | orienteering; orientation
+kelly-6975 | en | pronounced, marked, typical
+kelly-6984 | en | lighthouse; (sätta fyr på) set fire to
+kelly-6999 | en | pinch; win, grab (knipa en seger)
+kelly-7014 | en | talent, aptitude; tendency, predisposition
+
+# --- C1: everyday examples ---
+kelly-5827 | ex+ | Hon betalade i brittiska pund. = She paid in British pounds.
+kelly-5828 | ex+ | Det är slöseri med tid. = It's a waste of time.
+kelly-5835 | ex+ | Det är ingen överdrift att säga att hon är bäst. = It's no exaggeration to say she's the best.
+kelly-5882 | ex+ | Dra ett streck under svaret. = Draw a line under the answer.
+kelly-5897 | ex+ | Låset på dörren är trasigt. = The lock on the door is broken.
+kelly-5937 | ex+ | Butiken har ett stort sortiment av ost. = The shop has a large range of cheeses.
+kelly-5972 | ex- | Maj-Lis stötte häcken i bänken
+kelly-5972 | ex+ | Vi klippte häcken i trädgården. = We trimmed the hedge in the garden.
+kelly-6045 | ex+ | Jag tog mig en lur efter lunch. = I had a nap after lunch.
+kelly-6052 | ex+ | Årets skörd blev bra. = This year's harvest was good.
+kelly-6053 | ex+ | Hon hade en mörkblå dräkt på intervjun. = She wore a dark blue suit to the interview.
+kelly-6227 | ex+ | Det är myror i köket! = There are ants in the kitchen!
+kelly-6245 | ex+ | Duka fram tallrikar och glas. = Set out plates and glasses.
+kelly-6250 | ex+ | Barnen fångade en groda i dammen. = The children caught a frog in the pond.
+kelly-6275 | ex+ | Lägg en ren duk på bordet. = Put a clean tablecloth on the table.
+kelly-6421 | ex+ | Hon har inget smink på sig i dag. = She isn't wearing any make-up today.
+kelly-6498 | ex+ | Torka bort smutsen från skorna. = Wipe the dirt off your shoes.
+kelly-6502 | ex+ | Tanken är nästan tom. = The tank is almost empty.
+kelly-6615 | ex+ | Vi har anlitat en målare. = We've hired a painter.
+kelly-6655 | ex+ | I sagan finns en drake. = There's a dragon in the fairy tale.
+kelly-6661 | ex+ | Hon har ont i höften. = Her hip hurts.
+kelly-6662 | ex+ | Jag vill ha en smörgås med ost och skinka. = I'd like a sandwich with cheese and ham.
+kelly-6670 | ex+ | Vi spelade schack hela kvällen. = We played chess all evening.
+kelly-6693 | ex+ | Hon bakade bullar till fikat. = She baked buns for the coffee break.
+kelly-6832 | ex+ | Hon tog på sig kappan. = She put her coat on.
+kelly-6815 | ex+ | Vad fräck du är! = How cheeky you are!
+kelly-6884 | ex+ | Det var inte med flit! = I didn't do it on purpose!
+kelly-6888 | ex+ | Man blir myndig när man fyller arton. = You come of age when you turn eighteen.
+kelly-6899 | ex+ | Vi lämnar flaskorna till återvinning. = We take the bottles to be recycled.
+kelly-6953 | ex+ | Jag är så spänd inför provet. = I'm so nervous about the test.
+kelly-6984 | ex+ | Fyren lyser hela natten. = The lighthouse shines all night.
+
+# --- the main meaning first where a rare sense led ---
+kelly-569 | ex+ | Jag saknar dig! = I miss you!
+kelly-569 | ex+ | Vi saknar två stolar. = We're two chairs short.

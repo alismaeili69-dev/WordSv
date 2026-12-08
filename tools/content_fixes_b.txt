@@ -1,0 +1,38 @@
+# B1-C1 and multi-word entries: leftovers from the source dictionary and meanings in an odd order.
+
+kelly-2832 | en | floor, storey; flat (apartment)
+kelly-3099 | en | monitor, supervise
+kelly-2873 | en | journalism
+kelly-3127 | en | north
+kelly-2980 | en | queue, line
+kelly-4208 | en | cake; biscuit, cookie
+kelly-4322 | en | iron
+kelly-4326 | en | tyre, tire; deck
+kelly-4439 | en | can, tin; jar
+kelly-3827 | en | present (julklapp); pat
+kelly-6352 | en | square metre
+kelly-6098 | en | tip (over); bet (on football)
+kelly-5713 | en | slaughter, butcher
+kelly-5984 | en | fill up (with petrol), refuel; (informal) download
+kelly-6223 | en | take, pass (an exam); give (testimony), make (a promise)
+kelly-2845 | en | half-year, six months
+kelly-3218 | en | gig, concert
+kelly-3459 | en | keep-fit enthusiast, recreational runner
+kelly-3462 | en | resident, living (bosatt i = living in)
+kelly-3496 | en | working group, team
+kelly-3944 | en | self-confidence
+kelly-4039 | en | aid, tool; assistive device
+kelly-4125 | en | regular
+kelly-4220 | en | tonight; last night
+kelly-4289 | en | divorce
+kelly-4476 | en | highlight, high point, peak
+kelly-4702 | en | one-sided, biased
+kelly-6647 | en | real, proper, outright
+
+# phrasal verbs: usage notes
+pv-satta-pa | note | Turn on a device: “sätta på tv:n”. The opposite is “stänga av”. Careful: “sätta på någon” (a person) is vulgar slang for having sex, so say “sätta på tv:n”, never “sätta på henne”.
+pv-kora-om | note | Overtake a car. Informally also do again: “Vi kör om från början” = let's start over.
+
+# hand-made list
+hursomhelst | note | The standard spelling is “hur som helst” (three words); “hursomhelst” is common in chat and texts.
+kelly-4584 | en | rock (music); coat (labbrock = lab coat)

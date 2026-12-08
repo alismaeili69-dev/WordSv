@@ -29,6 +29,7 @@ What WordSv does to help words stick, and why. Written November 2026.
 - Kelly list A1–C1 (6,930 words) with Folkets lexikon translations and context.
 - Hand-written informal/formal example pairs for the first 200 content words of each level (1,000 words). Next step: extend batch by batch (`tools/examples/register_*.tsv`).
 - 191 phrasal verbs and ~120 slang and everyday-speech words, each with a usage note and two labelled examples.
+- Translations checked against Folkets lexikon (Dec 2026): about 1,000 corrected, mostly the everyday meaning moved first or added (sakna = miss, hinna = have time, mening = sentence, lösa = solve) and words spelled the same given their own meaning. About 300 words got an everyday example for their main meaning (330 new examples; 119 off-topic ones removed). Slang checked against Wiktionary and other web sources. Corrections: `tools/content_fixes*.txt`, applied by `tools/fix_content.py`.
 
 ## Pages (graded reading)
 

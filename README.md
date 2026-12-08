@@ -63,10 +63,15 @@ Because they include Folkets lexikon content, `data/kelly.json` and `data/contex
 python tools/build_kelly.py sv.csv folkets_sv_en_public.xml data/kelly.json   # Kelly list + Folkets
 python tools/build_packs.py        # tools/packs/*.tsv  -> data/phrasal.json, data/slang.json
 python tools/enrich_bank.py        # tools/examples/register_*.tsv -> labelled pairs in kelly.json; merge duplicates
+python3 tools/fix_content.py      # tools/content_fixes*.txt -> hand-checked translations and examples (run last)
 python tools/build_context.py folkets_sv_en_public.xml data/context.json data/kelly.json data/words.json data/phrasal.json data/slang.json
 ```
 
 `data/context.json` (definitions, notes, synonyms, idioms, compounds, particle verbs) is loaded in the background after start-up.
+
+### Checking the content
+
+The translations were checked against Folkets lexikon, word by word for A1–A2 and by automatic comparison for the rest (`tools/check/compare_en.py`; index the dictionary first with `tools/check/folkets_index.py`). Corrections live in `tools/content_fixes*.txt`: words spelled the same with different meanings (om = if / about, lag = law / team, fast = firm / though) now each have their own translation and examples, the everyday meaning comes first, and words whose examples only showed a set phrase or a rare sense got an everyday example. `tools/fix_content.py` also tidies dictionary leftovers ([US] spellings, brackets, repeated meanings). `tests/content.test.js` fails if a rebuild drops the fixes. `node tools/pages_proofread.mjs --examples` checks en/ett agreement and doubled words in every example sentence.
 
 ## Adding words
 

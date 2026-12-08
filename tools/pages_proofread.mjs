@@ -2,6 +2,7 @@
 // (min/mitt) and den/det här that don't agree, adjectives without the -t after "ett", and words
 // written twice in a row. Prints one line per finding; nothing is changed.
 //   node tools/pages_proofread.mjs [LEVEL]
+//   node tools/pages_proofread.mjs --examples     (the example sentences in the word bank instead)
 import { readFileSync } from 'node:fs';
 import { buildIndex, withExtra, WORD_RE } from '../src/lexicon.js';
 
@@ -30,14 +31,18 @@ const isNounOnly = (t) => { const ws = idx.get(t) || []; return ws.length && ws.
 
 const level = process.argv[2];
 const out = [];
-for (const L of level ? [level] : ['A1', 'A2', 'B1', 'B2', 'C1']) {
-  for (const s of load(`pages/${L}`)) {
-    s.paras.forEach((para) => {
+// every text to check: [label, text]
+const texts = level === '--examples'
+  ? bank.flatMap((w) => (w.examples || []).map((e) => [w.id, e.sv]))
+  : (level ? [level] : ['A1', 'A2', 'B1', 'B2', 'C1']).flatMap((L) => load(`pages/${L}`).flatMap((s) => s.paras.map((p) => [`${L}-${s.n}`, p])));
+{
+  {
+    texts.forEach(([label, para]) => {
       const text = para.replace(/\*/g, '');
       const toks = [...text.matchAll(WORD_RE)].map((m) => ({ t: m[0], low: m[0].toLowerCase(), i: m.index }));
       const flag = (k, why) => {
         const a = toks[k].i;
-        out.push(`${L}-${s.n}\t${why}\t…${text.slice(Math.max(0, a - 30), a + 45).replace(/\n/g, ' ')}…`);
+        out.push(`${label}\t${why}\t…${text.slice(Math.max(0, a - 30), a + 45).replace(/\n/g, ' ')}…`);
       };
       for (let k = 0; k < toks.length - 1; k++) {
         const a = toks[k].low, b = toks[k + 1].low, c = toks[k + 2]?.low;
@@ -62,8 +67,8 @@ for (const L of level ? [level] : ['A1', 'A2', 'B1', 'B2', 'C1']) {
         // the same word twice
         if (a === b && !['så', 'nej', 'ja', 'mer', 'om', 'tick', 'ha', 'he', 'hm', 'mm', 'pling', 'bla', 'hej', 'aj', 'oj', 'nä', 'jo', 'tack', 'muy', 'mycket', 'länge', 'igen', 'långt', 'fort', 'bra', 'dunk', 'knack', 'pip', 'tjo', 'högre', 'snabbare', 'stilla', 'tyst', 'kom', 'gå', 'vänta', 'titta', 'sakta', 'lugnt'].includes(a)) flag(k, `"${a} ${a}" twice`);
       }
-      if (/ {2,}/.test(para)) out.push(`${L}-${s.n}\tdouble space\t${para.slice(0, 60)}`);
-      if (/[a-zåäö][.!?][A-ZÅÄÖ]/.test(text)) out.push(`${L}-${s.n}\tno space after full stop\t${text.match(/.{20}[a-zåäö][.!?][A-ZÅÄÖ].{10}/)?.[0]}`);
+      if (/ {2,}/.test(para)) out.push(`${label}\tdouble space\t${para.slice(0, 60)}`);
+      if (/[a-zåäö][.!?][A-ZÅÄÖ]/.test(text)) out.push(`${label}\tno space after full stop\t${text.match(/.{0,20}[a-zåäö][.!?][A-ZÅÄÖ].{0,10}/)?.[0]}`);
     });
   }
 }

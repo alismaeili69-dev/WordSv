@@ -1,0 +1,352 @@
+# A1 translations: the everyday meaning first, rare and repeated senses dropped, missing main meanings added.
+# Checked by hand against Folkets lexikon and Svensk ordbok (svenska.se).
+
+kelly-22 | en | whole, entire (hela dagen = all day)
+kelly-22 | pos | adjective
+kelly-47 | en | Poland
+kelly-61 | en | Great Britain
+kelly-89 | en | in; at, on
+kelly-90 | en | have
+kelly-96 | en | on (å ena sidan = on the one hand)
+kelly-97 | en | of, by; from, off
+kelly-100 | en | can, be able to; know (a language, a skill)
+kelly-104 | en | with; by (med buss = by bus)
+kelly-105 | en | to; until; for
+kelly-106 | en | small, little
+kelly-109 | en | analogue, analog
+kelly-110 | en | not begrudge; (unna sig) treat oneself
+kelly-113 | en | but
+kelly-116 | en | get, receive; may, be allowed to; have to
+kelly-123 | en | come, arrive
+kelly-125 | en | his, her, its, their (own)
+kelly-128 | en | very, a lot, much
+kelly-135 | en | someone, somebody, anyone; some, any
+kelly-137 | en | take
+kelly-138 | en | when
+kelly-139 | en | see; look, watch
+kelly-144 | en | go, walk; (of machines) run
+kelly-150 | en | under, below; during
+kelly-151 | en | mean
+kelly-154 | en | then, at that time; when (då hon kom = when she came)
+kelly-156 | en | should, ought to
+kelly-159 | en | against, towards; (compared) to
+kelly-161 | en | which, what; what a (vilken tur! = what luck!)
+kelly-162 | en | out
+kelly-164 | en | at, by, next to
+kelly-167 | en | no, no one, nobody, none
+kelly-172 | en | a little, a bit, slightly
+kelly-174 | en | in, into
+kelly-181 | en | also, too; even
+kelly-187 | en | tear down, demolish; tear; scratch; grate
+kelly-188 | en | start, begin
+kelly-189 | en | whole, entire; unbroken
+kelly-191 | en | myself, yourself, himself, herself (etc.); alone, by oneself
+kelly-193 | en | country; land; countryside (på landet)
+kelly-199 | en | think (have an opinion), feel; (tycka om) like
+kelly-204 | en | need
+kelly-205 | en | same
+kelly-207 | en | feel; know (a person)
+kelly-212 | en | let, allow; sound (det låter bra = that sounds good)
+kelly-218 | en | time (en gång = once), occasion; walk, gait; corridor
+kelly-219 | en | stand; say, be written (det står i tidningen)
+kelly-222 | en | use
+kelly-224 | en | hold; keep; last (hålla länge)
+kelly-226 | en | completely, entirely, totally
+kelly-229 | en | well; surely, I suppose
+kelly-232 | en | think; intend, plan (to)
+kelly-234 | en | important
+kelly-236 | en | because, since, as
+kelly-237 | en | life
+kelly-242 | en | own
+kelly-243 | en | people; nation
+kelly-247 | en | look for, search; apply (söka jobb = apply for jobs)
+kelly-250 | en | thing; matter, issue
+kelly-257 | en | just, exactly
+kelly-259 | en | number
+kelly-263 | en | case; fall
+kelly-270 | en | practise, train
+kelly-272 | en | kind, sort, type; blow, hit; battle
+kelly-273 | en | speech; number
+kelly-274 | en | for (åt mig = for me), towards; at (skratta åt = laugh at)
+kelly-275 | en | probably; enough
+kelly-278 | en | shop, buy; act; (handla om) be about
+kelly-281 | en | side; page
+kelly-286 | en | good, tasty; kind
+kelly-287 | en | at (someone's place), with (hos oss = at our place)
+kelly-289 | en | create
+kelly-290 | en | work, job
+kelly-299 | en | speak, talk
+kelly-302 | en | road, way
+kelly-303 | en | society; community
+kelly-304 | en | so, that is, in other words
+kelly-307 | en | hear; (höra till) belong to
+kelly-322 | en | as, equally (lika stor som = as big as)
+kelly-323 | en | find
+kelly-324 | en | while (ett tag = a while); grip, hold
+kelly-325 | en | pull, drag; (informal) leave, go
+kelly-327 | en | gladly, happily (gärna! = sure, I'd love to)
+kelly-337 | en | place, seat; room, space
+kelly-339 | en | leave; hand in, give
+kelly-340 | en | build
+kelly-343 | en | call
+kelly-345 | en | very, really
+kelly-346 | en | live
+kelly-352 | en | party (political); batch; game
+kelly-355 | en | actually, in fact
+kelly-356 | en | unite
+kelly-361 | en | usually (do), be in the habit of
+kelly-362 | en | goal, target; (court) case; meal
+kelly-369 | en | again
+kelly-381 | en | happen
+kelly-386 | en | quite, fairly, rather
+kelly-391 | en | work
+kelly-392 | en | either (inte heller = not either)
+kelly-393 | en | really, quite; properly
+kelly-395 | en | task, assignment; information, figure
+kelly-396 | en | work, function
+kelly-397 | en | graze
+kelly-398 | en | buy
+kelly-403 | en | sit; be (located)
+kelly-416 | en | before, ahead of (inför jul = before Christmas); in front of
+kelly-419 | en | tell
+kelly-420 | en | common, usual, ordinary
+kelly-423 | en | information
+kelly-431 | en | end
+kelly-432 | en | lots (en massa = a lot of); mass
+kelly-437 | en | last, final
+kelly-439 | en | stop, quit; end, finish
+kelly-443 | en | against, towards (ta emot = receive)
+kelly-447 | en | go, travel (by vehicle), ride
+kelly-452 | en | carry, take, lead
+kelly-453 | en | help
+kelly-463 | en | situation
+kelly-465 | en | form, shape; mould, tin (baking)
+kelly-467 | en | advice; council; (ha råd) afford
+kelly-469 | en | power
+kelly-470 | en | social
+kelly-474 | en | wait; expect (vänta sig)
+kelly-483 | en | manage, cope with; pass (a test)
+kelly-488 | en | luck; turn; trip
+kelly-489 | en | police; police officer
+kelly-495 | en | role, part (det spelar ingen roll = it doesn't matter)
+kelly-496 | en | rule
+kelly-502 | en | report (a crime etc.); (anmäla sig) register, sign up
+kelly-504 | en | live (in a place), stay
+kelly-513 | en | house, building
+kelly-515 | en | share; divide, split
+kelly-519 | en | around, round
+kelly-521 | en | drive
+kelly-523 | en | free
+kelly-524 | en | need
+kelly-528 | en | alone, lonely
+kelly-537 | en | look, watch
+kelly-538 | en | reduce, decrease, go down
+kelly-542 | en | economy; finances
+kelly-543 | en | decide; determine
+kelly-548 | en | row, line; series
+kelly-551 | en | sentence; meaning, point; opinion
+kelly-554 | en | common, shared, joint
+kelly-555 | en | clear; done, ready, finished
+kelly-558 | en | car
+kelly-561 | en | general, public
+kelly-564 | en | meet; hit
+kelly-565 | en | together
+kelly-567 | en | run (a business), drive; push (an issue)
+kelly-569 | en | miss; lack
+kelly-579 | en | beginning, start
+kelly-582 | en | nice, fine, beautiful
+kelly-586 | en | before, ahead of
+kelly-587 | en | judgment, verdict, sentence
+kelly-591 | en | price; prize
+kelly-593 | en | describe
+kelly-595 | en | meet; face
+kelly-599 | en | last, previous (förra veckan = last week); former
+kelly-600 | en | service, favour; job, position
+kelly-601 | en | be called
+kelly-602 | en | culture
+kelly-607 | en | out, outside; over, up (tiden är ute = time is up)
+kelly-613 | en | you see, because; namely
+kelly-619 | en | amount, quantity; lot (en mängd = a lot of)
+kelly-620 | en | meaning; importance
+kelly-624 | en | more and more, increasingly (allt fler, allt bättre)
+kelly-637 | en | understand, get; make (a decision: fatta beslut)
+kelly-638 | en | earth, soil; (jorden) the Earth
+kelly-645 | en | ask (for), request; pray
+kelly-651 | en | place, town, locality
+kelly-652 | en | assume, suppose; adopt, accept (a proposal)
+kelly-680 | en | probably, surely; safely
+kelly-681 | en | subject, topic; substance
+kelly-690 | en | fun, enjoyable; funny
+kelly-691 | en | front door (of a building), gate
+kelly-692 | en | depend (on), be due to
+kelly-693 | en | body
+kelly-695 | en | action, act; document; plot
+kelly-703 | en | like
+kelly-707 | en | contain
+kelly-711 | en | famous, well-known
+kelly-715 | en | crime, offence; fracture
+kelly-718 | en | invite; treat, offer (jag bjuder = it's on me)
+kelly-722 | en | effect; output
+kelly-725 | en | contact; socket, plug
+kelly-726 | en | pace, rate; time, rhythm; tact
+kelly-729 | en | clause, sentence; batch
+kelly-731 | en | have time (to), make it (in time)
+kelly-734 | en | source; spring, well
+kelly-735 | en | feel (hur mår du? = how are you?); may
+kelly-738 | en | relationship; ratio; conditions (förhållanden)
+kelly-744 | en | feature, trait; move (in a game); draught
+kelly-749 | en | full; drunk
+kelly-751 | en | suit, fit; look after (passa barn)
+kelly-766 | en | quite, completely, all (alldeles ensam = all alone)
+kelly-768 | en | true
+kelly-786 | en | consist (of); last
+kelly-789 | en | there (to that place)
+kelly-796 | en | claim, say
+kelly-797 | en | tax; treasure
+kelly-800 | en | concern, refer to; intend
+kelly-806 | en | evil, wicked; angry (bli ond = get angry)
+kelly-809 | en | except
+kelly-812 | en | forget
+kelly-814 | en | game, play
+kelly-822 | en | love
+kelly-824 | en | happy, glad
+kelly-832 | en | change, swap
+kelly-835 | en | nothing
+kelly-836 | en | experience
+kelly-840 | en | shot; shoot (of a plant)
+kelly-848 | en | effort, contribution; stake; (police) operation
+kelly-851 | en | solve; (lösa in) cash, redeem
+kelly-855 | en | rice
+kelly-862 | en | earn; serve
+kelly-864 | en | treat; deal with, handle
+kelly-867 | en | ill, sick
+kelly-873 | en | be enough, last; pass, hand (räck mig saltet); reach
+kelly-878 | en | movement, motion
+kelly-885 | en | event, incident
+kelly-886 | en | arise, come up, occur
+kelly-894 | en | form, found
+kelly-900 | en | concept, idea
+kelly-914 | en | each, apiece (tio kronor styck = ten kronor each)
+kelly-917 | en | order (i ordning = in order, ready)
+kelly-918 | en | assignment, task, job
+kelly-919 | en | ground, land
+kelly-922 | en | bank
+kelly-928 | en | state, government (state-owned)
+kelly-935 | en | work (of art, etc.); (government) agency
+kelly-942 | en | heart
+kelly-946 | en | nice, pleasant
+kelly-947 | en | autumn, fall
+kelly-948 | en | separate; tell apart; (skilja sig) get divorced; differ
+kelly-952 | en | (i stånd) able; stall, stand; state
+kelly-959 | en | lack, shortage; flaw
+kelly-960 | en | hang; (hänga med) keep up, come along
+kelly-963 | en | current, topical
+kelly-968 | en | place, spot
+kelly-969 | en | hard; harsh
+kelly-978 | en | stop; put (stoppa i fickan); stuff
+kelly-983 | en | press, push; print
+kelly-986 | en | band (music); tape, ribbon; tie, bond
+kelly-987 | en | nowadays
+kelly-988 | en | permit, permission; state, condition
+kelly-992 | en | class
+kelly-1005 | en | act
+kelly-1009 | en | achieve, reach
+kelly-1015 | en | process
+kelly-1032 | en | visit
+kelly-1042 | en | apparently, evidently
+kelly-1044 | en | raise, increase
+kelly-1048 | en | happen to (råka göra); (råka ut för) run into, meet with
+kelly-1054 | en | admit, confess; recognize
+kelly-1056 | en | salary, pay, wages
+kelly-1061 | en | visit
+kelly-1063 | en | throw; throw away
+kelly-1065 | en | judge, assess
+kelly-1070 | en | contribution; grant, benefit
+kelly-1080 | en | kind, sort, type
+kelly-1082 | en | protect
+kelly-1087 | en | go on, be in progress, last
+kelly-1093 | en | comfortable, nice; beautiful
+kelly-1094 | en | weapon
+kelly-1096 | en | association, club, society
+kelly-1097 | en | lift, raise; take off (aircraft)
+kelly-1101 | en | community, fellowship, togetherness
+kelly-1105 | en | replace; compensate
+kelly-1107 | en | care, (health) care
+kelly-1109 | en | devote, spend (time on)
+kelly-1112 | en | invest, go for it; bet
+kelly-1115 | en | yes (to a negative question), well
+kelly-1119 | en | finish, end
+kelly-1120 | en | sleep
+kelly-1124 | en | total, complete
+kelly-1125 | en | serious
+kelly-1132 | en | rich
+kelly-1134 | en | conversation, talk; (phone) call
+kelly-1138 | en | going, started, running
+kelly-1144 | en | shoot; push; (skjuta upp) postpone
+kelly-1146 | en | fetch, get, pick up
+kelly-1147 | en | parish, congregation
+kelly-1155 | en | get, get hold of; have (skaffa barn = have children)
+kelly-1156 | en | start from, assume (utgå från); be dropped
+kelly-1158 | en | strengthen
+kelly-1162 | en | hi, hello
+kelly-1166 | en | visibility; (på sikt) in the long run
+kelly-1171 | en | badly (må illa = feel sick)
+kelly-1175 | en | figure, number, digit
+kelly-1182 | en | work placement, internship; practice
+kelly-1184 | en | jump; skip
+kelly-1190 | en | decide, settle
+kelly-1191 | en | boss, manager, head
+kelly-1193 | en | fight, battle, conflict
+kelly-1194 | en | send; broadcast
+kelly-1198 | en | state, cite; lead
+kelly-1199 | en | warm, hot
+kelly-1200 | en | here (to this place)
+kelly-1204 | en | prevent, stop
+kelly-1210 | en | inform, let (someone) know, announce
+kelly-1217 | en | treatment; handling, processing
+kelly-1219 | en | forest, woods
+kelly-1223 | en | extremely, enormously
+kelly-1224 | en | perceive, understand, catch
+kelly-1228 | en | idea, clue (ingen aning = no idea); (en aning) a little
+kelly-1229 | en | defence
+kelly-1235 | en | prevail, exist; advise
+kelly-1237 | en | not have to, avoid, be spared
+kelly-1241 | en | memory
+kelly-1245 | en | check, control
+kelly-1247 | en | colour; paint
+kelly-1248 | en | promise
+kelly-1252 | en | track (platform), trace, mark
+kelly-1253 | en | cold
+kelly-1256 | en | factor
+kelly-1261 | en | take care of, look after, manage
+kelly-1263 | en | kingdom, realm
+kelly-1267 | en | dangerous
+kelly-1271 | en | off, away
+kelly-1284 | en | heavy
+kelly-1291 | en | errand; matter, case
+kelly-1297 | en | lead to, result in, bring
+kelly-1303 | en | series; comic strip; league
+kelly-1304 | en | reasonable
+kelly-1309 | en | rise, go up; step (stiga in = come in)
+kelly-1318 | en | look, search (leta efter = look for)
+kelly-1323 | en | oath
+kelly-1326 | en | use, usage
+kelly-1328 | en | drop; lose
+kelly-1329 | en | income
+kelly-1332 | en | save; keep
+kelly-1333 | en | board (of directors)
+kelly-1337 | en | piece, bit
+kelly-1338 | en | Muslim
+kelly-1340 | en | (vara överens) agree, be in agreement
+kelly-1342 | en | proof, evidence
+kelly-1350 | en | victim; sacrifice
+kelly-1352 | en | profit; win, prize
+kelly-1356 | en | click
+kelly-1357 | en | tip, advice
+kelly-1361 | en | boat
+kelly-1366 | en | slice; record, disc; board; (informal) party
+kelly-1372 | en | prison; imprisonment
+kelly-1374 | en | be seen, show, be visible
+kelly-1388 | en | deep
+kelly-1395 | en | threaten
+kelly-1404 | en | expensive

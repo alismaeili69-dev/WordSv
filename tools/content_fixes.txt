@@ -1,0 +1,301 @@
+# Hand-checked corrections to the word bank, applied last by tools/fix_content.py.
+# Checked against Folkets lexikon (KTH) and Svensk ordbok; mostly words spelled the same with another meaning
+# (homographs) that had picked up the translation or examples of the other word.
+#
+#   id | en  | new translation
+#   id | pos | new word class
+#   id | ex- | Swedish example to remove (exact text)
+#   id | ex+ | Swedish example = English translation     (added at the front, in file order)
+
+# vara (be) / dess / det / den / en
+kelly-88 | en | be (am, is, are); last
+kelly-91 | en | its, his, her, their (formal)
+kelly-91 | ex- | sedan dess har jag inte träffat honom
+kelly-91 | ex- | vi ses nog innan dess
+kelly-91 | ex- | ju förr dess bättre
+kelly-91 | ex+ | landet och dess invånare = the country and its inhabitants
+kelly-91 | ex+ | Företaget och dess anställda flyttar till Malmö. = The company and its employees are moving to Malmö.
+kelly-1908 | en | then (sedan dess = since then, till dess = until then)
+kelly-124 | en | the (before an adjective + ett-word: det stora huset)
+kelly-124 | ex- | det var jag som gjorde det
+kelly-124 | ex- | det regnar
+kelly-124 | ex+ | Det nya huset är fint. = The new house is nice.
+kelly-124 | ex+ | Jag vill ha det röda äpplet. = I'd like the red apple.
+kelly-107 | en | the (before an adjective + en-word: den stora bilen); that
+kelly-107 | ex- | Var är boken? -- Den är här
+kelly-107 | ex- | de klarade sig
+kelly-107 | ex+ | Den nya bilen är röd. = The new car is red.
+kelly-146 | en | it (for en-words); that one
+kelly-146 | ex- | de klarade sig
+kelly-146 | ex- | den boken har jag inte läst
+kelly-146 | ex+ | Jag har en ny jacka. Den är varm. = I have a new jacket. It's warm.
+kelly-93 | en | a, an (with en-words)
+kelly-93 | ex- | det förargar en att höra sådant
+kelly-93 | ex+ | Jag har en bil. = I have a car.
+kelly-93 | ex+ | Vi bor i en liten stad. = We live in a small town.
+kelly-426 | en | one, you (people in general; object form of "man")
+
+# som / för / om / man / skola
+kelly-94 | en | who, which, that (relative)
+kelly-118 | en | as, like; as if (som om)
+kelly-295 | en | as (som vanligt = as usual, samma som = the same as)
+kelly-98 | en | for; of, to (in set phrases)
+kelly-301 | en | too (för varmt = too hot)
+kelly-1831 | en | because, for (joining two sentences)
+kelly-1831 | ex- | för snål
+kelly-1831 | ex- | för gammal
+kelly-1831 | ex+ | Jag stannade hemma, för jag var sjuk. = I stayed at home because I was ill.
+kelly-4906 | en | bow (the front of a boat)
+kelly-4906 | ex- | för snål
+kelly-4906 | ex- | för gammal
+kelly-4906 | ex- | skynda dig nu, för klockan är mycket!
+kelly-4906 | ex+ | Vi satt i fören och tittade på vågorna. = We sat in the bow and watched the waves.
+kelly-4906 | ex+ | Båten har en spetsig för. = The boat has a pointed bow.
+kelly-111 | en | about; around, round; in (om en vecka = in a week)
+kelly-111 | ex- | åka om Stockholm
+kelly-111 | ex+ | en bok om Sverige = a book about Sweden
+kelly-111 | ex+ | Vi ses om en vecka. = See you in a week.
+kelly-132 | en | if; whether
+kelly-132 | ex- | linda om
+kelly-132 | ex- | bädda om
+kelly-132 | ex- | köra om
+kelly-132 | ex+ | Om det regnar stannar vi hemma. = If it rains, we'll stay at home.
+kelly-132 | ex+ | Jag vet inte om hon kommer. = I don't know whether she's coming.
+kelly-114 | en | you, one, people (in general)
+kelly-360 | en | school
+
+# bara / än / ju / sedan / vår / utan
+kelly-5095 | en | as long as, if only
+kelly-5095 | ex- | det är bara att kliva på
+kelly-5095 | ex- | jag har bara en krona kvar
+kelly-5095 | ex- | av bara farten
+kelly-5095 | ex+ | Du får låna bilen, bara du tankar den. = You can borrow the car as long as you fill it up.
+kelly-5095 | ex+ | Bara det inte regnar i morgon! = If only it doesn't rain tomorrow!
+kelly-165 | en | than (äldre än = older than)
+kelly-165 | ex- | har du inte gått än?
+kelly-165 | ex- | än så länge klarar jag mig
+kelly-165 | ex- | än i dag
+kelly-165 | ex+ | Hon är äldre än jag. = She is older than me.
+kelly-165 | ex+ | Det tog längre tid än vi trodde. = It took longer than we thought.
+kelly-2068 | en | than
+kelly-2068 | ex- | har du inte gått än?
+kelly-2068 | ex- | än så länge klarar jag mig
+kelly-2068 | ex- | än i dag
+kelly-2068 | ex+ | Jag har mer än nog. = I have more than enough.
+kelly-2068 | ex+ | Hellre sent än aldrig. = Better late than never.
+kelly-184 | en | you know, of course, after all (for something both people know)
+kelly-184 | ex- | ju roligare jobb man har desto mer sällan sjukskriver man sig
+kelly-2660 | en | the ... the (ju mer, desto bättre = the more, the better)
+kelly-2660 | ex- | det är ju i morgon vi ska åka
+kelly-2660 | ex- | det var ju roligt att höra
+kelly-2660 | ex+ | Ju förr, desto bättre. = The sooner, the better.
+kelly-1123 | en | since, after (sedan vi flyttade = since we moved)
+kelly-1123 | ex- | först åt vi och sedan gick vi ut
+kelly-1123 | ex- | för många år sedan
+kelly-1123 | ex+ | Det har gått två år sedan hon flyttade. = It's been two years since she moved.
+kelly-1209 | en | spring
+kelly-1209 | ex- | Vår lägenhet är liten.
+kelly-1209 | ex+ | I våras var vi i Rom. = Last spring we were in Rome.
+kelly-178 | ex+ | Vår lägenhet är liten. = Our flat is small.
+kelly-249 | en | but (after a negative: inte A utan B = not A but B)
+kelly-249 | ex- | vara utan mat
+kelly-249 | ex- | han smög sig fram utan att bli sedd
+kelly-249 | ex+ | Det är inte blått utan grönt. = It isn't blue, it's green.
+
+# lag / val / rätt / stämma
+kelly-271 | en | law
+kelly-271 | ex- | i senaste laget ("lite väl sent")
+kelly-333 | en | team
+kelly-333 | ex- | lagen om medbestämmande
+kelly-333 | ex- | Sveriges rikes lag
+kelly-333 | ex- | i senaste laget ("lite väl sent")
+kelly-333 | ex+ | Vårt lag vann matchen. = Our team won the match.
+kelly-413 | en | choice
+kelly-413 | ex- | allmänna val
+kelly-413 | ex- | val av ordförande
+kelly-413 | ex+ | Du har inget val. = You have no choice.
+kelly-3862 | en | election
+kelly-3862 | ex- | ett svårt val
+kelly-3862 | ex+ | Valet hålls i september. = The election is held in September.
+kelly-4700 | en | (in set phrases) court; order: ställas inför rätta = go on trial, finna sig till rätta = settle in
+kelly-441 | en | right; law, justice; dish, course (of a meal)
+kelly-441 | ex+ | Vad är dagens rätt? = What's today's special?
+kelly-530 | en | quite, fairly; correctly, right
+kelly-644 | en | quite, fairly; correctly, right
+kelly-506 | en | be right, add up, agree; tune (an instrument); sue (stämma någon)
+kelly-3955 | en | voice; part (in music); general meeting
+
+# kort / direkt / lokal / ytterligare / plan / minut / gud / visst / fel / ringa / hög
+kelly-2079 | en | briefly, in short
+kelly-2079 | ex- | korta ben
+kelly-2079 | ex- | på kort tid
+kelly-2079 | ex- | korta sträckor
+kelly-2079 | ex+ | Berätta kort om dig själv. = Tell us briefly about yourself.
+kelly-2079 | ex+ | Kort sagt: det fungerar inte. = In short: it doesn't work.
+kelly-541 | en | directly, straight, right away
+kelly-1430 | ex- | Kom hem direkt efter skolan!
+kelly-1430 | ex- | Beslutet gäller direkt.
+kelly-1430 | ex+ | ett direkt flyg till New York = a direct flight to New York
+kelly-1430 | ex+ | Det finns inget direkt samband. = There is no direct link.
+kelly-752 | en | local
+kelly-752 | ex+ | Vi handlar på den lokala marknaden. = We shop at the local market.
+kelly-753 | en | further, even more
+kelly-998 | en | further, additional, another
+kelly-807 | en | plan
+kelly-1637 | en | floor, level; plane (aircraft)
+kelly-1637 | ex- | ha planer på (att göra) något
+kelly-1637 | ex- | realisera sina planer
+kelly-1637 | ex- | en plan för utbyggnad
+kelly-1637 | ex+ | Vi bor på tredje plan. = We live on the third floor.
+kelly-1637 | ex+ | Planet landade på Arlanda. = The plane landed at Arlanda.
+kelly-834 | en | minute
+kelly-834 | ex+ | Vänta en minut! = Wait a minute!
+kelly-4047 | en | minute
+kelly-4047 | ex+ | Bussen går om fem minuter. = The bus leaves in five minutes.
+kelly-847 | en | god; God
+kelly-847 | ex+ | Tror du på Gud? = Do you believe in God?
+kelly-5284 | en | God! (exclamation)
+kelly-5284 | ex- | Gud Fader
+kelly-5284 | ex- | tio Guds bud
+kelly-5284 | ex- | hedniska gudar
+kelly-5284 | ex+ | Gud, vad trött jag är! = God, I'm tired!
+kelly-5284 | ex+ | Herregud, vad hände? = Good God, what happened?
+kelly-876 | en | certainly, of course; apparently
+kelly-2317 | en | sure!, of course!
+kelly-897 | en | mistake, error, fault
+kelly-908 | en | wrong, wrongly
+kelly-908 | ex- | skörden har slagit fel
+kelly-908 | ex+ | Jag gick fel. = I went the wrong way.
+kelly-955 | en | call, phone; ring
+kelly-251 | en | high, tall; loud
+
+# utifrån / central / vika / militär / fast
+kelly-5760 | ex- | Jag gissar utifrån vad jag hört.
+kelly-5760 | ex- | Bedömningen görs utifrån patientens behov.
+kelly-5760 | ex+ | Dörren går inte att öppna utifrån. = The door can't be opened from the outside.
+kelly-958 | en | based on, on the basis of
+kelly-958 | ex+ | Jag gissar utifrån vad jag hört. = I'm guessing based on what I've heard.
+kelly-958 | ex+ | Bedömningen görs utifrån patientens behov. = The assessment is based on the patient's needs.
+kelly-5578 | en | central station; (control) centre
+kelly-5578 | ex+ | Vi ses vid Centralen. = See you at the Central Station.
+kelly-1030 | en | fold; give way, back down; set aside
+kelly-5797 | pos | verb
+kelly-5797 | en | give in, back down (vika sig, inte vika en tum)
+kelly-5797 | ex- | Kan du vika tvätten?
+kelly-5797 | ex- | en vikt sedel
+kelly-5797 | ex- | vika en plats för någon
+kelly-5797 | ex+ | Hon vek sig till slut. = She gave in in the end.
+kelly-2147 | en | the military; officer, soldier
+kelly-1103 | en | though, although, even though
+kelly-1103 | ex- | fast konsistens
+kelly-1103 | ex- | en fast grund att bygga på
+kelly-1103 | ex- | fast tjänst
+kelly-1103 | ex+ | Han gick ut fast det regnade. = He went out even though it was raining.
+kelly-1103 | ex+ | Jag är trött, fast jag sov länge. = I'm tired, although I slept late.
+kelly-1618 | en | though, although
+kelly-1618 | ex- | fast konsistens
+kelly-1618 | ex- | en fast grund att bygga på
+kelly-1618 | ex- | fast tjänst
+kelly-1618 | ex+ | Det var kallt, fast solen sken. = It was cold, though the sun was shining.
+kelly-1618 | ex+ | Hon är snäll, fast lite blyg. = She's nice, though a bit shy.
+kelly-1152 | en | stuck, caught (sitta fast, åka fast)
+kelly-1152 | ex- | fast konsistens
+kelly-1152 | ex- | en fast grund att bygga på
+kelly-1152 | ex- | fast tjänst
+kelly-1152 | ex+ | Bilen sitter fast i snön. = The car is stuck in the snow.
+kelly-1152 | ex+ | Tjuven åkte fast. = The thief got caught.
+kelly-1343 | en | firm, fixed, permanent, solid
+
+# ljus / föda / exakt / anställd / korrekt / perfekt / synd / test / led / stolt / ont / tyst
+kelly-1127 | en | light; candle
+kelly-1127 | ex+ | Vi tände ljus på bordet. = We lit candles on the table.
+kelly-2620 | en | light, bright; fair (hair, skin)
+kelly-4525 | en | food (especially for animals), nourishment
+kelly-4525 | ex- | Hon har just fött barn.
+kelly-4525 | ex+ | Ungarna får föda av båda föräldrarna. = The young get food from both parents.
+kelly-1345 | en | exactly, precisely
+kelly-3131 | ex- | hon kom exakt klockan tolv
+kelly-3131 | ex- | på exakt samma sätt
+kelly-3131 | ex+ | en exakt kopia = an exact copy
+kelly-3131 | ex+ | Vi vet inte den exakta siffran. = We don't know the exact figure.
+kelly-1529 | en | employee
+kelly-1529 | ex- | Hon är anställd på Ikea.
+kelly-2227 | ex- | tillvarata de anställdas intressen
+kelly-2227 | ex- | fabriken har 300 anställda
+kelly-2227 | ex+ | Hon är anställd på Ikea. = She works at IKEA.
+kelly-2227 | ex+ | Han är fast anställd. = He has a permanent job.
+kelly-3524 | en | correctly
+kelly-3524 | ex- | korrekt information
+kelly-3524 | ex+ | Svara korrekt på alla frågor. = Answer all the questions correctly.
+kelly-4269 | en | perfectly
+kelly-4269 | ex- | Det är perfekt!
+kelly-4269 | ex- | Ingen metod är perfekt.
+kelly-4269 | ex- | ett perfekt skott
+kelly-4269 | ex- | perfekt particip
+kelly-4269 | ex+ | Det passar perfekt! = It fits perfectly!
+kelly-4269 | ex+ | Planen fungerade perfekt. = The plan worked perfectly.
+kelly-1801 | ex+ | Det är perfekt! = That's perfect!
+kelly-1801 | ex+ | Ingen metod är perfekt. = No method is perfect.
+kelly-1890 | en | sin
+kelly-1938 | en | a pity, a shame (det är synd); tycka synd om = feel sorry for
+kelly-1938 | ex- | begå en synd
+kelly-1938 | ex+ | Vad synd att du inte kan komma! = What a pity you can't come!
+kelly-1938 | ex+ | Jag tycker synd om honom. = I feel sorry for him.
+kelly-2158 | en | test
+kelly-3316 | en | test
+kelly-3316 | ex+ | Hon gjorde ett test på nätet. = She did a test online.
+kelly-2166 | en | joint; trail, route
+kelly-2166 | ex- | stå på ett led
+kelly-2166 | ex- | besöket är ett led i det kulturella utbytet mellan länderna
+kelly-2166 | ex+ | Vi vandrade längs leden. = We walked along the trail.
+kelly-4959 | en | row, line; stage, step (ett led i)
+kelly-4959 | ex- | armen gick ur led
+kelly-5078 | en | proudly
+kelly-5078 | ex- | hon var stolt över att vara kvinna
+kelly-5078 | ex+ | Han visade stolt upp sin nya cykel. = He proudly showed off his new bike.
+kelly-2274 | en | (ha ont, göra ont) hurt, ache
+kelly-2274 | ex- | ha ont om ("knappt med") (pengar)
+kelly-2274 | ex- | det är ont om jobb ("det finns inte många jobb")
+kelly-2274 | ex+ | Jag har ont i magen. = I have a stomach ache.
+kelly-2274 | ex+ | Gör det ont? = Does it hurt?
+kelly-4973 | en | evil, harm; (ont om) short of: det är ont om tid = time is short
+kelly-2655 | en | quietly, silently
+
+# ton / lagom / -ly adverbs / damm / mobil / small fixes
+kelly-2926 | en | tone (of voice), manner
+kelly-2926 | ex- | höga toner
+kelly-3687 | en | tonne (1,000 kg); note (music)
+kelly-3687 | ex- | det hör inte till god ton
+kelly-3687 | ex- | samtalet fördes i hjärtlig ton
+kelly-3687 | ex+ | Lastbilen väger tolv ton. = The lorry weighs twelve tonnes.
+kelly-3100 | en | just right, just enough (not too much, not too little)
+kelly-5698 | en | just right, just enough (not too much, not too little)
+kelly-3650 | en | consistently
+kelly-3650 | ex- | en konsekvent uppfostran
+kelly-5244 | ex- | handla konsekvent
+kelly-3765 | en | indirectly
+kelly-3765 | ex- | ett indirekt samband
+kelly-3765 | ex+ | Beslutet påverkar oss indirekt. = The decision affects us indirectly.
+kelly-5500 | en | strictly
+kelly-5500 | ex- | strikt tillämpning av reglerna
+kelly-5500 | ex- | strikt klädsel
+kelly-5500 | ex+ | Det är strikt förbjudet att röka här. = Smoking is strictly forbidden here.
+kelly-5383 | en | dust
+kelly-5383 | ex- | Barnen badade i dammen.
+kelly-5383 | ex+ | Allt var täckt av damm. = Everything was covered in dust.
+kelly-3416 | ex- | Ring mig på mobilen.
+kelly-3416 | ex+ | mobila enheter = mobile devices
+kelly-767 | en | easily, lightly
+kelly-512 | en | along, too (följa med = come along)
+kelly-763 | en | after, afterwards; behind
+kelly-169 | en | after; behind; for (leta efter = look for)
+kelly-2152 | en | greet, say hello; (hälsa på) visit; (hälsa till) send one's regards
+kelly-1830 | en | go round, round (a corner, a cape)
+kelly-4731 | en | round; walk, lap
+kelly-1170 | en | damage, injury, harm; (det är skada) a pity
+kelly-5075 | en | predominant; mainly, mostly
+kelly-3425 | en | nursery, daycare, preschool (informal)
+kelly-3425 | ex+ | Vi hämtar barnen på dagis klockan fyra. = We pick up the children from nursery at four.
+kelly-4024 | en | provided that, as long as (såvida inte = unless)
+kelly-1376 | en | (in set phrases) on: ta sig an = take on, gå an = be acceptable, av och an = up and down
+kelly-1089 | en | several, a number of (flertalet = the majority)
