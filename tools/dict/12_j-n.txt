@@ -318,7 +318,7 @@ ett lastbilsflak | n | B2 | truck bed
 en lastpall | n | B2 | pallet
 en latte | n | A1 | latte
 en lav | n | C1 | lichen | lavar
-lavén | n | C1 | (as in "lavendel") lavender
+en lave | n | C1 | sauna bench | laven
 en ledningsgrupp | n | B2 | management team | ledningsgruppen
 ledsam | adj | B2 | sad, tedious | ledsamt
 en lekplats | n | A1 | playground | lekplatsen

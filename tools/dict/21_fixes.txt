@@ -33,3 +33,6 @@ inköpt | part | C1 | bought in, purchased
 en roman | n | A2 | novel | romanen
 a | x | A1 | (English) a; the letter a
 @x AB = AB (limited company, Ltd)
+en politiker | n | B1 | politician | politikerna, politikernas
+i våras | x | A2 | last spring | våras
+ett papper | n | A1 | paper | papperen

@@ -76,7 +76,6 @@ en artonåring | n | B1 | eighteen-year-old
 en artonårsdag | n | B1 | eighteenth birthday
 en arvinge | n | C1 | heir
 as | x | A1 | (English) as
-ata | x | C1 | (as in "tro ata") | atan
 auf | x | B1 | (German) on
 en augustidag | n | A2 | August day
 en aula | n | B1 | assembly hall | aulan

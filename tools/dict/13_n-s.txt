@@ -12,7 +12,6 @@ en naturkatastrof | n | B2 | natural disaster | naturkatastrofer
 ett naturreservat | n | B1 | nature reserve
 ett naturvetenskapsprogram | n | B2 | natural science programme (school) | naturvetenskapsprogrammet
 ett naturvin | n | C1 | natural wine
-nedalen | x | C1 | (dialect) down in the valley
 nederst | adj | B1 | lowest, bottom | nedersta
 nedför | prep | B1 | down (a hill, stairs)
 nedklottrad | adj | C1 | covered in graffiti | nedklottrade
@@ -180,7 +179,6 @@ en personbil | n | B2 | car (passenger vehicle)
 ett personnummer | n | A2 | personal identity number | personnumret
 pescado | x | B1 | (Spanish) fish
 en pestdoktor | n | C1 | plague doctor
-pi | x | B2 | (part of "pi-pi", a bird call)
 en piercing | n | B1 | piercing | piercingar
 pierogi | n | B2 | pierogi (dumplings)
 ett pigment | n | C1 | pigment | pigmenten
@@ -748,7 +746,7 @@ en stjärt | n | B1 | tail; bottom | stjärten
 en stock | n | B1 | log; drumstick (trumstock) | stockarna
 en stockholmare | n | A2 | Stockholmer
 en stolslift | n | B1 | chairlift
-en stopptårta | n | C1 | (stoppa i tårta) mouthful
+en stoppdans | n | B1 | freeze dance (dance, and stand still when the music stops)
 ett stoppur | n | B1 | stopwatch
 en storbank | n | C1 | major bank
 en storfilm | n | B2 | blockbuster | storfilmer
