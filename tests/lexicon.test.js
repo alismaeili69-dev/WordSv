@@ -57,3 +57,12 @@ test('numbers written as one word are read', () => {
   assert.equal(numberWord('nittonhundrafemtio').en, '1950');
   assert.equal(numberWord('kanelbulle'), null);
 });
+
+test('every plain word in a story becomes pressable', async () => {
+  const { wrapWords } = await import('../src/pages.js');
+  const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+  const html = wrapWords('Hon tittade på tv:n med A. Zorn & Lucía.', esc);
+  assert.equal((html.match(/<span class="tw">/g) || []).length, 7);
+  assert.ok(html.includes('<span class="tw">tv:n</span>') && html.includes('<span class="tw">Lucía</span>'));
+  assert.ok(html.includes(' A. ') && html.includes('&amp;'));
+});

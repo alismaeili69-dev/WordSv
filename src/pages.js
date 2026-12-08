@@ -214,8 +214,10 @@ function openStory(view, n) {
 const SIZES = [17, 19, 21, 23];
 
 // every plain word sits in its own span so it can be pressed and looked up; bold words stay as they are
-function wrapWords(text) {
-  return ctx.esc(text.replace(WORD_RE, (w) => (/^[A-ZÅÄÖ]$/.test(w) ? w : `\u0001${w}\u0002`))) // not initials like "A. Zorn".replace(/\u0001/g, '<span class="tw">').replace(/\u0002/g, '</span>');
+export function wrapWords(text, esc = ctx.esc) {
+  // initials like "A. Zorn" stay plain
+  const marked = text.replace(WORD_RE, (w) => (/^[A-ZÅÄÖ]$/.test(w) ? w : `\u0001${w}\u0002`));
+  return esc(marked).replace(/\u0001/g, '<span class="tw">').replace(/\u0002/g, '</span>');
 }
 
 function storyHTML(s) {
