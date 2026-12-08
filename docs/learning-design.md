@@ -34,6 +34,8 @@ What WordSv does to help words stick, and why. Written November 2026.
 
 - Five shelves, A1–C1, 100 short stories each. Length, reading time and read-aloud speed grow with the level.
 - Bold words are each story's key words: tap or press and hold for the meaning and an add button.
-- Any other word can be pressed and held too. `src/lexicon.js` turns the word as written ("gick", "barnen", "skrivits") back into dictionary entries: the bank's listed forms, regular Swedish endings, a short list of irregular words, particle verbs from the words around it ("gav upp"), and compounds split into known parts ("köks + bordet"). About 93% of the words in the stories are found; most of the rest are names.
+- Any other word can be pressed and held too. `src/lexicon.js` turns the word as written ("gick", "barnen", "skrivits") back into dictionary entries: the bank's listed forms, regular Swedish endings, a short list of irregular words, particle verbs from the words around it ("gav upp"), compounds split into known parts, and numbers written as one word ("trettioåtta" = 38).
+- Every word in all 500 stories is in the dictionary: the bank plus `data/dict_extra.json` (about 5,400 words: everyday nouns, compounds, strong-verb forms, names and places, the odd English, German or Spanish word), built from `tools/dict/*.txt` with `tools/build_dict.py`. A test fails if a story word can't be found.
+- Bold words fit each shelf's level (A1 words on A1, C1 words on C1). `tools/pages_rebold.mjs` keeps old bold words of the right level and picks the rest from the story; `tools/pages/rebold_en.txt` holds English fixes and words never to bold. `tools/pages_proofread.mjs` checks en/ett, possessives and doubled words.
 - Adding a word adds the bank card when the word is in the bank, otherwise your own card with the story's sentence as the example.
 - The open story and how far you've scrolled are remembered when you visit another tab, and after the app restarts.
