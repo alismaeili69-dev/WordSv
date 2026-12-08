@@ -2,7 +2,7 @@
 // be pressed (and held) to see the translation and add the word to your words. Any other word can be
 // pressed and held too: it's looked up in the app's dictionary.
 
-import { buildIndex, find, splitCompound, WORD_RE } from './lexicon.js';
+import { buildIndex, find, splitCompound, numberWord, withExtra, WORD_RE } from './lexicon.js';
 
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'];
 const ABOUT = {
@@ -86,6 +86,7 @@ function shelf() {
 }
 
 export async function renderPages(view) {
+  loadExtra(); // the rest of the story words, for looking up
   document.body.dataset.tab = 'pages';
   const level = shelf();
   if (!SHELVES[level]) {
@@ -214,7 +215,7 @@ const SIZES = [17, 19, 21, 23];
 
 // every plain word sits in its own span so it can be pressed and looked up; bold words stay as they are
 function wrapWords(text) {
-  return ctx.esc(text.replace(WORD_RE, (w) => `\u0001${w}\u0002`)).replace(/\u0001/g, '<span class="tw">').replace(/\u0002/g, '</span>');
+  return ctx.esc(text.replace(WORD_RE, (w) => (/^[A-ZÅÄÖ]$/.test(w) ? w : `\u0001${w}\u0002`))) // not initials like "A. Zorn".replace(/\u0001/g, '<span class="tw">').replace(/\u0002/g, '</span>');
 }
 
 function storyHTML(s) {
@@ -430,10 +431,19 @@ function openPop(el, s) {
 }
 
 // ---------- looking up any word ----------
+// data/dict_extra.json: every other word in the stories (made with tools/build_dict.py)
+let EXTRA = null, extraLoading = null;
+function loadExtra() {
+  if (!extraLoading) {
+    extraLoading = fetch('data/dict_extra.json').then((r) => r.json()).then((d) => { EXTRA = d; LEX = null; })
+      .catch(() => { extraLoading = null; });
+  }
+  return extraLoading;
+}
 let LEX = null, lexSize = -1;
 function lexicon() {
   const words = ctx.words();
-  if (!LEX || words.length !== lexSize) { LEX = buildIndex(words); lexSize = words.length; }
+  if (!LEX || words.length !== lexSize) { LEX = buildIndex(withExtra(words, EXTRA)); lexSize = words.length; }
   return LEX;
 }
 const shelfLex = {}; // level -> form -> gloss line, from every story on the shelf
@@ -483,6 +493,7 @@ function lookup(el, s) {
   if (s.gloss[low]) fromGloss(s.gloss[low]);
   (find(idx, word) || []).forEach(fromBank);
   if (sg.get(low)) fromGloss(sg.get(low));
+  if (!out.length) { const num = numberWord(word); if (num) out.push({ lemma: num.lemma, en: num.en, id: 'x-num-' + low, level: '', pos: num.pos }); }
   return out.slice(0, 4);
 }
 
@@ -499,6 +510,7 @@ const POS = { 'aux verb': 'verb', 'phrasal verb': 'particle verb', particip: 'pa
 function senseHTML(r, i, big) {
   const { esc } = ctx;
   const has = ctx.hasWord({ id: r.id, l: r.lemma });
+  const info = r.pos === 'name' || String(r.id).startsWith('x-num-'); // names and numbers: just what it means
   const pos = r.pos ? `<span class="wp-pos">${esc(POS[r.pos] || r.pos)}</span>` : '';
   const head = `<div class="wp-head">
       <b class="wp-lemma" lang="sv">${esc(r.lemma)}</b>${pos}
@@ -507,15 +519,16 @@ function senseHTML(r, i, big) {
     </div>`;
   if (big) {
     return `<div class="wp-sense">${head}<p class="wp-en">${esc(r.en)}</p>
-      ${has ? '<p class="wp-has">✓ In your words</p>' : `<button class="btn primary wide wp-add" data-i="${i}">+ Add to my words</button>`}</div>`;
+      ${info ? '' : has ? '<p class="wp-has">✓ In your words</p>' : `<button class="btn primary wide wp-add" data-i="${i}">+ Add to my words</button>`}</div>`;
   }
   // several meanings: each one compact, with its own small add button
   return `<div class="wp-sense">${head}<div class="wp-line"><p class="wp-en">${esc(r.en)}</p>
-    ${has ? '<span class="wp-has">✓ In your words</span>' : `<button class="wp-add-mini" data-i="${i}" aria-label="Add ${esc(r.lemma)} to my words">+ Add</button>`}</div></div>`;
+    ${info ? '' : has ? '<span class="wp-has">✓ In your words</span>' : `<button class="wp-add-mini" data-i="${i}" aria-label="Add ${esc(r.lemma)} to my words">+ Add</button>`}</div></div>`;
 }
 
-function openLookup(el, s, view) {
+async function openLookup(el, s, view) {
   const { esc } = ctx;
+  if (!EXTRA) await loadExtra();
   const word = el.textContent;
   let results = lookup(el, s);
   let note = '';

@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { buildIndex, find, splitCompound, WORD_RE } from '../src/lexicon.js';
+import { buildIndex, find, splitCompound, numberWord, withExtra, WORD_RE } from '../src/lexicon.js';
 
 const load = (f) => JSON.parse(readFileSync(new URL(`../data/${f}.json`, import.meta.url), 'utf8'));
 const bank = ['words', 'kelly', 'phrasal', 'slang'].flatMap(load);
@@ -38,14 +38,22 @@ test('compounds split into known parts, names do not', () => {
   assert.equal(splitCompound(idx, 'kollade'), null);
 });
 
-test('most words in the stories are found', () => {
-  let total = 0, hit = 0;
-  for (const s of load('pages/A1')) for (const p of s.paras) {
-    for (const m of p.replace(/\*\*(.+?)\*\*/g, '').replace(/\*/g, '').matchAll(WORD_RE)) {
-      if (/^[A-ZÅÄÖ]/.test(m[0]) && !find(idx, m[0])) continue; // names
-      total++;
-      if (find(idx, m[0]) || splitCompound(idx, m[0])) hit++;
+test('every word in every story is in the dictionary', () => {
+  const full = buildIndex(withExtra(bank, load('dict_extra')));
+  const missing = new Set();
+  for (const L of ['A1', 'A2', 'B1', 'B2', 'C1']) for (const s of load(`pages/${L}`)) {
+    const text = s.paras.join(' ').replace(/\*/g, '') + ' ' + s.title;
+    for (const m of text.matchAll(WORD_RE)) {
+      if (/^[A-ZÅÄÖ]$/.test(m[0])) continue; // initials are not looked up
+      if (!find(full, m[0]) && !numberWord(m[0])) missing.add(m[0]);
     }
   }
-  assert.ok(hit / total > 0.97, `found ${((100 * hit) / total).toFixed(1)}%`);
+  assert.deepEqual([...missing].slice(0, 20), []);
+});
+
+test('numbers written as one word are read', () => {
+  assert.equal(numberWord('trettioåtta').en, '38');
+  assert.equal(numberWord('tjugofemte').en, '25th');
+  assert.equal(numberWord('nittonhundrafemtio').en, '1950');
+  assert.equal(numberWord('kanelbulle'), null);
 });

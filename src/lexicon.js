@@ -46,7 +46,7 @@ const EXTRA = [
 ];
 const ONLY = { finns: 'finnas', fanns: 'finnas', funnits: 'finnas' }; // not "finna" (find)
 
-const WORD = /[a-zåäöéüæøA-ZÅÄÖÉÜÆØ]+(?:[-'][a-zåäöéüæøA-ZÅÄÖÉÜÆØ]+)*/g;
+const WORD = /\p{L}+(?:[-'’]\p{L}+)*(?::\p{Ll}{1,3}(?!\p{L}))?/gu; // also tv:n, sms:et, Lucía, piñata
 export const WORD_RE = WORD;
 
 const clean = (s) => String(s || '').toLowerCase().replace(/\(.*?\)/g, '').replace(/[.:;!?]+$/g, '').trim();
@@ -76,7 +76,20 @@ function made(w, forms) {
   const out = [];
   const pos = String(w.pos || '');
   if (base.includes(' ')) {
-    // particle verbs and phrases: inflect the first word ("ge upp" -> forms already written; add -s passive)
+    // reflexive verbs ("bry sig", "gifta sig"): the verb alone, in all its forms, means the same
+    if (/ sig$/.test(base)) {
+      const verb = { ...w, sv: base.replace(/ sig$/, ''), forms: String(w.forms || '').replace(/ sig\b/g, '') };
+      return [verb.sv, ...written(verb), ...made(verb, written(verb))];
+    }
+    return out;
+  }
+  if (!pos && !base.includes(' ')) {
+    // part of speech not known (bold words from the stories): try the regular endings of each kind
+    const v = /[aeiouyåäö]$/.test(base);
+    const st = base.replace(/a$/, '');
+    out.push(...(v ? [base + 'n', base + 't', base + 'r', base + 'rna', base + 'ns'] : [base + 'en', base + 'et', base + 'ens', base + 'ets']));
+    out.push(st + 'ar', st + 'arna', st + 'or', st + 'orna', st + 'er', st + 'erna', st + 'ade', st + 'at', st + 'as', base + 'de', base + 'te');
+    out.push(base + 'a', base + 't', base + 'are', base + 'ast', base + 's');
     return out;
   }
   if (pos === 'noun') {
@@ -92,8 +105,12 @@ function made(w, forms) {
     [base, ...forms].forEach((f) => out.push(...gen(f)));
     if (plural) {
       let dp;
-      if (plural === base) dp = /are$/.test(base) ? base.slice(0, -1) + 'na' : base + 'en'; // lärarna, åren, barnen
-      else if (/r$/.test(plural)) dp = plural + 'na';
+      if (plural === base) {
+        if (/are$/.test(base)) dp = base.slice(0, -1) + 'na'; // lärarna
+        else if (/e[lr]$/.test(base)) dp = base.slice(0, -2) + base.slice(-1) + 'en'; // fönstren, exemplen
+        else dp = base + 'en'; // åren, barnen
+      } else if (/r$/.test(plural)) dp = plural + 'na';
+      else if (/[aeiuyåäö]n$/.test(plural)) dp = plural + 'a'; // knäna, äpplena
       else if (/en$/.test(plural)) dp = plural + 'a';
       else if (/n$/.test(plural)) dp = plural + 'en';
       else dp = plural + 'en';
@@ -132,6 +149,7 @@ function made(w, forms) {
     }
   } else if (pos === 'adjective' || pos === 'particip') {
     out.push(base + 'are', base + 'ast', base + 'aste', base + 'a', base + 't');
+    if (/[^m]m$/.test(base)) out.push(base + 'ma', base + 'mare', base + 'mast', base + 'maste'); // långsamma, långsammare
     if (base.length >= 5 && /e[lnr]$/.test(base)) { const st = base.slice(0, -2) + base.slice(-1); out.push(st + 'a', st + 'are', st + 'ast', st + 'aste'); } // vacker -> vackra, vackrare
   }
   return out;
@@ -207,4 +225,70 @@ export function splitCompound(idx, token) {
     }
   }
   return null;
+}
+
+// ---------- numbers written as one word: "trettioåtta", "tjugofemte", "sextioårsåldern" ----------
+const ONES = { noll: 0, en: 1, ett: 1, två: 2, tre: 3, fyra: 4, fem: 5, sex: 6, sju: 7, åtta: 8, nio: 9, tio: 10, elva: 11, tolv: 12,
+  tretton: 13, fjorton: 14, femton: 15, sexton: 16, sjutton: 17, arton: 18, nitton: 19 };
+const TENS = { tjugo: 20, trettio: 30, fyrtio: 40, femtio: 50, sextio: 60, sjuttio: 70, åttio: 80, nittio: 90 };
+const ORD = { första: 1, andra: 2, tredje: 3, fjärde: 4, femte: 5, sjätte: 6, sjunde: 7, åttonde: 8, nionde: 9, tionde: 10,
+  elfte: 11, tolfte: 12, trettonde: 13, fjortonde: 14, femtonde: 15, sextonde: 16, sjuttonde: 17, artonde: 18, nittonde: 19 };
+const TENS_ORD = { tjugonde: 20, trettionde: 30, fyrtionde: 40, femtionde: 50, sextionde: 60, sjuttionde: 70, åttionde: 80, nittionde: 90 };
+
+function small(t) {
+  // 1–99, as a cardinal or an ordinal: "trettioåtta", "tjugofemte", "tjugonde"
+  if (!t) return { n: 0, ord: false };
+  if (t in ONES) return { n: ONES[t], ord: false };
+  if (t in ORD) return { n: ORD[t], ord: true };
+  if (t in TENS_ORD) return { n: TENS_ORD[t], ord: true };
+  for (const [k, v] of Object.entries(TENS)) {
+    if (!t.startsWith(k)) continue;
+    const r = t.slice(k.length);
+    if (!r) return { n: v, ord: false };
+    if (r in ONES && ONES[r] < 10) return { n: v + ONES[r], ord: false };
+    if (r in ORD && ORD[r] < 10) return { n: v + ORD[r], ord: true };
+  }
+  return null;
+}
+
+function parseNumber(t) {
+  const th = t.indexOf('tusen');
+  if (th >= 0) {
+    const left = th ? parseNumber(t.slice(0, th)) : { n: 1, ord: false };
+    const right = parseNumber(t.slice(th + 5)) || (t.slice(th + 5) ? null : { n: 0, ord: false });
+    if (!left || !right || left.ord) return null;
+    return { n: left.n * 1000 + right.n, ord: right.ord };
+  }
+  const hu = t.indexOf('hundra');
+  if (hu >= 0) {
+    const left = hu ? small(t.slice(0, hu)) : { n: 1, ord: false };
+    const right = small(t.slice(hu + 6));
+    if (!left || !right || left.ord || left.n > 19) return null;
+    return { n: left.n * 100 + right.n, ord: right.ord };
+  }
+  const r = small(t);
+  return r && r.n ? r : null;
+}
+
+const ordinal = (n) => n + (n % 100 >= 11 && n % 100 <= 13 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th');
+
+// a meaning for a number word, or null: "trettioåtta" -> thirty-eight (38)
+export function numberWord(token) {
+  const t = token.toLowerCase();
+  const age = t.match(/^(.+?)-?årsåldern$/); // "i sextioårsåldern" = in one's sixties
+  if (age) { const p = parseNumber(age[1]); if (p && p.n % 10 === 0) return { lemma: t, en: `in one's ${p.n}s (age)`, pos: 'noun' }; }
+  const tal = t.match(/^(.+?)talet$/); // "nittiotalet" = the nineties
+  if (tal) { const p = parseNumber(tal[1]); if (p) return { lemma: t, en: p.n < 100 ? `the ${p.n}s (decade)` : `the ${p.n}s`, pos: 'noun' }; }
+  if (t.length < 6) return null; // the short ones are in the dictionary
+  const p = parseNumber(t);
+  if (!p) return null;
+  return { lemma: t, en: p.ord ? `${ordinal(p.n)}` : `${p.n}`, pos: p.ord ? 'ordinal' : 'numeral' };
+}
+
+// the word list plus data/dict_extra.json: new words, and more forms for words already in the list
+export function withExtra(words, extra) {
+  if (!extra) return words;
+  const more = extra.forms || {};
+  const out = words.map((w) => (more[w.id] ? { ...w, forms: [w.forms, ...more[w.id]].filter(Boolean).join(', ') } : w));
+  return [...out, ...(extra.words || [])];
 }

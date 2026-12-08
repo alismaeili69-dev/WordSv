@@ -1,0 +1,703 @@
+# Names, places and other capitalised words in the Pages stories.
+# "@m" men's names, "@f" women's names, "@u" either, "@s" surnames, "@x Name = what it is". Others as usual:
+# lemma | part of speech | level | English | other forms
+@m Adam Ahmad Ahmed Albin Alex Alfons Alfred Ali Amir Anders Andreas Arne Arvid Benjamin Bengt Bertil Birger Bosse Carl-Gustaf Carlos Chidi Clas Daniel Darius David Dawit Dennis Diego Dino Dragan Elias Emil Emir Erik Evert Felix Ferdinand Fredrik Gustav Hafez Hamid Hampus Hannes Hans-Olof Harry Hasse Helge Henning Henrik Hiroshi Holger Hugo Håkan Ibrahim Isak Ivan Ivar Jakob Jamal Jan Janne Jens Jesper Joakim Johan Jonas Jonatan Jonathan Jonny Jordi Juan Kalle Karl-Erik Karl-Johan Kasper Kenji Kent Kevin Khaled Kjell Kjell-Åke Klaus Kofi Kristoffer Kurt Lars Lars-Erik Lars-Göran Lars-Olof Lasse Leif Lennart Leo Liam Linus Lucas Ludvig Lukas Magnus Malik Marco Marcus Martin Mateo Matti Mattias Mehmet Melker Melvin Mikael Mikkel Mohammed Neil Nils Nils-Anders Noah Noel Oleksandr Olle Omar Oscar Oskar Pablo Patrik Paulo Pelle Per-Ola Peter Petter Pierre Pieter Pontus Rami Rasmus Ravi Reza Robert Roger Rolf Rune Sam Samir Sigge Simon Sixten Staffan Stefan Sture Sven Sven-Erik Søren Tariq Theo Thomas Tobbe Torbjörn Ulf Valdemar Viggo Viktor Vilgot Vincent Yusuf Åke Gösta Göran Ingvar Gunnar Ingmar Olav Malte Ville Per Tomas Albni
+@f Agnes Agneta Aino Aisha Alice Alicia Alma Alva Amanda Amina Amira Amra Anette Ann-Marie Anna Anna-Karin Anneli Annelie Annika Astrid Awa Ama Ayşe Ayten Barbro Berit Birgit Birgitta Bodil Carina Carolina Caroline Darya Doris Ebba Elena Elif Elin Ella Ellinor Elsa Elsy Elvy Emma Eva Fanny Fatima Fatma Fatou Felicia Frida Gerd Giulia Greta Gudrun Gun Gun-Britt Gunilla Gunnel Gunvor Hanna Helena Hilda Ida Ines Inga-Lill Ingeborg Ingegerd Ingela Ingrid Jasmine Jenny Jessica Johanna Jonna Jun Karin Katarina Keiko Kerstin Kristin Kristina Leia Leila Lejla Lena Leyla Lin Linnea Lisa Lotta Lucía Maja Malin Margareta Margit Maria Marianne Marie Maryam Mei Mia Mira Moa Molly Mona Monica Märta Nadia Nasrin Nellie Nok Noor Nora Nour Olena Olivia Parvin Pernilla Petra Pia Ragnhild Rana Rania Rebecka Riikka Rima Ronja Ruby Rumi Ruth Saba Samira Sara Selin Selma Shirin Signe Sigrid Siv Sofia Sofía Sofie Sonja Sophie Stina Tilda Tilde Tove Ulla Ulrika Valentina Vera Wilma Yara Yasmin Ylva Yuki Zainab Åsa Sanna Tess Annie
+@u Charlie Robin Kim Tien Jun Bobo
+@s Ahmadi Al-Hassan Andersson Bergström Ekman Ekström Eriksson Falk García Gustafsson Haddad Hellström Holm Holmberg Jansson Johansson Karlsson Larsson Lind Lindgren Lindqvist Lindström Lundberg Nilsson Nyström Ohlson Okafor Olsson Persson Pettersson Svensson Weber Yilmaz Åberg Okafor-barnen
+@x Essen = (von Essen) a Swedish noble family name
+@x Armstrong = Armstrong (Louis Armstrong, jazz musician)
+@x Martinson = Moa Martinson, Swedish working-class novelist
+@x Lagerlöf = Selma Lagerlöf, Swedish author, first woman to win the Nobel Prize in Literature
+@x Strindberg = August Strindberg, Swedish playwright and author
+@x Fröding = Gustaf Fröding, Swedish poet
+@x Karlfeldt = Erik Axel Karlfeldt, Swedish poet
+@x Boye = Karin Boye, Swedish poet
+@x Taube = Evert Taube, Swedish songwriter
+@x Garbo = Greta Garbo, Swedish film star
+@x Bergman = Ingmar Bergman, Swedish film director (also a surname)
+@x Klimt = Gustav Klimt, Austrian painter
+@x Botticelli = Botticelli, Italian Renaissance painter
+@x Mozart = Mozart, composer
+@x Pythagoras = Pythagoras (the Pythagorean theorem)
+@x Zorn = Anders Zorn, Swedish painter
+@x Atterdag = Valdemar Atterdag, Danish king (sacked Visby in 1361)
+@x Pippi = Pippi Longstocking (Astrid Lindgren's character)
+@x Långstrump = Longstocking (Pippi Långstrump)
+@x Bamse = Bamse, the world's strongest bear (Swedish comic)
+@x Musse = Musse Pigg, Mickey Mouse
+@x Snövit = Snow White
+@x Zorro = Zorro (a masked hero)
+@x Simba = Simba (a pet's name)
+@x Rex = Rex (a dog's name)
+@x Brunte = Brunte (a horse's name)
+@x Doris = Doris (a woman's name; also a sheep's name)
+@x Piff = Piff (a pet's name)
+@x Puff = Puff (a pet's name)
+@x Plump = Plump (a pet's name)
+@x Krack = Krack (a nickname)
+@x Kropka = Kropka (a pet's name, Polish for "dot")
+@x Syrsa = Syrsa (a pet's name, "cricket")
+@x Gamern = the gamer (nickname)
+@x Ingenjörgösta = Gösta the engineer (nickname)
+@x Torsdagsgösta = "Thursday Gösta" (nickname)
+@x Popcorn-Kalle = "Popcorn Kalle" (nickname)
+@x Körsbärs-Oskar = "Cherry Oskar" (nickname)
+@x Tårtkungen = the Cake King (nickname)
+@x Kakfuskaren = the cookie cheat (nickname)
+@x Snögubben = the Snowman (nickname; also: snowman)
+@x Lattepappan = latte dad (a father on parental leave)
+@x Tävlingsmamman = the competitive mum
+@x Pepparkaksgubben = the gingerbread man
+@x Leia = Leia (a name)
+@x Delphi = Delphi (Greece)
+@x Rediviva = Carolina Rediviva (Uppsala University Library)
+@x Mikromat = Mikromat (a microwave brand name in the story)
+@x Wettex = Wettex (a Swedish dishcloth brand)
+@x Alvedon = Alvedon (paracetamol painkiller)
+@x Alfapet = Alfapet (Swedish Scrabble-like game)
+@x Catan = Catan (board game)
+@x Trivial = Trivial Pursuit (quiz board game)
+@x Pursuit = Trivial Pursuit (quiz board game)
+@x Netflix = Netflix
+@x Instagram = Instagram
+@x Facebook = Facebook
+@x Youtube = YouTube
+@x Excel = Excel (spreadsheet program)
+@x Wikipedia-artikel = a Wikipedia article
+@x Ikea = IKEA (furniture store)
+@x Ica = ICA (supermarket chain)
+@x Hemköp = Hemköp (supermarket chain)
+@x Gekås = Gekås (huge department store in Ullared)
+@x Systembolag = Systembolaget (state alcohol shop)
+@x Volvo = Volvo
+@x Saab = Saab
+@x Toyota = Toyota
+@x BMW = BMW
+@x Husqvarna = Husqvarna (sewing machines, chainsaws)
+@x Husqvarna-symaskin = a Husqvarna sewing machine
+@x ABB = ABB (engineering company)
+@x ABBA = ABBA (Swedish pop group)
+@x AIK = AIK (Stockholm football club)
+@x IFK = IFK (sports club, e.g. IFK Göteborg)
+@x Hammarby = Hammarby (Stockholm football club)
+@x Djurgården = Djurgården (Stockholm island and sports club)
+@x Djurgårdare = Djurgården supporter
+@x Djurgårdsfamilj = a family of Djurgården supporters
+@x Korpenlaget = the company (Korpen) sports team
+@x Oldboys = veterans' team
+@x Queen = Queen (rock band)
+@x Friends = Friends (TV series)
+@x SVT = SVT (Swedish public television)
+@x SMHI = SMHI (Swedish weather service)
+@x SJ = SJ (Swedish railways)
+@x CSN = CSN (student finance agency)
+@x KTH = KTH Royal Institute of Technology
+@x Chalmers = Chalmers University of Technology (Gothenburg)
+@x Karolinska = Karolinska (university hospital, Stockholm)
+@x Sahlgrenska = Sahlgrenska (university hospital, Gothenburg)
+@x Migrationsverket = the Swedish Migration Agency
+@x Filminstitutet = the Swedish Film Institute
+@x Fotbollförbundet = the Football Association
+@x Diskrimineringsombudsmannen = the Equality Ombudsman
+@x Hyresgästföreningen = the Tenants' Association
+@x Utbildningsförvaltningen = the education department (of a municipality)
+@x Musikhögskolan = the College of Music
+@x Damallsvenskan = Damallsvenskan (top women's football league)
+@x Nordbyte = Nordbyte (a company in the story)
+@x Ankaret = The Anchor (a restaurant's name)
+@x Silvertärnan = Silvertärnan (a ferry's name, "the Arctic tern")
+@x Rymdbolaget = the Swedish Space Corporation
+@x Michelin = Michelin (guide, star restaurants)
+@x Interrail = Interrail (train pass)
+@x OS = the Olympics
+@x VM = the World Championship(s)
+@x EU = the EU
+@x EU-rätten = EU law
+@x HR = HR (human resources)
+@x HR-avdelningen = the HR department
+@x HR-chef = HR manager
+@x HR-chefen = the HR manager
+@x HR-personen = the HR person
+@x IT = IT
+@x IT-avdelningen = the IT department
+@x IT-företags = an IT company's
+@x IT-kvinnan = the IT woman
+@x EKG = ECG (heart test)
+@x EKG-apparat = ECG machine
+@x GPS = GPS
+@x GPS:en = the GPS
+@x PM = memo (promemoria)
+@x PS = PS (postscript)
+@x RC = radio-controlled
+@x MM = and so on (med mera)
+@x S:t = Saint (Sankt)
+@x Alzheimers = Alzheimer's disease
+@x Usb-minne = USB stick
+@x BankID-app = BankID app (Swedish electronic ID)
+@x Uppsala-tidning = an Uppsala newspaper
+@x A-kunskaper = A-grade knowledge
+@x SM-guld = Swedish championship gold
+@x Pokémonkort = Pokémon card
+@x Bergman-film = a film by Ingmar Bergman
+@x Boye-dikten = the poem by Karin Boye
+@x Excel-fil = an Excel file
+@x Excel-filen = the Excel file
+@x Excel-filer = Excel files
+@x Facebookgrupp = Facebook group
+@x Facebookgruppen = the Facebook group
+@x Youtube-videor = YouTube videos
+@x Ikea-kasse = IKEA bag
+@x Saaben = the Saab (car)
+@x Saabfabriken = the Saab factory
+# places
+@x Sverige = Sweden
+@x Abisko = Abisko (mountain village in Lapland)
+@x Afghanistan = Afghanistan
+@x Aires = (Buenos Aires) Argentina's capital
+@x Aleppo = Aleppo (Syria)
+@x Alesjaure = Alesjaure (mountain hut area in Lapland)
+@x Alingsås = Alingsås (town near Gothenburg)
+@x Amerika = America
+@x Angered = Angered (district of Gothenburg)
+@x Arboga = Arboga (town in Västmanland)
+@x Argentina = Argentina
+@x Arlanda = Arlanda (Stockholm's main airport)
+@x Arvidsjaur = Arvidsjaur (town in Norrbotten)
+@x Arvika = Arvika (town in Värmland)
+@x Asien = Asia
+@x Asperö = Asperö (island in Gothenburg's archipelago)
+@x Aten = Athens
+@x Australien = Australia
+@x Avenyn = Avenyn (Gothenburg's main avenue)
+@x Bagdad = Baghdad
+@x Barcelona = Barcelona
+@x Beirut = Beirut
+@x Bergslagen = Bergslagen (old mining region)
+@x Berlin = Berlin
+@x Biscayabukten = the Bay of Biscay
+@x Biskopsgården = Biskopsgården (district of Gothenburg)
+@x Blekinge = Blekinge (province in the south-east)
+@x Bohuslän = Bohuslän (province on the west coast)
+@x Bolmen = Bolmen (lake in Småland)
+@x Bologna = Bologna
+@x Borgholm = Borgholm (town on Öland)
+@x Borlänge = Borlänge (town in Dalarna)
+@x Borås = Borås (town east of Gothenburg)
+@x Bosnien = Bosnia
+@x Botaniska = (Botaniska trädgården) the botanical garden
+@x Botanical = (English) botanical
+@x Bottenhavet = the Bothnian Sea
+@x Bottenviken = the Bothnian Bay
+@x Brasilien = Brazil
+@x Bromma = Bromma (district of Stockholm)
+@x Brunnsparken = Brunnsparken (square in central Gothenburg)
+@x Bäckby = Bäckby (district of Västerås)
+@x Chennai = Chennai (India)
+@x Charkiv = Kharkiv (Ukraine)
+@x Chile = Chile
+@x Colombia = Colombia
+@x Crescent = (English) crescent (street name)
+@x Dalsland = Dalsland (province)
+@x Damaskus = Damascus
+@x Danmark = Denmark
+@x Donsö = Donsö (island in Gothenburg's archipelago)
+@x Drottninggatan = Drottninggatan (shopping street)
+@x Drottningtorget = Drottningtorget (square in Gothenburg)
+@x Eiffeltornet = the Eiffel Tower
+@x Ekonomikumparken = the park by the Ekonomikum building (Uppsala)
+@x Ekvägen = Ekvägen (a street, "Oak Road")
+@x Eksjö = Eksjö (town in Småland)
+@x Enköping = Enköping (town west of Stockholm)
+@x Eritrea = Eritrea
+@x Eskilstuna = Eskilstuna (town)
+@x Etiopien = Ethiopia
+@x Falköping = Falköping (town in Västergötland)
+@x Falun = Falun (town in Dalarna)
+@x Falurött = Falu red (the traditional red house paint)
+@x Finland = Finland
+@x Flemingsberg = Flemingsberg (south of Stockholm)
+@x Floda = Floda (village near Gothenburg)
+@x Florens = Florence
+@x Fontana = (Fontana di Trevi) the Trevi Fountain
+@x Frankfurt = Frankfurt
+@x Frankrike = France
+@x Fridhemsplan = Fridhemsplan (square in Stockholm)
+@x Frihamnen = Frihamnen (harbour area)
+@x Fruängen = Fruängen (district of Stockholm)
+@x Frölunda = Frölunda (district of Gothenburg; hockey club)
+@x Fyrisån = Fyrisån (river through Uppsala)
+@x Gällivare = Gällivare (town in Lapland)
+@x Gärdet = Gärdet (district of Stockholm)
+@x Gävle = Gävle (town)
+@x Ghana = Ghana
+@x Glaskogen = Glaskogen (nature reserve in Värmland)
+@x Glasriket = the Kingdom of Crystal (glassworks region in Småland)
+@x Gotland = Gotland (Sweden's largest island)
+@x Gottsunda = Gottsunda (district of Uppsala)
+@x Grimsö = Grimsö (wildlife research station)
+@x Grinda = Grinda (island in Stockholm's archipelago)
+@x Gullmarsplan = Gullmarsplan (transport hub in Stockholm)
+@x Göteborg = Gothenburg
+@x Haga = Haga (old district of Gothenburg)
+@x Hagaparken = Hagaparken (park in Stockholm)
+@x Hagaskolan = the Haga school
+@x Hagastaden = Hagastaden (district of Stockholm)
+@x Halland = Halland (province on the west coast)
+@x Hallsberg = Hallsberg (railway junction town)
+@x Halmstad = Halmstad (town)
+@x Hamburg = Hamburg
+@x Hawaii = Hawaii
+@x Helags = Helags (mountain in Jämtland)
+@x Helsingborg = Helsingborg (town)
+@x Helsingfors = Helsinki
+@x Helsingør = Helsingør (Elsinore, Denmark)
+@x Herat = Herat (Afghanistan)
+@x Hisingen = Hisingen (island district of Gothenburg)
+@x Hjällbo = Hjällbo (district of Gothenburg)
+@x Hornborgasjön = Lake Hornborga (famous for cranes)
+@x Hornstull = Hornstull (area of Stockholm)
+@x Hudiksvall = Hudiksvall (town)
+@x Hultsfred = Hultsfred (town)
+@x Huskvarna = Huskvarna (town near Jönköping)
+@x Hägersten = Hägersten (district of Stockholm)
+@x Hälsingland = Hälsingland (province)
+@x Härnösand = Härnösand (town)
+@x Hässleholm = Hässleholm (town)
+@x Indien = India
+@x Inlandsbanan = the Inland Railway
+@x Irak = Iraq
+@x Iran = Iran
+@x Istanbul = Istanbul
+@x Izmir = Izmir (Turkey)
+@x Jämtland = Jämtland (province)
+@x Järntorget = Järntorget (square in Gothenburg)
+@x Jönköping = Jönköping (town)
+@x Kabul = Kabul
+@x Kairo = Cairo
+@x Kalmar = Kalmar (town)
+@x Kalmarsund = the Kalmar Strait
+@x Kanada = Canada
+@x Kanarieöarna = the Canary Islands
+@x Karlshamn = Karlshamn (town)
+@x Karlskrona = Karlskrona (town)
+@x Karlstad = Karlstad (town)
+@x Kattegatt = the Kattegat (sea)
+@x Kebnekaise = Kebnekaise (Sweden's highest mountain)
+@x Kebnekaisemassivet = the Kebnekaise massif
+@x Kiel = Kiel (Germany)
+@x Kiruna = Kiruna (town in Lapland)
+@x Knivsta = Knivsta (town)
+@x Kortedala = Kortedala (district of Gothenburg)
+@x Kreuzberg = Kreuzberg (district of Berlin)
+@x Kristianstad = Kristianstad (town)
+@x Kristinehamn = Kristinehamn (town)
+@x Kroatien = Croatia
+@x Kuba = Cuba
+@x Kumla = Kumla (town)
+@x Kungsholmen = Kungsholmen (district of Stockholm)
+@x Kyoto = Kyoto
+@x Köpenhamn = Copenhagen
+@x Köping = Köping (town)
+@x Lagos = Lagos (Nigeria)
+@x Lerum = Lerum (town near Gothenburg)
+@x Libanon = Lebanon
+@x Liljeholmen = Liljeholmen (area of Stockholm)
+@x Lillsjöbo = Lillsjöbo (a village in the story)
+@x Linköping = Linköping (town)
+@x Linnégatan = Linnégatan (street in Gothenburg)
+@x Linnéstaden = Linnéstaden (district of Gothenburg)
+@x Lissabon = Lisbon
+@x Ljungbyhed = Ljungbyhed (village in Skåne)
+@x Lomma = Lomma (town in Skåne)
+@x London = London
+@x Lövstigen = Lövstigen (a street)
+@x Luleå = Luleå (town)
+@x Lund = Lund (university town)
+@x Luthagen = Luthagen (district of Uppsala)
+@x Lycksele = Lycksele (town)
+@x Lysekil = Lysekil (town on the west coast)
+@x Långholmen = Långholmen (island in Stockholm)
+@x Majorna = Majorna (district of Gothenburg)
+@x Málaga = Málaga
+@x Mallorca = Mallorca
+@x Malmberget = Malmberget (mining town)
+@x Malmö = Malmö
+@x Mariatorget = Mariatorget (square in Stockholm)
+@x Mariefred = Mariefred (small town by Lake Mälaren)
+@x Mariestad = Mariestad (town on Lake Vänern)
+@x Marocko = Morocco
+@x Medborgarplatsen = Medborgarplatsen (square in Stockholm)
+@x Medellín = Medellín (Colombia)
+@x Melbourne = Melbourne
+@x Mellanöstern = the Middle East
+@x Mexiko = Mexico
+@x Minnesota = Minnesota
+@x Mora = Mora (town in Dalarna)
+@x Motala = Motala (town)
+@x München = Munich
+@x Mälardalen = the Mälaren valley
+@x Mälaren = Lake Mälaren
+@x Mälarstrand = Mälarstrand (waterfront in Stockholm)
+@x Möllan = Möllan (Möllevången, area of Malmö)
+@x Möllevången = Möllevången (area of Malmö)
+@x Mölndal = Mölndal (town next to Gothenburg)
+@x Napoli = Naples
+@x Narvik = Narvik (Norway)
+@x Neapel = Naples
+@x Nederländerna = the Netherlands
+@x Neukölln = Neukölln (district of Berlin)
+@x New = (New York)
+@x York = (New York)
+@x Nidarosdomen = Nidaros Cathedral (Trondheim)
+@x Nigeria = Nigeria
+@x Nikkaluokta = Nikkaluokta (Sami village, start of the Kebnekaise trail)
+@x Norrbotten = Norrbotten (northernmost province)
+@x Norrköping = Norrköping (town)
+@x Norrland = Norrland (northern Sweden)
+@x Norrtälje = Norrtälje (town)
+@x Nuolja = Nuolja (mountain near Abisko)
+@x Nyhavn = Nyhavn (harbour in Copenhagen)
+@x Nynäshamn = Nynäshamn (port town)
+@x Nørrebro = Nørrebro (district of Copenhagen)
+@x Olavsleden = St. Olav's Way (pilgrim route)
+@x Olofström = Olofström (town)
+@x Orust = Orust (island on the west coast)
+@x Osaka = Osaka
+@x Oslo = Oslo
+@x Paris = Paris
+@x Pildammsparken = Pildammsparken (park in Malmö)
+@x Portugal = Portugal
+@x Prag = Prague
+@x Provence = Provence
+@x Ribersborg = Ribersborg (beach in Malmö)
+@x Riksgränsen = Riksgränsen (ski resort on the Norwegian border)
+@x Rinkeby = Rinkeby (district of Stockholm)
+@x Rio = Rio de Janeiro
+@x Ronneby = Ronneby (town)
+@x Rosario = Rosario (Argentina)
+@x Rosendalsskolan = the Rosendal school
+@x Rosengård = Rosengård (district of Malmö)
+@x Rotterdam = Rotterdam
+@x Rumänien = Romania
+@x Saltholmen = Saltholmen (ferry terminal, Gothenburg)
+@x Sandhamn = Sandhamn (island in Stockholm's archipelago)
+@x São = (São Paulo) Brazil
+@x Sarajevo = Sarajevo
+@x Seine = the Seine
+@x Senegal = Senegal
+@x Sergels = (Sergels torg) square in Stockholm
+@x Sevilla = Seville
+@x Shanghai = Shanghai
+@x Shiraz = Shiraz (Iran)
+@x Sigtuna = Sigtuna (Sweden's oldest town)
+@x Skalstugan = Skalstugan (mountain station near Norway)
+@x Skandinavien = Scandinavia
+@x Skellefteå = Skellefteå (town)
+@x Skåne = Skåne (southernmost province)
+@x Skövde = Skövde (town)
+@x Slottsskogen = Slottsskogen (big park in Gothenburg)
+@x Slussen = Slussen (transport hub in Stockholm)
+@x Småland = Småland (province)
+@x Somalia = Somalia
+@x Sorsele = Sorsele (village in Lapland)
+@x Sovjetunionen = the Soviet Union
+@x Spanien = Spain
+@x Stockholm = Stockholm
+@x Storgatan = Storgatan (main street)
+@x Storglaciären = Storglaciären (glacier at Kebnekaise)
+@x Storkyrkan = Storkyrkan (cathedral in Stockholm's Old Town)
+@x Stortorget = Stortorget (main square)
+@x Strandvägen = Strandvägen (boulevard in Stockholm)
+@x Styrsö = Styrsö (island in Gothenburg's archipelago)
+@x Sundsvall = Sundsvall (town)
+@x Sundsvallsfjärden = Sundsvall Bay
+@x Svartån = Svartån (river in Västerås, Örebro)
+@x Sydamerika = South America
+@x Syrien = Syria
+@x Söderhamn = Söderhamn (town)
+@x Södermalm = Södermalm (district of Stockholm)
+@x Söderort = Söderort (southern Stockholm)
+@x Södertälje = Södertälje (town)
+@x T-Centralen = T-Centralen (central metro station, Stockholm)
+@x Tarfala = Tarfala (research station near Kebnekaise)
+@x Teheran = Tehran
+@x Tensta = Tensta (district of Stockholm)
+@x Thailand = Thailand
+@x Tidaholm = Tidaholm (town)
+@x Tokyo = Tokyo
+@x Torneträsk = Torneträsk (lake in Lapland)
+@x Torslanda = Torslanda (district of Gothenburg)
+@x Toscana = Tuscany
+@x Trevi = (Fontana di Trevi) the Trevi Fountain
+@x Trollhättan = Trollhättan (town)
+@x Trondheim = Trondheim (Norway)
+@x Turkiet = Turkey
+@x Tyresö = Tyresö (municipality near Stockholm)
+@x Tyskland = Germany
+@x Uddevalla = Uddevalla (town)
+@x Uffizierna = the Uffizi Gallery (Florence)
+@x Ukraina = Ukraine
+@x Ulricehamn = Ulricehamn (town)
+@x Umeå = Umeå (university town)
+@x Uppsala = Uppsala (university town)
+@x Vancouver = Vancouver
+@x Varberg = Varberg (town on the west coast)
+@x Vasaparken = Vasaparken (park in Stockholm)
+@x Venedig = Venice
+@x Vesterbro = Vesterbro (district of Copenhagen)
+@x Vesuvio = Vesuvio (pizzeria name; Vesuvius)
+@x Vetlanda = Vetlanda (town)
+@x Viborg = Vyborg (formerly Finnish)
+@x Vietnam = Vietnam
+@x Vintergatan = the Milky Way
+@x Visby = Visby (town on Gotland)
+@x Vrångö = Vrångö (island in Gothenburg's archipelago)
+@x Värmland = Värmland (province)
+@x Värmlandsskärgården = the Värmland archipelago (on Lake Vänern)
+@x Värnamo = Värnamo (town)
+@x Västerbotten = Västerbotten (province)
+@x Västerbron = Västerbron (bridge in Stockholm)
+@x Västergötland = Västergötland (province)
+@x Västervik = Västervik (town)
+@x Västerås = Västerås (town)
+@x Vättern = Lake Vättern
+@x Växjö = Växjö (town)
+@x Wien = Vienna
+@x Ystad = Ystad (town)
+@x Ålidhem = Ålidhem (district of Umeå)
+@x Ångermanälven = the Ångerman River
+@x Ölandsbron = the Öland Bridge
+@x Örebro = Örebro (town)
+@x Öresund = the Öresund strait
+@x Öresundsbron = the Öresund Bridge
+@x Österlen = Österlen (south-east Skåne)
+@x Östermalm = Östermalm (district of Stockholm)
+@x Östermalmstorg = Östermalmstorg (square in Stockholm)
+@x Österrike = Austria
+@x Östersjön = the Baltic Sea
+@x Östersund = Östersund (town)
+@x Östeuropa = Eastern Europe
+@x Kristi = (Kristi himmelsfärdsdag) Ascension Day
+@x Nobeldagen = Nobel Day (10 December)
+@x Nobelfesten = the Nobel Banquet
+@x Medeltidsveckan = Medieval Week (on Gotland)
+# capitalised words that are ordinary words in the dictionary
+arbetsmaterial | n | B2 | work material
+ett badrum | n | A1 | bathroom | badrummen
+ett bakdäck | n | B1 | rear tyre | bakdäcket
+bakgrundsljud | n | B1 | background noise
+en bandyfinal | n | B2 | bandy final | bandyfinalen
+en bankir | n | C1 | banker | bankirerna
+en bastrumma | n | B2 | bass drum | bastrumman
+bellissima | x | B1 | (Italian) very beautiful
+bienvenido | x | B1 | (Spanish) welcome
+en bilbesiktning | n | B1 | vehicle inspection (MOT) | bilbesiktningen
+en björkhatare | n | C1 | birch hater (birch-pollen allergic) | björkhatarna
+en brevvän | n | A2 | pen pal | brevvännen
+en bridgeklubb | n | B2 | bridge club
+brrr | interj | A1 | brrr (it's cold) | brrrrrrrr
+en brödrost | n | A2 | toaster | brödrosten
+en bröllopsfotograf | n | B1 | wedding photographer | bröllopsfotografen
+en bröllopsplanerare | n | B2 | wedding planner | bröllopsplaneraren
+ett bullrecept | n | A2 | bun recipe | bullreceptet
+en bygel | n | B2 | (bag) handle | bygeln
+byssan | x | B1 | (byssan lull) lullaby refrain
+en bärgningsbil | n | B1 | tow truck | bärgningsbilen
+capricciosa | n | A2 | capricciosa (pizza with ham and mushrooms)
+come | x | A1 | (English) come
+dahlior | n | B2 | dahlias
+dancing | x | B1 | (English) dancing
+en doldis | n | C1 | unknown person, low-profile person | doldisar
+do | x | A1 | (English) do
+en dukning | n | B1 | table setting
+en däcksman | n | B2 | deckhand | däcksmannen
+däruppe | adv | B1 | up there
+en ekonomichef | n | B2 | finance director | ekonomichefen
+ekrar | n | B1 | spokes (of a wheel)
+elvaårig | adj | B1 | eleven-year-old | elvaåriga
+english | x | A1 | (English) English
+en ellära | n | C1 | electrical theory
+excuse | x | A1 | (English) excuse (me)
+en faktumförsäljare | n | C1 | seller of Faktum (street magazine)
+en fakturakonsult | n | C1 | invoicing consultant
+ett familjehem | n | B2 | foster family | familjehemmet
+en fjällbjörk | n | C1 | mountain birch | fjällbjörkarna
+fjällräddningen | n | C1 | mountain rescue
+en föreningsstämma | n | C1 | general meeting of an association | föreningsstämman
+en förfalskare | n | C1 | forger | förfalskaren
+ett förlagsmöte | n | C1 | publisher's meeting | förlagsmötet
+förrädardagen | n | C1 | traitor's day
+en förändringsallergi | n | C1 | allergy to change
+frau | x | B1 | (German) Mrs
+fryst | part | A2 | frozen | frysta
+en glasblåsning | n | C1 | glassblowing
+ett glasbruk | n | C1 | glassworks | glasbruket
+glömma | v | A1 | forget | glöm
+gnistor | n | B2 | sparks
+gratinerad | adj | B1 | au gratin, browned
+en grillfest | n | A2 | barbecue party
+en grillkorv | n | A2 | grilled sausage
+grine | x | B1 | (Danish) laugh
+gymnasievalet | n | B1 | choosing upper-secondary school
+ett gäddfiske | n | B1 | pike fishing
+hallo | interj | A1 | hello
+en hemlängtan | n | B1 | homesickness
+hm | interj | A1 | hm | hmm
+en hockeymatch | n | A2 | hockey match | hockeymatchen
+en hundpromenad | n | A2 | dog walk | hundpromenaden
+en hundägare | n | B1 | dog owner | hundägarna
+ett häckkrig | n | C1 | hedge war (neighbours' dispute)
+en hörsal | n | B1 | lecture hall | hörsalen
+i'm | x | A1 | (English) I'm
+inställd | part | B1 | cancelled | inställt
+en insjö | n | B1 | lake | insjöar
+en instrumentbräda | n | B2 | dashboard | instrumentbrädan
+en isbjörn | n | A2 | polar bear | isbjörnen
+en jobbintervju | n | A2 | job interview | jobbintervjun
+en jordgubbsplockning | n | B1 | strawberry picking
+en jourläkare | n | B2 | doctor on call | jourläkaren
+jäklar | interj | B2 | damn (mild curse)
+en karusell | n | A2 | merry-go-round | karuseller
+en kebabpizza | n | A2 | kebab pizza
+en klassträff | n | B1 | class reunion | klassträffen
+en klimatoro | n | C1 | climate anxiety
+ett klistermärke | n | A2 | sticker | klistermärkena
+en kommunikationschef | n | C1 | head of communications | kommunikationschefen
+en konsekvensanalys | n | C1 | impact assessment | konsekvensanalysen
+en konstapel | n | C1 | (police) constable | konstapeln
+en kontorsväxt | n | B1 | office plant | kontorsväxten
+ett korridorskök | n | B1 | shared corridor kitchen | korridorsköket
+en korridorsmiddag | n | B1 | corridor dinner
+en kostnadseffektivitetsprincip | n | C1 | cost-effectiveness principle | kostnadseffektivitetsprincipen
+en krasch | n | B1 | crash
+ett kylskåpsmysterium | n | B1 | fridge mystery | kylskåpsmysteriet
+en kyrkbänk | n | B1 | pew | kyrkbänken
+en lagkapten | n | B1 | team captain | lagkaptenen
+en lattepappa | n | B1 | "latte dad" (father on parental leave) | lattepappor
+en lillebror | n | A1 | little brother | lillebrodern
+ett loppisfynd | n | B1 | flea-market find | loppisfyndet
+lost | x | A2 | (English) lost
+luggage | x | A2 | (English) luggage
+en lägenhetsjakt | n | B1 | flat hunting | lägenhetsjakten
+läggdags | adv | A2 | bedtime
+en löneförhandling | n | B2 | salary negotiation | löneförhandlingen
+en lönn | n | B2 | maple | lönnen
+en lördagstidtabell | n | B2 | Saturday timetable | lördagstidtabellen
+en marknadschef | n | B2 | marketing director | marknadschefen
+en matbudget | n | B1 | food budget | matbudgeten
+en matematiker | n | B2 | mathematician | matematikern
+ett matpris | n | B1 | food price | matpriserna
+en mentor | n | B2 | mentor | mentorn
+ett midsommarbråk | n | B2 | Midsummer row | midsommarbråket
+en mjukglass | n | A2 | soft-serve ice cream
+mmm | interj | A1 | mmm
+en mobilbutik | n | A2 | phone shop | mobilbutiken
+mobilfri | adj | B1 | phone-free
+ett mobilnät | n | B1 | mobile network | mobilnätet
+en möbelsnickare | n | B2 | cabinetmaker
+en möteskultur | n | C1 | meeting culture | möteskulturen
+en mötesledare | n | B2 | chair (of a meeting) | mötesledaren
+ett nav | n | C1 | hub
+en nämndeman | n | C1 | lay judge | nämndemannen
+of | x | A1 | (English) of
+en pantburk | n | B1 | returnable can | pantburkarna
+ett pappagäng | n | B1 | group of dads | pappagänget
+en partsförhandling | n | C1 | negotiation between employers and unions | partsförhandlingen
+en pedalarm | n | C1 | pedal arm
+en pendlare | n | B1 | commuter | pendlarna
+ett pendlarpar | n | C1 | commuter couple | pendlarparet
+en pensionärsdans | n | B2 | pensioners' dance
+ett pimpelfiske | n | C1 | ice fishing (with a jig)
+en piñata | n | A2 | piñata | piñatan
+en pingisturnering | n | A2 | ping-pong tournament | pingisturneringen
+pjäxor | n | B2 | ski boots | pjäxorna
+pocherad | adj | C1 | poached
+en pollenprognos | n | C1 | pollen forecast | pollenprognosen
+en pollensäsong | n | B2 | pollen season | pollensäsongen
+en pollenvecka | n | B2 | pollen week | pollenveckan
+en poststämpel | n | C1 | postmark | poststämpeln
+ett prassel | n | C1 | rustle | prasslet
+en påskäggsjakt | n | A2 | Easter-egg hunt | påskäggsjakten
+ett restaurangkök | n | B1 | restaurant kitchen | restaurangköket
+en retrocykel | n | B1 | retro bike
+rostad | adj | B1 | toasted, roasted
+rrrrooaar | interj | A1 | roar
+en seniorkurs | n | B2 | course for seniors | seniorkursen
+en sessionssal | n | C1 | council chamber | sessionssalen
+sí | x | A2 | (Spanish) yes
+en skolpjäs | n | A2 | school play | skolpjäsen
+en skärgårdsdoktor | n | C1 | archipelago doctor | skärgårdsdoktorn
+en skärgårdssommar | n | B2 | archipelago summer
+skölj | x | A2 | rinse! (from skölja)
+ett smycke | n | B1 | piece of jewellery | smyckena
+something | x | A2 | (English) something
+en sopsortering | n | B1 | recycling, rubbish sorting | sopsorteringen
+spanskan | n | A2 | Spanish (the language)
+ett spö | n | B1 | (fishing) rod | spöet
+en spökjour | n | B2 | ghost emergency line | spökjouren
+en strejkbil | n | C1 | strike car
+ett studentflak | n | B2 | graduation truck | studentflaket
+en studentskylt | n | B1 | graduation sign | studentskylten
+styrstam | x | C1 | (styrstam: steering stem) the bicycle's stem
+en stång | n | B1 | pole, bar | stängerna
+en svampskog | n | B2 | mushroom forest | svampskogen
+svärföräldrar | n | B1 | parents-in-law | svärföräldrarna
+swedish | x | A1 | (English) Swedish
+en sömnlöshet | n | B2 | insomnia | sömnlösheten
+en sötpotatis | n | A2 | sweet potato
+tahdig | n | C1 | tahdig (crispy Persian rice)
+en tandläkarskräck | n | B2 | fear of the dentist
+en tecknare | n | B2 | illustrator, cartoonist
+en termometer | n | A2 | thermometer | termometern
+thank | x | A1 | (English) thank
+en tidningsförsäljare | n | B1 | newspaper seller | tidningsförsäljaren
+tofflor | n | A2 | slippers | tofflorna
+en tonårsdotter | n | B1 | teenage daughter | tonårsdottern
+traduttore | x | C1 | (Italian) translator
+en transformation | n | C1 | transformation
+en tågmodell | n | B1 | model train | tågmodeller
+en tågstrejk | n | B2 | train strike | tågstrejken
+unser | x | B1 | (German) our
+uthyres | x | B1 | to let, for rent
+vabb | n | B1 | staying home with a sick child
+valnötter | n | B1 | walnuts
+verbformer | n | B1 | verb forms
+välskött | adj | B2 | well-kept
+what | x | A1 | (English) what
+wir | x | B1 | (German) we
+wow | interj | A1 | wow
+wrong | x | A2 | (English) wrong
+yes | x | A1 | yes (English, also used in Swedish)
+äh | interj | A1 | oh (dismissive)
+ett öl | n | A1 | beer | ölen
+auto | x | B1 | (German) car
+autobahn | x | B1 | (German) motorway
+allemansrätten | n | B1 | the right of public access (to nature) | allemans
+andrahandskontrakt | n | C1 | sublet contract | andrahandskontraktet
+en animering | n | C1 | animation | animeringen
+csn:s | x | B1 | CSN's (student finance agency)
+en lagerlöf | x | C1 | (Selma Lagerlöf, author)
+en astronaut | n | A2 | astronaut
+en ateljé | n | B2 | studio (artist's) | ateljén
+ett cv | n | B1 | CV, résumé | cv:n
+días | x | B1 | (Spanish) days (buenos días = good morning)
+en examensceremoni | n | B2 | graduation ceremony | examensceremonin
+en examensfest | n | B1 | graduation party | examensfester
+en exlibris-stämpel | n | C1 | bookplate stamp
+en expedit | n | B1 | shop assistant | expediten
+en expertkommentator | n | C1 | expert commentator
+ett extrajobb | n | A2 | side job
+en extrajobbare | n | B1 | part-time worker
+en extranyckel | n | A2 | spare key
+ett extrapris | n | A2 | special offer
+en eyeliner | n | B1 | eyeliner
+gnugga | v | B1 | rub | gnuggade
+en mattebok | n | A1 | maths book
+en mattelärare | n | A1 | maths teacher
+ett matteproblem | n | A2 | maths problem
+ett matteprov | n | A2 | maths test | matteprovet
+ett matteämne | n | B1 | maths subject | matteämnen
+ett sms | n | A1 | text message | sms:et
+en sylt | n | A1 | jam
+work | x | A2 | (English) work

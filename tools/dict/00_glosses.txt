@@ -1,0 +1,1435 @@
+# Words bolded in the Pages stories that the word list does not have.
+# lemma | part of speech | level | English | other forms (as written in the stories)
+# Generated from the story glossaries; levels are refined by hand in later files.
+abborre |  | A2 | perch | 
+ackord |  | A1 | chord | 
+affärsmodell |  | B2 | business model | affärsmodellen
+akterdäck |  | C1 | aft deck | 
+aktivitetsbaserad |  | B2 | activity-based | aktivitetsbaserat
+akuten |  | B1 | A&E, emergency room | 
+algoritm |  | C1 | algorithm | 
+alla |  | A2 | everybody | 
+allemansrätt |  | A2 | the right of public access (to nature) | allemansrätten
+allmänläkare |  | C1 | general practitioner | 
+allrum |  | C1 | common room | allrummet
+analfabet |  | C1 | illiterate person | analfabeter
+andfådd |  | C1 | out of breath | 
+andningssvikt |  | C1 | respiratory failure | 
+andra halvlek |  | C1 | second half (of a match) | 
+andäktig |  | B2 | reverent, rapt | andäktigt
+anfallare |  | C1 | forward, striker | anfallaren
+animerad |  | C1 | animated | animerade
+anklagande |  | B2 | accusing | 
+anmäla sig |  | A1 | sign up | anmäler sig
+anonymiserad |  | C1 | anonymised | anonymiserade
+anslagstavla |  | A2 | notice board | anslagstavlan
+anstränga sig |  | B1 | make an effort | anstränga
+ansträngande |  | C1 | tiring, demanding | 
+ansträngd |  | C1 | strained, tight | 
+ansvarsförhållande |  | C1 | lines of responsibility | ansvarsförhållanden
+antagningsbesked |  | C1 | letter of admission | antagningsbeskedet
+användarnamn |  | B1 | username | 
+app |  | A2 | app | 
+arbetarkultur |  | C1 | working-class culture | 
+arbetsdomstolen |  | C1 | the Labour Court | 
+arbetsflöde |  | B2 | workflow | arbetsflöden
+arbetsförmedlingen |  | B2 | the Public Employment Service | 
+arbetstillstånd |  | C1 | work permit | 
+armbåge |  | C1 | elbow | 
+armstöd |  | C1 | armrest | armstödet
+artificiell intelligens |  | C1 | artificial intelligence | 
+artig |  | C1 | polite | artiga
+artighetsfloskel |  | C1 | polite cliché | artighetsfloskler
+arvode |  | C1 | fee | 
+arvskifte |  | C1 | division of an estate | arvskiftet
+asylsökande |  | C1 | asylum seeker | 
+audionom |  | C1 | audiologist | 
+auktionshus |  | A2 | auction house | 
+australisk |  | A2 | Australian | 
+automatiserad |  | B1 | automated | 
+avbetalning |  | B1 | (repayment) instalment | 
+avec |  | C1 | after-dinner drink (cognac, liqueur) | 
+avskedsfest |  | A2 | farewell party | 
+avskuren |  | B1 | cut off | 
+avslappnande |  | B1 | relaxing | 
+avslut |  | B1 | closure | 
+avslöjas |  | C1 | be revealed | avslöjades
+avsmältning |  | C1 | melting, ablation | 
+avstyrka |  | C1 | advise against, reject (formal) | avstyrker
+avstängd |  | A2 | closed (off) | 
+avtackning |  | C1 | farewell (ceremony for someone leaving) | 
+avundsjuk |  | A1 | jealous, envious | 
+avväpna |  | B2 | disarm | avväpnat
+axelryckning |  | C1 | shrug | 
+babord |  | B2 | port (left side of a boat) | 
+babybild |  | A2 | baby photo | 
+backspegel |  | A2 | rear-view mirror | backspegeln
+backventil |  | C1 | non-return valve | 
+bagageband |  | A2 | baggage carousel | bagagebandet
+bagarlärling |  | B1 | baker's apprentice | 
+bakjour |  | C1 | senior doctor on call (back-up) | bakjouren
+baklucka |  | A2 | boot lid, tailgate | bakluckan
+bakluckeförsäljning |  | C1 | car-boot sale | bakluckeförsäljningar
+bakslag |  | C1 | setback | 
+ballongvidgning |  | C1 | balloon angioplasty | 
+banderoll |  | C1 | banner | 
+bandylag |  | C1 | bandy team | bandylaget
+bankid |  | A2 | BankID (Swedish electronic ID) | 
+barnakut |  | C1 | children's emergency department | barnakuten
+barnvakt |  | A2 | babysitter | 
+barsk |  | B2 | gruff, brusque | barskt
+bastu |  | B1 | sauna | 
+bedrövlig |  | C1 | deplorable, miserable | bedrövligt
+bedöva |  | B2 | anaesthetise, numb | 
+befriande |  | B2 | liberating | 
+begagnad |  | A2 | second-hand, used | begagnat
+behövd |  | B2 | needed | 
+beläggning |  | C1 | occupancy (of beds) | beläggningen
+belåten |  | B2 | satisfied, pleased | belåtet
+besatthet |  | C1 | obsession | 
+besiktning |  | A2 | (vehicle) inspection | besiktningen
+beskära |  | B1 | prune | 
+besserwisser |  | C1 | know-it-all | 
+best man |  | B1 | best man | 
+bestick |  | C1 | cutlery | 
+bestulen |  | B2 | robbed | 
+bestörtning |  | C1 | dismay, consternation | 
+betesmark |  | C1 | pasture, grazing land | betesmarker
+betygsinflation |  | C1 | grade inflation | 
+betygsnämnd |  | C1 | examining committee | 
+beviljad |  | B2 | granted, approved | 
+bevisbörda |  | C1 | burden of proof | 
+bibliotekarie |  | C1 | librarian | 
+bikt |  | B2 | confession | bikten
+biljettkontrollant |  | C1 | ticket inspector | 
+bilsemester |  | A2 | driving holiday | 
+bistrovagn |  | C1 | buffet car | bistrovagnen
+biträdande jurist |  | C1 | associate lawyer | 
+björk |  | A2 | birch | 
+blind fläck |  | C1 | blind spot | blinda fläckar
+blippa |  | A1 | tap (a travel card on a reader) | blippar
+blocket |  | A2 | Blocket (Swedish second-hand marketplace) | 
+blodproppslösande |  | C1 | clot-dissolving (thrombolytic) | 
+bluffsamtal |  | B2 | scam call | 
+blyg |  | A1 | shy | blyga
+blyghet |  | B2 | shyness | 
+bläck |  | B1 | ink | 
+blåbär |  | A1 | blueberry | 
+blåklint |  | C1 | cornflower | 
+blåmes |  | C1 | blue tit | blåmesar
+blåst |  | B2 | wind (windy weather) | 
+blöja |  | A2 | nappy, diaper | 
+bod |  | B2 | site hut, shed | boden
+bofast |  | C1 | permanent resident | bofasta
+bokrea |  | B1 | book sale | 
+bolagsordning |  | C1 | articles of association | bolagsordningen
+bom |  | B1 | (balance) beam | bommen
+bonad |  | C1 | wall hanging, tapestry | 
+bondgård |  | A1 | farm | 
+bonusbarn |  | B1 | stepchild ("bonus child") | 
+bonuspappa |  | B1 | stepfather ("bonus dad") | 
+bortretuscherad |  | C1 | retouched out (of a photo) | 
+bortskämd |  | A2 | spoiled | 
+bostadskö |  | A2 | housing queue | bostadskön
+bostadsrättsförening |  | C1 | housing cooperative | 
+bostadstillägg |  | B2 | housing supplement (for pensioners) | 
+botaniska trädgården |  | A2 | the Botanical Garden (in Göteborg) | 
+boulegrupp |  | C1 | boules (pétanque) group | 
+brandkår |  | A2 | fire brigade | brandkåren
+brandsäkerhet |  | C1 | fire safety | brandsäkerheten
+brandvarnare |  | A1 | smoke alarm | brandvarnaren
+brevbärare |  | A1 | postman | brevbäraren
+brevvän |  | B1 | pen pal | 
+brits |  | B1 | bunk | 
+brodd |  | C1 | ice grip, crampon (for shoes) | broddar
+broderi |  | B2 | embroidery | 
+bronkiolit |  | C1 | bronchiolitis | 
+brudgum |  | B1 | bridegroom | brudgummens
+bruksanvisning |  | A2 | instruction manual | bruksanvisningen
+bruksort |  | C1 | mill town, industrial town | 
+brus |  | B2 | noise, static | 
+brädd |  | C1 | brim, edge | bräddar
+brännboll |  | A2 | Swedish bat-and-ball game (like rounders) | 
+bränsleförbrukning |  | C1 | fuel consumption | bränsleförbrukningen
+bröllopsdag |  | B1 | wedding anniversary | 
+buckig |  | B2 | dented | 
+buckla |  | A2 | dent | 
+buffert |  | C1 | (financial) buffer | 
+bugg |  | B1 | Swedish swing dance (bugg) | 
+bukett |  | A1 | bouquet | 
+busschaufför |  | A1 | bus driver | 
+busshållplats |  | A1 | bus stop | busshållplatsen
+bygdegård |  | C1 | village hall | bygdegården
+bygdemål |  | C1 | local dialect | bygdemålen
+byggledare |  | C1 | construction manager | 
+byta sida |  | B2 | switch sides | bytt sida
+bärgningsfirma |  | B1 | recovery service, towing company | 
+både och |  | B1 | both | 
+böjd |  | C1 | bent, stooped | 
+champagne |  | B1 | champagne | 
+charmig |  | B1 | charming | charmiga, charmigt
+civilingenjör |  | C1 | Master of Engineering | 
+cykelhjälm |  | A2 | bike helmet | cykelhjälmar
+d-vitamin |  | B2 | vitamin D | 
+dagbarnvårdare |  | C1 | childminder | 
+dagrum |  | C1 | day room, lounge | 
+dagvattensystem |  | C1 | stormwater system | dagvattensystemet
+dammlucka |  | B2 | floodgate | 
+dansare |  | C1 | dancer | 
+dansbandsmusik |  | C1 | Swedish dance-band music | dansbandsmusiken
+danskurs |  | A2 | dance class | 
+danslärare |  | A2 | dance teacher | 
+danspartner |  | A2 | dance partner | danspartners
+dataskyddsförordning |  | C1 | (GDPR) data protection regulation | dataskyddsförordningen
+dataspelskonsol |  | C1 | games console | 
+debutroman |  | C1 | debut novel | 
+deckarförfattare |  | C1 | crime writer | 
+deepfake |  | C1 | deepfake | deepfakes
+defibrillator |  | C1 | defibrillator | 
+delikatess |  | C1 | delicacy | 
+demens |  | A2 | dementia | 
+deprimerande |  | A1 | depressing | 
+derivera |  | C1 | differentiate (calculus) | 
+det finstilta |  | C1 | the small print | finstilta
+det tar emot |  | C1 | it is hard (to bring oneself to do something) | det tog emot
+diakon |  | C1 | deacon | 
+dialektdöd |  | C1 | dialect death | 
+digitalisering |  | C1 | digitalisation | 
+dimensionerad |  | C1 | designed (for a capacity) | dimensionerade
+diplom |  | A1 | certificate, diploma | 
+dipp |  | A1 | dip (sauce) | 
+diskare |  | A2 | dishwasher (person) | 
+diskbänk |  | A2 | kitchen sink, counter | 
+diskett |  | C1 | floppy disk | 
+diskrimineringslag |  | C1 | anti-discrimination act | diskrimineringslagen
+display |  | A2 | display, screen | displayen
+disputation |  | C1 | (PhD) thesis defence | disputationen
+distansförhållande |  | B2 | long-distance relationship | 
+distansundervisning |  | C1 | distance learning | 
+djurhållning |  | B1 | animal farming | 
+djurplågare |  | B1 | animal abuser | 
+djävulsk |  | C1 | devilishly, fiendishly | djävulskt
+dogmatisk |  | C1 | dogmatic | 
+dolma |  | A2 | dolma (stuffed vine leaf) | dolmorna
+dosering |  | C1 | dosage | 
+dov |  | C1 | dull, muffled | dovt
+dra sig undan |  | C1 | withdraw, pull back | drog sig undan
+drabbas |  | B2 | be hit by, be struck by | drabbades
+dragkamp |  | C1 | tug-of-war | 
+dragon |  | B1 | tarragon | 
+drejskiva |  | A2 | potter's wheel | 
+driva isär |  | C1 | drift apart | driver isär
+driva någon till vansinne |  | B2 | drive someone crazy | driva mig till vansinne
+dräng |  | C1 | farmhand | 
+dubbelhet |  | C1 | ambiguity, double meaning | dubbelheten
+dubbelkolla |  | B2 | double-check | 
+dumdristig |  | C1 | reckless, foolhardy | dumdristigt
+dyka upp |  | C1 | show up, turn up | 
+däcksman |  | C1 | deckhand | 
+dåligt samvete |  | B2 | guilty conscience | 
+dåre |  | C1 | fool | 
+dödläge |  | C1 | deadlock, stalemate | dödläget
+dödsannons |  | B2 | death notice, obituary | dödsannonsen
+dödsbo |  | C1 | estate (of a deceased person) | dödsboet
+dödsruna |  | C1 | obituary | 
+eftergiven |  | C1 | yielding, too lenient | 
+efterlysning |  | B1 | missing notice, appeal | 
+efterrätt |  | A1 | dessert | 
+efterskrift |  | C1 | postscript | 
+eftertänksam |  | B2 | thoughtful | eftertänksamt
+egendomlig |  | C1 | peculiar, odd | 
+ejder |  | B1 | eider (duck) | 
+ekonomiassistent |  | B1 | accounting assistant | 
+ekonomisk förening |  | C1 | cooperative (association) | 
+eksem |  | A2 | eczema | 
+ekutsikt |  | B1 | oak view (joke) | 
+elbil |  | B1 | electric car | 
+elcentral |  | C1 | fuse box | elcentralen
+elcykel |  | A2 | electric bike | 
+elektriker |  | B1 | electrician | 
+elitlag |  | B1 | elite team | 
+elnät |  | C1 | power grid | 
+eluttag |  | C1 | power socket | 
+endorfin |  | B2 | endorphin | endorfinerna
+engagera sig |  | B2 | get involved | engagerat
+enhällig |  | B1 | unanimous | enhälligt
+ensamkommande |  | B1 | unaccompanied (minor) | 
+ensamvarg |  | C1 | lone wolf | 
+enstavig |  | C1 | monosyllabic | enstaviga
+entusiasmfas |  | C1 | enthusiasm phase | entusiasmfasen
+envishet |  | C1 | stubbornness, perseverance | 
+enäggstvilling |  | A2 | identical twin | enäggstvillingar
+epilog |  | C1 | epilogue | 
+eremit |  | B2 | hermit | 
+ertappad |  | C1 | caught out | 
+etnolog |  | C1 | ethnologist | 
+ett minne blott |  | B2 | a thing of the past | 
+evakuera |  | C1 | evacuate | evakuerade
+examensarbete |  | C1 | degree project, thesis | 
+examensbevis |  | C1 | degree certificate | 
+excentrisk |  | C1 | eccentric | 
+familjehem |  | C1 | foster home, foster family | 
+familjehemlighet |  | B1 | family secret | 
+familjevideo |  | A1 | home video | familjevideor
+fanfar |  | C1 | fanfare | fanfaren
+farbar |  | C1 | passable | 
+fastighetsskötare |  | B2 | caretaker, building superintendent | 
+fattas |  | B1 | be missing, be short | 
+favoritmöbel |  | A2 | favourite piece of furniture | 
+favorittradition |  | B1 | favourite tradition | 
+feg |  | B1 | cowardly | 
+felanmälan |  | B2 | fault report | 
+fenomenal |  | C1 | phenomenal | 
+fiber |  | B1 | fibre broadband | 
+ficklampa |  | A1 | torch, flashlight | 
+fingeravtryck |  | C1 | fingerprint | 
+fiskespö |  | A2 | fishing rod | fiskespön
+fiskmås |  | A1 | gull | 
+fjord |  | A2 | fjord | fjordarna
+fjällräddare |  | B1 | mountain rescuer | 
+fjällstuga |  | A2 | mountain cabin | 
+flinga |  | A1 | cereal, flakes | flingor
+floskel |  | B2 | cliché, empty phrase | floskler
+flottled |  | C1 | timber-floating channel | 
+flottning |  | C1 | timber floating | flottningen
+flygskam |  | C1 | flight shame | 
+flytta tillbaka |  | A2 | move back | 
+flyttled |  | C1 | (reindeer) migration route | flyttleder
+flämta |  | B1 | pant, gasp | flämtade
+fnissa |  | B1 | giggle | fnissade
+fnysa |  | C1 | snort | fnös
+fokuserad |  | B1 | focused | 
+folkbokföringsregister |  | C1 | population register | 
+folkets bio |  | C1 | Swedish non-profit cinema association | 
+folkräkning |  | B1 | census | folkräkningar
+folkuniversitet |  | B1 | adult education association | folkuniversitetet
+fontän |  | A2 | fountain | fontänen
+formalia |  | C1 | formalities | 
+fors |  | B1 | rapids | 
+forsränning |  | B2 | rafting race (on homemade rafts) | forsränningen
+fortplanta sig |  | C1 | propagate, travel (sound) | fortplantade
+fotoalbum |  | B1 | photo album | 
+frack |  | C1 | tails, tailcoat | 
+frid och fröjd |  | B2 | peace and joy, all is well | 
+frigöra sig |  | C1 | become independent, break free | 
+friktionsfri |  | C1 | smooth, without friction | friktionsfritt
+frilansa |  | C1 | freelance | frilansande
+friluftsdag |  | A1 | outdoor day (at school) | 
+fritidsgård |  | A2 | youth centre | fritidsgården
+fritidsledare |  | B1 | youth worker | 
+frodig |  | B1 | lush, thriving | 
+frokost |  | C1 | lunch (Danish) | 
+frostskada |  | B1 | frostbite | frostskador
+fruktad |  | B2 | feared | 
+frustrerande |  | B2 | frustrating | 
+främlingskap |  | C1 | estrangement, sense of being strangers | 
+fullbokad |  | A2 | fully booked | fullbokat
+fullmäktigeledamot |  | C1 | member of the municipal council | 
+fullända |  | B2 | perfect (make perfect) | 
+fyllning |  | C1 | filling, stuffing | fyllningen
+fyrtioårskris |  | B1 | midlife crisis (at forty) | 
+fyrvaktare |  | B1 | lighthouse keeper | 
+fyrverkeri |  | A1 | fireworks | fyrverkerierna
+fäbod |  | C1 | summer farm, mountain pasture hut | fäboden
+fältassistent |  | C1 | field assistant | 
+fästman |  | C1 | fiancé | 
+fågelbord |  | A2 | bird table | fågelbordet
+fågelholk |  | B1 | nesting box, birdhouse | 
+fångad |  | C1 | trapped, caught | 
+får jag lov |  | A2 | May I have this dance? | 
+födelsedagsbarn |  | A2 | birthday girl/boy | födelsedagsbarnet
+följare |  | B2 | follower | 
+fönsterlucka |  | C1 | shutter | fönsterluckor
+för säkerhets skull |  | C1 | just in case | säkerhets
+förankra |  | C1 | get buy-in for, anchor | förankrat
+förbisedd |  | C1 | overlooked | 
+förbluffad |  | C1 | astonished | 
+fördomsfull |  | C1 | prejudiced | 
+fördragen |  | C1 | drawn (curtains) | fördragna
+föreningslokal |  | A2 | community hall | föreningslokalen
+föreställa sig |  | B1 | imagine | föreställt
+förfärad |  | B1 | horrified | 
+förgasare |  | A2 | carburettor | förgasaren
+förhandla upp |  | C1 | negotiate up | förhandlat upp
+förhandlingsbar |  | B1 | negotiable | förhandlingsbart
+förhöjd |  | C1 | elevated, raised | 
+förkläde |  | A1 | apron | förklädet
+förkrossande |  | C1 | overwhelming, crushing | 
+förkyld |  | A2 | with a cold | 
+förlagd |  | B2 | stationed (of soldiers) | 
+förlikning |  | C1 | settlement (legal) | förlikningar
+förlova sig |  | C1 | get engaged | förlovat sig
+förlovningsbild |  | A2 | engagement photo | 
+förlägenhet |  | C1 | embarrassment, awkwardness | 
+förlåt |  | A1 | sorry | 
+förman |  | C1 | foreman | förmannen
+förmå sig |  | B2 | bring oneself (to do something) | 
+förnekande |  | C1 | denial | 
+förolämpad |  | C1 | insulted, offended | 
+förord |  | C1 | foreword, preface | förordet
+förorenad |  | B2 | polluted | förorenat
+förrymd |  | B1 | escaped | 
+förrädisk |  | C1 | treacherous | 
+församlingshem |  | C1 | parish hall | församlingshemmet
+förskollärare |  | A1 | preschool teacher | förskolläraren
+förskräckelse |  | C1 | horror, alarm | 
+försonas |  | C1 | be reconciled | 
+förstående |  | B2 | understanding (sympathetic) | 
+förstörd |  | B2 | ruined, destroyed | 
+försäkringskassan |  | B2 | the Swedish Social Insurance Agency | 
+förta |  | C1 | diminish, take away from | 
+förtidspensionerad |  | C1 | retired early (on disability grounds) | 
+förtjusning |  | B2 | delight | 
+förtroendevald |  | C1 | elected (union) representative | 
+förtöjd |  | B2 | moored | 
+förutsägbarhet |  | C1 | predictability | 
+förvaltningsrätt |  | B2 | administrative law | 
+förvirringsfas |  | C1 | confusion phase | förvirringsfasen
+förväntansfull |  | B1 | full of anticipation, excited | 
+föräldraledig |  | A2 | on parental leave | föräldraledigt
+föräldramöte |  | A2 | parents' meeting | 
+förälskelse |  | C1 | infatuation, crush | förälskelser
+förödande |  | C1 | devastating | 
+förödmjukad |  | B2 | humiliated | förödmjukat
+förödmjukande |  | C1 | humiliating | 
+förödmjukelse |  | C1 | humiliation | 
+gallring |  | C1 | thinning (of a forest) | 
+gammalmodig |  | C1 | old-fashioned | gammalmodiga
+gatutidning |  | B2 | street newspaper | gatutidningen
+gavel |  | C1 | gable end | 
+ge med sig |  | B1 | give in | gav med sig
+gehör |  | B1 | ear (for music) | 
+gemensamhetslokal |  | C1 | shared common room | 
+genant |  | C1 | embarrassing | 
+generad |  | A2 | embarrassed | generade, generat
+generaldirektör |  | C1 | director-general (head of an agency) | generaldirektören
+gensvar |  | C1 | response | 
+gentrifiering |  | C1 | gentrification | 
+geometri |  | B1 | geometry | 
+gestikulera |  | B1 | gesture, gesticulate | gestikulerade
+gesällbrev |  | B1 | journeyman's certificate | 
+glaciolog |  | C1 | glaciologist | 
+glans |  | C1 | splendour, shine | glansen
+glashytta |  | C1 | (small) glassworks | 
+glasskiosk |  | A1 | ice cream kiosk | glasskiosken
+glida isär |  | B1 | drift apart | 
+gluten |  | B1 | gluten | 
+glänta |  | B2 | clearing (in a forest) | 
+glåpord |  | C1 | taunts, verbal abuse | 
+glödande |  | C1 | glowing, red-hot | 
+glögg |  | A1 | mulled wine (here alcohol-free) | 
+glömsk |  | B2 | forgetful | 
+glömska |  | C1 | forgetfulness, oblivion | glömskan
+gnida |  | B1 | rub | gned
+gnissla |  | B1 | creak, squeak | gnisslade
+gnägga |  | A2 | neigh, whinny | gnäggar
+godsägare |  | C1 | landowner (of an estate) | 
+golvbrunn |  | C1 | floor drain | golvbrunnarna
+gosedjur |  | B1 | cuddly toy | 
+gosedjurshund |  | A2 | toy dog, cuddly dog | 
+granatäppelsirap |  | C1 | pomegranate molasses | 
+granruska |  | C1 | spruce marker branch | granruskor
+grimas |  | A1 | grimace, face | 
+gripande |  | C1 | moving, touching | 
+grumlig |  | C1 | cloudy, murky | grumliga
+grundsteg |  | C1 | basic step | grundstegen
+gruppchatt |  | A2 | group chat | 
+grädda |  | C1 | bake | gräddades
+gräsklippare |  | B1 | lawnmower | 
+gräsrotsfinansiering |  | C1 | crowdfunding | 
+gråzon |  | C1 | grey area | 
+grönsaksland |  | B1 | vegetable patch | 
+guldbröllop |  | A2 | golden wedding (50 years) | 
+guldålder |  | C1 | golden age | 
+gullig |  | A1 | sweet, cute | gulligt
+gummisnodd |  | B1 | rubber band | gummisnoddar
+gunga |  | A2 | swing | 
+gunvors |  | B1 | Gunvor's (here the plant's name) | 
+gupp |  | C1 | bump | 
+gycklare |  | B2 | jester, juggler | 
+gädda |  | A1 | pike | gäddan
+gästbok |  | A2 | guestbook | 
+gästspel |  | B2 | guest appearance | 
+gå in i väggen |  | C1 | hit the wall, burn out | gått in i väggen
+gå vidare |  | C1 | move on | 
+gå åt skogen |  | B2 | go wrong, fail (idiom) | 
+gödsel |  | B2 | manure | 
+gök |  | C1 | cuckoo | göken
+göra det ändå |  | B1 | do it anyway | gjorde det ändå
+göra rätt |  | C1 | do the right thing | gjort rätt
+göra skillnad |  | C1 | make a difference | gjort skillnad
+hage |  | B2 | paddock, pasture | hagar
+halsband |  | B1 | collar | 
+halsduk |  | A1 | scarf | 
+handdator |  | C1 | handheld computer | 
+handfängsel |  | B1 | handcuffs | 
+handled |  | B1 | wrist | handleden
+handläggare |  | B2 | case officer, administrator | 
+handstil |  | A1 | handwriting | 
+hantverksskicklighet |  | B2 | craftsmanship | 
+harkla sig |  | B2 | clear one's throat | harkla, harklade
+harmoniera |  | C1 | harmonise, go well with | 
+hassan |  | A1 | Hassan (a name) | 
+havregrynsgröt |  | C1 | porridge (oatmeal) | 
+havsband |  | B1 | outer archipelago | havsbandet
+havsörn |  | B1 | white-tailed eagle | 
+hedersgäst |  | B1 | guest of honour | 
+hedersvakt |  | C1 | guard of honour | 
+hela tiden |  | A1 | all the time | 
+heltäckningsmatta |  | C1 | wall-to-wall carpet | heltäckningsmattan
+hemester |  | B1 | staycation | 
+hemförsäkring |  | B1 | home insurance | 
+hemmafru |  | C1 | housewife | 
+hemtjänst |  | C1 | home help service | hemtjänsten
+hetsig |  | C1 | heated | 
+himla med ögonen |  | B1 | roll one's eyes | himlade
+hitta hem |  | B2 | find one's way home; find where one belongs | 
+hjältemodig |  | A2 | heroic | hjältemodigt
+hjärnskakning |  | A2 | concussion | 
+hjärtesorg |  | C1 | heartbreak | 
+hjärtinfarkt |  | B1 | heart attack | 
+hjärtklappning |  | C1 | palpitations | 
+hospice |  | C1 | hospice | 
+hundtränare |  | A2 | dog trainer | 
+hundvakt |  | B1 | dog-sitter | 
+husbyte |  | B1 | home exchange | 
+husmanskost |  | B1 | traditional Swedish home cooking | 
+husmöte |  | A2 | house meeting | 
+husnummer |  | A2 | house number | husnumret
+husrum |  | C1 | lodging, a roof over one's head | 
+hycklare |  | C1 | hypocrite | 
+hygge |  | C1 | clear-felled area | 
+hyllad |  | B2 | acclaimed, praised | 
+hyra ut |  | A2 | rent out, let | 
+hytta |  | C1 | glassworks (furnace hall) | hyttan
+hälsokontroll |  | C1 | health check-up | hälsokontrollen
+hämnas |  | C1 | take revenge | 
+händig |  | C1 | handy, good with tools | 
+hängande |  | A2 | hanging, droopy | 
+hänglav |  | C1 | beard lichen | 
+hänglås |  | B1 | padlock | 
+hängmatta |  | C1 | hammock | 
+härbärge |  | A2 | shelter (for homeless people) | 
+härma |  | A1 | copy, imitate | härmar
+hållplats |  | A1 | (bus) stop | hållplatsen
+hårstrå |  | B1 | (single) hair | 
+håv |  | B1 | landing net | 
+höbal |  | B1 | hay bale | 
+högfärdig |  | C1 | stuck-up, arrogant | högfärdigt
+högljudd |  | A1 | loud | 
+högläsare |  | C1 | person who reads aloud | 
+höjdrädd |  | A1 | afraid of heights | 
+hörapparat |  | C1 | hearing aid | hörapparater
+hörlur |  | A2 | headphones, earphones | hörlurar
+hörselnedsättning |  | C1 | hearing loss | 
+höstmörker |  | B1 | autumn darkness | höstmörkret
+i förbifarten |  | C1 | in passing | 
+i gengäld |  | B2 | in return | 
+i lä |  | B1 | in the shelter (from the wind) | 
+i strumplästen |  | C1 | in one's stocking feet | strumplästen
+i utbyte |  | B2 | in exchange | 
+ifred |  | B1 | alone, in peace (vara ifred = be left alone) | 
+igelkott |  | A2 | hedgehog | igelkottar
+igenkänning |  | C1 | recognition | 
+igenspikad |  | C1 | nailed shut | 
+ihärdig |  | C1 | persistent, intently | ihärdigt
+ilning |  | B2 | twinge, sharp shooting pain | 
+imitation |  | B1 | impression, imitation | imitationer
+immun |  | B2 | immune | 
+imponerad |  | B2 | impressed | 
+improvisera |  | B2 | improvise | 
+inavlad |  | C1 | inbred | 
+inbillning |  | B2 | imagination (something imagined) | 
+ineffektiv |  | C1 | inefficient | 
+infalla |  | B2 | fall on (a date) | inföll
+ingångslön |  | C1 | starting salary | 
+inkräkta |  | B2 | intrude, trespass | inkräktat
+inkräktare |  | B1 | intruder | 
+inlaga |  | C1 | written submission, brief (legal) | 
+inlevelse |  | B2 | feeling, empathy (with passion) | 
+inlindad |  | C1 | wrapped up | inlindade
+inneboende |  | B1 | lodger | 
+inom synhåll |  | C1 | within sight | 
+inspektera |  | B2 | inspect | 
+inspektör |  | A2 | (driving) examiner | inspektören
+instucken |  | B2 | tucked in | 
+inställd |  | A1 | cancelled | 
+instämmande |  | B2 | in agreement, approvingly | 
+internskämt |  | B2 | inside joke | 
+interrailkort |  | B1 | Interrail pass | 
+intimitet |  | C1 | intimacy | 
+invald |  | C1 | elected | 
+isborr |  | C1 | ice auger | 
+iscensätta |  | C1 | stage, orchestrate | iscensatt
+isdubb |  | A2 | ice claws (safety picks) | isdubbar
+ishockey |  | A1 | ice hockey | 
+isvak |  | B2 | hole in the ice | 
+isvägsmästare |  | C1 | ice-road master | 
+jolle |  | B1 | dinghy | 
+jordgubbe |  | A2 | strawberry | jordgubbar
+jourhavande |  | C1 | on call, on duty | 
+julfest |  | A2 | Christmas party | 
+julkonsert |  | A2 | Christmas concert | 
+julmarknad |  | A2 | Christmas market | 
+juniorlandslag |  | C1 | junior national team | juniorlandslaget
+jäsa |  | C1 | rise, ferment | jäste
+jäsning |  | B2 | fermentation | jäsningen
+jättegod |  | A1 | really tasty | 
+jätterolig |  | B2 | super fun | jätteroligt
+kaffebryggare |  | A2 | coffee maker | 
+kakelugn |  | B2 | tiled stove | 
+kal |  | C1 | bare, barren | kala
+kalhugga |  | C1 | clear-cut | 
+kalkylblad |  | B1 | spreadsheet | 
+kalops |  | C1 | Swedish beef stew | 
+kalv |  | A2 | calf | 
+kamin |  | A2 | wood-burning stove | kaminen
+kandidatexamen |  | C1 | bachelor's degree | 
+kanelbulle |  | A1 | cinnamon bun | kanelbullar
+kanelbullens dag |  | A1 | Cinnamon Bun Day (4 October) | 
+kanot |  | A2 | canoe | 
+kantarell |  | A2 | chanterelle | kantarellerna
+karg |  | C1 | barren, bleak | 
+kassaskåp |  | B1 | safe | kassaskåpet
+kassation |  | C1 | scrap, rejects (in production) | kassationen
+kassettband |  | C1 | cassette tape | 
+kastrull |  | A2 | saucepan | kastruller, kastrullerna
+katastrofområde |  | B2 | disaster area | 
+kateder |  | B1 | teacher's desk | katedern
+kateterlabb |  | C1 | cath lab | 
+kattcenter |  | A2 | cat rescue centre | 
+katthem |  | B2 | cat shelter | 
+kentaur |  | B2 | centaur | 
+keramikkurs |  | A2 | pottery course | 
+kex |  | A1 | biscuit, cracker | 
+kikare |  | B1 | binoculars | 
+kikärta |  | B1 | chickpea | kikärtor
+kippa efter andan |  | C1 | gasp for breath | 
+klanta sig |  | C1 | mess up, bungle | klantade
+klara sig |  | B2 | pull through, manage | 
+klassförälder |  | A2 | class parent (parent helper) | klassföräldrar
+klassresa |  | A2 | class trip | 
+klassresenär |  | C1 | person who has changed social class | 
+klaviaturspelare |  | B2 | keyboard player | 
+klimatanpassning |  | C1 | climate adaptation | 
+klimatkompensera |  | C1 | carbon-offset | 
+klimax |  | C1 | climax | 
+klinga |  | B2 | ring, resound | klingande
+klinkbyggd |  | C1 | clinker-built | 
+klubba |  | C1 | gavel | klubban
+klumpig |  | C1 | clumsy | 
+klädbyte |  | A1 | clothes swap | 
+klämdag |  | A2 | working day between a holiday and the weekend | 
+knep |  | B1 | trick | 
+knop |  | C1 | knot (sailing) | knopar
+knotig |  | A2 | gnarled | knotigt
+knyta sig |  | C1 | knot up, tighten | knöt
+knäskena |  | C1 | knee brace | 
+knåda |  | C1 | knead | knådade
+kofot |  | C1 | crowbar | 
+kola |  | B1 | toffee | 
+kommers |  | C1 | commerce | 
+kommissarie |  | C1 | detective inspector | 
+komplimang |  | B1 | compliment | 
+komvux |  | A2 | adult education (municipal) | 
+koncentrerad |  | B2 | concentrated, focused | koncentrerat
+koncernledning |  | C1 | group management | koncernledningen
+konduktör |  | B1 | (train) conductor | konduktören
+konfirmera sig |  | C1 | be confirmed (church) | konfirmerat sig
+konservator |  | C1 | (art) conservator, restorer | 
+konsthantverksutbildning |  | C1 | arts and crafts training | 
+konstruktör |  | C1 | design engineer | 
+konstutställning |  | A1 | art exhibition | 
+kontorshotell |  | B1 | coworking space, serviced office | 
+kontoutdrag |  | B1 | bank statement | 
+kontrollerande |  | C1 | controlling | 
+kontur |  | C1 | outline, contour | konturerna
+koppel |  | A1 | lead, leash | kopplet
+koreograferad |  | B2 | choreographed | koreograferat
+korpus |  | C1 | corpus (collection of texts) | korpusar
+kortslutning |  | C1 | short circuit | 
+kosttillskott |  | C1 | dietary supplement | 
+krakelering |  | C1 | craquelure (crack pattern in paint) | 
+krans |  | A2 | wreath, garland | 
+krigsbarn |  | C1 | war child | 
+krigsförklaring |  | B2 | declaration of war | 
+krishantering |  | C1 | crisis management | 
+krismöte |  | B2 | crisis meeting | 
+krita |  | A2 | chalk | 
+krukväxt |  | B1 | pot plant | 
+krusbärskräm |  | C1 | gooseberry fool | 
+krycka |  | A2 | crutch | kryckor
+krydda |  | A1 | spice | kryddor
+kryphål |  | B2 | loophole | 
+kräfta |  | A2 | crayfish | kräftor
+kräftskiva |  | A2 | crayfish party | 
+kränkt |  | C1 | violated, offended | 
+kräsen |  | B2 | fussy, picky | 
+kråka |  | A2 | crow | 
+krångel |  | C1 | fuss, hassle | 
+krögare |  | B2 | restaurateur | 
+kugga |  | A2 | fail (a test, informal) | kuggat
+kuling |  | C1 | gale | 
+kuliss |  | B2 | (stage) scenery, set | kulisser
+kultiverad |  | B2 | cultured, sophisticated | kultiverade
+kungsleden |  | B1 | the King's Trail (hiking trail in Lapland) | 
+kunskapskrav |  | C1 | knowledge requirements (grading criteria) | kunskapskraven
+kunskapsprov |  | C1 | knowledge test | 
+kurator |  | B1 | counsellor | 
+kurbitsmålning |  | C1 | kurbits painting (Dalarna folk art) | kurbitsmålningar
+kuslig |  | C1 | eerie, uncanny | kusliga
+kvarlåtenskap |  | C1 | estate, belongings (of a deceased person) | 
+kvarterskrog |  | C1 | neighbourhood restaurant | 
+kvitt |  | B2 | even, quits | 
+kvittera |  | B2 | equalise (in a match) | kvitterade
+kvällskurs |  | B1 | evening class | 
+kylväska |  | A2 | cool bag | 
+kyrkbok |  | C1 | parish register | kyrkböcker
+källkritik |  | C1 | source criticism | 
+käpp |  | A2 | walking stick | 
+kåldolme |  | B1 | cabbage roll | kåldolmar
+kåta |  | A2 | Sami tent, hut | kåtor
+köldknäpp |  | C1 | cold snap | 
+köra på grund |  | B1 | run aground | körde på grund
+körförbud |  | A2 | driving ban | 
+labyrint |  | C1 | labyrinth, maze | 
+lada |  | A2 | barn | 
+laddare |  | A2 | charger | laddaren
+laddstation |  | B1 | charging station | laddstationer
+ladugård |  | A1 | cowshed, barn | ladugården
+lager-på-lager |  | B1 | layering (clothes) | 
+lagerblad |  | C1 | bay leaf | lagerbladen
+lagfaren |  | C1 | legally trained | 
+lake |  | C1 | brine | 
+lanseras |  | B1 | be launched | lanserades
+larma |  | C1 | raise the alarm | larmat
+larmknapp |  | A1 | alarm button | larmknappen
+ledningscentral |  | C1 | command centre | 
+ledtråd |  | A2 | clue | ledtrådar
+legitimation |  | A2 | ID (card) | legitimationer
+lekfull |  | C1 | playful | lekfullt
+lekpark |  | A2 | playground | lekparken
+lektor |  | B2 | senior lecturer | 
+lexikograf |  | C1 | lexicographer | 
+lift |  | A2 | ski lift | liften
+likgiltighet |  | C1 | indifference | 
+limma |  | C1 | glue | limmat
+liseberg |  | A1 | Liseberg (amusement park in Göteborg) | 
+lita på |  | B1 | trust | litade
+livlina |  | C1 | lifeline | 
+ljusslinga |  | B1 | string of lights | ljusslingor
+lodjur |  | C1 | lynx | 
+loge |  | B1 | barn (dance barn) | logen
+logistik |  | C1 | logistics | 
+lokalvårdare |  | B2 | cleaner (official job title) | 
+lokförare |  | B1 | train driver | lokförarna
+lom |  | A1 | loon, diver (bird) | 
+lucia |  | A1 | Lucia (Saint Lucy's Day, 13 December) | 
+luddfilter |  | B2 | lint filter | luddfiltret
+luftkonditionering |  | B1 | air conditioning | 
+luftvägsvirus |  | C1 | respiratory virus | 
+lumpen |  | C1 | military service (colloquial) | 
+lunchbuffé |  | A2 | lunch buffet | 
+lunginflammation |  | A1 | pneumonia | 
+lyckoskjorta |  | A1 | lucky shirt | 
+lyhörd |  | C1 | attentive, responsive | 
+läderpärm |  | B1 | leather folder | 
+läkekonst |  | C1 | the art of medicine | 
+längre |  | B1 | any more, any longer | 
+längst bak |  | B2 | at the very back | 
+lära sig |  | A1 | learn | 
+lärling |  | C1 | apprentice | 
+lättad |  | A2 | relieved | lättade
+lättläst |  | A1 | easy to read | lättlästa
+lånekort |  | A1 | library card | 
+långkalsong |  | B2 | long johns | långkalsonger
+låntagare |  | B2 | borrower | 
+låssmed |  | A2 | locksmith | 
+låta sig nedslås |  | C1 | be discouraged | nedslås
+lömsk |  | C1 | treacherous, insidious | 
+löparklubb |  | B1 | running club | 
+löpeld |  | C1 | wildfire | 
+lösenordsskyddad |  | C1 | password-protected | 
+löyly |  | B1 | (Finnish) sauna steam | 
+madrass |  | B1 | mattress | 
+maktlös |  | B1 | powerless | 
+malmfynd |  | C1 | ore discovery | malmfynden
+malplacerad |  | C1 | out of place | 
+mangårdsbyggnad |  | C1 | main farmhouse | 
+markis |  | C1 | awning | 
+marknivå |  | C1 | ground level | 
+maskinist |  | C1 | engineer (on a ship) | maskinisten
+maskot |  | B1 | mascot | 
+matbank |  | B1 | food bank | 
+matchvärd |  | C1 | match host, steward | 
+matkasse |  | B1 | meal kit (delivered grocery box) | 
+matlagningskurs |  | A2 | cooking course | 
+matlagningstävling |  | B1 | cooking competition | 
+matlåda |  | A1 | lunch box, packed lunch | 
+matskribent |  | B1 | food writer | 
+matsvinn |  | B1 | food waste | 
+med flit |  | B1 | on purpose | 
+medbestämmandelagen |  | C1 | the Co-Determination Act | 
+medborgarskapsceremoni |  | B1 | citizenship ceremony | 
+medelmåttig |  | C1 | mediocre | medelmåttigt
+medelålders |  | C1 | middle-aged | 
+medelålderskris |  | C1 | midlife crisis | 
+medlidsam |  | B2 | sympathetic, pitying | 
+mekaniker |  | A2 | mechanic | 
+meme |  | C1 | meme | 
+meningsmotståndare |  | C1 | opponent (in a debate) | 
+mentor |  | C1 | mentor | 
+metronom |  | C1 | metronome | metronomen
+metspö |  | B2 | fishing rod | 
+middagsbjudning |  | B1 | dinner party | 
+midnattsmässa |  | C1 | midnight mass | midnattsmässan
+mikropopcorn |  | A2 | microwave popcorn | 
+militärtjänst |  | B1 | military service | militärtjänsten
+minnesmottagning |  | C1 | memory clinic | minnesmottagningen
+minnessten |  | C1 | memorial stone | 
+minnesstund |  | C1 | memorial gathering (after a funeral) | 
+minnesvärd |  | A2 | memorable | minnesvärda
+minst |  | B2 | smallest | minsta
+missförhållande |  | C1 | wrongdoing, irregularity | missförhållanden
+mjukdolma |  | A2 | stuffed vine leaves (dolma) | 
+mobba |  | B1 | bully | mobbad
+modellflygplan |  | B1 | model aeroplane | 
+modelljärnvägsklubb |  | B2 | model railway club | 
+momsredovisning |  | C1 | VAT return | momsredovisningen
+monter |  | C1 | display case | 
+morgonrock |  | A2 | dressing gown, bathrobe | 
+mortla |  | B2 | grind with a mortar | mortlade
+morän |  | C1 | moraine | 
+mosig |  | A2 | mushy, squashed | mosiga
+motargument |  | C1 | counter-argument | 
+motorvärmare |  | A1 | engine heater | 
+motståndskraft |  | C1 | resilience | 
+motvillig |  | C1 | reluctantly | motvilligt
+mule |  | B2 | muzzle (of a horse) | mulen
+mumla |  | C1 | mumble | mumlade
+muttra |  | C1 | mutter | muttrade
+mygga |  | A2 | mosquito | myggor
+myggbett |  | B2 | mosquito bite | 
+myr |  | C1 | bog, mire | myrar
+myrstack |  | A1 | anthill | 
+människovärdesprincipen |  | C1 | the principle of human dignity | 
+märkas |  | A2 | be noticeable, show | märks
+mållinje |  | A2 | finish line | mållinjen
+månsken |  | C1 | moonlight | månskenet
+mör |  | A1 | tender | 
+mörkläggningsgardin |  | B1 | blackout curtain | mörkläggningsgardiner
+namninsamling |  | B1 | petition | 
+nappa |  | A1 | bite (of fish) | nappar
+nattduksbord |  | A2 | bedside table | 
+nattlinne |  | C1 | nightgown | 
+nattning |  | C1 | putting (a child) to bed | nattningen
+nattpass |  | B1 | night shift | 
+naturhamn |  | C1 | natural harbour | 
+naturskog |  | C1 | natural forest | naturskogar
+nedlåtande |  | C1 | condescending | 
+nedstämd |  | B1 | low, down (in mood) | 
+nedstämdhet |  | C1 | low mood | 
+nedsättande |  | C1 | derogatory, disparaging | 
+nervositet |  | B1 | nervousness | nervositeten
+nisch |  | C1 | niche, alcove | 
+nobelmuseet |  | A2 | the Nobel Prize Museum | 
+noggrannhet |  | B1 | thoroughness | 
+norrsken |  | A1 | northern lights | norrskenet
+nota |  | B1 | bill | notan
+nyanländ |  | C1 | newly arrived (immigrant) | nyanlända
+nyanserad |  | C1 | nuanced | 
+nynna |  | C1 | hum | nynnade
+nyrökt |  | B1 | freshly smoked | 
+nämndeman |  | C1 | lay judge | 
+näsduk |  | A2 | tissue, handkerchief | näsdukar
+näsvis |  | C1 | cheeky, impertinent | näsvisa
+oanständig |  | B1 | indecent, rude | oanständigt
+oavbrutet |  | C1 | continuously, non-stop | 
+oavgjort |  | B2 | draw, tie (in a match) | 
+oberörd |  | C1 | unmoved, untouched | 
+obevakad |  | C1 | unguarded | obevakade
+odrickbar |  | B2 | undrinkable | odrickbart
+offside |  | A2 | offside | 
+oframkomlig |  | B2 | impassable | oframkomliga
+oförrätt |  | C1 | wrong, injustice | oförrätter
+oförskämd |  | B1 | rude | oförskämt
+ogräs |  | B1 | weeds | ogräset
+oigenkännlig |  | C1 | unrecognisable | oigenkännligt
+olika |  | B2 | different | 
+olivolja |  | A2 | olive oil | 
+olönsam |  | C1 | unprofitable | 
+olöslig |  | B2 | unsolvable | olösligt
+omklädningsrum |  | B1 | changing room | omklädningsrummet
+omorganisera |  | B2 | reorganise | 
+omtanke |  | C1 | consideration, care | 
+omtöcknad |  | B2 | dazed, groggy | 
+opponent |  | C1 | opponent (examiner at a thesis defence) | 
+oproportionerlig |  | C1 | disproportionate | oproportionerligt
+ordagrant |  | C1 | verbatim, word for word | 
+ordförråd |  | C1 | vocabulary | 
+ordspel |  | C1 | pun, wordplay | 
+oregelbunden |  | C1 | irregular | 
+origamikran |  | C1 | origami crane | 
+orubblig |  | B2 | unshakeable | 
+orörd |  | B2 | untouched | orört
+oseriös |  | C1 | unscrupulous, dodgy | oseriösa
+oskriven |  | B2 | unwritten | 
+ostämd |  | B1 | out of tune | 
+otrohet |  | C1 | infidelity | 
+otålig |  | A1 | impatient | 
+ovana |  | C1 | bad habit | 
+overklig |  | B2 | unreal | overkligt
+paddla |  | A2 | paddle | paddlade
+palliativ |  | C1 | palliative | 
+panikattack |  | B1 | panic attack | panikattacker
+pannkaka |  | A2 | pancake | pannkakor
+pannlampa |  | B1 | head torch | 
+pant |  | B2 | deposit (on cans and bottles) | 
+pappaledig |  | A2 | on paternity leave | 
+pappersförpackning |  | A2 | paper packaging | pappersförpackningar
+papperskorg |  | B1 | wastepaper basket | papperskorgar
+parallellklass |  | C1 | parallel class (same year) | parallellklassen
+paranoid |  | B1 | paranoid | 
+parterapeut |  | C1 | couples therapist | 
+parterapi |  | C1 | couples therapy | 
+patientsäkerhet |  | C1 | patient safety | patientsäkerheten
+penningtvätt |  | C1 | money laundering | 
+penselföring |  | C1 | brushwork | penselföringen
+pensionat |  | A2 | guesthouse, B&B | 
+pentry |  | C1 | galley, kitchenette | 
+pepparaktig |  | B2 | peppery | pepparaktiga
+perrong |  | A1 | platform | perrongen
+personlig tränare |  | A1 | personal trainer | 
+picknick |  | A1 | picnic | 
+pimpla |  | B2 | jig (ice fishing) | 
+piska |  | C1 | lash, whip | piskande
+pistage |  | C1 | pistachio | 
+pizzasallad |  | A1 | pizza salad (cabbage salad served with pizza) | 
+plakat |  | C1 | placard | 
+plocka bort |  | B2 | remove, pick out | 
+ploga |  | C1 | plough (snow) | plogades
+plåster |  | A1 | plaster, Band-Aid | 
+podd |  | B1 | podcast | 
+polisanmälan |  | B2 | police report | 
+popcornfest |  | A2 | popcorn party | 
+praktikplats |  | C1 | work placement, internship | praktikplatser
+prassla |  | C1 | rustle | 
+prestigefylld |  | C1 | prestigious | prestigefyllda
+prestigeprojekt |  | C1 | prestige project | 
+pretentiös |  | B2 | pretentious | pretentiöst
+pristagare |  | C1 | prizewinner, laureate | pristagarna
+projektor |  | C1 | projector | projektorn
+provfilmning |  | B1 | screen test | 
+provokation |  | B2 | provocation | 
+provtjänstgöring |  | C1 | trial period of service | 
+prästgård |  | C1 | vicarage, rectory | prästgårdar
+prästkrage |  | C1 | clerical collar | 
+pseudonym |  | B2 | pseudonym, pen name | 
+pulka |  | A1 | sledge, toboggan | pulkor
+punktering |  | A1 | puncture, flat tyre | 
+på defensiven |  | C1 | on the defensive | defensiven
+på ett infall |  | C1 | on a whim | 
+på glänt |  | B2 | ajar, slightly open | 
+på vid gavel |  | B2 | wide open | 
+påfrestande |  | C1 | trying, exhausting | 
+påkommen |  | A2 | caught (in the act) | påkommet, påkomna
+pålstek |  | C1 | bowline (knot) | 
+påskägg |  | A2 | Easter egg | 
+påträngande |  | B1 | pushy, intrusive | 
+racket |  | A2 | (table tennis) bat, racket | 
+radhuslänga |  | C1 | row of terraced houses | 
+ramsa |  | C1 | rhyme, chant | ramsor
+ransonerad |  | C1 | rationed | 
+rastlös |  | B2 | restless | rastlösa
+rattfylleri |  | C1 | drink-driving | 
+rea |  | A2 | sale | rean
+referensbrev |  | B1 | letter of reference | 
+referenspunkt |  | C1 | point of reference | 
+regnig |  | B1 | rainy | regnigt
+regnskydd |  | A2 | rain cover (flysheet) | regnskyddet
+rekryterare |  | C1 | recruiter | 
+remissvar |  | C1 | consultation response (to a government proposal) | 
+renskötare |  | C1 | reindeer herder | 
+repetition |  | A2 | rehearsal | repetitionen, repetitioner
+reserverad |  | B1 | reserved | 
+reseräkning |  | C1 | expense claim (for travel) | reseräkningar
+respirator |  | C1 | ventilator | 
+restaurangvagn |  | B1 | dining car | restaurangvagnen
+resväska |  | A1 | suitcase | 
+resår |  | C1 | elastic | resårer
+reunion |  | B1 | reunion | 
+revben |  | C1 | rib | revbenen
+revbensspjäll |  | B1 | spare ribs | 
+revir |  | C1 | territory | 
+revisionsbolag |  | B2 | auditing firm | 
+ridhus |  | A2 | indoor riding arena | ridhuset
+ridskola |  | A2 | riding school | 
+ridå |  | A2 | (stage) curtain | ridån
+rigga |  | B2 | rig up, set up | riggade
+rikssvenska |  | C1 | standard Swedish | 
+ringrostig |  | B1 | rusty, out of practice | ringrostiga
+riskkapitalist |  | C1 | venture capitalist | riskkapitalisten
+rollator |  | A2 | walking frame, rollator | rollatorer
+rost |  | A2 | rust | rosten
+rostig |  | C1 | rusty | rostigt
+rs-virus |  | C1 | RSV (respiratory syncytial virus) | 
+rullator |  | C1 | rollator, walking frame | 
+rumskamrat |  | C1 | flatmate, roommate | rumskamrater
+ryggmärg |  | C1 | spinal cord (sitta i ryggmärgen = be second nature) | ryggmärgen
+ryggrad |  | C1 | backbone, spine | 
+rymmas |  | B2 | fit, have room | 
+rytmkänsla |  | B2 | sense of rhythm | 
+räddningstjänst |  | B1 | rescue service | räddningstjänsten
+rättskipning |  | C1 | administration of justice | rättskipningen
+röd dag |  | A2 | public holiday (red day in the calendar) | 
+rödlistad |  | C1 | red-listed, endangered | rödlistade
+röntgen |  | A2 | X-ray | 
+röra sig |  | A2 | move | rör sig
+rörd |  | A2 | moved, touched | 
+rörig |  | B1 | messy, chaotic | rörigt
+röstbrevlåda |  | C1 | voicemail | röstbrevlådan
+sabotera |  | B2 | sabotage | 
+sagobok |  | A2 | storybook | sagoböcker
+salig |  | B2 | blissful | 
+salva |  | A2 | ointment, cream | 
+sameby |  | C1 | Sami reindeer-herding community | samebyn
+samhällsservice |  | C1 | public services | samhällsservicen
+samhörighet |  | B2 | sense of belonging, togetherness | 
+sammetssoffa |  | B1 | velvet sofa | 
+sammetsstol |  | C1 | velvet seat | sammetsstolar
+samordnare |  | B1 | coordinator | 
+samtalsämne |  | C1 | topic of conversation | 
+sandslott |  | A1 | sandcastle | 
+sanering |  | C1 | clean-up, remediation | 
+schablon |  | C1 | stereotype, cliché | schabloner
+second hand |  | A1 | second-hand shop | 
+secondhandbutik |  | A2 | second-hand shop | 
+senare |  | A1 | later | 
+seniorlägenhet |  | C1 | senior apartment | 
+sentimental |  | B2 | sentimental | 
+sepsis |  | B2 | sepsis | 
+servett |  | C1 | napkin | servetter
+servischef |  | C1 | head of service (waiting staff) | servischefen
+servitör |  | A1 | waiter | 
+set |  | A2 | set (in a game) | 
+sfi |  | A1 | Swedish for immigrants (language course) | 
+sidlinje |  | C1 | touchline, sideline | sidlinjen
+siesta |  | B1 | siesta, afternoon nap | 
+signalfel |  | B2 | signal failure | 
+silversmed |  | C1 | silversmith | 
+sittbrunn |  | C1 | cockpit (of a sailing boat) | sittbrunnen
+sittning |  | C1 | formal student dinner | 
+sittsäck |  | C1 | beanbag | sittsäckar
+sjukfrånvaro |  | C1 | sickness absence | 
+sjukgymnast |  | A1 | physiotherapist | 
+sjukgymnastik |  | A2 | physiotherapy | 
+sjuklön |  | C1 | sick pay | 
+sjukskriven |  | B1 | on sick leave | 
+sjunka genom jorden |  | B2 | want the ground to swallow you | 
+självisk |  | C1 | selfish | 
+självkritisk |  | C1 | self-critical | 
+självrisk |  | C1 | (insurance) excess, deductible | självrisker
+självsäkerhet |  | B2 | self-confidence | 
+sjömil |  | C1 | nautical mile | 
+sjösätta |  | C1 | launch (a boat) | sjösatte
+skadeståndskrav |  | C1 | claim for damages | 
+skafferi |  | C1 | pantry, larder | 
+skalbarhet |  | C1 | scalability | 
+skallig |  | B1 | bald | 
+skamsen |  | B1 | ashamed | skamset
+skansen |  | A2 | Skansen (open-air museum in Stockholm) | 
+skatteverket |  | A2 | the Swedish Tax Agency | 
+skatteåterbäring |  | A2 | tax refund | 
+skavsår |  | C1 | blister (from chafing) | 
+skeppare |  | C1 | skipper | 
+skevhet |  | C1 | bias, skew | skevheter
+skidlektion |  | A2 | skiing lesson | 
+skiftschema |  | C1 | shift schedule | 
+skilja sig |  | B1 | divorce | skilt sig
+skissblock |  | B1 | sketchbook | 
+skivspelare |  | A2 | record player | 
+skjutsa |  | B1 | drive (someone), give a lift | skjutsade
+skokartong |  | C1 | shoebox | 
+skolka |  | B2 | skip school, play truant | skolkade
+skoningslös |  | C1 | merciless | skoningslösa
+skotta |  | A2 | shovel (snow) | skottade
+skrapande |  | C1 | scraping | 
+skridskobana |  | C1 | ice rink | 
+skrovlig |  | C1 | rough, hoarse | skrovligare
+skruv |  | A1 | screw | skruvar
+skrynklig |  | C1 | creased, crumpled | skrynkliga
+skrytsam |  | C1 | boastful | skrytsamt
+skrämselpropaganda |  | C1 | scaremongering | 
+skröna |  | C1 | tall tale, legend | 
+skumpig |  | B2 | bumpy | 
+skurk |  | C1 | villain, crook | 
+skyddsjakt |  | C1 | protective hunting (licensed culling) | 
+skyddsombud |  | B2 | safety representative | 
+skyddsvärd |  | C1 | worth protecting | skyddsvärt
+skyfall |  | B1 | cloudburst, downpour | 
+skymma |  | B1 | block (a view) | skymmer
+skyttegrav |  | B2 | trench | 
+skäggstubb |  | C1 | stubble | 
+skärsår |  | C1 | cut, gash | 
+skåla |  | C1 | raise a toast | skålade
+sladd |  | A1 | cable, cord | 
+slang |  | B1 | tube | slangar
+slappna av |  | B1 | relax | slappnade av
+slarvig |  | A2 | careless, sloppy | slarviga
+slem |  | C1 | mucus | 
+slev |  | A2 | ladle, spoon | 
+slitsam |  | C1 | wearing, strenuous | slitsamt
+slocknande |  | C1 | dying out, fading | 
+slutförd |  | B1 | completed | slutfört
+slutta |  | C1 | slope | sluttade
+släktforskning |  | B1 | genealogy, family history research | 
+släkthistoria |  | B1 | family story, family history | 
+släppa in |  | B2 | let in | insläppt
+släpvagn |  | A2 | trailer | 
+slå igen |  | A2 | slam shut | slagit igen
+slå ut |  | C1 | come into leaf, bloom | slagit ut
+slö |  | C1 | listless, drowsy | 
+smaka av |  | B1 | taste (to check seasoning) | 
+smedja |  | C1 | smithy, forge | 
+smeknamn |  | B2 | nickname | 
+smickrande |  | C1 | flattering | 
+smycke |  | B2 | piece of jewellery | 
+smärtlindring |  | C1 | pain relief | 
+smörgås |  | A1 | sandwich | smörgåsar
+snackis |  | B2 | talking point (slang) | 
+sned |  | A2 | crooked, lopsided | sneda, snett
+snickarglädje |  | C1 | decorative woodwork, gingerbread trim | 
+snipa |  | C1 | double-ended rowing boat | 
+snittbetyg |  | C1 | average grade | snittbetygen
+snyfta |  | A1 | sob | snyftar
+snålskjuts |  | B1 | freeloader | 
+snöskyffel |  | C1 | snow shovel | 
+snövall |  | C1 | snowbank | snövallarna
+socialsekreterare |  | C1 | social worker | socialsekreteraren
+socialstyrelsen |  | C1 | the National Board of Health and Welfare | 
+socionom |  | C1 | social worker (degree) | 
+socken |  | C1 | parish | socknen
+solist |  | B1 | soloist | 
+solo |  | A2 | solo | 
+solstol |  | C1 | deckchair | 
+soluppgång |  | A1 | sunrise | 
+sommarjobb |  | A1 | summer job | 
+sommarvärd |  | C1 | host of Sommar i P1 | 
+sommelier |  | B1 | sommelier, wine expert | 
+sopor |  | A2 | rubbish, garbage | 
+sorgegrupp |  | C1 | grief support group | 
+sorl |  | C1 | murmur | 
+sovsäck |  | A2 | sleeping bag | 
+sparkonto |  | B1 | savings account | 
+sparmål |  | B1 | savings goal | 
+sparsam |  | B1 | thrifty, careful with money | 
+spekulant |  | C1 | prospective buyer | spekulanter
+spelar ingen roll |  | B1 | doesn't matter | 
+spelman |  | C1 | folk fiddler | 
+spiskummin |  | B1 | cumin | 
+splittras |  | C1 | split up, break apart | 
+springare |  | C1 | knight (chess) | 
+springpojke |  | C1 | errand boy | 
+spydighet |  | C1 | sarcasm, snideness | 
+spänningsvariation |  | C1 | voltage fluctuation | spänningsvariationer
+spö |  | A1 | fishing rod | spön
+spökskrivare |  | C1 | ghostwriter | 
+stabiliseras |  | C1 | stabilise | stabiliserades
+stadgar |  | B2 | statutes, by-laws | stadgarna
+staffli |  | B1 | easel | 
+stagnation |  | C1 | stagnation | 
+stamgäst |  | B2 | regular (customer) | 
+stamkund |  | B1 | regular customer | stamkunders
+stamresenär |  | C1 | regular passenger | stamresenärer
+stamträd |  | C1 | family tree | 
+statement |  | B2 | statement (English loan) | 
+statsvetenskap |  | C1 | political science | 
+stavfel |  | C1 | spelling mistake | stavfelen
+stearinljus |  | C1 | candle | 
+stillasittande |  | C1 | sedentary | 
+stilleben |  | C1 | still life | 
+stillhet |  | B2 | stillness, calm | 
+stockros |  | C1 | hollyhock | stockrosor
+storlom |  | C1 | black-throated diver (loon) | 
+stormkök |  | C1 | camping stove | 
+storsäljare |  | C1 | bestseller | 
+straffpunkt |  | B1 | penalty spot | straffpunkten
+strandsatt |  | C1 | stranded | strandsatta
+strandäng |  | B2 | seaside meadow | 
+stressad |  | A1 | stressed | 
+strunta i |  | B1 | not care about, ignore | struntade
+strut |  | A1 | cone | strutar
+stråkorkester |  | B1 | string orchestra | 
+strålkastare |  | A2 | headlight | 
+strömlös |  | C1 | without power | strömlösa
+strömming |  | B1 | Baltic herring | 
+strömningstjänst |  | B1 | streaming service | strömningstjänster
+strömvirvel |  | C1 | eddy, whirlpool | 
+studenten |  | A2 | graduation celebration (upper secondary school) | 
+studentexamen |  | C1 | upper-secondary school graduation | 
+studenthem |  | A2 | student residence | 
+studentmottagning |  | C1 | graduation party | 
+studentrum |  | A1 | student room | 
+studie- och yrkesvägledare |  | B1 | careers adviser | 
+studiekamrat |  | C1 | study partner | 
+stuka |  | B1 | sprain | stukat
+stukning |  | A2 | sprain | 
+stuprörsorganisation |  | C1 | siloed organisation | 
+stygn |  | A2 | stitch | 
+styltig |  | C1 | stilted | 
+stämma av |  | C1 | reconcile, check | stämde av
+stång |  | A1 | pole | 
+substantiv |  | A1 | noun | 
+sudd |  | B1 | eraser, rubber | 
+surdegsbröd |  | B1 | sourdough bread | 
+surfplatta |  | A2 | tablet | 
+surra |  | C1 | hum, buzz | surrar
+surströmming |  | A2 | fermented herring | 
+svampbok |  | A2 | mushroom guide (book) | 
+svanskota |  | C1 | tailbone | svanskotan
+svarsfrekvens |  | C1 | response rate | svarsfrekvensen
+svartsjuka |  | B1 | jealousy | 
+svettas |  | B2 | sweat | 
+svikta |  | C1 | falter, fail | 
+svimma |  | B1 | faint | svimmat
+svordom |  | A2 | swear word | svordomar
+svullen |  | B2 | swollen | 
+symtom |  | B2 | symptom | 
+synkronisera |  | C1 | synchronise | synkroniserade
+synkronisering |  | C1 | synchronisation | 
+syremättnad |  | C1 | oxygen saturation | syremättnaden
+syrlig |  | A2 | sour, tart | syrliga, syrligt
+systembolaget |  | B1 | Systembolaget (state alcohol shop) | 
+säga upp sig |  | B1 | resign, quit | sagt upp mig
+säkerhetsavdelning |  | B2 | security department | 
+säkerhetskod |  | A2 | security code | 
+säkerhetskopia |  | A2 | backup | säkerhetskopior
+säl |  | A2 | seal | 
+särbo |  | C1 | partner living apart (LAT relationship) | särbos
+säsongsarbetare |  | C1 | seasonal worker | 
+sågspån |  | C1 | sawdust | 
+sågverk |  | B1 | sawmill | sågverket
+sållas bort |  | C1 | be filtered out | sållades
+sårad |  | B1 | hurt (feelings) | 
+sömmerska |  | A2 | seamstress | 
+sömnig |  | A1 | sleepy | 
+sömnproblem |  | B1 | sleep problem | 
+sömntablett |  | B1 | sleeping pill | sömntabletter
+söva |  | B1 | anaesthetise, put to sleep | sövd
+tack för maten |  | A1 | thank you for the meal | 
+tacka ja |  | C1 | accept (an offer) | 
+talspråk |  | C1 | spoken language | talspråket
+talsyntes |  | C1 | speech synthesis, text-to-speech | 
+tandborste |  | A1 | toothbrush | 
+tandfe |  | A2 | tooth fairy | tandfen
+tandhygienist |  | B2 | dental hygienist | 
+tandställning |  | B1 | braces | 
+tefat |  | B1 | saucer | 
+tekniskt fel |  | B2 | technical fault | 
+terapeut |  | B1 | therapist | 
+tidningsurklipp |  | C1 | newspaper cutting | 
+tidsfrist |  | C1 | deadline | tidsfrister
+tidsfråga |  | B2 | matter of time | 
+tidskapsel |  | C1 | time capsule | 
+tidsordning |  | C1 | chronological order, sequence | tidsordningen
+tidsskillnad |  | B1 | time difference | tidsskillnaden
+tillbakadragen |  | C1 | withdrawn, reserved | 
+tillgjord |  | C1 | affected, artificial | tillgjorda
+tillsagd |  | C1 | told off, told (to stop) | 
+tilläggsavgift |  | C1 | penalty fare, surcharge | 
+tillägnad |  | B2 | dedicated (to someone) | 
+tillägnan |  | C1 | dedication (in a book) | 
+tjatig |  | C1 | tedious | tjatigt
+tjejmiddag |  | A2 | girls' dinner | 
+tjugotvå |  | A2 | twenty-two | 
+tjänstepension |  | C1 | occupational pension | 
+tjänstledighet |  | C1 | leave of absence | 
+toastmaster |  | A2 | master of ceremonies | toastmastern
+toffel |  | B1 | slipper | tofflor
+tofs |  | B1 | ponytail | 
+tolkningsföreträde |  | C1 | the right to define the narrative | tolkningsföreträdet
+toppnyhet |  | C1 | top story | 
+totalförvärv |  | C1 | buyout (of all rights) | 
+trafikerad |  | C1 | busy (with traffic) | trafikerade
+traktamente |  | C1 | per diem, travel allowance | traktamenten
+trana |  | A2 | crane (bird) | 
+transportmedel |  | C1 | means of transport | 
+trapphus |  | A2 | stairwell | trapphuset
+trave |  | B1 | pile, stack | travar
+tredje hjul |  | C1 | third wheel | 
+trevande |  | C1 | tentative, hesitant | 
+trimma |  | C1 | trim (sails) | trimmade
+trubbel |  | B1 | trouble | 
+trubbig |  | C1 | blunt | trubbigt
+träffsäker |  | C1 | accurate, spot-on | 
+träningspass |  | A2 | workout | träningspasset
+träslev |  | A2 | wooden spoon | träslevar
+tumstock |  | C1 | folding ruler | 
+tumult |  | C1 | uproar | 
+tunika |  | B2 | tunic | 
+turas om |  | C1 | take turns | turas
+tusch |  | C1 | ink (marker) | 
+tv-spel |  | B1 | video game | 
+tvillingsyster |  | A2 | twin sister | 
+tvätta händerna |  | A2 | wash your hands | 
+tvättmaskin |  | A1 | washing machine | tvättmaskinen
+tvångssyndrom |  | B2 | obsessive-compulsive disorder (OCD) | 
+tvåstegsverifiering |  | B1 | two-step verification | 
+tystlåten |  | C1 | quiet, taciturn | 
+täckjacka |  | A2 | padded jacket | täckjackor
+tälja |  | A2 | whittle, carve | täljt
+tälta |  | A2 | camp, pitch a tent | tältade, tältat
+tämja |  | C1 | tame | tämjt
+tändstift |  | A2 | spark plug | tändstiftet
+tärna |  | A2 | (Lucia) attendant, maid | tärnor
+tätort |  | C1 | town, built-up area | 
+tävlingsinriktad |  | B1 | competitive | tävlingsinriktat
+tålig |  | C1 | durable, hard-wearing | tåliga
+tålmodig |  | B2 | patient | tålmodigt
+törstig |  | A1 | thirsty | 
+udde |  | C1 | headland, point | uddar
+undanträngd |  | C1 | pushed aside, displaced | undanträngda
+underdrift |  | C1 | understatement | 
+underförstådd |  | C1 | implied, implicit | underförstådda
+underläkare |  | C1 | junior doctor | 
+undertext |  | C1 | subtitle | undertexter
+underverk |  | C1 | miracle, wonders | 
+uppfart |  | A2 | driveway | 
+uppföljningsmöte |  | C1 | follow-up meeting | 
+uppförandekod |  | C1 | code of conduct | 
+uppgiven |  | B1 | resigned, defeated | uppgivet
+uppgivenhet |  | C1 | resignation | 
+upphittat |  | B1 | lost property | 
+upplåst |  | B1 | unlocked | 
+upplåta |  | C1 | grant use of, lend out | upplåtit
+uppmuntrande |  | B2 | encouraging | 
+uppmärksammad |  | C1 | high-profile, much-discussed | 
+uppoffrande |  | C1 | self-sacrificing | 
+uppsagd |  | B2 | laid off, dismissed | 
+uppspelt |  | C1 | excited, elated | 
+uppsyn |  | B2 | expression (on one's face), look | 
+urladdad |  | C1 | (battery) flat, drained | 
+urskog |  | C1 | primeval forest, old-growth forest | 
+utantill |  | B2 | by heart | 
+utbrändhet |  | C1 | burnout | 
+utedass |  | A1 | outdoor toilet | utedasset
+utexaminerad |  | C1 | qualified, graduated | 
+utfrusen |  | C1 | frozen out, ostracised | 
+utfryst |  | C1 | frozen out, ostracised | 
+utförlig |  | C1 | detailed, thorough | utförligt
+utge sig |  | C1 | pose as, pretend to be | utgett sig
+utlandsresa |  | B1 | trip abroad | 
+utläggning |  | C1 | long explanation, discourse | 
+utmattad |  | B1 | exhausted, burned out | utmattade
+utspridd |  | B2 | scattered, spread out | utspridda
+utstyrsel |  | B2 | outfit, get-up | 
+utvecklingssamtal |  | B1 | progress review meeting (parent-teacher-student) | utvecklingssamtalet
+vabba |  | B2 | stay home to care for a sick child | 
+vak |  | C1 | hole in the ice | vakar
+vaktmästare |  | C1 | caretaker, janitor | 
+valborg |  | A2 | Walpurgis Night (30 April) | 
+validera |  | B2 | validate (a qualification) | validerat
+valk |  | C1 | callus | valkar
+vallokal |  | A2 | polling station | vallokalen
+vandrarhem |  | C1 | hostel | 
+vante |  | A1 | mitten | vantar
+varannanveckasboende |  | C1 | alternate-week living arrangement (shared custody) | 
+varm choklad |  | A2 | hot chocolate | 
+varsam |  | B2 | gentle, careful | varsamt
+varsla |  | C1 | give notice of redundancies | varslar
+vattendunk |  | C1 | water container | vattendunkar
+vattenkokare |  | A1 | kettle | 
+vattenledning |  | B1 | water pipe | vattenledningen
+vattenpöl |  | A1 | puddle | vattenpölar
+vattenskada |  | B2 | water damage | 
+vattentät |  | A2 | waterproof | vattentäta
+vattna |  | B1 | water | vattnade
+vattning |  | A2 | watering | 
+vedbod |  | C1 | woodshed | vedboden
+vedeldad |  | B1 | wood-fired | 
+vedspis |  | A2 | wood-burning stove | vedspisar
+vegan |  | B1 | vegan | 
+vegetarian |  | B1 | vegetarian | 
+vektor |  | C1 | vector | 
+vemod |  | C1 | melancholy, wistfulness | 
+vemodig |  | B2 | wistful, melancholy | vemodigt
+ventil |  | B2 | valve | 
+veranda |  | A1 | porch, veranda | verandan
+verifikation |  | C1 | (accounting) voucher, record | verifikationer
+verktygslåda |  | A1 | toolbox | 
+veteranbil |  | A2 | vintage car | 
+veteranturnering |  | C1 | veterans' tournament | 
+vevradio |  | C1 | wind-up radio | 
+videosamtal |  | A1 | video call | 
+vidimera |  | C1 | certify (a copy) | vidimerat
+vigsel |  | B1 | wedding ceremony | vigseln
+vikariera |  | B1 | work as a substitute, cover | vikarierat
+villaförort |  | A2 | suburb with detached houses | 
+vilsen |  | B2 | lost, disoriented | 
+vindskydd |  | C1 | lean-to shelter | 
+vingla |  | A2 | wobble | vinglade
+vinranka |  | B1 | vine | vinrankorna
+vinterkräksjuka |  | A2 | winter vomiting bug (norovirus) | vinterkräksjukan
+vinylskiva |  | A2 | vinyl record | vinylskivor
+virke |  | B1 | timber | 
+virvel |  | C1 | (drum) roll | virvlar
+visitkort |  | A2 | business card | 
+visselblåsare |  | C1 | whistle-blower | 
+visselblåsarkanal |  | C1 | whistle-blowing channel | 
+visselpipa |  | A2 | whistle | 
+vithårig |  | B1 | white-haired | 
+volontär |  | A2 | volunteer | volontärer
+vräka |  | B1 | evict | vräkt
+väckarklocka |  | A1 | alarm clock | väckarklockan
+väderapp |  | A2 | weather app | väderappen
+väggmålning |  | B1 | mural | 
+vägren |  | B1 | hard shoulder | vägrenen
+vägval |  | C1 | crossroads, choice of direction | 
+väja |  | C1 | swerve | väjt
+välavvägd |  | C1 | well-balanced, carefully weighed | välavvägda
+välgörenhetsprojekt |  | C1 | charity project | 
+välmening |  | C1 | good intentions | 
+välunderbyggd |  | C1 | well-founded | 
+vända blad |  | B2 | turn the page | vände blad
+vänern |  | C1 | Lake Vänern (Sweden's largest lake) | 
+vänja sig |  | A1 | get used to | vänjer
+vänsterfot |  | A2 | left foot (två vänsterfötter = two left feet) | vänsterfötter
+vänsterhänt |  | A2 | left-handed | 
+väntelista |  | B2 | waiting list | 
+värst |  | A1 | worst | värsta
+vätskeersättning |  | A2 | oral rehydration solution | 
+vävstol |  | C1 | loom | vävstolar
+vårstädning |  | A2 | spring cleaning | 
+våtmark |  | B1 | wetland | 
+ynklig |  | B2 | pitiful, feeble | ynkligt
+yr |  | B1 | dizzy | 
+yrsel |  | C1 | dizziness | 
+ädel |  | B2 | noble | ädlaste
+äggula |  | B1 | egg yolk | äggulor
+äldreboende |  | A1 | care home (for the elderly) | äldreboendet
+äppelträd |  | A2 | apple tree | 
+ärg |  | C1 | verdigris, patina | 
+ärr |  | A2 | scar | ärret
+äventyrare |  | B2 | adventurers | 
+äventyrsbana |  | B1 | adventure course | 
+åker |  | B1 | field | 
+årsstämma |  | C1 | annual general meeting | årsstämman
+återberätta |  | C1 | retell, summarise | återberättade
+återvinningscentral |  | A2 | recycling centre | återvinningscentralen
+återvändsgata |  | C1 | cul-de-sac, dead end | 
+ödehus |  | C1 | abandoned house | 
+öknamn |  | B1 | nickname (mean) | 
+öland |  | A2 | Öland (island in the Baltic Sea) | 
+ömhet |  | B2 | tenderness | 
+örfil |  | C1 | slap in the face | 
+öronbedövande |  | C1 | deafening | 
+öronmärka |  | C1 | earmark | öronmärkas
+ösregn |  | B2 | downpour | 
+överansträngd |  | B2 | overstrained | 
+överbelastad |  | C1 | overloaded | överbelastat
+övergångsperiod |  | C1 | transition period | 
+överkörd |  | C1 | steamrollered, overruled | 
+övernattning |  | A2 | sleepover | 
+överraskad |  | A2 | surprised | 
+överraskningsfest |  | A2 | surprise party | 
+överväldigad |  | B2 | overwhelmed | 

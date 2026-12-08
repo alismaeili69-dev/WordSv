@@ -1,0 +1,35 @@
+# Words the lookup guessed wrongly from their endings, and the last few names.
+# lemma | part of speech | level | English | other forms
+@m Farid Elton Malte
+@x Sillas = Sillas (a dog's name)
+@x Helix = Helix (a roller coaster at Liseberg)
+@x Ohms = Ohm's (Ohm's law, physics)
+@x Berlings = (Gösta Berlings saga) a novel by Selma Lagerlöf
+@x Rhônedalen = the Rhône valley
+@x Herrgården = the manor house
+@x Släktgården = the family farm
+@x Sommarpratet = the Sommar radio talk
+@x Stormvarningen = the storm warning
+@x Bärplockarna = the berry pickers
+@x Simskola = swimming school
+@x Pigg = (Musse Pigg) Mickey Mouse | piggs
+@x Dramaten = the Royal Dramatic Theatre (Stockholm)
+långe | adj | B2 | tall (of a man: den långe)
+en norrbo | n | B2 | Norrlander (person from northern Sweden)
+pak choi | n | B1 | pak choi | pak
+en musiker | n | B1 | musician
+en statistiker | n | C1 | statistician
+en matematiker | n | B2 | mathematician
+en syren | n | B2 | lilac
+vars | pron | C1 | whose
+en dansare | n | B1 | dancer | dansarna
+en talare | n | B2 | speaker | talarna
+en tass | n | A2 | paw (ge tass = give a paw)
+mint | n | A2 | mint (flavour)
+lite grann | x | B1 | a little, a bit | grann
+korta | v | B2 | shorten | kortar, kortas
+en min | n | B2 | (facial) expression | miner
+inköpt | part | C1 | bought in, purchased
+en roman | n | A2 | novel | romanen
+a | x | A1 | (English) a; the letter a
+@x AB = AB (limited company, Ltd)
