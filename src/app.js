@@ -6,7 +6,8 @@ import { mergeStates } from './merge.js';
 import * as sync from './sync.js';
 import * as social from './social.js';
 import { BADGES, newlyEarned, badgeById, wordOfDay } from './badges.js';
-import { pageTransition, closeOverlay, fadeAway, SPEAKER_SVG } from './motion.js';
+import { pageTransition, closeOverlay, fadeAway, SPEAKER_SVG, morph, flyToTab, countUp } from './motion.js';
+import { levelPill, stageMeter, scene } from './art.js';
 import { exerciseFor, gapFor, checkAnswer } from './practice.js';
 import { initPages, renderPages, leavePages } from './pages.js';
 import { initMoments, renderMoments, openComposer, refresh as refreshMoments, resetMoments, socialCounts } from './moments-ui.js';
@@ -512,7 +513,7 @@ function cardHTML(w, { revealed, mode, card, reverse = false, exercise = null, g
   const leftLabel = mode === 'learn' ? 'Skip' : 'Again';
   const rightLabel = mode === 'learn' ? 'Add' : 'Knew it';
   const stageInfo = !card ? '' : isLearned(card) ? '<span class="pill learned">✓ Learned</span>'
-    : `<span class="pill">Step ${card.stage + 1}/${INTERVALS.length}</span>`;
+    : stageMeter(card.stage, INTERVALS.length);
   const tricky = card && !isLearned(card) && card.lapses >= 3;
   const examples = exampleItems(w);
   const ex = exercise || (reverse ? 'recall' : 'recognise');
@@ -541,7 +542,7 @@ function cardHTML(w, { revealed, mode, card, reverse = false, exercise = null, g
       <div class="hint hint-right">${rightLabel}</div>
       <div class="card-top">
         ${isOwn(w) ? '<span class="pill own">✍️ Your word</span>' : ''}
-        ${w.level ? `<span class="pill level">${esc(w.level)}</span>` : ''}
+        ${levelPill(w.level)}
         ${w.tag ? `<span class="pill tag tag-${esc(w.tag)}">${TAGS[w.tag] || esc(w.tag)}</span>` : w.pos ? `<span class="pill">${esc(w.pos)}</span>` : ''}
         ${stageInfo}
         ${tricky ? '<span class="pill tricky" title="You have forgotten this word a few times">Tricky word</span>' : ''}
@@ -578,9 +579,12 @@ function wireCard(container, { onLeft, onRight, revealOnTap, onReveal, answers =
   el.querySelector('.ctx-more')?.addEventListener('click', (e) => e.stopPropagation());
   const reveal = () => {
     if (!revealOnTap || el.classList.contains('revealed')) return;
-    el.classList.add('revealed');
-    const slot = el.querySelector('.ctx-slot');
-    if (slot && !slot.innerHTML.trim() && CTX) fillContext(slot);
+    // the card grows open and the word glides up to make room for the answer
+    morph(() => {
+      el.classList.add('revealed');
+      const slot = el.querySelector('.ctx-slot');
+      if (slot && !slot.innerHTML.trim() && CTX) fillContext(slot);
+    }, 'reveal');
     if (onReveal) onReveal();
   };
   // typed answers: check, give feedback straight away, then show the card and suggest a swipe
@@ -641,7 +645,7 @@ function renderReview() {
     const today = lastDays(state.log, 1)[0];
     view.innerHTML = `
       <section class="empty">
-        <div class="big">${total === 0 ? '👋' : '🎉'}</div>
+        ${scene(total === 0 ? 'welcome' : 'done')}
         <h2>${total === 0 ? 'Välkommen!' : remainingToday === 0 && due.length ? 'Daily limit reached' : 'Allt klart för idag!'}</h2>
         <p>${total === 0
           ? 'Start in the <b>Learn</b> tab: swipe right to add words to your vocabulary. They come back here tomorrow.'
@@ -670,8 +674,14 @@ function renderReview() {
   const answers = exercise === 'gap' ? [gap.answer] : [w.sv, ...String(w.forms || '').split(',').map((f) => f.trim())];
   const revealNow = session.revealId === id;
   session.revealId = null;
+  const left = Math.min(due.length, remainingToday);
+  const doneToday = lastDays(state.log, 1)[0].reviews || 0;
+  const pct = Math.round((100 * doneToday) / Math.max(1, doneToday + left));
+  const fromPct = session.meterPct ?? pct;
+  session.meterPct = pct;
   view.innerHTML = `
-    <div class="progress-line">${Math.min(due.length, remainingToday)} left today</div>
+    <div class="progress-line"><span>${left} left today</span>${doneToday ? `<span>${doneToday} done</span>` : ''}</div>
+    <div class="review-meter" role="progressbar" aria-label="Today's reviews" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100"><i style="--from:${fromPct}%;width:${pct}%"></i></div>
     <div class="stack">${cardHTML(w, { revealed: revealNow, mode: 'review', card, exercise, gap })}</div>
     <div class="actions">
       <button class="btn bad" data-act="left">✗ Again</button>
@@ -782,7 +792,7 @@ function renderLearn() {
   if (list.length === 0) {
     view.innerHTML = `
       <div class="chips">${levelChips}</div>
-      <section class="empty"><div class="big">📚</div><h2>No new words here</h2>
+      <section class="empty">${scene('books')}<h2>No new words here</h2>
       <p>You've added every word${lvl === 'all' ? ' in your levels' : lvl.startsWith('pack:') ? ' in this pack at your levels' : ' at ' + lvl}. Turn on more levels in Settings, or add words from your own life.</p>
       <button class="btn primary" id="addOwnEmpty">✍️ Add your own word</button></section>`;
     wireLevelChips();
@@ -811,6 +821,16 @@ function renderLearn() {
   view.querySelector('#addOwn').onclick = () => openWordEditor();
   const wb = view.querySelector('[data-wotd]');
   if (wb) wb.onclick = () => openWord(wb.dataset.wotd, { wotd: true });
+  // where the added word starts its flight: the word on the card, before the card flies off
+  // (measured from the layout, not the screen, so it ignores the card's swipe tilt)
+  const flyFrom = () => {
+    const wEl = view.querySelector('.card .word'), st = view.querySelector('.stack');
+    if (!wEl || !st) return null;
+    const r = st.getBoundingClientRect(), card = wEl.closest('.card');
+    let x = r.left, y = r.top;
+    for (let n = wEl; n && n !== st; n = n.offsetParent) { x += n.offsetLeft; y += n.offsetTop; if (n === card) break; }
+    return { x: x + Math.min(wEl.offsetWidth, 160) / 2, y: y + wEl.offsetHeight / 2 };
+  };
   const el = wireCard(view, {
     onRewrite: () => renderLearn(),
     onRight: () => {
@@ -818,6 +838,7 @@ function renderLearn() {
       addWord(w);
       persist();
       offerUndo(snap, `“${w.sv}” added — first review tomorrow`);
+      flyToTab(w.sv, flyFrom(), 'words');
       renderLearn();
     },
     onLeft: () => {
@@ -832,6 +853,7 @@ function renderLearn() {
     const snap = snapshot(w.id);
     addWord(w, true);
     persist();
+    flyToTab(w.sv, flyFrom(), 'words');
     el.style.transition = 'opacity .2s'; el.style.opacity = '0';
     offerUndo(snap, `“${w.sv}” saved to Learned words`);
     setTimeout(renderLearn, 180);
@@ -1039,7 +1061,7 @@ function renderWords() {
         <li data-id="${esc(w.id)}">
           <div class="wl-main"><b>${esc(w.sv)}</b><span class="muted">${esc(w.en)}</span></div>
           <div class="wl-meta">
-            <span class="pill level small-pill">${esc(w.level || '')}</span>
+            ${levelPill(w.level, 'small-pill')}
             ${has ? `<span class="small muted">${isLearned(state.progress[w.id]) ? '✓ learned' : '✓ in my words'}</span>` : `<button class="mini-add" data-add="${esc(w.id)}">+ Add</button>`}
           </div>
         </li>`;
@@ -1189,12 +1211,51 @@ function renderMe() {
       ${BADGES.map((b) => {
         const on = !!state.badges[b.id];
         return `<div class="badge-item ${on ? 'on' : ''}" title="${esc(b.desc)}${on ? ' · ' + state.badges[b.id] : ''}">
-          <span class="badge-icon">${on ? b.icon : '🔒'}</span><b>${esc(b.name)}</b><small>${esc(b.desc)}</small></div>`;
+          <span class="badge-icon">${b.icon}${on ? '' : '<i class="badge-lock" aria-label="Locked"></i>'}</span><b>${esc(b.name)}</b><small>${esc(b.desc)}</small></div>`;
       }).join('')}
     </div>
     <p class="small muted">${ctxB.bestStreak ? `Best streak: ${ctxB.bestStreak} days · ` : ''}${ctxB.reviews} reviews in total</p>`;
-  view.querySelector('.tiles').after(sec);
+  const act = view.querySelector('.activity-panel');
+  act.after(sec);
+  // as many weeks as fit with squares about 21px wide
+  const weeks = Math.max(14, Math.min(26, Math.floor((act.clientWidth - 36) / 21)));
+  if (weeks !== 18) act.innerHTML = activityMap(state.log, weeks);
   view.querySelector('#openSettings').onclick = () => go('settings');
+  countUp(view);
+}
+
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+// Activity over the last 18 weeks: one square per day (reviews + new words), darker = busier.
+function activityMap(log, weeks = 18) {
+  const today = todayStr();
+  const now = new Date();
+  const monday = new Date(now.getFullYear(), now.getMonth(), now.getDate() - ((now.getDay() + 6) % 7));
+  const start = new Date(monday.getFullYear(), monday.getMonth(), monday.getDate() - (weeks - 1) * 7);
+  const days = [];
+  for (let i = 0; i < weeks * 7; i++) {
+    const d = todayStr(new Date(start.getFullYear(), start.getMonth(), start.getDate() + i));
+    const e = log[d] || {};
+    days.push({ d, n: (e.reviews || 0) + (e.added || 0), future: d > today });
+  }
+  const vals = days.filter((x) => x.n > 0).map((x) => x.n).sort((a, b) => a - b);
+  const q = (f) => vals[Math.min(vals.length - 1, Math.floor(f * vals.length))] || 1;
+  const cut = [q(0.25), q(0.5), q(0.75)];
+  const lvl = (n) => (n <= 0 ? 0 : n <= cut[0] ? 1 : n <= cut[1] ? 2 : n <= cut[2] ? 3 : 4);
+  const active = days.filter((x) => x.n > 0).length;
+  const months = [];
+  for (let w = 0; w < weeks; w++) {
+    const d = new Date(start.getFullYear(), start.getMonth(), start.getDate() + w * 7);
+    if (w === 0 || d.getDate() <= 7) months.push(`<span style="grid-column:${w + 1}">${MONTHS[d.getMonth()]}</span>`);
+  }
+  return `
+    <figure class="chart activity">
+      <figcaption><b>Activity</b><span class="muted small">${active} active day${active === 1 ? '' : 's'} in ${weeks} weeks</span></figcaption>
+      <div class="act-months" style="--w:${weeks}" aria-hidden="true">${months.join('')}</div>
+      <div class="act-grid" style="--w:${weeks}" role="img" aria-label="${active} active days in the last ${weeks} weeks">
+        ${days.map((x, i) => `<i class="l${x.future ? 'f' : lvl(x.n)}${x.d === today ? ' today' : ''}" style="--k:${Math.floor(i / 7)}" title="${x.future ? '' : `${x.d}: ${x.n}`}"></i>`).join('')}
+      </div>
+      <div class="act-key muted small" aria-hidden="true">Less <i class="l0"></i><i class="l1"></i><i class="l2"></i><i class="l3"></i><i class="l4"></i> More</div>
+    </figure>`;
 }
 
 function renderStats() {
@@ -1225,11 +1286,13 @@ function renderStats() {
 
   view.innerHTML = `
     <div class="tiles">
-      <div class="tile"><span class="tile-label">Streak</span><b>${streak ? '🔥 ' : ''}${streak}</b><span class="tile-sub">day${streak === 1 ? '' : 's'} · best ${best}</span></div>
-      <div class="tile"><span class="tile-label">My words</span><b>${cards.length}</b><span class="tile-sub">${learned} learned, ${mastered} mastered</span></div>
-      <div class="tile"><span class="tile-label">Due today</span><b>${fc[0].count}</b><span class="tile-sub">${totalReviews} reviews total</span></div>
-      <div class="tile"><span class="tile-label">Remembered</span><b>${acc === null ? '–' : acc + '%'}</b><span class="tile-sub">last 14 days</span></div>
+      <div class="tile"><span class="tile-label">Streak</span><b data-count="${streak}">${streak ? '🔥 ' : ''}${streak}</b><span class="tile-sub">day${streak === 1 ? '' : 's'} · best ${best}</span></div>
+      <div class="tile"><span class="tile-label">My words</span><b data-count="${cards.length}">${cards.length}</b><span class="tile-sub">${learned} learned, ${mastered} mastered</span></div>
+      <div class="tile"><span class="tile-label">Due today</span><b data-count="${fc[0].count}">${fc[0].count}</b><span class="tile-sub">${totalReviews} reviews total</span></div>
+      <div class="tile"><span class="tile-label">Remembered</span><b data-count="${acc ?? ''}">${acc === null ? '–' : acc + '%'}</b><span class="tile-sub">last 14 days</span></div>
     </div>
+
+    <section class="panel activity-panel">${activityMap(state.log)}</section>
 
     <section class="panel">
       ${barChart(days14, {
@@ -1482,6 +1545,7 @@ function go(t) {
   const render = () => {
     if (tab === 'pages' && t !== 'pages') leavePages();
     tab = t;
+    document.body.dataset.tab = t === 'settings' ? 'me' : t;
     updateChrome();
     view.scrollTop = 0;
     ({ learn: renderLearn, review: renderReview, pages: () => renderPages(view), moments: () => renderMoments(view), words: renderWords, me: renderMe, settings: renderSettings })[t]();

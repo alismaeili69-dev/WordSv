@@ -3,6 +3,8 @@
 // pressed and held too: it's looked up in the app's dictionary.
 
 import { buildIndex, find, splitCompound, numberWord, withExtra, WORD_RE } from './lexicon.js';
+import { levelPill } from './art.js';
+import { flyToTab } from './motion.js';
 
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'];
 const ABOUT = {
@@ -196,19 +198,27 @@ function renderLibrary(view) {
     </div>`;
   view.querySelectorAll('[data-level]').forEach((b) => b.onclick = () => switchShelf(view, b.dataset.level));
   view.querySelectorAll('[data-topic]').forEach((b) => b.onclick = () => { topic = b.dataset.topic; renderLibrary(view); });
-  view.querySelectorAll('[data-open]').forEach((b) => b.onclick = () => openStory(view, +b.dataset.open));
+  view.querySelectorAll('[data-open]').forEach((b) => b.onclick = () => openStory(view, +b.dataset.open, b));
   // keep the chosen spine in view on narrow screens
   view.querySelector('.spine.on')?.scrollIntoView?.({ block: 'nearest', inline: 'nearest' });
 }
 
-function openStory(view, n) {
+function openStory(view, n, from) {
   current = n;
   progress().last[shelf()] = n;
   place.story = { level: shelf(), n, top: 0 };
   savePlace(true);
   ctx.persist();
-  ctx.transition(() => { renderStory(view, n); view.scrollTop = 0; }, 'fwd');
+  // the title travels from the list to the top of the page
+  name(from?.querySelector('.toc-main b, .continue-title'));
+  ctx.transition(() => { renderStory(view, n); view.scrollTop = 0; name(view.querySelector('.page-title')); }, 'fwd').then(unname);
 }
+
+// one element at a time carries the name "story-title" for the page transition
+let named = [];
+function name(el) { if (el) { el.style.viewTransitionName = 'story-title'; named.push(el); } }
+function unname() { named.forEach((el) => { el.style.viewTransitionName = ''; }); named = []; }
+const centre = (el) => { const r = el.getBoundingClientRect(); return { x: r.left + r.width / 2, y: r.top + r.height / 2 }; };
 
 // ---------- reader ----------
 const SIZES = [17, 19, 21, 23];
@@ -278,7 +288,16 @@ function renderStory(view, n) {
     place.story = null;
     savePlace(true);
     // back to the list where you left it
-    ctx.transition(() => { renderLibrary(view); view.scrollTop = place.lib?.[level] || 0; }, 'back');
+    const top = view.querySelector('.page-title');
+    const visible = top && top.getBoundingClientRect().bottom > view.getBoundingClientRect().top;
+    if (visible) name(top);
+    ctx.transition(() => {
+      renderLibrary(view); view.scrollTop = place.lib?.[level] || 0;
+      // back into the story's line in the list, if that line is on screen
+      const row = visible && view.querySelector(`.toc-item[data-open="${n}"] b`);
+      const vr = view.getBoundingClientRect(), rr = row && row.getBoundingClientRect();
+      if (rr && rr.top > vr.top && rr.bottom < vr.bottom) name(row); else unname();
+    }, 'back').then(unname);
   });
   view.querySelectorAll('[data-size]').forEach((b) => b.onclick = () => {
     p.size = Math.max(0, Math.min(SIZES.length - 1, size + +b.dataset.size));
@@ -415,7 +434,7 @@ function openPop(el, s) {
   const box = showPop(el, `
     <div class="wp-head">
       <b class="wp-lemma" lang="sv">${esc(g.l)}</b>
-      ${g.lv ? `<span class="pill level">${esc(g.lv)}</span>` : ''}
+      ${levelPill(g.lv)}
       <button class="speak mini" aria-label="Listen">${ctx.SPEAKER_SVG}</button>
     </div>
     ${g.f.toLowerCase() !== g.l.toLowerCase() ? `<p class="wp-form">In the text: <i lang="sv">${esc(el.textContent)}</i></p>` : ''}
@@ -425,6 +444,7 @@ function openPop(el, s) {
   const add = box.querySelector('.wp-add');
   if (add) add.onclick = () => {
     if (addGlossWord(s, g)) {
+      flyToTab(g.l, centre(add), 'words');
       add.outerHTML = '<p class="wp-has">✓ Added to your words</p>';
       const row = document.querySelector(`.word-list [data-add="${CSS.escape(g.f.toLowerCase())}"]`);
       if (row) row.outerHTML = '<span class="wl-has" aria-label="In your words">✓</span>';
@@ -516,7 +536,7 @@ function senseHTML(r, i, big) {
   const pos = r.pos ? `<span class="wp-pos">${esc(POS[r.pos] || r.pos)}</span>` : '';
   const head = `<div class="wp-head">
       <b class="wp-lemma" lang="sv">${esc(r.lemma)}</b>${pos}
-      ${r.level ? `<span class="pill level">${esc(r.level)}</span>` : ''}
+      ${levelPill(r.level)}
       <button class="speak mini" data-say="${esc(r.lemma)}" aria-label="Listen to ${esc(r.lemma)}">${ctx.SPEAKER_SVG}</button>
     </div>`;
   if (big) {
@@ -558,6 +578,7 @@ async function openLookup(el, s, view) {
     if (ctx.hasWord({ id: r.id, l: r.lemma })) return;
     const ok = ctx.addFromStory({ lemma: r.lemma, en: r.en, id: r.id, level: r.level, sentence: sentenceAround(el), story: s.title });
     if (!ok) return;
+    flyToTab(r.lemma, centre(b), 'words');
     ctx.toast(`“${r.lemma}” added to your words`);
     b.outerHTML = b.classList.contains('wp-add-mini') ? '<span class="wp-has">✓ Added</span>' : '<p class="wp-has">✓ Added to your words</p>';
     if (view.querySelector('.word-list')) refreshRows(view, s);
