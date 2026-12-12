@@ -406,7 +406,9 @@ function showPop(el, html, cls = '') {
   // the room on screen between the reader's top bar and the tab bar
   const vb = document.getElementById('view')?.getBoundingClientRect() || { top: 0, bottom: innerHeight };
   const barBottom = reader.querySelector('.reader-bar')?.getBoundingClientRect().bottom || vb.top;
-  const tabTop = document.querySelector('.tabbar')?.getBoundingClientRect().top || vb.bottom;
+  // the tab bar only limits the room when it runs along the bottom (not in the sidebar or the side rail)
+  const tb = document.querySelector('.tabbar')?.getBoundingClientRect();
+  const tabTop = tb && tb.width > innerWidth / 2 && tb.top > (vb.top + vb.bottom) / 2 ? tb.top : vb.bottom;
   const roomAbove = r.top - 12 - Math.max(vb.top, barBottom) - 8;
   const roomBelow = Math.min(vb.bottom, tabTop) - 8 - (r.bottom + 12);
   let ph = pop.offsetHeight;

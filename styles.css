@@ -9,6 +9,8 @@
 }
 
 :root {
+  /* space under the floating tab bar: low over the home indicator, like the system tab bar */
+  --tab-gap: max(10px, calc(env(safe-area-inset-bottom) - 12px));
   --blue: #006AA7;
   --blue-deep: #00507F;
   --blue-dark: #004f7c;
@@ -56,7 +58,9 @@
 
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
 [hidden] { display: none !important; }
-html, body { margin: 0; height: 100%; background: var(--bg); color: var(--text); }
+html, body { margin: 0; height: var(--app-h, 100%); background: var(--bg); color: var(--text); }
+/* set by the script in index.html when iOS sizes a home-screen app shorter than the screen */
+html.fit-screen { overflow: hidden; }
 body { display: flex; flex-direction: column; overscroll-behavior: none; -webkit-font-smoothing: antialiased; }
 button, input, select, textarea { font: inherit; color: inherit; }
 h1, h2, h3 { font-family: var(--display); letter-spacing: -.015em; }
@@ -68,6 +72,10 @@ h1, h2, h3 { font-family: var(--display); letter-spacing: -.015em; }
   padding: calc(env(safe-area-inset-top) + 10px) 16px 12px 18px;
   background: var(--header); color: #fff; position: relative; z-index: 2;
 }
+/* iOS paints a soft, hazy blur behind the status bar unless an opaque element is pinned to the top edge.
+   The strip and the sticky header both say "solid header colour here", so the status bar stays crisp. */
+.status-tint { position: fixed; top: 0; left: 0; right: 0; height: env(safe-area-inset-top); background: var(--header); z-index: 3; }
+.topbar { position: sticky; top: 0; }
 .brand { display: flex; align-items: center; gap: 9px; font-family: var(--display); font-weight: 750; font-size: 21px; letter-spacing: -.01em; }
 .logo { width: 28px; height: 28px; border-radius: 8px; box-shadow: 0 0 0 1.5px rgba(255,255,255,.35), 0 3px 8px rgba(0,0,0,.18); }
 .stats { display: flex; gap: 6px; align-items: center; font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums; }
@@ -96,7 +104,7 @@ html[data-dir="back"] main.page-in { animation-name: page-in-back; }
 /* ---------- floating tab bar with a gliding highlight ---------- */
 .tabbar {
   position: relative; display: grid; grid-template-columns: repeat(6, 1fr);
-  width: min(100% - 20px, 500px); margin: 0 auto max(env(safe-area-inset-bottom), 10px);
+  width: min(100% - 20px, 500px); margin: 0 auto var(--tab-gap);
   padding: 6px; border-radius: 26px; background: var(--surface); box-shadow: var(--shadow-lg);
   z-index: 5;
 }
@@ -342,7 +350,7 @@ html[data-dir="back"] main.page-in { animation-name: page-in-back; }
 
 .undo-bar {
   position: fixed; left: 50%; transform: translateX(-50%);
-  bottom: calc(max(env(safe-area-inset-bottom), 10px) + 78px); z-index: 20;
+  bottom: calc(var(--tab-gap) + 78px); z-index: 20;
   display: flex; align-items: center; gap: 12px; max-width: min(92vw, 480px);
   background: #0E2A3F; color: #fff; padding: 7px 7px 7px 16px; border-radius: 18px; box-shadow: var(--shadow-lg);
   font-size: 14px; animation: toast-in .45s var(--spring) both; transition: opacity .25s, transform .25s var(--ease-in);
@@ -830,6 +838,7 @@ body[data-tab="pages"] main {
 }
 @media (prefers-color-scheme: dark) { body[data-tab="pages"] main { background-image: none; } }
 body[data-tab="pages"] .tabbar { background: var(--paper-page); }
+body[data-tab="pages"] { background-color: var(--paper); } /* paper runs on round the tab bar to the bottom edge */
 .paper-wrap { position: relative; color: var(--ink); font-family: var(--serif); }
 .paper-loading { text-align: center; color: var(--ink-muted); font-style: italic; padding: 80px 0; }
 .paper-wrap .chip { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1px var(--paper-line); font-family: -apple-system, sans-serif; }
@@ -1138,6 +1147,7 @@ main { padding-left: max(16px, env(safe-area-inset-left)); padding-right: max(16
     background: linear-gradient(to right, var(--header) var(--side), var(--bg) var(--side));
   }
   .topbar { grid-column: 1; grid-row: 1; flex-direction: column; align-items: flex-start; gap: 18px; background: none; padding: calc(env(safe-area-inset-top) + 28px) 18px 18px 26px; }
+  .status-tint { display: none; }
   .brand { font-size: 24px; gap: 11px; }
   .logo { width: 32px; height: 32px; }
   .stats { flex-wrap: wrap; }
@@ -1186,6 +1196,7 @@ main { padding-left: max(16px, env(safe-area-inset-left)); padding-right: max(16
     background: linear-gradient(to right, var(--header) var(--rail), var(--bg) var(--rail));
   }
   .topbar { grid-column: 1; grid-row: 1; justify-content: center; background: none; padding: 10px 0 4px env(safe-area-inset-left); }
+  .status-tint { display: none; }
   .brand { font-size: 0; gap: 0; }
   .stats { display: none; }
   .tabbar {
