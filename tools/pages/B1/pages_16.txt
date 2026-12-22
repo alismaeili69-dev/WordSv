@@ -9,7 +9,7 @@ Men varje lördag klockan åtta på morgonen hände samma sak.
 
 Brrrrrrrr.
 
-Grannen Rolf **klippte** **gräset**.
+Grannen Rolf **klippte** gräset.
 
 Han hade en gammal **gräsklippare** som lät som ett flygplan. Han klippte i en timme. Fram och tillbaka, fram och tillbaka. Även när gräset inte behövde klippas. Även när det **regnade**.
 
@@ -17,7 +17,7 @@ Lisa låg i sängen med kudden över huvudet. Hon kunde inte sova. Hon blev arg.
 
 Efter tre månader bestämde hon sig. Hon skulle prata med honom.
 
-Hon hade aldrig pratat ordentligt med Rolf. Hon visste bara att han var pensionär, bodde ensam och var mycket noggrann med sin trädgård. Hans gräsmatta var perfekt. Grön och jämn som en golfbana.
+Hon hade aldrig pratat ordentligt med Rolf. Hon visste bara att han var pensionär, bodde ensam och var mycket noggrann med sin trädgård. Hans gräsmatta var perfekt. Grön och jämn som en **golfbana**.
 
 En lördag klockan halv nio gick hon ut i morgonrock. Rolf stängde av gräsklipparen när han såg henne.
 
@@ -35,7 +35,7 @@ Det blev tyst en stund.
 
 Rolf tittade på sin gräsmatta.
 
-– Min fru och jag klippte alltid gräset på lördagsmorgonen, sa han. Klockan åtta. Sedan drack vi kaffe på **trappan** och tittade på det. Hon dog för två år sedan. Jag har bara fortsatt.
+– Min fru och jag klippte alltid gräset på lördagsmorgonen, sa han. Klockan åtta. Sedan drack vi kaffe på trappan och tittade på det. Hon dog för två år sedan. Jag har bara fortsatt.
 
 Lisa kände hur **ilskan** försvann. Hon visste inte vad hon skulle säga.
 
@@ -57,10 +57,9 @@ Lisa misstänker att hemligheten är att han klipper den tre gånger i veckan.
 ---
 sjuksköterska = nurse
 klippte > klippa = cut
-gräset > gräs = grass
 gräsklippare = lawnmower
 regnade > regna = rain
-trappan > trappa = staircase, flight of stairs
+golfbana = golf course
 ilskan > ilska = anger
 
 # 82
@@ -68,13 +67,13 @@ title: Tolken
 topic: Jobb
 context: Interpreter Rania translates between Arabic and Swedish at hospitals, courts and job centres. One day she interprets for a family that reminds her of her own.
 ---
-Rania var tolk. Hon översatte mellan arabiska och svenska. Hon hade jobbat som tolk i tio år. Hon hade varit på sjukhus, i domstolar, på skolor och på Arbetsförmedlingen.
+Rania var tolk. Hon **översatte** mellan arabiska och svenska. Hon hade jobbat som tolk i tio år. Hon hade varit på sjukhus, i domstolar, på skolor och på Arbetsförmedlingen.
 
 Det var ett viktigt jobb. Utan tolk kunde många människor inte prata med läkare, lärare eller **myndigheter**. Rania var deras röst.
 
 Men det var också ett svårt jobb. Hon fick höra mycket. Sjukdomar, **skilsmässor**, sorg. Hon fick inte visa känslor. Hon skulle bara översätta. Exakt, neutralt, utan att lägga till eller ta bort något. Det var regeln.
 
-En dag i februari ringde en **barnläkare** på sjukhuset i Malmö. En familj från Syrien hade kommit in med sin dotter. Flickan var sex år och hade hög **feber**. Familjen pratade ingen svenska.
+En dag i februari ringde en **barnläkare** på sjukhuset i Malmö. En familj från Syrien hade kommit in med sin dotter. Flickan var sex år och hade hög feber. Familjen pratade ingen svenska.
 
 Rania kom till sjukhuset. Mamman satt på en stol och höll sin dotter i famnen. Pappan stod bredvid. Båda såg trötta och rädda ut. De hade kommit till Sverige för två månader sedan.
 
@@ -108,10 +107,10 @@ Rania jobbar fortfarande som tolk. Hon tycker fortfarande att det är det viktig
 
 – Jag är en bro, säger hon. Mellan två språk. Mellan två världar. Ibland går jag själv över den.
 ---
+översatte > översätta = translate
 myndigheter > myndighet = (government) authority
 skilsmässor > skilsmässa = divorce
 barnläkare = paediatrician
-feber = fever
 lättnad = relief
 samordnare = coordinator
 hanterar > hantera = handle, deal with
@@ -143,9 +142,9 @@ De andra fritidsledarna sa att han skulle ge upp.
 
 Men Ahmed tänkte på sig själv när han var fjorton. Hur han hade suttit i ett hörn på en fritidsgård i Angered. Ensam och arg. Hur en fritidsledare som hette Lasse hade vägrat ge upp med honom.
 
-En kväll såg Ahmed vad Daniel gjorde med sina händer. Han **ritade**. På ett gammalt kvitto ritade han ett ansikte. Det var otroligt bra. **Detaljerat** och levande.
+En kväll såg Ahmed vad Daniel gjorde med sina händer. Han ritade. På ett gammalt kvitto ritade han ett ansikte. Det var otroligt bra. **Detaljerat** och levande.
 
-Ahmed gick fram och satte sig bredvid honom. Han sa ingenting om teckningen. Han lade bara ett **skissblock** och en låda med pennor på bordet. Sedan gick han.
+Ahmed gick fram och satte sig bredvid honom. Han sa ingenting om **teckningen**. Han lade bara ett **skissblock** och en låda med pennor på bordet. Sedan gick han.
 
 Nästa kväll hade Daniel ritat fem sidor. Ansikten, hus, en hund.
 
@@ -184,8 +183,8 @@ Ahmed ser honom ibland och tänker på Lasse.
 fritidsledare = youth worker
 rappade > rappa = rap
 ifred = alone, in peace (vara ifred = be left alone)
-ritade > rita = draw, design
 detaljerat > detaljerad = detailed
+teckningen > teckning = drawing
 skissblock = sketchbook
 väggmålning = mural
 
@@ -194,7 +193,7 @@ title: Fyrvaktarens dotter
 topic: Natur
 context: Seventy-five-year-old Inga grew up on a lighthouse island off the west coast. She returns for the first time in sixty years.
 ---
-Inga var född på en ö långt ute i havet utanför Bohuslän. Det fanns inga träd där, bara klippor, **gräs** och en hög vit fyr. Hennes pappa var **fyrvaktare**. Han **tände** fyren varje kväll och släckte den varje morgon. Han såg till att fartygen inte körde på grund.
+Inga var född på en ö långt ute i havet utanför Bohuslän. Det fanns inga träd där, bara klippor, gräs och en hög vit fyr. Hennes pappa var **fyrvaktare**. Han **tände** fyren varje kväll och släckte den varje morgon. Han såg till att fartygen inte körde på grund.
 
 De bodde i ett litet hus bredvid fyren. Inga, hennes föräldrar och hennes två bröder. Det fanns ingen el och inget rinnande vatten. Mat kom med båt en gång i veckan. På vintern, när isen låg, kunde det gå en månad utan att någon kom.
 
@@ -202,7 +201,7 @@ Hon gick inte i skolan förrän hon var tio. Hennes mamma lärde henne att läsa
 
 När hon var femton blev fyren **automatiserad**. Det behövdes ingen fyrvaktare längre. Familjen flyttade in till Göteborg. Inga började på gymnasiet. Hon blev **sjuksköterska**, gifte sig och fick tre barn. Hon åkte aldrig tillbaka till ön.
 
-Nu var hon sjuttiofem. Hennes man hade dött. Hennes barnbarn Emil, som var tjugo, frågade henne en dag om hennes **barndom**.
+Nu var hon sjuttiofem. Hennes man hade dött. Hennes **barnbarn** Emil, som var tjugo, frågade henne en dag om hennes **barndom**.
 
 Hon berättade om ön. Om fyren. Om stormarna när vågorna slog över hela ön. Om stilla sommarnätter när havet var som en spegel.
 
@@ -234,11 +233,11 @@ Emil har skrivit ner alla hennes berättelser. Han vill göra en bok av dem.
 
 Den ska heta ”Fyrvaktarens dotter”.
 ---
-gräs = grass
 fyrvaktare = lighthouse keeper
 tände > tända = light, ignite
 automatiserad = automated
 sjuksköterska = nurse
+barnbarn = grandchild
 barndom = childhood
 havsbandet > havsband = outer archipelago
 
@@ -269,7 +268,7 @@ Bengt smakade. Han blev tyst. Han tog en tugga till.
 
 – Den här såsen, sa han. Hur gör de den?
 
-Han frågade servitören. Servitören pratade ingen svenska och lite engelska. Men han förstod. Han hämtade kocken. Kocken var en gammal man med vit mössa. Han förklarade med händerna. Smör, **äggulor**, vinäger, **dragon**.
+Han frågade servitören. Servitören pratade ingen svenska och lite engelska. Men han förstod. Han hämtade kocken. Kocken var en gammal man med vit mössa. Han förklarade med händerna. Smör, **äggulor**, **vinäger**, **dragon**.
 
 Bengt lyssnade som ett barn.
 
@@ -297,12 +296,12 @@ Barnen tittade på varandra. De visste inte vad som hade hänt med pappa.
 
 Nästa år åker Kerstin och Bengt till Italien. Det var Bengts idé.
 
-Han vill lära sig göra **pasta**.
+Han vill lära sig göra pasta.
 ---
 turister > turist = tourist
 bröllopsdag = wedding anniversary
 trångt > trång = narrow, tight
 béarnaise = béarnaise sauce
 äggulor > äggula = egg yolk
+vinäger = vinegar
 dragon = tarragon
-pasta = pasta

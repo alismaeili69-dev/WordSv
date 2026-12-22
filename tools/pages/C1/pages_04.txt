@@ -218,7 +218,7 @@ title: Den sista talaren
 topic: Kultur
 context: Linguist Maja travels to a village in northern Sweden to record one of the last fluent speakers of a local dialect. The old man is less interested in being recorded than in being listened to.
 ---
-Maja var doktorand i nordiska språk vid Umeå universitet och skrev en avhandling om dialekter i Norrbottens inland. Hon hade läst om **dialektdöd** i flera år. Hon visste att de gamla **bygdemålen** försvann i samma takt som de gamla talarna. Men det var först när hon fick höra talas om Henning som det blev verkligt.
+Maja var **doktorand** i nordiska språk vid Umeå universitet och skrev en avhandling om dialekter i Norrbottens inland. Hon hade läst om **dialektdöd** i flera år. Hon visste att de gamla **bygdemålen** försvann i samma takt som de gamla talarna. Men det var först när hon fick höra talas om Henning som det blev verkligt.
 
 Henning var nittiotvå år och bodde ensam i ett hus vid en älv, fyra mil från närmaste **tätort**. Enligt de lokala forskarna var han en av de sista som talade bygdens dialekt flytande, så som den hade talats före andra världskriget. Han hade ord som inte fanns i några ordböcker, och ett uttal som ingen yngre människa hade.
 
@@ -236,7 +236,7 @@ Henning tittade på listan. Sedan tittade han på henne.
 
 – Ord bevaras inte i en låda, sa Henning. Ord lever när någon säger dem till någon annan.
 
-Han ställde fram två koppar och började koka kaffe. Han hade ett gammalt kokkaffe som han lät stå och dra på **spisen**.
+Han ställde fram två koppar och började koka kaffe. Han hade ett gammalt kokkaffe som han lät stå och dra på spisen.
 
 – Sätt dig, sa han. Jag ska berätta om när älven frös 1947.
 
@@ -272,10 +272,10 @@ Hon har börjat lära sig dialekten med hjälp av inspelningarna. Hon säger att
 
 Maja tänker på det ibland. Henning sa att ord inte lever i en låda. Kanske hade han rätt. Men ibland kan en låda vara ett frö.
 ---
+doktorand = PhD student
 dialektdöd = dialect death
 bygdemålen > bygdemål = local dialect
 tätort = town, built-up area
-spisen > spis = stove, cooker
 betoning = stress, emphasis
 flottningen > flottning = timber floating
 ordförråd = vocabulary

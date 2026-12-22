@@ -149,7 +149,7 @@ title: Recensionen
 topic: Kultur
 context: Theatre critic Ulrika writes a harsh review of a play by a young debut playwright. A week later, the playwright asks to meet her.
 ---
-Ulrika hade varit teaterkritiker på en av Stockholms stora dagstidningar i tjugo år. Hon var respekterad och fruktad i ungefär lika delar. Hennes recensioner var välskrivna, kunniga och ofta **skoningslösa**. Hon tyckte att det var hennes plikt. En kritiker som bara skrev snällt, brukade hon säga, var inte en kritiker utan en reklamskribent.
+Ulrika hade varit **teaterkritiker** på en av Stockholms stora dagstidningar i tjugo år. Hon var respekterad och fruktad i ungefär lika delar. Hennes recensioner var välskrivna, kunniga och ofta **skoningslösa**. Hon tyckte att det var hennes plikt. En kritiker som bara skrev snällt, brukade hon säga, var inte en kritiker utan en **reklamskribent**.
 
 En fredag i mars gick hon på premiären av en ny pjäs på en liten scen på Söder. Den var skriven av en debutant, en ung kvinna som hette Linnea. Pjäsen handlade om en familj i en norrländsk bruksort som splittrades när fabriken lades ner.
 
@@ -165,7 +165,7 @@ En vecka senare fick Ulrika ett mejl. Det var från Linnea. Hon frågade om de k
 
 Ulrika tvekade. Hon hade fått sådana mejl förut. Det brukade sluta med en arg författare som ville förklara varför hon hade fel. Men något i tonen fick henne att svara ja.
 
-De träffades på ett **kafé** vid Mariatorget. Linnea var yngre än Ulrika hade trott, kanske tjugosex, med en nervös energi och ett anteckningsblock på bordet.
+De träffades på ett kafé vid Mariatorget. Linnea var yngre än Ulrika hade trott, kanske tjugosex, med en nervös energi och ett anteckningsblock på bordet.
 
 – Jag vill inte gräla, sa Linnea direkt. Jag vill förstå.
 
@@ -179,7 +179,7 @@ Hon började förklara. Hon pekade på en scen där fadern höll ett långt tal 
 
 Linnea antecknade.
 
-– Min pappa är en sådan man, sa hon efter en stund. Han jobbade på bruket i tjugofem år. När det lades ner sa han ingenting. Han satt bara i **garaget** och lagade saker som inte var trasiga. I ett år.
+– Min pappa är en sådan man, sa hon efter en stund. Han jobbade på bruket i tjugofem år. När det lades ner sa han ingenting. Han satt bara i garaget och lagade saker som inte var trasiga. I ett år.
 
 Ulrika var tyst.
 
@@ -201,12 +201,12 @@ Linnea har sedan dess skrivit fyra pjäser. Ulrika har recenserat alla. Hon har 
 
 – Det är det bästa **gensvar** jag har fått, säger Ulrika ibland. Att någon tar mina ord på så stort allvar att hon vill gräla om dem.
 ---
+teaterkritiker = theatre critic
 skoningslösa > skoningslös = merciless
+reklamskribent = copywriter
 styltig = stilted
 schabloner > schablon = stereotype, cliché
 uppoffrande = self-sacrificing
-kafé = café
-garaget > garage = garage
 skildra = depict, portray
 träffsäker = accurate, spot-on
 gensvar = response

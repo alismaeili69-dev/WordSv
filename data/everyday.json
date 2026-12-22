@@ -1,0 +1,3633 @@
+[
+{
+"id": "ev-hejsan",
+"sv": "hejsan",
+"en": "hi there",
+"pos": "interjection",
+"forms": "",
+"level": "A1",
+"note": "A cheerful hello, a bit softer than “hej”.",
+"examples": [
+{
+"sv": "Hejsan! Vad kul att se dig.",
+"en": "Hi there! Great to see you."
+},
+{
+"sv": "Hejsan, jag ringer angående annonsen.",
+"en": "Hello, I'm calling about the ad."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-godmorgon",
+"sv": "godmorgon",
+"en": "good morning",
+"pos": "interjection",
+"forms": "",
+"level": "A1",
+"note": "Also written “god morgon”.",
+"examples": [
+{
+"sv": "Godmorgon! Har du sovit gott?",
+"en": "Good morning! Did you sleep well?"
+},
+{
+"sv": "Godmorgon och välkomna till dagens möte.",
+"en": "Good morning and welcome to today's meeting."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-godkvall",
+"sv": "godkväll",
+"en": "good evening",
+"pos": "interjection",
+"forms": "",
+"level": "A1",
+"note": "Also written “god kväll”. Heard on TV and radio, in restaurants and shops.",
+"examples": [
+{
+"sv": "Godkväll, har ni bokat bord?",
+"en": "Good evening, have you booked a table?"
+},
+{
+"sv": "Godkväll och välkomna till nyheterna.",
+"en": "Good evening and welcome to the news."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-godnatt",
+"sv": "godnatt",
+"en": "good night",
+"pos": "interjection",
+"forms": "",
+"level": "A1",
+"note": "Said when someone goes to bed. Also written “god natt”.",
+"examples": [
+{
+"sv": "Godnatt, sov gott!",
+"en": "Good night, sleep well!"
+},
+{
+"sv": "Barnen sa godnatt och gick och lade sig.",
+"en": "The children said good night and went to bed."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-goddag",
+"sv": "goddag",
+"en": "hello, good day (formal)",
+"pos": "interjection",
+"forms": "",
+"level": "B1",
+"note": "Formal and a little old-fashioned. In everyday speech people say “hej”.",
+"examples": [
+{
+"sv": "Goddag, mitt namn är Eva Lind.",
+"en": "Good afternoon, my name is Eva Lind."
+},
+{
+"sv": "Han hälsade med ett stelt ”goddag”.",
+"en": "He greeted us with a stiff “good day”."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-adjo",
+"sv": "adjö",
+"en": "goodbye, farewell",
+"pos": "interjection",
+"forms": "",
+"level": "B1",
+"note": "Formal or final. Everyday: “hej då”.",
+"examples": [
+{
+"sv": "Adjö, och tack för allt!",
+"en": "Goodbye, and thanks for everything!"
+},
+{
+"sv": "Hon sa adjö till sina kollegor efter trettio år.",
+"en": "She said goodbye to her colleagues after thirty years."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-varsagod",
+"sv": "varsågod",
+"en": "here you are; please (go ahead); you're welcome",
+"pos": "interjection",
+"forms": "varsågoda",
+"level": "A1",
+"note": "Said when you hand something over or invite someone to start. To several people: “varsågoda”.",
+"examples": [
+{
+"sv": "Varsågod, här är ditt kaffe.",
+"en": "Here you are, here's your coffee."
+},
+{
+"sv": "Varsågoda och sätt er!",
+"en": "Please, everyone, take a seat!"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-forlat",
+"sv": "förlåt",
+"en": "sorry",
+"pos": "interjection",
+"forms": "",
+"level": "A1",
+"note": "The everyday apology. “Ursäkta” is for getting attention or for small things.",
+"examples": [
+{
+"sv": "Förlåt, jag menade det inte.",
+"en": "Sorry, I didn't mean it."
+},
+{
+"sv": "Förlåt att jag är sen!",
+"en": "Sorry I'm late!"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-snalla",
+"sv": "snälla",
+"en": "please",
+"pos": "adverb",
+"forms": "",
+"level": "A1",
+"note": "Used when asking for something: “Snälla, kan du …?” It comes from “snäll” (kind).",
+"examples": [
+{
+"sv": "Snälla, kan du stänga fönstret?",
+"en": "Could you please close the window?"
+},
+{
+"sv": "Snälla mamma, får jag stanna uppe lite till?",
+"en": "Please, Mum, can I stay up a bit longer?"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-vi-ses",
+"sv": "vi ses",
+"en": "see you",
+"pos": "expression",
+"forms": "",
+"level": "A1",
+"note": "“Vi ses imorgon!” = see you tomorrow. “Vi hörs” = speak soon (on the phone or online).",
+"examples": [
+{
+"sv": "Hej då, vi ses på måndag!",
+"en": "Bye, see you on Monday!"
+},
+{
+"sv": "Vi ses vid entrén klockan sju.",
+"en": "We'll meet at the entrance at seven."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-lycka-till",
+"sv": "lycka till",
+"en": "good luck",
+"pos": "expression",
+"forms": "",
+"level": "A1",
+"note": "“Lycka till med provet!” = good luck with the test!",
+"examples": [
+{
+"sv": "Lycka till på intervjun imorgon!",
+"en": "Good luck at the interview tomorrow!"
+},
+{
+"sv": "Vi önskar dig lycka till i ditt nya jobb.",
+"en": "We wish you good luck in your new job."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-ingen-aning",
+"sv": "ingen aning",
+"en": "no idea",
+"pos": "expression",
+"forms": "",
+"level": "A2",
+"note": "“Jag har ingen aning” = I have no idea. As a short answer: “Ingen aning!”",
+"examples": [
+{
+"sv": "– Var är nycklarna? – Ingen aning!",
+"en": "– Where are the keys? – No idea!"
+},
+{
+"sv": "Jag hade ingen aning om att du var sjuk.",
+"en": "I had no idea you were ill."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-det-gor-inget",
+"sv": "det gör inget",
+"en": "it doesn't matter, never mind",
+"pos": "expression",
+"forms": "",
+"level": "A2",
+"note": "The usual reply to “förlåt”. Also “det gör ingenting”.",
+"examples": [
+{
+"sv": "– Förlåt att jag glömde! – Det gör inget.",
+"en": "– Sorry I forgot! – Never mind."
+},
+{
+"sv": "Det gör inget om du kommer lite senare.",
+"en": "It doesn't matter if you come a bit later."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-det-kvittar",
+"sv": "det kvittar",
+"en": "it doesn't matter, I don't mind",
+"pos": "expression",
+"forms": "det kvittade",
+"level": "B1",
+"note": "You don't mind either way.",
+"examples": [
+{
+"sv": "– Kaffe eller te? – Det kvittar.",
+"en": "– Coffee or tea? – I don't mind."
+},
+{
+"sv": "Det kvittar vad andra tycker.",
+"en": "It doesn't matter what other people think."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-toppen",
+"sv": "toppen",
+"en": "great!, excellent",
+"pos": "adjective",
+"forms": "",
+"level": "A2",
+"note": "Spoken: “Toppen!” = great! It doesn't change: “en toppen film”.",
+"examples": [
+{
+"sv": "Toppen, då ses vi klockan åtta!",
+"en": "Great, see you at eight then!"
+},
+{
+"sv": "Vädret var toppen hela veckan.",
+"en": "The weather was great all week."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-va",
+"sv": "va",
+"en": "what?, eh?; isn't it?",
+"pos": "interjection",
+"forms": "",
+"level": "A1",
+"note": "“Va?” = what? (when you didn't hear). At the end of a sentence it asks for agreement: “Fint, va?” = nice, isn't it?",
+"examples": [
+{
+"sv": "Va? Jag hörde inte vad du sa.",
+"en": "What? I didn't hear what you said."
+},
+{
+"sv": "Det var en bra film, va?",
+"en": "That was a good film, wasn't it?"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-ah",
+"sv": "åh",
+"en": "oh",
+"pos": "interjection",
+"forms": "",
+"level": "A1",
+"note": "Shows surprise, joy or disappointment.",
+"examples": [
+{
+"sv": "Åh, vad fint det blev!",
+"en": "Oh, that looks lovely!"
+},
+{
+"sv": "Åh nej, jag har glömt plånboken!",
+"en": "Oh no, I've forgotten my wallet!"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-aj",
+"sv": "aj",
+"en": "ouch",
+"pos": "interjection",
+"forms": "",
+"level": "A1",
+"note": "Said when something hurts.",
+"examples": [
+{
+"sv": "Aj! Jag brände mig på spisen.",
+"en": "Ouch! I burnt myself on the stove."
+},
+{
+"sv": "Aj, det där gjorde ont.",
+"en": "Ouch, that hurt."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-tja",
+"sv": "tja",
+"en": "well…; hi (informal)",
+"pos": "interjection",
+"forms": "",
+"level": "A2",
+"note": "Two uses: a hesitant “well …” before an answer, and a casual hello (short for “tjena”).",
+"examples": [
+{
+"sv": "– Var det bra? – Tja, det var okej.",
+"en": "– Was it good? – Well, it was okay."
+},
+{
+"sv": "Tja! Läget?",
+"en": "Hi! How's it going?"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-nja",
+"sv": "nja",
+"en": "well, not really",
+"pos": "interjection",
+"forms": "",
+"level": "B1",
+"note": "A hesitant no, halfway between “ja” and “nej”.",
+"examples": [
+{
+"sv": "– Gillade du filmen? – Nja, inte riktigt.",
+"en": "– Did you like the film? – Well, not really."
+},
+{
+"sv": "Nja, jag vet inte om det är en bra idé.",
+"en": "Hmm, I'm not sure that's a good idea."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-josses",
+"sv": "jösses",
+"en": "goodness!, gosh!",
+"pos": "interjection",
+"forms": "",
+"level": "B1",
+"note": "A mild exclamation of surprise. Also “jisses”.",
+"examples": [
+{
+"sv": "Jösses, vad du har vuxit!",
+"en": "Goodness, how you've grown!"
+},
+{
+"sv": "Jösses, klockan är redan tolv!",
+"en": "Gosh, it's already twelve o'clock!"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-horru",
+"sv": "hörru",
+"en": "hey, listen (to one person)",
+"pos": "interjection",
+"forms": "hörni",
+"level": "B1",
+"note": "Spoken form of “hör du”, to get someone's attention. To several people: “hörni”.",
+"examples": [
+{
+"sv": "Hörru, kan du hjälpa mig en sekund?",
+"en": "Hey, can you help me for a second?"
+},
+{
+"sv": "Hörni, nu är maten klar!",
+"en": "Hey everyone, the food's ready!"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-finnas",
+"sv": "finnas",
+"en": "exist, be (det finns = there is, there are)",
+"pos": "verb",
+"forms": "finns, fanns, funnits",
+"level": "A1",
+"note": "“Det finns” = there is / there are. It's never “det är” in this meaning.",
+"examples": [
+{
+"sv": "Finns det mjölk i kylen?",
+"en": "Is there any milk in the fridge?"
+},
+{
+"sv": "Det fanns inga lediga platser kvar.",
+"en": "There were no seats left."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-annu",
+"sv": "ännu",
+"en": "yet, still; even (ännu bättre = even better)",
+"pos": "adverb",
+"forms": "",
+"level": "A2",
+"note": "“Inte ännu” = not yet. With comparatives: “ännu större” = even bigger. Everyday alternative: “än”.",
+"examples": [
+{
+"sv": "Jag har inte ätit ännu.",
+"en": "I haven't eaten yet."
+},
+{
+"sv": "Det blev ännu bättre än vi hade hoppats.",
+"en": "It turned out even better than we'd hoped."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-hellre",
+"sv": "hellre",
+"en": "rather",
+"pos": "adverb",
+"forms": "",
+"level": "A2",
+"note": "Comparative of “gärna”: gärna – hellre – helst.",
+"examples": [
+{
+"sv": "Jag går hellre än tar bussen.",
+"en": "I'd rather walk than take the bus."
+},
+{
+"sv": "Hellre lite för tidigt än för sent.",
+"en": "Better a bit too early than too late."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-helst",
+"sv": "helst",
+"en": "preferably, most of all",
+"pos": "adverb",
+"forms": "",
+"level": "A2",
+"note": "Superlative of “gärna”. “Helst inte” = preferably not.",
+"examples": [
+{
+"sv": "Vad vill du helst göra i helgen?",
+"en": "What would you most like to do at the weekend?"
+},
+{
+"sv": "Svaret ska helst vara kort.",
+"en": "The answer should preferably be short."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-antingen",
+"sv": "antingen",
+"en": "either (antingen … eller = either … or)",
+"pos": "conjunction",
+"forms": "",
+"level": "A2",
+"note": "Always with “eller”: “antingen ikväll eller imorgon”.",
+"examples": [
+{
+"sv": "Vi kan antingen äta hemma eller gå ut.",
+"en": "We can either eat at home or go out."
+},
+{
+"sv": "Ansökan kan skickas antingen per post eller via webben.",
+"en": "The application can be sent either by post or online."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-varken",
+"sv": "varken",
+"en": "neither (varken … eller = neither … nor)",
+"pos": "conjunction",
+"forms": "",
+"level": "B1",
+"note": "Always with “eller”: “varken du eller jag”.",
+"examples": [
+{
+"sv": "Jag har varken tid eller pengar just nu.",
+"en": "I have neither time nor money right now."
+},
+{
+"sv": "Förslaget fick stöd av varken regeringen eller oppositionen.",
+"en": "The proposal had the support of neither the government nor the opposition."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-bagge",
+"sv": "bägge",
+"en": "both",
+"pos": "pronoun",
+"forms": "",
+"level": "B1",
+"note": "Means the same as “båda”.",
+"examples": [
+{
+"sv": "Jag gillar bägge två.",
+"en": "I like both of them."
+},
+{
+"sv": "Bägge parterna har skrivit under avtalet.",
+"en": "Both parties have signed the agreement."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-ifred",
+"sv": "ifred",
+"en": "alone, in peace",
+"pos": "adverb",
+"forms": "",
+"level": "B1",
+"note": "“Låt mig vara ifred!” = leave me alone!",
+"examples": [
+{
+"sv": "Låt katten vara ifred.",
+"en": "Leave the cat alone."
+},
+{
+"sv": "Jag vill bara få läsa ifred en stund.",
+"en": "I just want to read in peace for a while."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-inatt",
+"sv": "inatt",
+"en": "tonight; last night",
+"pos": "adverb",
+"forms": "",
+"level": "A1",
+"note": "The night that is coming or the one that has just passed. Also written “i natt”.",
+"examples": [
+{
+"sv": "Jag sov jättedåligt inatt.",
+"en": "I slept really badly last night."
+},
+{
+"sv": "Det blir minusgrader inatt.",
+"en": "It's going to drop below zero tonight."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-imorse",
+"sv": "imorse",
+"en": "this morning (earlier today)",
+"pos": "adverb",
+"forms": "",
+"level": "A2",
+"note": "Only about the past. Also written “i morse”. Tomorrow morning is “imorgon bitti”.",
+"examples": [
+{
+"sv": "Jag missade bussen imorse.",
+"en": "I missed the bus this morning."
+},
+{
+"sv": "Han ringde imorse och sa att han var sjuk.",
+"en": "He called this morning and said he was ill."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-i-forrgar",
+"sv": "i förrgår",
+"en": "the day before yesterday",
+"pos": "adverb",
+"forms": "",
+"level": "A2",
+"note": "Yesterday is “igår”, the day before that “i förrgår”.",
+"examples": [
+{
+"sv": "Vi kom hem från resan i förrgår.",
+"en": "We got home from the trip the day before yesterday."
+},
+{
+"sv": "Paketet skickades i förrgår.",
+"en": "The parcel was sent the day before yesterday."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-i-overmorgon",
+"sv": "i övermorgon",
+"en": "the day after tomorrow",
+"pos": "adverb",
+"forms": "",
+"level": "A2",
+"note": "idag – imorgon – i övermorgon.",
+"examples": [
+{
+"sv": "Vi åker på semester i övermorgon.",
+"en": "We're going on holiday the day after tomorrow."
+},
+{
+"sv": "Mötet är flyttat till i övermorgon.",
+"en": "The meeting has been moved to the day after tomorrow."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-darborta",
+"sv": "därborta",
+"en": "over there",
+"pos": "adverb",
+"forms": "",
+"level": "A2",
+"note": "Also “därinne” (in there), “därute” (out there), “däruppe” (up there).",
+"examples": [
+{
+"sv": "Ser du huset därborta?",
+"en": "Do you see the house over there?"
+},
+{
+"sv": "Toaletterna finns därborta till vänster.",
+"en": "The toilets are over there on the left."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-darinne",
+"sv": "därinne",
+"en": "in there",
+"pos": "adverb",
+"forms": "",
+"level": "A2",
+"note": "“Härinne” = in here.",
+"examples": [
+{
+"sv": "Det är varmt därinne.",
+"en": "It's warm in there."
+},
+{
+"sv": "Är det någon därinne?",
+"en": "Is anyone in there?"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-darute",
+"sv": "därute",
+"en": "out there",
+"pos": "adverb",
+"forms": "",
+"level": "A2",
+"note": "“Härute” = out here.",
+"examples": [
+{
+"sv": "Det är kallt därute idag.",
+"en": "It's cold out there today."
+},
+{
+"sv": "Barnen leker därute på gården.",
+"en": "The children are playing out there in the yard."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-tvungen",
+"sv": "tvungen",
+"en": "forced, obliged (vara tvungen att = have to)",
+"pos": "adjective",
+"forms": "tvunget, tvungna",
+"level": "A2",
+"note": "“Jag är tvungen att gå” = I have to go. Plural: “vi är tvungna”.",
+"examples": [
+{
+"sv": "Jag är tvungen att jobba över ikväll.",
+"en": "I have to work late tonight."
+},
+{
+"sv": "Företaget var tvunget att säga upp personal.",
+"en": "The company was forced to lay off staff."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-fakta",
+"sv": "fakta",
+"en": "facts",
+"pos": "noun",
+"forms": "",
+"level": "B1",
+"note": "Plural of “faktum” (a fact). Works like a plural: “fakta visar att …”.",
+"examples": [
+{
+"sv": "Har du koll på fakta?",
+"en": "Do you know the facts?"
+},
+{
+"sv": "Artikeln innehåller flera felaktiga fakta.",
+"en": "The article contains several incorrect facts."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-funka",
+"sv": "funka",
+"en": "work (informal)",
+"pos": "verb",
+"forms": "funkar, funkade, funkat",
+"level": "A2",
+"note": "Spoken for “fungera”: “Funkar det?” = does it work? “Det funkar för mig” = that works for me.",
+"examples": [
+{
+"sv": "Wifit funkar inte igen.",
+"en": "The wifi isn't working again."
+},
+{
+"sv": "Funkar det om vi ses vid fem?",
+"en": "Does it work for you if we meet at five?"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-diska",
+"sv": "diska",
+"en": "do the dishes, wash up",
+"pos": "verb",
+"forms": "diskar, diskade, diskat",
+"level": "A1",
+"note": "“Disken” = the dirty dishes, or the dishwasher.",
+"examples": [
+{
+"sv": "Kan du diska efter middagen?",
+"en": "Can you do the dishes after dinner?"
+},
+{
+"sv": "Jag diskar och du torkar.",
+"en": "I'll wash and you dry."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-dammsuga",
+"sv": "dammsuga",
+"en": "vacuum, hoover",
+"pos": "verb",
+"forms": "dammsuger, dammsög, dammsugit",
+"level": "A2",
+"note": "Irregular like “suga”: dammsög, dammsugit. Also regular: dammsugade.",
+"examples": [
+{
+"sv": "Jag måste dammsuga innan gästerna kommer.",
+"en": "I have to vacuum before the guests arrive."
+},
+{
+"sv": "Hon dammsög hela lägenheten på en kvart.",
+"en": "She vacuumed the whole flat in a quarter of an hour."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-mysa",
+"sv": "mysa",
+"en": "cosy up, relax and enjoy",
+"pos": "verb",
+"forms": "myser, myste, myst",
+"level": "A2",
+"note": "A very Swedish word: relax somewhere warm and pleasant, often with someone. See “mysig”. Past tense in speech also “mös”.",
+"examples": [
+{
+"sv": "Ikväll ska vi bara mysa i soffan.",
+"en": "Tonight we're just going to cosy up on the sofa."
+},
+{
+"sv": "Katten låg och myste i solen.",
+"en": "The cat lay basking contentedly in the sun."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-vabba",
+"sv": "vabba",
+"en": "stay home to look after a sick child",
+"pos": "verb",
+"forms": "vabbar, vabbade, vabbat",
+"level": "B1",
+"note": "From VAB, “vård av barn”: parents get paid for it by Försäkringskassan. A key word in Swedish working life.",
+"examples": [
+{
+"sv": "Jag vabbar idag, Leo har feber.",
+"en": "I'm home with a sick child today, Leo has a fever."
+},
+{
+"sv": "Många föräldrar vabbar mer under vintern.",
+"en": "Many parents stay home with sick children more in winter."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-skammas",
+"sv": "skämmas",
+"en": "be ashamed, be embarrassed",
+"pos": "verb",
+"forms": "skäms, skämdes, skämts",
+"level": "A2",
+"note": "Always ends in -s: “jag skäms”. “Skäms!” = shame on you!",
+"examples": [
+{
+"sv": "Jag skäms över det jag sa.",
+"en": "I'm ashamed of what I said."
+},
+{
+"sv": "Du behöver inte skämmas för att fråga.",
+"en": "You don't need to be embarrassed to ask."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-kamma",
+"sv": "kamma",
+"en": "comb",
+"pos": "verb",
+"forms": "kammar, kammade, kammat",
+"level": "A2",
+"note": "“Kamma sig” = comb your hair. A comb is “en kam”.",
+"examples": [
+{
+"sv": "Har du kammat dig idag?",
+"en": "Have you combed your hair today?"
+},
+{
+"sv": "Hon kammade dotterns hår.",
+"en": "She combed her daughter's hair."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-sminka-sig",
+"sv": "sminka sig",
+"en": "put on make-up",
+"pos": "verb",
+"forms": "sminkar sig, sminkade sig, sminkat sig",
+"level": "B1",
+"note": "Make-up is “smink”.",
+"examples": [
+{
+"sv": "Hon sminkar sig alltid på bussen.",
+"en": "She always does her make-up on the bus."
+},
+{
+"sv": "Skådespelarna sminkades före föreställningen.",
+"en": "The actors were made up before the performance."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-kissa",
+"sv": "kissa",
+"en": "pee, wee",
+"pos": "verb",
+"forms": "kissar, kissade, kissat",
+"level": "A2",
+"note": "The ordinary, child-friendly word.",
+"examples": [
+{
+"sv": "Jag måste kissa, var är toaletten?",
+"en": "I need to pee, where's the toilet?"
+},
+{
+"sv": "Hunden kissade på mattan.",
+"en": "The dog peed on the rug."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-moster",
+"sv": "moster",
+"en": "aunt (mother's sister)",
+"pos": "noun",
+"forms": "en moster, mostern, mostrar",
+"level": "A1",
+"note": "Swedish names relatives by side: moster (mother's sister), faster (father's sister).",
+"examples": [
+{
+"sv": "Min moster bor i Malmö.",
+"en": "My aunt lives in Malmö."
+},
+{
+"sv": "Vi firade jul hos moster och morbror.",
+"en": "We spent Christmas with my aunt and uncle."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-svarmor",
+"sv": "svärmor",
+"en": "mother-in-law",
+"pos": "noun",
+"forms": "en svärmor, svärmodern, svärmödrar",
+"level": "A2",
+"note": "Also: svärfar (father-in-law), svärföräldrar (parents-in-law).",
+"examples": [
+{
+"sv": "Min svärmor kommer på middag.",
+"en": "My mother-in-law is coming for dinner."
+},
+{
+"sv": "Hon har ett bra förhållande till sina svärföräldrar.",
+"en": "She has a good relationship with her parents-in-law."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-sarbo",
+"sv": "särbo",
+"en": "partner who lives apart",
+"pos": "noun",
+"forms": "en särbo, särbon, särbos",
+"level": "B2",
+"note": "A couple in a steady relationship who each keep their own home. Compare “sambo”.",
+"examples": [
+{
+"sv": "De har varit särbos i tio år.",
+"en": "They've been together, living apart, for ten years."
+},
+{
+"sv": "Allt fler äldre väljer att leva som särbo.",
+"en": "More and more older people choose to live apart together."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-kassor",
+"sv": "kassör",
+"en": "cashier",
+"pos": "noun",
+"forms": "en kassör, kassören, kassörer",
+"level": "A2",
+"examples": [
+{
+"sv": "Kassören gav mig fel växel.",
+"en": "The cashier gave me the wrong change."
+},
+{
+"sv": "Hon jobbar som kassör i en mataffär.",
+"en": "She works as a cashier in a supermarket."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-lognare",
+"sv": "lögnare",
+"en": "liar",
+"pos": "noun",
+"forms": "en lögnare, lögnaren, lögnare",
+"level": "B1",
+"note": "“Ljuga” = to lie, “en lögn” = a lie.",
+"examples": [
+{
+"sv": "Han är en usel lögnare.",
+"en": "He's a terrible liar."
+},
+{
+"sv": "Hon kallade honom lögnare inför alla.",
+"en": "She called him a liar in front of everyone."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-fotgangare",
+"sv": "fotgängare",
+"en": "pedestrian",
+"pos": "noun",
+"forms": "en fotgängare, fotgängaren, fotgängare",
+"level": "B1",
+"examples": [
+{
+"sv": "Bilen stannade för en fotgängare.",
+"en": "The car stopped for a pedestrian."
+},
+{
+"sv": "Fotgängare har företräde vid övergångsställen.",
+"en": "Pedestrians have right of way at crossings."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-tvattstuga",
+"sv": "tvättstuga",
+"en": "laundry room (shared)",
+"pos": "noun",
+"forms": "en tvättstuga, tvättstugan, tvättstugor",
+"level": "A2",
+"note": "Most Swedish blocks of flats have a shared laundry room that you book a time for.",
+"examples": [
+{
+"sv": "Jag har tvättstugan klockan sju.",
+"en": "I've got the laundry room at seven."
+},
+{
+"sv": "Glöm inte att städa efter dig i tvättstugan.",
+"en": "Don't forget to clean up after yourself in the laundry room."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-fatolj",
+"sv": "fåtölj",
+"en": "armchair",
+"pos": "noun",
+"forms": "en fåtölj, fåtöljen, fåtöljer",
+"level": "A2",
+"examples": [
+{
+"sv": "Farfar satt i sin fåtölj och läste.",
+"en": "Grandad sat in his armchair reading."
+},
+{
+"sv": "Vi köpte en begagnad fåtölj på Blocket.",
+"en": "We bought a second-hand armchair on Blocket."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-lakan",
+"sv": "lakan",
+"en": "sheet",
+"pos": "noun",
+"forms": "ett lakan, lakanet, lakan",
+"level": "A2",
+"note": "Bedding: lakan (sheet), påslakan (duvet cover), örngott (pillowcase).",
+"examples": [
+{
+"sv": "Jag byter lakan varje söndag.",
+"en": "I change the sheets every Sunday."
+},
+{
+"sv": "Hotellet hade rena vita lakan.",
+"en": "The hotel had clean white sheets."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-frys",
+"sv": "frys",
+"en": "freezer",
+"pos": "noun",
+"forms": "en frys, frysen, frysar",
+"level": "A1",
+"note": "“Frysa” = freeze, and also feel cold.",
+"examples": [
+{
+"sv": "Lägg glassen i frysen.",
+"en": "Put the ice cream in the freezer."
+},
+{
+"sv": "Det finns köttbullar i frysen.",
+"en": "There are meatballs in the freezer."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-mikro",
+"sv": "mikro",
+"en": "microwave",
+"pos": "noun",
+"forms": "en mikro, mikron, mikros",
+"level": "A2",
+"note": "Short for “mikrovågsugn”. “Mikra” = to microwave.",
+"examples": [
+{
+"sv": "Värm maten i mikron i två minuter.",
+"en": "Heat the food in the microwave for two minutes."
+},
+{
+"sv": "Det finns en mikro i lunchrummet.",
+"en": "There's a microwave in the staff room."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-diskmaskin",
+"sv": "diskmaskin",
+"en": "dishwasher",
+"pos": "noun",
+"forms": "en diskmaskin, diskmaskinen, diskmaskiner",
+"level": "A1",
+"note": "“Plocka ur diskmaskinen” = empty the dishwasher.",
+"examples": [
+{
+"sv": "Kan du plocka ur diskmaskinen?",
+"en": "Can you empty the dishwasher?"
+},
+{
+"sv": "Lägenheten har diskmaskin och tvättmaskin.",
+"en": "The flat has a dishwasher and a washing machine."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-tvattmaskin",
+"sv": "tvättmaskin",
+"en": "washing machine",
+"pos": "noun",
+"forms": "en tvättmaskin, tvättmaskinen, tvättmaskiner",
+"level": "A1",
+"examples": [
+{
+"sv": "Tvättmaskinen är trasig igen.",
+"en": "The washing machine is broken again."
+},
+{
+"sv": "Tvätta tröjan i maskin på 40 grader.",
+"en": "Machine-wash the jumper at 40 degrees."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-dammsugare",
+"sv": "dammsugare",
+"en": "vacuum cleaner",
+"pos": "noun",
+"forms": "en dammsugare, dammsugaren, dammsugare",
+"level": "A2",
+"examples": [
+{
+"sv": "Var står dammsugaren?",
+"en": "Where's the vacuum cleaner?"
+},
+{
+"sv": "Vi köpte en robotdammsugare.",
+"en": "We bought a robot vacuum cleaner."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-kran",
+"sv": "kran",
+"en": "tap; crane",
+"pos": "noun",
+"forms": "en kran, kranen, kranar",
+"level": "A2",
+"note": "“Kranvatten” = tap water. In Sweden it's safe to drink.",
+"examples": [
+{
+"sv": "Det droppar från kranen.",
+"en": "The tap is dripping."
+},
+{
+"sv": "Kranvattnet i Sverige håller hög kvalitet.",
+"en": "Tap water in Sweden is of high quality."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-handfat",
+"sv": "handfat",
+"en": "washbasin",
+"pos": "noun",
+"forms": "ett handfat, handfatet, handfat",
+"level": "A2",
+"examples": [
+{
+"sv": "Tandborsten står vid handfatet.",
+"en": "The toothbrush is by the washbasin."
+},
+{
+"sv": "Handfatet är stopp.",
+"en": "The washbasin is blocked."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-badkar",
+"sv": "badkar",
+"en": "bathtub",
+"pos": "noun",
+"forms": "ett badkar, badkaret, badkar",
+"level": "A2",
+"examples": [
+{
+"sv": "Barnen badar i badkaret.",
+"en": "The kids are having a bath."
+},
+{
+"sv": "Lägenheten har dusch men inget badkar.",
+"en": "The flat has a shower but no bathtub."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-tval",
+"sv": "tvål",
+"en": "soap",
+"pos": "noun",
+"forms": "en tvål, tvålen, tvålar",
+"level": "A1",
+"examples": [
+{
+"sv": "Tvätta händerna med tvål och vatten.",
+"en": "Wash your hands with soap and water."
+},
+{
+"sv": "Tvålen är slut på toaletten.",
+"en": "There's no soap left in the toilet."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-tandborste",
+"sv": "tandborste",
+"en": "toothbrush",
+"pos": "noun",
+"forms": "en tandborste, tandborsten, tandborstar",
+"level": "A1",
+"note": "“Borsta tänderna” = brush your teeth.",
+"examples": [
+{
+"sv": "Glöm inte tandborsten!",
+"en": "Don't forget your toothbrush!"
+},
+{
+"sv": "Byt tandborste var tredje månad.",
+"en": "Change your toothbrush every three months."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-tandkram",
+"sv": "tandkräm",
+"en": "toothpaste",
+"pos": "noun",
+"forms": "en tandkräm, tandkrämen, tandkrämer",
+"level": "A1",
+"examples": [
+{
+"sv": "Tandkrämen är nästan slut.",
+"en": "The toothpaste has nearly run out."
+},
+{
+"sv": "Använd tandkräm med fluor.",
+"en": "Use toothpaste with fluoride."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-schampo",
+"sv": "schampo",
+"en": "shampoo",
+"pos": "noun",
+"forms": "ett schampo, schampot, schampon",
+"level": "A1",
+"examples": [
+{
+"sv": "Har du något schampo jag kan låna?",
+"en": "Have you got some shampoo I can borrow?"
+},
+{
+"sv": "Det här schampot är för torrt hår.",
+"en": "This shampoo is for dry hair."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-dorrklocka",
+"sv": "dörrklocka",
+"en": "doorbell",
+"pos": "noun",
+"forms": "en dörrklocka, dörrklockan, dörrklockor",
+"level": "A2",
+"note": "“Det ringer på dörren” = someone's at the door.",
+"examples": [
+{
+"sv": "Dörrklockan ringde mitt i middagen.",
+"en": "The doorbell rang in the middle of dinner."
+},
+{
+"sv": "Dörrklockan fungerar inte, knacka hårt.",
+"en": "The doorbell doesn't work, knock hard."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-sopor",
+"sv": "sopor",
+"en": "rubbish, garbage",
+"pos": "noun",
+"forms": "soporna",
+"level": "A2",
+"note": "Usually plural. “Gå ut med soporna” = take out the rubbish.",
+"examples": [
+{
+"sv": "Kan du gå ut med soporna?",
+"en": "Can you take the rubbish out?"
+},
+{
+"sv": "Soporna hämtas varannan vecka.",
+"en": "The rubbish is collected every other week."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-soptunna",
+"sv": "soptunna",
+"en": "bin, dustbin",
+"pos": "noun",
+"forms": "en soptunna, soptunnan, soptunnor",
+"level": "A2",
+"examples": [
+{
+"sv": "Släng det i soptunnan.",
+"en": "Throw it in the bin."
+},
+{
+"sv": "Soptunnan är full igen.",
+"en": "The bin is full again."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-pant",
+"sv": "pant",
+"en": "deposit (on bottles and cans)",
+"pos": "noun",
+"forms": "en pant, panten",
+"level": "A2",
+"note": "You pay a small deposit on cans and plastic bottles and get it back from a machine in the shop: “panta”.",
+"examples": [
+{
+"sv": "Jag pantade burkar för femtio kronor.",
+"en": "I returned cans for fifty kronor."
+},
+{
+"sv": "De flesta burkar och plastflaskor har pant.",
+"en": "Most cans and plastic bottles carry a deposit."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-hyreskontrakt",
+"sv": "hyreskontrakt",
+"en": "tenancy agreement, lease",
+"pos": "noun",
+"forms": "ett hyreskontrakt, hyreskontraktet, hyreskontrakt",
+"level": "B1",
+"note": "A first-hand lease (“förstahandskontrakt”) is hard to get in big cities, so many people rent second-hand.",
+"examples": [
+{
+"sv": "Vi skrev på hyreskontraktet igår.",
+"en": "We signed the lease yesterday."
+},
+{
+"sv": "Det är svårt att få ett hyreskontrakt i Stockholm.",
+"en": "It's hard to get a lease in Stockholm."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-i-andra-hand",
+"sv": "i andra hand",
+"en": "second-hand (hyra i andra hand = sublet)",
+"pos": "expression",
+"forms": "",
+"level": "B1",
+"note": "“Hyra i andra hand” = rent from the tenant, not from the landlord. The contract: “andrahandskontrakt”.",
+"examples": [
+{
+"sv": "Vi hyr lägenheten i andra hand.",
+"en": "We're subletting the flat."
+},
+{
+"sv": "Uthyrning i andra hand kräver hyresvärdens tillstånd.",
+"en": "Subletting requires the landlord's permission."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-mugg",
+"sv": "mugg",
+"en": "mug",
+"pos": "noun",
+"forms": "en mugg, muggen, muggar",
+"level": "A1",
+"examples": [
+{
+"sv": "Vill du ha en mugg te?",
+"en": "Would you like a mug of tea?"
+},
+{
+"sv": "Diska muggen efter dig.",
+"en": "Wash your mug when you're done."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-gaffel",
+"sv": "gaffel",
+"en": "fork",
+"pos": "noun",
+"forms": "en gaffel, gaffeln, gafflar",
+"level": "A1",
+"note": "“Kniv och gaffel” = knife and fork.",
+"examples": [
+{
+"sv": "Kan jag få en gaffel?",
+"en": "Could I have a fork?"
+},
+{
+"sv": "Lägg kniven till höger och gaffeln till vänster.",
+"en": "Put the knife on the right and the fork on the left."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-sked",
+"sv": "sked",
+"en": "spoon",
+"pos": "noun",
+"forms": "en sked, skeden, skedar",
+"level": "A1",
+"note": "“En tesked” = a teaspoon, “en matsked” = a tablespoon.",
+"examples": [
+{
+"sv": "Jag behöver en sked till soppan.",
+"en": "I need a spoon for the soup."
+},
+{
+"sv": "Tillsätt en matsked socker.",
+"en": "Add a tablespoon of sugar."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-kastrull",
+"sv": "kastrull",
+"en": "saucepan",
+"pos": "noun",
+"forms": "en kastrull, kastrullen, kastruller",
+"level": "A2",
+"examples": [
+{
+"sv": "Koka upp vattnet i en kastrull.",
+"en": "Bring the water to the boil in a saucepan."
+},
+{
+"sv": "Det har bränt fast i kastrullen.",
+"en": "Something has burnt onto the bottom of the saucepan."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-stekpanna",
+"sv": "stekpanna",
+"en": "frying pan",
+"pos": "noun",
+"forms": "en stekpanna, stekpannan, stekpannor",
+"level": "A2",
+"note": "“Steka” = fry.",
+"examples": [
+{
+"sv": "Smält smör i en stekpanna.",
+"en": "Melt butter in a frying pan."
+},
+{
+"sv": "Pannkakan fastnade i stekpannan.",
+"en": "The pancake stuck to the frying pan."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-skarbrada",
+"sv": "skärbräda",
+"en": "chopping board",
+"pos": "noun",
+"forms": "en skärbräda, skärbrädan, skärbrädor",
+"level": "A2",
+"examples": [
+{
+"sv": "Hacka löken på en skärbräda.",
+"en": "Chop the onion on a chopping board."
+},
+{
+"sv": "Använd olika skärbrädor för kött och grönsaker.",
+"en": "Use different chopping boards for meat and vegetables."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-matlada",
+"sv": "matlåda",
+"en": "lunch box, packed lunch",
+"pos": "noun",
+"forms": "en matlåda, matlådan, matlådor",
+"level": "A2",
+"note": "Many Swedes take leftovers to work in a lunch box and heat them in the microwave.",
+"examples": [
+{
+"sv": "Jag har med mig matlåda idag.",
+"en": "I've brought a packed lunch today."
+},
+{
+"sv": "Det blev kö till mikron med alla matlådor.",
+"en": "There was a queue for the microwave with everyone's lunch boxes."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-termos",
+"sv": "termos",
+"en": "thermos flask",
+"pos": "noun",
+"forms": "en termos, termosen, termosar",
+"level": "A2",
+"note": "Essential for coffee on an outdoor trip.",
+"examples": [
+{
+"sv": "Vi tog med kaffe i termos till skogen.",
+"en": "We took coffee in a thermos to the woods."
+},
+{
+"sv": "Fyll termosen med varmt vatten.",
+"en": "Fill the thermos with hot water."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-grill",
+"sv": "grill",
+"en": "barbecue, grill",
+"pos": "noun",
+"forms": "en grill, grillen, grillar",
+"level": "A2",
+"note": "“Grilla” = have a barbecue. “Engångsgrill” = disposable barbecue.",
+"examples": [
+{
+"sv": "Vi tänder grillen vid sex.",
+"en": "We'll light the barbecue at six."
+},
+{
+"sv": "Engångsgrillar är förbjudna i parken.",
+"en": "Disposable barbecues are banned in the park."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-picknick",
+"sv": "picknick",
+"en": "picnic",
+"pos": "noun",
+"forms": "en picknick, picknicken, picknickar",
+"level": "A2",
+"examples": [
+{
+"sv": "Vi har picknick i parken på söndag.",
+"en": "We're having a picnic in the park on Sunday."
+},
+{
+"sv": "Ta med en filt till picknicken.",
+"en": "Bring a blanket for the picnic."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-yoghurt",
+"sv": "yoghurt",
+"en": "yoghurt",
+"pos": "noun",
+"forms": "en yoghurt, yoghurten, yoghurtar",
+"level": "A1",
+"note": "Also very common: “fil” (soured milk).",
+"examples": [
+{
+"sv": "Jag äter yoghurt med müsli till frukost.",
+"en": "I have yoghurt with muesli for breakfast."
+},
+{
+"sv": "Yoghurten har gått ut.",
+"en": "The yoghurt is past its date."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-raka",
+"sv": "räka",
+"en": "prawn, shrimp",
+"pos": "noun",
+"forms": "en räka, räkan, räkor",
+"level": "A1",
+"note": "“Räksmörgås” = open prawn sandwich, a Swedish classic.",
+"examples": [
+{
+"sv": "Vi åt räkor på midsommar.",
+"en": "We ate prawns at Midsummer."
+},
+{
+"sv": "Räksmörgåsen kostar 145 kronor.",
+"en": "The prawn sandwich costs 145 kronor."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-nudlar",
+"sv": "nudlar",
+"en": "noodles",
+"pos": "noun",
+"forms": "en nudel, nudeln, nudlar",
+"level": "A2",
+"note": "Usually plural.",
+"examples": [
+{
+"sv": "Jag lagade nudlar med grönsaker.",
+"en": "I made noodles with vegetables."
+},
+{
+"sv": "Koka nudlarna i tre minuter.",
+"en": "Boil the noodles for three minutes."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-gurka",
+"sv": "gurka",
+"en": "cucumber",
+"pos": "noun",
+"forms": "en gurka, gurkan, gurkor",
+"level": "A1",
+"note": "“Inlagd gurka” = pickled cucumber.",
+"examples": [
+{
+"sv": "Skiva gurkan tunt.",
+"en": "Slice the cucumber thinly."
+},
+{
+"sv": "Vill du ha gurka på mackan?",
+"en": "Do you want cucumber on your sandwich?"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-vitlok",
+"sv": "vitlök",
+"en": "garlic",
+"pos": "noun",
+"forms": "en vitlök, vitlöken, vitlökar",
+"level": "A1",
+"note": "“En vitlöksklyfta” = a clove of garlic.",
+"examples": [
+{
+"sv": "Hacka två klyftor vitlök.",
+"en": "Chop two cloves of garlic."
+},
+{
+"sv": "Såsen smakar mycket vitlök.",
+"en": "The sauce tastes strongly of garlic."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-paprika",
+"sv": "paprika",
+"en": "pepper (vegetable); paprika",
+"pos": "noun",
+"forms": "en paprika, paprikan, paprikor",
+"level": "A1",
+"note": "A bell pepper is “en paprika”; the spice is also “paprika”.",
+"examples": [
+{
+"sv": "Skär paprikan i bitar.",
+"en": "Cut the pepper into pieces."
+},
+{
+"sv": "Krydda med salt och paprika.",
+"en": "Season with salt and paprika."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-apelsin",
+"sv": "apelsin",
+"en": "orange",
+"pos": "noun",
+"forms": "en apelsin, apelsinen, apelsiner",
+"level": "A1",
+"note": "The colour is “orange”.",
+"examples": [
+{
+"sv": "Jag skalar en apelsin.",
+"en": "I'm peeling an orange."
+},
+{
+"sv": "Ett glas apelsinjuice, tack.",
+"en": "A glass of orange juice, please."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-citron",
+"sv": "citron",
+"en": "lemon",
+"pos": "noun",
+"forms": "en citron, citronen, citroner",
+"level": "A1",
+"examples": [
+{
+"sv": "Pressa en halv citron över fisken.",
+"en": "Squeeze half a lemon over the fish."
+},
+{
+"sv": "Vill du ha citron i teet?",
+"en": "Would you like lemon in your tea?"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-jordgubbe",
+"sv": "jordgubbe",
+"en": "strawberry",
+"pos": "noun",
+"forms": "en jordgubbe, jordgubben, jordgubbar",
+"level": "A1",
+"note": "Swedish strawberries are a must at Midsummer.",
+"examples": [
+{
+"sv": "Vi köpte svenska jordgubbar på torget.",
+"en": "We bought Swedish strawberries at the market."
+},
+{
+"sv": "Jordgubbstårta är en midsommarklassiker.",
+"en": "Strawberry cake is a Midsummer classic."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-blabar",
+"sv": "blåbär",
+"en": "blueberry, bilberry",
+"pos": "noun",
+"forms": "ett blåbär, blåbäret, blåbär",
+"level": "A1",
+"note": "Wild bilberries grow in almost every Swedish forest.",
+"examples": [
+{
+"sv": "Vi plockade blåbär i skogen.",
+"en": "We picked blueberries in the forest."
+},
+{
+"sv": "Blåbärssoppa är gott efter skidåkning.",
+"en": "Blueberry soup is nice after skiing."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-lingon",
+"sv": "lingon",
+"en": "lingonberry",
+"pos": "noun",
+"forms": "ett lingon, lingonet, lingon",
+"level": "A2",
+"note": "Served as jam with meatballs: “lingonsylt”.",
+"examples": [
+{
+"sv": "Vi åt köttbullar med potatismos och lingon.",
+"en": "We had meatballs with mashed potatoes and lingonberries."
+},
+{
+"sv": "Lingon växer i barrskog.",
+"en": "Lingonberries grow in coniferous forest."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-hallon",
+"sv": "hallon",
+"en": "raspberry",
+"pos": "noun",
+"forms": "ett hallon, hallonet, hallon",
+"level": "A1",
+"examples": [
+{
+"sv": "Vi har hallon i trädgården.",
+"en": "We have raspberries in the garden."
+},
+{
+"sv": "Toppa kakan med färska hallon.",
+"en": "Top the cake with fresh raspberries."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-druva",
+"sv": "druva",
+"en": "grape",
+"pos": "noun",
+"forms": "en druva, druvan, druvor",
+"level": "A1",
+"examples": [
+{
+"sv": "Barnen åt en hel klase druvor.",
+"en": "The children ate a whole bunch of grapes."
+},
+{
+"sv": "Vinet görs på röda druvor.",
+"en": "The wine is made from red grapes."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-juice",
+"sv": "juice",
+"en": "juice",
+"pos": "noun",
+"forms": "en juice, juicen, juicer",
+"level": "A1",
+"examples": [
+{
+"sv": "Ett glas juice, tack.",
+"en": "A glass of juice, please."
+},
+{
+"sv": "Juicen är pressad av färska apelsiner.",
+"en": "The juice is pressed from fresh oranges."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-saft",
+"sv": "saft",
+"en": "cordial, squash",
+"pos": "noun",
+"forms": "en saft, saften, safter",
+"level": "A2",
+"note": "Swedish “saft” is usually a sweet fruit concentrate you mix with water. In cooking, juice from fruit is also “saft”.",
+"examples": [
+{
+"sv": "Barnen dricker saft till maten.",
+"en": "The kids drink squash with their meal."
+},
+{
+"sv": "Vi gjorde fläderblomssaft i juni.",
+"en": "We made elderflower cordial in June."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-flingor",
+"sv": "flingor",
+"en": "cereal, flakes",
+"pos": "noun",
+"forms": "flingorna",
+"level": "A2",
+"note": "Breakfast cereal. Also “snöflingor” = snowflakes.",
+"examples": [
+{
+"sv": "Jag äter flingor med mjölk.",
+"en": "I eat cereal with milk."
+},
+{
+"sv": "Det föll stora snöflingor.",
+"en": "Big snowflakes were falling."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-kanelbulle",
+"sv": "kanelbulle",
+"en": "cinnamon bun",
+"pos": "noun",
+"forms": "en kanelbulle, kanelbullen, kanelbullar",
+"level": "A1",
+"note": "It has its own day in Sweden: 4 October.",
+"examples": [
+{
+"sv": "En kaffe och en kanelbulle, tack.",
+"en": "A coffee and a cinnamon bun, please."
+},
+{
+"sv": "Vi bakade kanelbullar i helgen.",
+"en": "We baked cinnamon buns at the weekend."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-smorgas",
+"sv": "smörgås",
+"en": "sandwich (open)",
+"pos": "noun",
+"forms": "en smörgås, smörgåsen, smörgåsar",
+"level": "A1",
+"note": "Usually one slice of bread with something on top. Informal: “macka”.",
+"examples": [
+{
+"sv": "Jag tar en smörgås med ost.",
+"en": "I'll have a cheese sandwich."
+},
+{
+"sv": "Smörgåstårta serveras ofta på fester.",
+"en": "Sandwich cake is often served at parties."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-macka",
+"sv": "macka",
+"en": "sandwich (informal)",
+"pos": "noun",
+"forms": "en macka, mackan, mackor",
+"level": "A2",
+"note": "Spoken for “smörgås”. Also informal for a petrol station.",
+"examples": [
+{
+"sv": "Jag gör en macka innan jobbet.",
+"en": "I'll make a sandwich before work."
+},
+{
+"sv": "Vi stannade på en macka och tankade.",
+"en": "We stopped at a petrol station and filled up."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-hamburgare",
+"sv": "hamburgare",
+"en": "hamburger",
+"pos": "noun",
+"forms": "en hamburgare, hamburgaren, hamburgare",
+"level": "A1",
+"examples": [
+{
+"sv": "Jag tar en hamburgare med pommes.",
+"en": "I'll have a burger and chips."
+},
+{
+"sv": "Vi grillade hamburgare på balkongen.",
+"en": "We grilled burgers on the balcony."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-efterratt",
+"sv": "efterrätt",
+"en": "dessert",
+"pos": "noun",
+"forms": "en efterrätt, efterrätten, efterrätter",
+"level": "A1",
+"note": "Also “dessert”.",
+"examples": [
+{
+"sv": "Vad blir det till efterrätt?",
+"en": "What's for dessert?"
+},
+{
+"sv": "Till efterrätt serverades glass och bär.",
+"en": "Ice cream and berries were served for dessert."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-torsk",
+"sv": "torsk",
+"en": "cod",
+"pos": "noun",
+"forms": "en torsk, torsken, torskar",
+"level": "A2",
+"examples": [
+{
+"sv": "Vi åt ugnsbakad torsk till middag.",
+"en": "We had baked cod for dinner."
+},
+{
+"sv": "Torsken i Östersjön har minskat kraftigt.",
+"en": "Cod in the Baltic has declined sharply."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-sill",
+"sv": "sill",
+"en": "herring",
+"pos": "noun",
+"forms": "en sill, sillen, sillar",
+"level": "A2",
+"note": "Pickled herring is eaten at Midsummer, Easter and Christmas.",
+"examples": [
+{
+"sv": "Ingen midsommar utan sill och potatis!",
+"en": "No Midsummer without herring and potatoes!"
+},
+{
+"sv": "Inlagd sill finns i många olika smaker.",
+"en": "Pickled herring comes in many different flavours."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-krafta",
+"sv": "kräfta",
+"en": "crayfish",
+"pos": "noun",
+"forms": "en kräfta, kräftan, kräftor",
+"level": "A2",
+"note": "In August Swedes hold crayfish parties: “kräftskiva”.",
+"examples": [
+{
+"sv": "Vi har kräftskiva på lördag.",
+"en": "We're having a crayfish party on Saturday."
+},
+{
+"sv": "Kräftorna kokas med dill.",
+"en": "The crayfish are boiled with dill."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-t-troja",
+"sv": "t-tröja",
+"en": "T-shirt",
+"pos": "noun",
+"forms": "en t-tröja, t-tröjan, t-tröjor",
+"level": "A1",
+"note": "Also “t-shirt”.",
+"examples": [
+{
+"sv": "Det är så varmt att jag går i t-tröja.",
+"en": "It's so warm I'm in a T-shirt."
+},
+{
+"sv": "Alla volontärer fick en gul t-tröja.",
+"en": "All the volunteers got a yellow T-shirt."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-vante",
+"sv": "vante",
+"en": "mitten; glove",
+"pos": "noun",
+"forms": "en vante, vanten, vantar",
+"level": "A1",
+"note": "Usually a mitten; gloves with fingers are “handskar”.",
+"examples": [
+{
+"sv": "Jag har tappat en vante.",
+"en": "I've lost a mitten."
+},
+{
+"sv": "Ta på dig vantarna, det är kallt!",
+"en": "Put your mittens on, it's cold!"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-halsduk",
+"sv": "halsduk",
+"en": "scarf",
+"pos": "noun",
+"forms": "en halsduk, halsduken, halsdukar",
+"level": "A1",
+"examples": [
+{
+"sv": "Glöm inte halsduken!",
+"en": "Don't forget your scarf!"
+},
+{
+"sv": "Hon stickade en halsduk till honom.",
+"en": "She knitted him a scarf."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-keps",
+"sv": "keps",
+"en": "cap",
+"pos": "noun",
+"forms": "en keps, kepsen, kepsar",
+"level": "A1",
+"note": "A peaked cap. A woolly hat is “en mössa”.",
+"examples": [
+{
+"sv": "Han har alltid keps på sig.",
+"en": "He always wears a cap."
+},
+{
+"sv": "Ta av dig kepsen inomhus.",
+"en": "Take your cap off indoors."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-pyjamas",
+"sv": "pyjamas",
+"en": "pyjamas",
+"pos": "noun",
+"forms": "en pyjamas, pyjamasen, pyjamasar",
+"level": "A2",
+"note": "Singular in Swedish: “en pyjamas”.",
+"examples": [
+{
+"sv": "Barnen har redan pyjamas på sig.",
+"en": "The children already have their pyjamas on."
+},
+{
+"sv": "Han öppnade dörren i pyjamas.",
+"en": "He opened the door in his pyjamas."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-paraply",
+"sv": "paraply",
+"en": "umbrella",
+"pos": "noun",
+"forms": "ett paraply, paraplyet, paraplyer",
+"level": "A1",
+"examples": [
+{
+"sv": "Ta med paraply, det ska regna.",
+"en": "Take an umbrella, it's going to rain."
+},
+{
+"sv": "Jag glömde mitt paraply på bussen.",
+"en": "I left my umbrella on the bus."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-toffel",
+"sv": "toffel",
+"en": "slipper",
+"pos": "noun",
+"forms": "en toffel, toffeln, tofflor",
+"level": "A2",
+"note": "Swedes take their shoes off indoors, and many wear slippers.",
+"examples": [
+{
+"sv": "Var är mina tofflor?",
+"en": "Where are my slippers?"
+},
+{
+"sv": "Ta med tofflor till förskolan.",
+"en": "Bring slippers to preschool."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-baddrakt",
+"sv": "baddräkt",
+"en": "swimsuit",
+"pos": "noun",
+"forms": "en baddräkt, baddräkten, baddräkter",
+"level": "A2",
+"note": "Men's swimming trunks are “badbyxor”.",
+"examples": [
+{
+"sv": "Packa baddräkt och handduk.",
+"en": "Pack a swimsuit and a towel."
+},
+{
+"sv": "Hon köpte en ny baddräkt inför semestern.",
+"en": "She bought a new swimsuit for the holiday."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-solglasogon",
+"sv": "solglasögon",
+"en": "sunglasses",
+"pos": "noun",
+"forms": "solglasögonen",
+"level": "A1",
+"note": "Plural, like “glasögon”.",
+"examples": [
+{
+"sv": "Har du sett mina solglasögon?",
+"en": "Have you seen my sunglasses?"
+},
+{
+"sv": "Glöm inte solglasögon på fjället.",
+"en": "Don't forget sunglasses in the mountains."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-solkram",
+"sv": "solkräm",
+"en": "sun cream, sunscreen",
+"pos": "noun",
+"forms": "en solkräm, solkrämen, solkrämer",
+"level": "A2",
+"examples": [
+{
+"sv": "Smörj in barnen med solkräm.",
+"en": "Put sun cream on the children."
+},
+{
+"sv": "Använd solkräm med hög skyddsfaktor.",
+"en": "Use sunscreen with a high protection factor."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-armbage",
+"sv": "armbåge",
+"en": "elbow",
+"pos": "noun",
+"forms": "en armbåge, armbågen, armbågar",
+"level": "A2",
+"examples": [
+{
+"sv": "Jag slog i armbågen.",
+"en": "I banged my elbow."
+},
+{
+"sv": "Han bröt armbågen när han ramlade.",
+"en": "He broke his elbow when he fell."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-handled",
+"sv": "handled",
+"en": "wrist",
+"pos": "noun",
+"forms": "en handled, handleden, handleder",
+"level": "A2",
+"examples": [
+{
+"sv": "Hon stukade handleden.",
+"en": "She sprained her wrist."
+},
+{
+"sv": "Klockan sitter på vänster handled.",
+"en": "The watch is on the left wrist."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-fotled",
+"sv": "fotled",
+"en": "ankle",
+"pos": "noun",
+"forms": "en fotled, fotleden, fotleder",
+"level": "B1",
+"note": "Also “vrist”.",
+"examples": [
+{
+"sv": "Jag vrickade fotleden i trappan.",
+"en": "I twisted my ankle on the stairs."
+},
+{
+"sv": "Fotleden har svullnat upp.",
+"en": "The ankle has swollen up."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-hal",
+"sv": "häl",
+"en": "heel",
+"pos": "noun",
+"forms": "en häl, hälen, hälar",
+"level": "A2",
+"note": "The heel of a shoe is “en klack”.",
+"examples": [
+{
+"sv": "Jag fick skavsår på hälen.",
+"en": "I got a blister on my heel."
+},
+{
+"sv": "Skon skaver mot hälen.",
+"en": "The shoe rubs against my heel."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-midja",
+"sv": "midja",
+"en": "waist",
+"pos": "noun",
+"forms": "en midja, midjan, midjor",
+"level": "A2",
+"examples": [
+{
+"sv": "Byxorna är för stora i midjan.",
+"en": "The trousers are too big at the waist."
+},
+{
+"sv": "Hon höll armen om hans midja.",
+"en": "She had her arm around his waist."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-njure",
+"sv": "njure",
+"en": "kidney",
+"pos": "noun",
+"forms": "en njure, njuren, njurar",
+"level": "B1",
+"examples": [
+{
+"sv": "Han donerade en njure till sin bror.",
+"en": "He donated a kidney to his brother."
+},
+{
+"sv": "Njurarna renar blodet.",
+"en": "The kidneys clean the blood."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-forkyld",
+"sv": "förkyld",
+"en": "have a cold",
+"pos": "adjective",
+"forms": "förkylt, förkylda",
+"level": "A1",
+"note": "“Jag är förkyld” = I have a cold. The illness: “en förkylning”.",
+"examples": [
+{
+"sv": "Jag är förkyld och stannar hemma.",
+"en": "I have a cold and I'm staying home."
+},
+{
+"sv": "Halva klassen är förkyld.",
+"en": "Half the class has a cold."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-snuva",
+"sv": "snuva",
+"en": "runny nose, (head) cold",
+"pos": "noun",
+"forms": "en snuva, snuvan",
+"level": "A2",
+"note": "“Jag har snuva” = I've got a runny nose.",
+"examples": [
+{
+"sv": "Barnet har snuva men ingen feber.",
+"en": "The child has a runny nose but no fever."
+},
+{
+"sv": "Snuva går oftast över på en vecka.",
+"en": "A cold usually clears up within a week."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-halsont",
+"sv": "halsont",
+"en": "sore throat",
+"pos": "noun",
+"forms": "ett halsont",
+"level": "A2",
+"note": "“Jag har ont i halsen” says the same thing.",
+"examples": [
+{
+"sv": "Jag vaknade med halsont.",
+"en": "I woke up with a sore throat."
+},
+{
+"sv": "Drick varmt te mot halsont.",
+"en": "Drink hot tea for a sore throat."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-nasduk",
+"sv": "näsduk",
+"en": "tissue; handkerchief",
+"pos": "noun",
+"forms": "en näsduk, näsduken, näsdukar",
+"level": "A2",
+"note": "Paper tissues are also “pappersnäsdukar”.",
+"examples": [
+{
+"sv": "Har du en näsduk?",
+"en": "Have you got a tissue?"
+},
+{
+"sv": "Hon torkade tårarna med en näsduk.",
+"en": "She wiped her tears with a handkerchief."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-plaster",
+"sv": "plåster",
+"en": "plaster, Band-Aid",
+"pos": "noun",
+"forms": "ett plåster, plåstret, plåster",
+"level": "A2",
+"examples": [
+{
+"sv": "Sätt ett plåster på såret.",
+"en": "Put a plaster on the cut."
+},
+{
+"sv": "Har ni plåster på kontoret?",
+"en": "Do you have plasters at the office?"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-termometer",
+"sv": "termometer",
+"en": "thermometer",
+"pos": "noun",
+"forms": "en termometer, termometern, termometrar",
+"level": "A2",
+"examples": [
+{
+"sv": "Termometern visar minus tio.",
+"en": "The thermometer shows minus ten."
+},
+{
+"sv": "Mät febern med en termometer.",
+"en": "Take the temperature with a thermometer."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-sjukskriven",
+"sv": "sjukskriven",
+"en": "on sick leave",
+"pos": "adjective",
+"forms": "sjukskrivet, sjukskrivna",
+"level": "B1",
+"note": "“Vara sjukskriven” = be signed off sick by a doctor.",
+"examples": [
+{
+"sv": "Hon är sjukskriven i två veckor.",
+"en": "She's on sick leave for two weeks."
+},
+{
+"sv": "Allt fler är sjukskrivna för stress.",
+"en": "More and more people are on sick leave for stress."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-akuten",
+"sv": "akuten",
+"en": "A&E, the emergency department",
+"pos": "noun",
+"forms": "",
+"level": "A2",
+"note": "Almost always definite: “åka till akuten”. Call 1177 for medical advice, 112 in an emergency.",
+"examples": [
+{
+"sv": "Vi fick åka till akuten mitt i natten.",
+"en": "We had to go to A&E in the middle of the night."
+},
+{
+"sv": "Väntetiden på akuten är lång.",
+"en": "The waiting time at A&E is long."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-migran",
+"sv": "migrän",
+"en": "migraine",
+"pos": "noun",
+"forms": "en migrän, migränen",
+"level": "B1",
+"examples": [
+{
+"sv": "Jag har migrän och måste ligga ner.",
+"en": "I have a migraine and need to lie down."
+},
+{
+"sv": "Många med migrän är känsliga för ljus.",
+"en": "Many people with migraine are sensitive to light."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-aska",
+"sv": "åska",
+"en": "thunder, thunderstorm",
+"pos": "noun",
+"forms": "en åska, åskan",
+"level": "A2",
+"note": "“Det åskar” = it's thundering.",
+"examples": [
+{
+"sv": "Det var åska och blixtar hela natten.",
+"en": "There was thunder and lightning all night."
+},
+{
+"sv": "Barnen var rädda för åskan.",
+"en": "The children were afraid of the thunder."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-frost",
+"sv": "frost",
+"en": "frost",
+"pos": "noun",
+"forms": "en frost, frosten",
+"level": "A2",
+"examples": [
+{
+"sv": "Det var frost på gräset imorse.",
+"en": "There was frost on the grass this morning."
+},
+{
+"sv": "Frosten kom tidigt i år.",
+"en": "The frost came early this year."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-molnig",
+"sv": "molnig",
+"en": "cloudy",
+"pos": "adjective",
+"forms": "molnigt, molniga",
+"level": "A1",
+"note": "“Mulen” is also common.",
+"examples": [
+{
+"sv": "Det är molnigt men varmt.",
+"en": "It's cloudy but warm."
+},
+{
+"sv": "Imorgon blir det molnigt med risk för regn.",
+"en": "Tomorrow will be cloudy with a chance of rain."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-regnig",
+"sv": "regnig",
+"en": "rainy",
+"pos": "adjective",
+"forms": "regnigt, regniga",
+"level": "A2",
+"examples": [
+{
+"sv": "Det blev en regnig sommar.",
+"en": "It turned out to be a rainy summer."
+},
+{
+"sv": "En regnig dag passar bra för ett museibesök.",
+"en": "A rainy day is good for a museum visit."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-blasig",
+"sv": "blåsig",
+"en": "windy",
+"pos": "adjective",
+"forms": "blåsigt, blåsiga",
+"level": "A1",
+"note": "“Det blåser” = it's windy.",
+"examples": [
+{
+"sv": "Det är blåsigt vid havet.",
+"en": "It's windy by the sea."
+},
+{
+"sv": "Efter en blåsig natt låg det grenar överallt.",
+"en": "After a windy night there were branches everywhere."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-slask",
+"sv": "slask",
+"en": "slush",
+"pos": "noun",
+"forms": "ett slask, slasket",
+"level": "B1",
+"note": "Melting, dirty snow: typical of a Swedish city winter.",
+"examples": [
+{
+"sv": "Gatorna var fulla av slask.",
+"en": "The streets were full of slush."
+},
+{
+"sv": "Det blir snöblandat regn och slask.",
+"en": "There'll be sleet and slush."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-tall",
+"sv": "tall",
+"en": "pine",
+"pos": "noun",
+"forms": "en tall, tallen, tallar",
+"level": "A2",
+"note": "Swedish forests are mostly pine (tall) and spruce (gran).",
+"examples": [
+{
+"sv": "Det växer tallar längs stranden.",
+"en": "Pine trees grow along the shore."
+},
+{
+"sv": "Tallen är ett av Sveriges vanligaste träd.",
+"en": "The pine is one of Sweden's most common trees."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-bjork",
+"sv": "björk",
+"en": "birch",
+"pos": "noun",
+"forms": "en björk, björken, björkar",
+"level": "A2",
+"examples": [
+{
+"sv": "Björkarna har fått små gröna löv.",
+"en": "The birches have got small green leaves."
+},
+{
+"sv": "Björkpollen är jobbigt för många allergiker.",
+"en": "Birch pollen is hard on many allergy sufferers."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-tulpan",
+"sv": "tulpan",
+"en": "tulip",
+"pos": "noun",
+"forms": "en tulpan, tulpanen, tulpaner",
+"level": "A2",
+"examples": [
+{
+"sv": "Han köpte en bukett tulpaner.",
+"en": "He bought a bunch of tulips."
+},
+{
+"sv": "Tulpanerna blommar i april.",
+"en": "The tulips flower in April."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-maskros",
+"sv": "maskros",
+"en": "dandelion",
+"pos": "noun",
+"forms": "en maskros, maskrosen, maskrosor",
+"level": "A2",
+"examples": [
+{
+"sv": "Gräsmattan är full av maskrosor.",
+"en": "The lawn is full of dandelions."
+},
+{
+"sv": "Barnet plockade en maskros till mamma.",
+"en": "The child picked a dandelion for Mum."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-hallplats",
+"sv": "hållplats",
+"en": "stop (bus, tram)",
+"pos": "noun",
+"forms": "en hållplats, hållplatsen, hållplatser",
+"level": "A1",
+"examples": [
+{
+"sv": "Jag kliver av vid nästa hållplats.",
+"en": "I'm getting off at the next stop."
+},
+{
+"sv": "Bussen stannar inte vid den här hållplatsen.",
+"en": "The bus doesn't stop at this stop."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-perrong",
+"sv": "perrong",
+"en": "platform",
+"pos": "noun",
+"forms": "en perrong, perrongen, perronger",
+"level": "B1",
+"note": "Signs often say “spår”: “tåget avgår från spår 3”.",
+"examples": [
+{
+"sv": "Vi väntade på perrongen i en halvtimme.",
+"en": "We waited on the platform for half an hour."
+},
+{
+"sv": "Stå inte för nära perrongkanten.",
+"en": "Don't stand too close to the edge of the platform."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-resekort",
+"sv": "resekort",
+"en": "travel card",
+"pos": "noun",
+"forms": "ett resekort, resekortet, resekort",
+"level": "A2",
+"note": "“Blippa” = tap your card on the reader.",
+"examples": [
+{
+"sv": "Jag glömde resekortet hemma.",
+"en": "I forgot my travel card at home."
+},
+{
+"sv": "Fyll på ditt resekort i appen.",
+"en": "Top up your travel card in the app."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-rondell",
+"sv": "rondell",
+"en": "roundabout",
+"pos": "noun",
+"forms": "en rondell, rondellen, rondeller",
+"level": "B1",
+"examples": [
+{
+"sv": "Ta andra avfarten i rondellen.",
+"en": "Take the second exit at the roundabout."
+},
+{
+"sv": "Det har byggts en ny rondell vid skolan.",
+"en": "A new roundabout has been built by the school."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-trafikljus",
+"sv": "trafikljus",
+"en": "traffic light",
+"pos": "noun",
+"forms": "ett trafikljus, trafikljuset, trafikljus",
+"level": "A2",
+"note": "In speech also “rödljus”: “köra mot rött” = drive through a red light.",
+"examples": [
+{
+"sv": "Sväng vänster vid trafikljuset.",
+"en": "Turn left at the traffic lights."
+},
+{
+"sv": "Han körde mot rött ljus.",
+"en": "He drove through a red light."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-overgangsstalle",
+"sv": "övergångsställe",
+"en": "pedestrian crossing",
+"pos": "noun",
+"forms": "ett övergångsställe, övergångsstället, övergångsställen",
+"level": "B1",
+"examples": [
+{
+"sv": "Gå över vid övergångsstället.",
+"en": "Cross at the pedestrian crossing."
+},
+{
+"sv": "Bilar ska stanna för fotgängare vid övergångsställen.",
+"en": "Cars must stop for pedestrians at crossings."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-cykelbana",
+"sv": "cykelbana",
+"en": "cycle path",
+"pos": "noun",
+"forms": "en cykelbana, cykelbanan, cykelbanor",
+"level": "A2",
+"examples": [
+{
+"sv": "Gå inte på cykelbanan!",
+"en": "Don't walk on the cycle path!"
+},
+{
+"sv": "Kommunen bygger fler cykelbanor.",
+"en": "The council is building more cycle paths."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-pendeltag",
+"sv": "pendeltåg",
+"en": "commuter train",
+"pos": "noun",
+"forms": "ett pendeltåg, pendeltåget, pendeltåg",
+"level": "A2",
+"note": "“Pendla” = commute.",
+"examples": [
+{
+"sv": "Jag tar pendeltåget till jobbet.",
+"en": "I take the commuter train to work."
+},
+{
+"sv": "Pendeltågen är försenade på grund av snön.",
+"en": "The commuter trains are delayed because of the snow."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-mataffar",
+"sv": "mataffär",
+"en": "grocery shop, supermarket",
+"pos": "noun",
+"forms": "en mataffär, mataffären, mataffärer",
+"level": "A1",
+"note": "Also “matbutik”. People often just name the chain: “jag går till Ica”.",
+"examples": [
+{
+"sv": "Jag går till mataffären och köper mjölk.",
+"en": "I'm going to the supermarket to buy milk."
+},
+{
+"sv": "Mataffären har öppet till tio.",
+"en": "The supermarket is open until ten."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-rea",
+"sv": "rea",
+"en": "sale",
+"pos": "noun",
+"forms": "en rea, rean, reor",
+"level": "A1",
+"note": "“Det är rea” = there's a sale on.",
+"examples": [
+{
+"sv": "Jag köpte jackan på rea.",
+"en": "I bought the jacket in the sale."
+},
+{
+"sv": "Mellandagsrean är mellan jul och nyår.",
+"en": "The post-Christmas sales are between Christmas and New Year."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-oppettider",
+"sv": "öppettider",
+"en": "opening hours",
+"pos": "noun",
+"forms": "öppettiderna",
+"level": "A2",
+"note": "Plural.",
+"examples": [
+{
+"sv": "Vilka är öppettiderna i helgen?",
+"en": "What are the opening hours at the weekend?"
+},
+{
+"sv": "Biblioteket har andra öppettider i juli.",
+"en": "The library has different opening hours in July."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-kundvagn",
+"sv": "kundvagn",
+"en": "shopping trolley",
+"pos": "noun",
+"forms": "en kundvagn, kundvagnen, kundvagnar",
+"level": "A2",
+"note": "A basket is “en korg”.",
+"examples": [
+{
+"sv": "Vi tar en kundvagn, vi ska handla mycket.",
+"en": "Let's get a trolley, we're buying a lot."
+},
+{
+"sv": "Den här kundvagnen kräver en tiokrona.",
+"en": "This trolley needs a ten-kronor coin."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-extrapris",
+"sv": "extrapris",
+"en": "special offer",
+"pos": "noun",
+"forms": "ett extrapris, extrapriset, extrapriser",
+"level": "A2",
+"note": "“Veckans extrapris” = this week's special offer.",
+"examples": [
+{
+"sv": "Kaffet är på extrapris den här veckan.",
+"en": "The coffee is on special offer this week."
+},
+{
+"sv": "Butiken har nya extrapriser varje måndag.",
+"en": "The shop has new special offers every Monday."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-laddare",
+"sv": "laddare",
+"en": "charger",
+"pos": "noun",
+"forms": "en laddare, laddaren, laddare",
+"level": "A1",
+"note": "“Ladda mobilen” = charge your phone.",
+"examples": [
+{
+"sv": "Får jag låna din laddare?",
+"en": "Can I borrow your charger?"
+},
+{
+"sv": "Laddaren funkar inte till min telefon.",
+"en": "The charger doesn't work with my phone."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-app",
+"sv": "app",
+"en": "app",
+"pos": "noun",
+"forms": "en app, appen, appar",
+"level": "A1",
+"examples": [
+{
+"sv": "Ladda ner appen för att köpa biljett.",
+"en": "Download the app to buy a ticket."
+},
+{
+"sv": "Det finns en app för allt nuförtiden.",
+"en": "There's an app for everything these days."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-tv",
+"sv": "tv",
+"en": "TV, television",
+"pos": "noun",
+"forms": "en tv, tv:n, tv-apparater",
+"level": "A1",
+"note": "“Titta på tv” = watch TV.",
+"examples": [
+{
+"sv": "Vad blir det på tv ikväll?",
+"en": "What's on TV tonight?"
+},
+{
+"sv": "Matchen sänds direkt på tv.",
+"en": "The match is shown live on TV."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-wifi",
+"sv": "wifi",
+"en": "wifi",
+"pos": "noun",
+"forms": "ett wifi, wifit",
+"level": "A1",
+"note": "Also written “wi-fi”.",
+"examples": [
+{
+"sv": "Vad är lösenordet till wifit?",
+"en": "What's the wifi password?"
+},
+{
+"sv": "Hotellet har gratis wifi.",
+"en": "The hotel has free wifi."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-skarmdump",
+"sv": "skärmdump",
+"en": "screenshot",
+"pos": "noun",
+"forms": "en skärmdump, skärmdumpen, skärmdumpar",
+"level": "B1",
+"note": "“Ta en skärmdump” = take a screenshot.",
+"examples": [
+{
+"sv": "Ta en skärmdump och skicka till mig.",
+"en": "Take a screenshot and send it to me."
+},
+{
+"sv": "Bifoga en skärmdump av felmeddelandet.",
+"en": "Attach a screenshot of the error message."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-inloggning",
+"sv": "inloggning",
+"en": "login",
+"pos": "noun",
+"forms": "en inloggning, inloggningen, inloggningar",
+"level": "B1",
+"note": "“Logga in” = log in. Many Swedish services use BankID.",
+"examples": [
+{
+"sv": "Inloggningen funkar inte.",
+"en": "The login isn't working."
+},
+{
+"sv": "Inloggning sker med BankID.",
+"en": "You log in with BankID."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-kilo",
+"sv": "kilo",
+"en": "kilo",
+"pos": "noun",
+"forms": "ett kilo, kilot, kilo",
+"level": "A1",
+"note": "Prices are often per kilo: “kilopris”.",
+"examples": [
+{
+"sv": "Ett kilo potatis, tack.",
+"en": "A kilo of potatoes, please."
+},
+{
+"sv": "Jag har gått ner fem kilo.",
+"en": "I've lost five kilos."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-torstig",
+"sv": "törstig",
+"en": "thirsty",
+"pos": "adjective",
+"forms": "törstigt, törstiga",
+"level": "A1",
+"examples": [
+{
+"sv": "Jag är jättetörstig.",
+"en": "I'm really thirsty."
+},
+{
+"sv": "Drick vatten innan du blir törstig.",
+"en": "Drink water before you get thirsty."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-stressad",
+"sv": "stressad",
+"en": "stressed",
+"pos": "adjective",
+"forms": "stressat, stressade",
+"level": "A2",
+"note": "“Stressa inte!” = don't rush, don't stress.",
+"examples": [
+{
+"sv": "Jag är så stressad på jobbet.",
+"en": "I'm so stressed at work."
+},
+{
+"sv": "Många unga känner sig stressade.",
+"en": "Many young people feel stressed."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-avundsjuk",
+"sv": "avundsjuk",
+"en": "envious, jealous",
+"pos": "adjective",
+"forms": "avundsjukt, avundsjuka",
+"level": "A2",
+"note": "Wanting what someone else has. Jealous in love is “svartsjuk”.",
+"examples": [
+{
+"sv": "Jag är lite avundsjuk på din semester.",
+"en": "I'm a bit jealous of your holiday."
+},
+{
+"sv": "Hon var avundsjuk på sin systers framgång.",
+"en": "She was envious of her sister's success."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-svartsjuk",
+"sv": "svartsjuk",
+"en": "jealous (in love)",
+"pos": "adjective",
+"forms": "svartsjukt, svartsjuka",
+"level": "B1",
+"note": "Afraid of losing a partner to someone else. Compare “avundsjuk”.",
+"examples": [
+{
+"sv": "Han blir svartsjuk när hon pratar med andra.",
+"en": "He gets jealous when she talks to other people."
+},
+{
+"sv": "Hon var svartsjuk på hans gamla flickvän.",
+"en": "She was jealous of his ex-girlfriend."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-blyg",
+"sv": "blyg",
+"en": "shy",
+"pos": "adjective",
+"forms": "blygt, blyga",
+"level": "A2",
+"examples": [
+{
+"sv": "Han är blyg men väldigt snäll.",
+"en": "He's shy but very kind."
+},
+{
+"sv": "Var inte blyg, kom in!",
+"en": "Don't be shy, come in!"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-hogljudd",
+"sv": "högljudd",
+"en": "loud, noisy",
+"pos": "adjective",
+"forms": "högljutt, högljudda",
+"level": "B1",
+"note": "About people and voices.",
+"examples": [
+{
+"sv": "Grannarna är så högljudda.",
+"en": "The neighbours are so noisy."
+},
+{
+"sv": "Debatten blev högljudd.",
+"en": "The debate got loud."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-orange",
+"sv": "orange",
+"en": "orange (colour)",
+"pos": "adjective",
+"forms": "orange",
+"level": "A1",
+"note": "It doesn't change: “en orange jacka, orange skor”. The fruit is “en apelsin”.",
+"examples": [
+{
+"sv": "Hon har en orange jacka.",
+"en": "She has an orange jacket."
+},
+{
+"sv": "Löven blir gula och orange på hösten.",
+"en": "The leaves turn yellow and orange in autumn."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-medvetslos",
+"sv": "medvetslös",
+"en": "unconscious",
+"pos": "adjective",
+"forms": "medvetslöst, medvetslösa",
+"level": "B1",
+"examples": [
+{
+"sv": "Mannen låg medvetslös på marken.",
+"en": "The man was lying unconscious on the ground."
+},
+{
+"sv": "Lägg en medvetslös person i stabilt sidoläge.",
+"en": "Put an unconscious person in the recovery position."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-oskadd",
+"sv": "oskadd",
+"en": "unharmed, unhurt",
+"pos": "adjective",
+"forms": "oskadda",
+"level": "B1",
+"examples": [
+{
+"sv": "Alla passagerare klarade sig oskadda.",
+"en": "All the passengers escaped unhurt."
+},
+{
+"sv": "Föraren kom ut ur bilen oskadd.",
+"en": "The driver got out of the car unharmed."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-bloja",
+"sv": "blöja",
+"en": "nappy, diaper",
+"pos": "noun",
+"forms": "en blöja, blöjan, blöjor",
+"level": "A2",
+"note": "“Byta blöja” = change a nappy.",
+"examples": [
+{
+"sv": "Kan du byta blöja på henne?",
+"en": "Can you change her nappy?"
+},
+{
+"sv": "Blöjor är dyra.",
+"en": "Nappies are expensive."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-barnvagn",
+"sv": "barnvagn",
+"en": "pram, pushchair",
+"pos": "noun",
+"forms": "en barnvagn, barnvagnen, barnvagnar",
+"level": "A2",
+"examples": [
+{
+"sv": "Det är svårt att få plats med barnvagnen på bussen.",
+"en": "It's hard to fit the pram on the bus."
+},
+{
+"sv": "Bussen har plats för två barnvagnar.",
+"en": "The bus has room for two prams."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-napp",
+"sv": "napp",
+"en": "dummy, pacifier",
+"pos": "noun",
+"forms": "en napp, nappen, nappar",
+"level": "A2",
+"examples": [
+{
+"sv": "Bebisen somnade med nappen i munnen.",
+"en": "The baby fell asleep with the dummy in her mouth."
+},
+{
+"sv": "Många barn slutar med napp runt tre års ålder.",
+"en": "Many children give up the dummy around the age of three."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-nalle",
+"sv": "nalle",
+"en": "teddy bear",
+"pos": "noun",
+"forms": "en nalle, nallen, nallar",
+"level": "A1",
+"examples": [
+{
+"sv": "Hon kan inte sova utan sin nalle.",
+"en": "She can't sleep without her teddy."
+},
+{
+"sv": "Nallen var hans bästa vän.",
+"en": "The teddy bear was his best friend."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-inbrott",
+"sv": "inbrott",
+"en": "burglary, break-in",
+"pos": "noun",
+"forms": "ett inbrott, inbrottet, inbrott",
+"level": "A2",
+"note": "“Det har varit inbrott” = there's been a break-in.",
+"examples": [
+{
+"sv": "Det var inbrott hos grannen inatt.",
+"en": "The neighbours were burgled last night."
+},
+{
+"sv": "Polisen utreder ett inbrott i skolan.",
+"en": "The police are investigating a break-in at the school."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-ledtrad",
+"sv": "ledtråd",
+"en": "clue, hint",
+"pos": "noun",
+"forms": "en ledtråd, ledtråden, ledtrådar",
+"level": "B1",
+"examples": [
+{
+"sv": "Kan du ge mig en ledtråd?",
+"en": "Can you give me a clue?"
+},
+{
+"sv": "Polisen saknar ledtrådar i fallet.",
+"en": "The police have no leads in the case."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-spoke",
+"sv": "spöke",
+"en": "ghost",
+"pos": "noun",
+"forms": "ett spöke, spöket, spöken",
+"level": "A2",
+"note": "“Det spökar” = it's haunted.",
+"examples": [
+{
+"sv": "Tror du på spöken?",
+"en": "Do you believe in ghosts?"
+},
+{
+"sv": "Det sägs att det spökar i slottet.",
+"en": "The castle is said to be haunted."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-foraldraledig",
+"sv": "föräldraledig",
+"en": "on parental leave",
+"pos": "adjective",
+"forms": "föräldraledigt, föräldralediga",
+"level": "B1",
+"note": "Swedish parents share 480 days of paid parental leave: “föräldraledighet”, paid as “föräldrapenning”.",
+"examples": [
+{
+"sv": "Jag är föräldraledig till i vår.",
+"en": "I'm on parental leave until the spring."
+},
+{
+"sv": "Många pappor är föräldralediga i flera månader.",
+"en": "Many dads take several months of parental leave."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-busschauffor",
+"sv": "busschaufför",
+"en": "bus driver",
+"pos": "noun",
+"forms": "en busschaufför, busschauffören, busschaufförer",
+"level": "A2",
+"note": "Also “bussförare”.",
+"examples": [
+{
+"sv": "Busschauffören väntade på mig.",
+"en": "The bus driver waited for me."
+},
+{
+"sv": "Han har jobbat som busschaufför i tjugo år.",
+"en": "He has worked as a bus driver for twenty years."
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-vispa",
+"sv": "vispa",
+"en": "whisk, whip",
+"pos": "verb",
+"forms": "vispar, vispade, vispat",
+"level": "A2",
+"note": "“Vispgrädde” = whipping cream.",
+"examples": [
+{
+"sv": "Vispa ägg och socker pösigt.",
+"en": "Whisk the eggs and sugar until fluffy."
+},
+{
+"sv": "Kan du vispa grädden?",
+"en": "Can you whip the cream?"
+}
+],
+"source": "wordsv"
+},
+{
+"id": "ev-badbyxor",
+"sv": "badbyxor",
+"en": "swimming trunks",
+"pos": "noun",
+"forms": "badbyxorna",
+"level": "A2",
+"note": "Plural, like “byxor”. Women's: “baddräkt”, “bikini”.",
+"examples": [
+{
+"sv": "Jag glömde badbyxorna hemma.",
+"en": "I forgot my swimming trunks at home."
+},
+{
+"sv": "Han köpte nya badbyxor till semestern.",
+"en": "He bought new swimming trunks for the holiday."
+}
+],
+"source": "wordsv"
+}
+]

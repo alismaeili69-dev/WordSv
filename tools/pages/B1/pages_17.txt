@@ -70,15 +70,15 @@ context: Sixty-eight-year-old widower Lars meets his first girlfriend from schoo
 ---
 Lars stod vid frukten i en affär i Västerås. Han höll i en melon och försökte känna om den var **mogen**. Han hade aldrig lärt sig det. Det var hans fru som hade gjort det. Men hon hade dött för två år sedan.
 
-– Man ska **lukta**, sa en röst bredvid honom. Inte klämma.
+– Man ska lukta, sa en röst bredvid honom. Inte **klämma**.
 
-Han vände sig om. Det var en kvinna i hans ålder, med **grått** hår i en kort **frisyr** och blå ögon.
+Han vände sig om. Det var en kvinna i hans ålder, med grått hår i en kort **frisyr** och blå ögon.
 
 Han kände igen ögonen.
 
 – Birgitta? sa han.
 
-Kvinnan tittade på honom. Sedan blev hon blek.
+Kvinnan tittade på honom. Sedan blev hon **blek**.
 
 – Lars? Lars Eriksson?
 
@@ -118,23 +118,24 @@ Nu har de varit tillsammans i två år. De bor inte ihop. De vill båda ha sina 
 
 – Vi är för gamla för att slösa tid, säger Birgitta.
 
-– Och för gamla för att bråka om vems melon som är mogen, säger Lars.
+– Och för gamla för att **bråka** om vems melon som är mogen, säger Lars.
 
 Hon lär honom fortfarande att lukta på frukt. Han har inte riktigt lärt sig än.
 ---
 mogen = ripe
-lukta = smell
-grått > grå = grey
+klämma = pin, squeeze
 frisyr = hairstyle
+blek = pale
 cancer = cancer
 skeptisk = sceptical
+bråka = argue, quarrel
 
 # 88
 title: Startupen
 topic: Jobb
 context: Three friends quit their jobs to start an app company in Stockholm. They have big dreams and a small budget. It doesn't go as planned.
 ---
-Elias, Fatima och Johan hade **pluggat** data tillsammans på KTH. Efter examen fick de alla jobb på stora företag. Bra löner, trygga jobb. Men de var uttråkade.
+Elias, Fatima och Johan hade **pluggat** data tillsammans på KTH. Efter **examen** fick de alla jobb på stora företag. Bra löner, trygga jobb. Men de var uttråkade.
 
 – Vi borde starta något eget, sa Elias en kväll på puben.
 
@@ -158,7 +159,7 @@ Det var tyst länge.
 
 – Kanske, sa Fatima. Men vad har vi lärt oss?
 
-De började prata. Om allt som hade gått fel. Om vad användarna faktiskt hade sagt. Det visade sig att det fanns en sak som folk tyckte om. En liten funktion som de hade byggt nästan som ett **skämt**. Den visade hur mycket mat man själv slängde hemma och gav tips på hur man kunde använda rester.
+De började prata. Om allt som hade gått fel. Om vad användarna faktiskt hade sagt. Det visade sig att det fanns en sak som folk tyckte om. En liten funktion som de hade byggt nästan som ett skämt. Den visade hur mycket mat man själv slängde hemma och gav tips på hur man kunde använda rester.
 
 Folk använde den funktionen mycket mer än resten av appen.
 
@@ -166,7 +167,7 @@ Folk använde den funktionen mycket mer än resten av appen.
 
 De gjorde en sista satsning. De tog bort allt utom den lilla funktionen. De gjorde en ny app som bara handlade om **matsvinn** hemma. Den var enkel. Den hjälpte folk att planera **inköp** och laga mat av det som fanns i kylen.
 
-Den här gången fungerade det. En stor matkedja hörde talas om appen. De ville samarbeta. De betalade för att få använda den.
+Den här gången fungerade det. En stor **matkedja** hörde talas om appen. De ville samarbeta. De betalade för att få använda den.
 
 Nu har Rester tjugo anställda. De har flyttat från källaren till ett riktigt kontor med fönster.
 
@@ -177,10 +178,11 @@ Elias, Fatima och Johan är fortfarande vänner. Det är kanske det mest **otrol
 Och på väggen i deras nya kontor hänger en bild av den gamla källaren. Under den står det: *Här misslyckades vi. Här lärde vi oss allt.*
 ---
 pluggat > plugga = study (informal)
-skämt = joke, jest
+examen = degree, examination
 långsamt = slowly
 matsvinn = food waste
 inköp = purchase
+matkedja = food chain (shops)
 otroliga > otrolig = incredible
 
 # 89
@@ -204,7 +206,7 @@ Elsa trodde inte på henne. Men hon kunde inte säga nej till Gunilla.
 
 Hon övade i sex veckor. Ensam i musikrummet efter skolan. Gunilla satt vid pianot och spelade. Elsa sjöng med ryggen mot dörren, så att ingen skulle se henne.
 
-Ju närmare **konserten** kom, desto mer nervös blev hon. Hon sov dåligt. Hon åt inte. Hon hade mardrömmar om att hon glömde texten eller att rösten sprack.
+Ju närmare **konserten** kom, desto mer nervös blev hon. Hon sov dåligt. Hon åt inte. Hon hade **mardrömmar** om att hon glömde texten eller att rösten sprack.
 
 Kvällen före konserten ringde hon Gunilla.
 
@@ -218,7 +220,7 @@ Gunilla var tyst en stund.
 
 – Då har du försökt, sa Gunilla. Det är modigare än att aldrig försöka.
 
-Kyrkan var full. Femhundra personer. Det var mörkt, och det brann levande ljus överallt. Elsas föräldrar satt på tredje raden. Hennes **mormor** satt bredvid dem.
+Kyrkan var full. Femhundra personer. Det var mörkt, och det brann levande ljus överallt. Elsas föräldrar satt på tredje raden. Hennes mormor satt bredvid dem.
 
 Alla klasser sjöng sina sånger. Sedan var det dags för den sista.
 
@@ -247,7 +249,7 @@ Elsa är fortfarande blyg. Men hon har gått med i kyrkokören. Och hon har slut
 solist = soloist
 lektionerna > lektion = lesson, class
 konserten > konsert = concert
-mormor = grandmother (mother's mother)
+mardrömmar > mardröm = nightmare
 torr = dry
 blundade > blunda = shut one's eyes
 tunn = thin
@@ -259,7 +261,7 @@ context: Retired teacher Ulf starts researching his family tree. He discovers th
 ---
 När Ulf gick i pension började han med **släktforskning**. Han hade alltid varit intresserad av historia. Nu hade han tid att **forska** om sin egen.
 
-Han satt vid datorn varje dag. Han letade i kyrkböcker, i **folkräkningar** och i gamla **arkiv**. Han **ritade** ett stort släktträd på ett papper som täckte halva väggen i arbetsrummet.
+Han satt vid datorn varje dag. Han letade i kyrkböcker, i **folkräkningar** och i gamla **arkiv**. Han ritade ett stort **släktträd** på ett papper som täckte halva väggen i arbetsrummet.
 
 Det var spännande. Han hittade bönder i Småland från 1700-talet. En soldat som hade kämpat i Finland. En kvinna som hade emigrerat till Amerika 1882 och aldrig kommit tillbaka.
 
@@ -303,6 +305,6 @@ släktforskning = genealogy, family history research
 forska = research, do research
 folkräkningar > folkräkning = census
 arkiv = archive
-ritade > rita = draw, design
+släktträd = family tree
 skomakare = shoemaker, cobbler
 förrymd = escaped

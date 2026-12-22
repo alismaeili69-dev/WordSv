@@ -319,7 +319,7 @@ Hon hade lärt dem att säga *hej* och *tack*. Att skilja på *en* och *ett*. At
 
 Men hon hade alltid tyckt att hon fick mer än hon gav.
 
-Hennes elever hade lärt henne om världen. Om maträtter, högtider, sånger och sorger som hon aldrig hade hört talas om. De hade lärt henne vad det betyder att börja om från början. Att vara vuxen och plötsligt inte kunna uttrycka sig. Att vara läkare och behöva lära sig vad en **armbåge** heter. Att vara mor och inte kunna läsa sitt barns skolbrev.
+Hennes elever hade lärt henne om världen. Om maträtter, högtider, sånger och sorger som hon aldrig hade hört talas om. De hade lärt henne vad det betyder att börja om från början. Att vara vuxen och plötsligt inte kunna uttrycka sig. Att vara läkare och behöva lära sig vad en armbåge heter. Att vara mor och inte kunna läsa sitt barns skolbrev.
 
 Hon hade sett dem kämpa. Hon hade sett dem gråta av frustration över ett språk som verkade sakna logik. Och hon hade sett dem lyckas. Hon hade sett dem få jobb, starta företag, gifta sig, få barn som pratade svenska som modersmål.
 
@@ -327,11 +327,11 @@ Det var hennes sista dag nu.
 
 Hennes sista klass var en blandad grupp. Fjorton elever från nio länder. De hade varit hos henne i ett år. De var på kurs D, den sista nivån. Snart skulle de vara klara.
 
-När hon kom in i klassrummet var det mörkt. **Gardinerna** var fördragna. Sedan tändes ljuset och alla ropade på en gång: *Grattis, Birgitta!*
+När hon kom in i klassrummet var det mörkt. Gardinerna var fördragna. Sedan tändes ljuset och alla ropade på en gång: *Grattis, Birgitta!*
 
-Det fanns en **tårta** på bordet. Någon hade skrivit *TACK* med grädde på den. Det fanns blommor. Och det fanns en bok.
+Det fanns en tårta på bordet. Någon hade skrivit *TACK* med **grädde** på den. Det fanns blommor. Och det fanns en bok.
 
-Den var hemgjord, med ett omslag av blått tyg. På framsidan stod det, i guldbokstäver som någon hade **limmat** fast:
+Den var hemgjord, med ett omslag av blått tyg. På **framsidan** stod det, i guldbokstäver som någon hade **limmat** fast:
 
 *Epilog – Vår svenska historia*
 
@@ -357,7 +357,7 @@ Birgitta kunde inte svara på en lång stund.
 
 Till slut sa hon något som hon hade tänkt på länge. Hon sa det långsamt och tydligt, som hon alltid hade gjort, så att alla skulle förstå.
 
-– Jag har undervisat i svenska i trettiosex år, sa hon. Och jag har lärt mig en sak. Ett språk är inte bara ord och grammatik. Det är ett sätt att komma nära andra människor. Varje ord ni lär er är en bro. Och ni har byggt tusentals broar. Inte bara till Sverige. Till varandra. Till era barn. Till mig.
+– Jag har undervisat i svenska i trettiosex år, sa hon. Och jag har lärt mig en sak. Ett språk är inte bara ord och **grammatik**. Det är ett sätt att komma nära andra människor. Varje ord ni lär er är en bro. Och ni har byggt tusentals broar. Inte bara till Sverige. Till varandra. Till era barn. Till mig.
 
 Hon tittade på boken i sitt knä.
 
@@ -379,8 +379,8 @@ utexaminerad = qualified, graduated
 analfabeter > analfabet = illiterate person
 blanketter > blankett = form
 vårdcentralen > vårdcentral = health centre
-armbåge = elbow
-Gardinerna > gardin = drapery, curtain
-tårta = cake, gateau
+grädde = cream
+framsidan > framsida = front
 limmat > limma = glue
 epilog = epilogue
+grammatik = grammar

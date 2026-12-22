@@ -5,9 +5,9 @@ context: One Sunday in September, a big street in Göteborg is closed to cars. T
 ---
 En söndag i september var Avenyn i Göteborg **avstängd** för bilar. Det var en ”bilfri dag”. Kommunen ville att folk skulle gå, cykla och **umgås** på gatan i stället.
 
-Bosse var **taxichaufför**. Han hade kört taxi i Göteborg i trettio år. Han var **arg**.
+Bosse var **taxichaufför**. Han hade kört **taxi** i Göteborg i trettio år. Han var arg.
 
-– Hur ska folk komma fram? sa han till sin fru Ingrid vid **frukosten**. Hur ska jag tjäna pengar? Det är **dumt**.
+– Hur ska folk komma fram? sa han till sin fru Ingrid vid frukosten. Hur ska jag tjäna pengar? Det är **dumt**.
 
 – Du är ledig i dag, sa Ingrid. Ska vi gå dit och titta?
 
@@ -15,7 +15,7 @@ Bosse ville inte. Men Ingrid tjatade. Till slut gick de.
 
 Avenyn såg helt annorlunda ut. Det fanns inga bilar. Inga ljud från motorer. I stället var gatan full av människor.
 
-Barn ritade med **krita** på asfalten. Hela gatan var full av färger. En man spelade fiol. Några unga människor dansade. Det fanns långa bord där restauranger serverade mat. Folk satt och åt mitt på gatan, där bilarna brukade köra.
+Barn **ritade** med **krita** på asfalten. Hela gatan var full av färger. En man spelade fiol. Några unga människor dansade. Det fanns långa bord där restauranger serverade mat. Folk satt och åt mitt på gatan, där bilarna brukade köra.
 
 Bosse gick långsamt. Han tittade på husen. Han hade kört på den här gatan tusentals gånger. Men han hade aldrig riktigt sett husen. De var vackra. Gamla, med detaljer och balkonger.
 
@@ -52,9 +52,9 @@ Han säger fortfarande att han är emot det. Men han missar det aldrig.
 avstängd = closed (off)
 umgås = spend time together, socialise
 taxichaufför = taxi driver
-arg = angry
-frukosten > frukost = breakfast
+taxi = taxi
 dumt > dum = stupid
+ritade > rita = draw, design
 krita = chalk
 
 # 97
@@ -62,7 +62,7 @@ title: Maten som blev över
 topic: Samhälle
 context: Restaurant cook Malik hates throwing away good food at the end of each day. He comes up with an idea.
 ---
-Malik var kock på en **restaurang** i Malmö. Restaurangen var **populär** och hade en stor **lunchbuffé**. Varje dag lagade de mat för tvåhundra personer.
+Malik var kock på en restaurang i Malmö. Restaurangen var **populär** och hade en stor **lunchbuffé**. Varje dag **lagade** de mat för tvåhundra personer.
 
 Men varje dag blev det mat över. Ris, grönsaker, soppa, bröd. Ibland mycket. Och varje dag **slängde** de det i soporna.
 
@@ -104,9 +104,9 @@ Det blev rubriken i tidningen.
 
 Nu kastar Maliks restaurang nästan ingen mat alls. Och Patrik är stolt. Han berättar om det för alla **gäster**.
 ---
-restaurang = restaurant
 populär = popular
 lunchbuffé = lunch buffet
+lagade > laga = cook; repair
 slängde > slänga = throw away
 härbärge = shelter (for homeless people)
 volontär = volunteer
@@ -168,9 +168,9 @@ context: Every time Sofia from Poland tries to speak Swedish in a shop, people a
 ---
 Sofia hade bott i Stockholm i ett år. Hon läste svenska varje kväll. Hon ville verkligen lära sig.
 
-Men hon hade ett problem. Varje gång hon pratade svenska med någon i en **affär** eller på ett kafé, svarade de på engelska.
+Men hon hade ett problem. Varje gång hon pratade svenska med någon i en affär eller på ett kafé, svarade de på engelska.
 
-– Hej, jag skulle vilja ha en **kaffe**, sa hon.
+– Hej, jag skulle vilja ha en kaffe, sa hon.
 
 – Of course! What size?
 
@@ -192,13 +192,13 @@ Sofia tog ett djupt andetag.
 
 Mannen tittade på henne. Sedan **log** han.
 
-– Självklart, sa han. Förlåt. Vad vill du ha?
+– Självklart, sa han. **Förlåt**. Vad vill du ha?
 
 De pratade i fem minuter. Sofia gjorde många fel. Mannen rättade henne inte. Han pratade bara långsamt och tydligt.
 
 Sofia gjorde samma sak **överallt**. I affären. På apoteket. På **biblioteket**. *Jag lär mig svenska. Kan vi prata svenska?*
 
-Nästan alla sa ja. Några var lite förvånade. Men alla var snälla.
+Nästan alla sa ja. Några var lite **förvånade**. Men alla var snälla.
 
 Hon gjorde en lapp och satte den på sin väska. Det stod: *Jag lär mig svenska – prata svenska med mig!* Med en liten svensk flagga.
 
@@ -218,12 +218,12 @@ Efteråt gav Sofia honom sin lapp.
 
 – Jag behöver den inte längre, sa hon. Nu är det din tur.
 ---
-affär = shop
-kaffe = coffee
 beställde > beställa = order
 log > le = smile
+Förlåt > förlåta = forgive
 överallt = everywhere
 biblioteket > bibliotek = library
+förvånade > förvånad = surprised
 kassörska = cashier (woman)
 
 # 100
@@ -243,9 +243,9 @@ En man kom in. Han var kanske trettiofem. Han hade glasögon och ett **vänligt*
 
 Eva tittade på honom. Hon kände igen ögonen. Men varifrån?
 
-– Hamid, sa han. Jag satt där. Vid **fönstret**. För tio år sedan.
+– Hamid, sa han. Jag satt där. Vid fönstret. För tio år sedan.
 
-Eva kom ihåg. En ung man från Afghanistan. **Tyst** och blyg. Han kunde inte ett ord svenska när han kom. Han satt alltid vid fönstret. Han gjorde alltid sina läxor. Han frågade alltid efter lektionen om han hade förstått rätt.
+Eva kom ihåg. En ung man från Afghanistan. **Tyst** och **blyg**. Han kunde inte ett ord svenska när han kom. Han satt alltid vid fönstret. Han gjorde alltid sina läxor. Han frågade alltid efter lektionen om han hade förstått rätt.
 
 – Hamid! sa Eva. Hon kramade honom. Vad har hänt med dig?
 
@@ -284,7 +284,7 @@ Kvinnan tittade upp.
 vänligt > vänlig = friendly, kind
 leende = smile
 leende > le = smile
-fönstret > fönster = window
 tyst = quiet
+blyg = shy
 komvux = adult education (municipal)
 skakade > skaka = shake

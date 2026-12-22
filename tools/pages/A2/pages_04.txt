@@ -50,7 +50,7 @@ title: Konserten
 topic: Kultur
 context: Sixteen-year-old Saga has saved money for a year to see her favourite band in Stockholm. Her mum insists on coming with her.
 ---
-**Saga** hade sparat pengar i ett helt år. Hon hade jobbat i en **kiosk** på helgerna och barnvaktat grannens barn. Allt för att få gå på konserten.
+**Saga** hade sparat pengar i ett helt år. Hon hade jobbat i en **kiosk** på helgerna och barnvaktat **grannens** barn. Allt för att få gå på konserten.
 
 Det var hennes favoritband. De skulle spela på Friends Arena i Stockholm. Biljetten kostade niohundra kronor.
 
@@ -68,7 +68,7 @@ Saga var sur i en vecka. Men hon ville verkligen gå. Till slut sa hon ja.
 
 – Jag lovar, sa mamma.
 
-De tog **tåget** från Örebro. Mamma hade köpt en biljett till sig själv också, långt upp på läktaren. Saga hade en biljett nära scenen.
+De tog tåget från Örebro. Mamma hade köpt en biljett till sig själv också, långt upp på läktaren. Saga hade en biljett nära scenen.
 
 Konserten började. Det var fantastiskt. Ljus, rök, musik så hög att golvet skakade. Saga sjöng med i varje låt. Hon grät när bandet spelade hennes favoritlåt.
 
@@ -98,9 +98,9 @@ Nästa år går de på konsert igen. Den här gången sitter de bredvid varandra
 ---
 saga = fairy tale
 kiosk = kiosk
+grannens > granne = neighbour
 sjunga = sing
 dansa = dance
-tåget > tåg = train
 generad = embarrassed
 hörlurar > hörlur = headphones, earphones
 
@@ -109,7 +109,7 @@ title: Soffan från Blocket
 topic: Vardag
 context: Jonna buys a cheap sofa on Blocket, Sweden's biggest second-hand site. She has to pick it up herself, on the fourth floor, with no lift.
 ---
-Jonna hade flyttat till en ny **lägenhet**. Hon hade en **säng** och ett **bord**, men ingen soffa. Nya soffor var dyra. Så hon letade på Blocket.
+Jonna hade flyttat till en ny lägenhet. Hon hade en säng och ett bord, men ingen soffa. Nya soffor var dyra. Så hon letade på Blocket.
 
 Hon hittade en grön soffa. Den var fin och kostade bara femhundra kronor. Säljaren bodde i Majorna. *Hämtas av köparen*, stod det. *Fjärde våningen, ingen hiss.*
 
@@ -117,9 +117,9 @@ Jonna tänkte inte så mycket på det. Hon skrev till säljaren och bestämde ti
 
 – Kan ni hjälpa mig bära en soffa på lördag?
 
-Ingen kunde. Alla var upptagna. Till slut sa hennes lillebror Alex ja. Han var sjutton och väldigt smal.
+Ingen kunde. Alla var **upptagna**. Till slut sa hennes lillebror Alex ja. Han var sjutton och väldigt **smal**.
 
-På lördagen hyrde de en liten **släpvagn**. De körde till Majorna. Säljaren var en äldre man som hette Kurt.
+På lördagen **hyrde** de en liten **släpvagn**. De körde till Majorna. Säljaren var en äldre man som hette Kurt.
 
 – Där är den, sa han och pekade.
 
@@ -147,9 +147,9 @@ Han svarade direkt: *Den ser **lycklig** ut. Det gör du också.*
 
 Jonna har haft soffan i fem år nu. Det är hennes **favoritmöbel**. Och varje gång hon säljer något på Blocket bär hon själv ner det till köparen.
 ---
-lägenhet = flat, apartment
-säng = bed
-bord = table
+upptagna > upptagen = busy
+smal = thin, narrow
+hyrde > hyra = rent
 släpvagn = trailer
 träningspasset > träningspass = workout
 lycklig = happy
@@ -213,15 +213,15 @@ context: Fourteen-year-old Maja gets her first summer job, picking strawberries 
 ---
 Maja var fjorton år. Hon ville ha ett sommarjobb. Hon ville tjäna egna pengar. Det enda jobbet hon fick var på en jordgubbsgård utanför Kristianstad.
 
-– Det är lätt, sa hennes kompis Ida, som hade jobbat där förra sommaren. Man **plockar** bara **jordgubbar** och äter lite.
+– Det är lätt, sa hennes kompis Ida, som hade jobbat där förra sommaren. Man **plockar** bara jordgubbar och äter lite.
 
-Första dagen började klockan sex på morgonen. Maja cyklade dit i dimman. Det var kallt och gräset var blött.
+Första dagen började klockan sex på morgonen. Maja cyklade dit i dimman. Det var kallt och **gräset** var blött.
 
-Bonden hette Lennart. Han gav henne en låda och visade en rad med jordgubbsplantor. Raden var lång. Mycket lång. Den gick ända bort till skogen.
+**Bonden** hette Lennart. Han gav henne en låda och visade en rad med jordgubbsplantor. Raden var lång. Mycket lång. Den gick ända bort till skogen.
 
 – Plocka de röda, sa han. Inte de vita. Inte de gröna. Och inte de som är **mosiga**.
 
-Maja satte sig på **knä** och började plocka. Efter en halvtimme hade hon ont i **ryggen**. Efter en timme hade hon ont i knäna. Efter två timmar började solen bli varm. Hon var svettig och hennes händer var röda av jordgubbssaft.
+Maja satte sig på **knä** och började plocka. Efter en halvtimme hade hon ont i ryggen. Efter en timme hade hon ont i knäna. Efter två timmar började solen bli varm. Hon var svettig och hennes händer var röda av jordgubbssaft.
 
 Hon fick betalt per kilo. Första dagen plockade hon tjugo kilo. Ida plockade femtio.
 
@@ -246,10 +246,10 @@ Det var en liten ask med jordgubbar.
 De smakade bra. Men inte lika bra som de på **gården**.
 ---
 plockar > plocka = pick, gather
-jordgubbar > jordgubbe = strawberry
+gräset > gräs = grass
+Bonden > bonde = farmer, pawn
 mosiga > mosig = mushy, squashed
 knä = knee, lap (i knät = on one's lap)
-ryggen > rygg = back
 smakar > smaka = taste
 gården > gård = farm
 
@@ -260,21 +260,21 @@ context: A Swedish family adopts a big street dog from Romania. He is afraid of 
 ---
 Familjen Lindqvist hade länge velat ha en hund. Mamma Karin hittade en **annons** från en förening som hjälpte gatuhundar i Rumänien att få nya hem i Sverige.
 
-Det fanns en bild av en stor, brun hund med sorgsna ögon. Han hette Bamse. Han var fyra år gammal. Det stod att han var snäll men **rädd**.
+Det fanns en bild av en stor, brun hund med sorgsna ögon. Han hette Bamse. Han var fyra år gammal. Det stod att han var snäll men rädd.
 
-Familjen bestämde sig. Två månader senare stod de på en parkering i Jönköping och väntade på en bil med hundar från Rumänien.
+Familjen bestämde sig. Två månader senare stod de på en **parkering** i Jönköping och väntade på en bil med hundar från Rumänien.
 
 Bamse var större än de hade trott. Han var också mycket **smal**. När han såg dem kröp han ihop i **hörnet** av sin bur.
 
-Hemma vågade han inte gå in i huset. Han satt på trappan och skakade. När pappa Mikael kom nära, gick han baklänges och gnällde.
+Hemma vågade han inte gå in i huset. Han satt på trappan och **skakade**. När pappa Mikael kom nära, gick han baklänges och gnällde.
 
 – Han är rädd för män, sa Karin. Han har nog haft det svårt.
 
-De gav honom tid. De satte hans **säng** i ett **lugnt** hörn i hallen. De pratade lugnt. De tvingade honom inte.
+De gav honom tid. De satte hans säng i ett **lugnt** hörn i hallen. De pratade lugnt. De tvingade honom inte.
 
-Det var sonen Arvid, tio år, som fick kontakt först. Han satte sig på **golvet** nära Bamse och läste högt ur en bok. Varje dag. Han tittade inte på Bamse. Han bara läste.
+Det var sonen Arvid, tio år, som fick kontakt först. Han satte sig på golvet nära Bamse och läste högt ur en bok. Varje dag. Han tittade inte på Bamse. Han bara läste.
 
-Efter en vecka lade Bamse huvudet i Arvids knä.
+Efter en vecka lade Bamse huvudet i Arvids **knä**.
 
 Efter två veckor åt han ur Karins hand.
 
@@ -291,9 +291,9 @@ Och varje kväll lägger han sig vid Arvids säng. Arvid läser fortfarande hög
 – Han tycker om deckare, säger Arvid. Speciellt när det är spännande.
 ---
 annons = advert, ad
-rädd = afraid
+parkering = parking
 smal = thin, narrow
 hörnet > hörn = corner
-säng = bed
+skakade > skaka = shake
 lugnt > lugn = calm, quiet
-golvet > golv = floor
+knä = knee, lap (i knät = on one's lap)

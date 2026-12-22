@@ -3,7 +3,7 @@ title: Ett annat språk
 topic: Kärlek
 context: Swedish teacher Henrik falls in love with Valentina from Colombia. They first share only broken English, and learning each other's languages becomes part of their love story.
 ---
-De träffades på ett **vandrarhem** i Lissabon. Henrik var fyrtio och hade rest dit ensam efter en **skilsmässa**. Valentina var trettiosex och var på en konferens för arkitekter. De hamnade bredvid varandra vid frukostbordet. Hon frågade om han kunde skicka **smöret**. Han förstod inte riktigt hennes engelska. Hon förstod inte riktigt hans.
+De träffades på ett **vandrarhem** i Lissabon. Henrik var fyrtio och hade rest dit ensam efter en **skilsmässa**. Valentina var trettiosex och var på en konferens för arkitekter. De hamnade bredvid varandra vid frukostbordet. Hon frågade om han kunde skicka smöret. Han förstod inte riktigt hennes engelska. Hon förstod inte riktigt hans.
 
 De skrattade. Och sedan pratade de i tre timmar.
 
@@ -17,7 +17,7 @@ De skrev till varandra varje dag. På engelska, som blev lite bättre för varje
 
 Efter ett halvår bestämde de sig för att träffas igen. Han åkte till Medellín. Det var hans första resa till Sydamerika.
 
-Han förstod ingenting. Allt omkring honom var på spanska. Skyltar, menyer, samtal på gatan. Valentinas familj pratade ingen engelska. Hennes mamma lagade middag till honom och pratade **oavbrutet** med honom på spanska, och han log och nickade utan att förstå ett ord. Det var en märklig känsla. Han var en vuxen, utbildad man. Han var lärare. Han brukade förklara saker för andra. Nu var han som ett barn.
+Han förstod ingenting. Allt omkring honom var på spanska. Skyltar, **menyer**, samtal på gatan. Valentinas familj pratade ingen engelska. Hennes mamma lagade middag till honom och pratade **oavbrutet** med honom på spanska, och han log och nickade utan att förstå ett ord. Det var en märklig känsla. Han var en vuxen, utbildad man. Han var lärare. Han brukade förklara saker för andra. Nu var han som ett barn.
 
 Det var då han bestämde sig för att lära sig spanska.
 
@@ -51,10 +51,10 @@ De kallar det *sobremesa*. Henrik säger att det är det svenskaste han vet.
 ---
 vandrarhem = hostel
 skilsmässa = divorce
-smöret > smör = butter
 servetter > servett = napkin
 fraser > fras = phrase
 artighetsfloskler > artighetsfloskel = polite cliché
+menyer > meny = menu
 oavbrutet = continuously, non-stop
 undertexter > undertext = subtitle
 gräl = quarrel
@@ -214,7 +214,7 @@ När Malin och Patrik berättade för sina vänner att de hade bestämt sig för
 
 De var båda femtioett år. De hade båda varit gifta förut. Malin hade två tonåringar, sexton och arton. Patrik hade tre, fjorton, sjutton och nitton. Båda hade **varannanveckasboende** med sina ex. Båda bodde i Uppsala, men i olika delar av stan.
 
-De hade träffats på en kurs i italienska. De hade skrattat åt samma saker, gått på samma **kaféer** efteråt och till slut förstått att de var **förälskade**. Det var oväntat. Ingen av dem hade trott att de skulle bli kära igen.
+De hade träffats på en kurs i italienska. De hade skrattat åt samma saker, gått på samma kaféer efteråt och till slut förstått att de var förälskade. Det var oväntat. Ingen av dem hade trott att de skulle bli kära igen.
 
 Efter ett år började de prata om att flytta ihop. Det var vad man gjorde, tänkte de. Det var nästa steg.
 
@@ -222,9 +222,9 @@ Så de började planera. De räknade på ekonomin. De tittade på hus. De förs�
 
 Det var då problemen började bli synliga.
 
-Fem tonåringar under samma tak. Fem tonåringar med olika vanor, olika regler och olika åsikter om vem som skulle få det största rummet. Malins barn var vana vid att äta middag klockan sex och att alla hjälpte till med disken. Patriks barn åt när de var hungriga och tyckte att disk var något som diskmaskinen skötte. Malins dotter ville ha tyst för att plugga. Patriks äldste son spelade trummor.
+Fem tonåringar under samma tak. Fem tonåringar med olika vanor, olika regler och olika åsikter om vem som skulle få det största rummet. Malins barn var vana vid att äta middag klockan sex och att alla hjälpte till med **disken**. Patriks barn åt när de var hungriga och tyckte att disk var något som diskmaskinen skötte. Malins dotter ville ha tyst för att plugga. Patriks äldste son spelade **trummor**.
 
-De försökte ha en gemensam middag med alla barnen för att testa. Det blev en katastrof. Patriks yngsta och Malins son bråkade om en **dataspelskonsol**. Malins dotter satt tyst och tittade på sin telefon hela kvällen. Patriks mellanbarn frågade högt om de verkligen behövde vara där.
+De försökte ha en gemensam middag med alla barnen för att testa. Det blev en katastrof. Patriks yngsta och Malins son bråkade om en **dataspelskonsol**. Malins dotter satt tyst och tittade på sin telefon hela kvällen. Patriks **mellanbarn** frågade högt om de verkligen behövde vara där.
 
 Efteråt satt Malin och Patrik ensamma i köket bland disken.
 
@@ -272,9 +272,10 @@ Eller så gör de inte det. De har bestämt att de inte behöver bestämma. Det 
 ---
 väninna = (female) friend
 varannanveckasboende = alternate-week living arrangement (shared custody)
-kaféer > kafé = café
-förälskade > förälskad = in love
+disken > disk = washing-up; counter
+trummor > trumma = drum, conduit
 dataspelskonsol = games console
+mellanbarn = middle child
 särbos > särbo = partner living apart (LAT relationship)
 särbopar = couple living apart
 logistik = logistics

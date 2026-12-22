@@ -22,7 +22,7 @@ What WordSv does to help words stick, and why. Written November 2026.
 | Context | Gap-fill in a sentence; informal + formal example pair; Swedish definition, usage note, idioms, compounds, particle verbs |
 | Self-generated elaboration | Write your own sentence (shown first on the card, synced); suggested for tricky words |
 | Interleaving | Shuffled daily review order; pack words mixed into Learn |
-| Habit | Streak, daily goal, badges, Moments with friends |
+| Habit | Streak and this week's days on Me, daily goal, badges with the next two in reach |
 
 ## Content
 

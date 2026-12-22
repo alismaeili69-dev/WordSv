@@ -3,7 +3,7 @@ title: Nyckeln
 topic: Vardag
 context: Jonas locks himself out of his flat late on a Friday evening. His phone is inside, and so is his dinner.
 ---
-Det var fredag kväll och Jonas var trött efter en lång vecka. Han hade köpt en pizza på vägen hem. Han ställde ner kartongen på golvet utanför dörren och letade efter **nyckeln** i fickan.
+Det var fredag kväll och Jonas var trött efter en lång vecka. Han hade köpt en pizza på vägen hem. Han ställde ner kartongen på golvet utanför dörren och letade efter nyckeln i fickan.
 
 Den var inte där. Han letade i den andra fickan. Inte där heller. Han letade i väskan.
 
@@ -13,13 +13,13 @@ Sedan kom han ihåg. Nyckeln låg på köksbordet. Bredvid hans **telefon**. Han
 
 Han tittade på klockan på väggen i trappan. Den var halv tio. Pizzan höll på att bli kall.
 
-Han kunde inte ringa en **låssmed**, eftersom han inte hade någon telefon. Han kunde inte ringa sin **syster**, som hade en **extranyckel**. Han kände nästan inga grannar. Han hade bott där i ett halvår, men han hade bara sagt hej i trappan.
+Han kunde inte ringa en **låssmed**, eftersom han inte hade någon telefon. Han kunde inte ringa sin syster, som hade en **extranyckel**. Han kände nästan inga **grannar**. Han hade bott där i ett halvår, men han hade bara sagt hej i trappan.
 
 Han satte sig på trappan och tänkte. Sedan reste han sig och knackade på dörren bredvid. Det tog lång tid innan någon öppnade. En äldre man i **morgonrock** tittade ut.
 
 – Ja?
 
-– Förlåt att jag stör, sa Jonas. Jag har låst mig ute. Får jag låna din telefon?
+– Förlåt att jag stör, sa Jonas. Jag har **låst** mig ute. Får jag låna din telefon?
 
 Mannen tittade på honom. Sedan tittade han på pizzakartongen.
 
@@ -39,12 +39,12 @@ Nu har Rune en extranyckel till Jonas lägenhet. Och varje fredag äter de pizza
 
 – Det är bättre än att låsa sig ute, säger Rune. Men det var **lyckat**.
 ---
-nyckeln > nyckel = key
 telefon = phone
 låssmed = locksmith
-syster = sister
 extranyckel = spare key
+grannar > granne = neighbour
 morgonrock = dressing gown, bathrobe
+låst > låsa = lock
 lyckat > lyckad = successful, a good thing
 
 # 2
@@ -52,7 +52,7 @@ title: Mormors recept
 topic: Mat
 context: Leila wants to cook her grandmother's famous Lebanese dish for her Swedish friends. But grandmother never measures anything.
 ---
-Leila hade bjudit fem kompisar på **middag**. Hon ville **laga** **mjukdolma**, fyllda vinblad, som hennes mormor alltid gjorde i Beirut. Det var hennes favoritmat när hon var liten.
+Leila hade bjudit fem kompisar på middag. Hon ville **laga** **mjukdolma**, fyllda vinblad, som hennes mormor alltid gjorde i Beirut. Det var hennes favoritmat när hon var liten.
 
 Hon ringde mormor på video.
 
@@ -66,7 +66,7 @@ Hon ringde mormor på video.
 
 – Och kryddor?
 
-– Tills det luktar rätt.
+– Tills det **luktar** rätt.
 
 Mormor hade aldrig skrivit ner ett recept i hela sitt liv. Hon lagade allt på känsla. Hon visste hur riset skulle se ut och hur såsen skulle **smaka**. Men hon kunde inte förklara det med siffror.
 
@@ -94,10 +94,10 @@ Den kvällen skrev Leila ner receptet. Hon skrev ”lite ris” och ”lagom med
 
 Det var den viktigaste ingrediensen.
 ---
-middag = dinner
 laga = cook; repair
 mjukdolma = stuffed vine leaves (dolma)
 skrattade > skratta = laugh
+luktar > lukta = smell
 smaka = taste
 dolmorna > dolma = dolma (stuffed vine leaf)
 olivolja = olive oil
@@ -209,13 +209,13 @@ context: Emil adopts an old dog from a shelter. The dog refuses to go for walks.
 ---
 Emil hade alltid velat ha en hund. När han fyllde trettio åkte han till ett hundstall utanför Uppsala. Där fanns många hundar som behövde ett nytt hem.
 
-Han valde den äldsta. Det var en grå blandras som hette Gösta. Han var elva år och hade hängande **öron**. Ingen annan ville ha honom.
+Han valde den äldsta. Det var en grå blandras som hette Gösta. Han var elva år och hade hängande öron. Ingen annan ville ha honom.
 
 – Han är lite lat, sa kvinnan på hundstallet. Men han är snäll.
 
-Men Gösta var inte lite lat. Han var mycket lat. Han ville inte gå på **promenad**. Han låg i sin **säng**. När Emil tog fram kopplet suckade han och vände sig om.
+Men Gösta var inte lite lat. Han var mycket lat. Han ville inte gå på **promenad**. Han låg i sin säng. När Emil tog fram kopplet suckade han och vände sig om.
 
-Emil försökte allt. Han **lockade** med godis. Gösta tittade på godiset men reste sig inte. Han lockade med en **boll**. Gösta tittade inte ens på bollen. Han bar ut Gösta till gräsmattan. Gösta lade sig ner på gräset och somnade.
+Emil försökte allt. Han **lockade** med godis. Gösta tittade på godiset men reste sig inte. Han lockade med en **boll**. Gösta tittade inte ens på bollen. Han bar ut Gösta till gräsmattan. Gösta lade sig ner på **gräset** och **somnade**.
 
 Emil ringde till en **hundtränare**.
 
@@ -225,11 +225,11 @@ Emil tog Gösta till veterinären. Gösta hade lite ont i höften. Han var gamma
 
 – Han har nog bara aldrig haft någon som gick med honom, sa veterinären. Han vet inte att det är roligt.
 
-Emil tänkte på det. Sedan ändrade han sin strategi. Han slutade tvinga Gösta. I stället gick han ut och satte sig på en bänk utanför huset. Varje dag. Med en termos **kaffe** och en bok.
+Emil tänkte på det. Sedan ändrade han sin strategi. Han slutade tvinga Gösta. I stället gick han ut och satte sig på en bänk utanför huset. Varje dag. Med en termos kaffe och en bok.
 
 Första dagen låg Gösta kvar inne. Andra dagen kom han ut och lade sig vid dörren. Tredje dagen lade han sig vid bänken.
 
-Efter en vecka reste sig Gösta när Emil gick ut. Han följde med till bänken. Sedan gick han lite längre. Bara tio meter. Han luktade på ett träd. Han viftade lite på svansen.
+Efter en vecka reste sig Gösta när Emil gick ut. Han följde med till bänken. Sedan gick han lite längre. Bara tio meter. Han **luktade** på ett träd. Han viftade lite på svansen.
 
 Nu går de en promenad varje morgon. Den är kort, för Gösta är gammal. Men han går. Han luktar på varje träd och varje stolpe.
 
@@ -237,10 +237,10 @@ Och efter promenaden sätter de sig alltid på bänken. Emil dricker kaffe. Gös
 
 Det är deras ställe.
 ---
-öron > öra = ear
 promenad = walk
-säng = bed
 lockade > locka = tempt, attract
 boll = ball
+gräset > gräs = grass
+somnade > somna = fall asleep, drop off
 hundtränare = dog trainer
-kaffe = coffee
+luktade > lukta = smell

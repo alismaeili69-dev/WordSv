@@ -3,9 +3,9 @@ title: Skolpjäsen
 topic: Kultur
 context: Eleven-year-old Hugo has the smallest part in the school play: a tree. On the evening of the show, the main actor gets sick.
 ---
-Klass fem skulle spela teater för föräldrarna. Pjäsen hette ”Skogens **hemlighet**”. Den handlade om en flicka som gick vilse i skogen och träffade talande djur.
+Klass fem skulle spela teater för föräldrarna. Pjäsen hette ”Skogens **hemlighet**”. Den handlade om en flicka som gick **vilse** i skogen och träffade talande djur.
 
-Hugo fick rollen som Träd nummer tre. Han hade ingen **replik**. Han skulle bara stå på **scenen** i en brun kostym med gröna löv och vifta med **armarna** när det blåste.
+Hugo fick rollen som Träd nummer tre. Han hade ingen **replik**. Han skulle bara stå på **scenen** i en brun kostym med gröna löv och vifta med armarna när det blåste.
 
 – Det är en viktig roll, sa läraren Petra. Utan träd finns det ingen skog.
 
@@ -50,9 +50,9 @@ Efteråt filmade hans mamma honom när han sa hej till Elias i telefonen. Elias 
 – Nästa år, sa Hugo, får du vara trädet.
 ---
 hemlighet = secret
+vilse = lost
 replik = line (in a film or play)
 scenen > scen = scene
-armarna > arm = arm
 repetitioner > repetition = rehearsal
 ridån > ridå = (stage) curtain
 trädet > träd = tree
@@ -121,7 +121,7 @@ title: Morfar glömmer
 topic: Familj
 context: Grandpa Åke has dementia. He doesn't always remember his grandson's name. But he remembers how to fish.
 ---
-Morfar Åke hade fått **demens** för två år sedan. Han glömde saker. Först små saker, som var han hade lagt **nycklarna**. Sedan större saker. Ibland visste han inte vilken dag det var. Ibland visste han inte var han var.
+Morfar Åke hade fått **demens** för två år sedan. Han glömde saker. Först små saker, som var han hade lagt nycklarna. Sedan större saker. Ibland visste han inte vilken dag det var. Ibland visste han inte var han var.
 
 Han bodde på ett boende nu. Personalen var snäll. Men han var ofta förvirrad och ledsen.
 
@@ -131,15 +131,15 @@ Viktor var femton år. Han **hälsade** på morfar varje söndag med sin mamma. 
 
 Morfar tittade på honom. Han visste inte vem han var. Det syntes i hans ögon.
 
-Viktor blev ledsen. Han visste inte vad han skulle säga. Han satt tyst bredvid morfar i hans rum.
+Viktor blev ledsen. Han visste inte vad han skulle säga. Han satt **tyst** bredvid morfar i hans rum.
 
-Sedan såg han något på hyllan. Ett gammalt foto. Morfar och en liten pojke i en båt. Pojken höll upp en **fisk**. Det var Viktor. Han var sex år på bilden.
+Sedan såg han något på hyllan. Ett gammalt foto. Morfar och en liten pojke i en båt. Pojken höll upp en fisk. Det var Viktor. Han var sex år på bilden.
 
 Viktor tog fotot och visade det.
 
 – Kommer du ihåg det här, morfar? Vi fiskade.
 
-Morfar tittade på fotot länge. Sedan lyste hans ansikte upp.
+Morfar tittade på fotot länge. Sedan **lyste** hans ansikte upp.
 
 – **Abborre**, sa han. Den var stor. Du var så stolt.
 
@@ -164,9 +164,9 @@ Nu fiskar de varje söndag när det är varmt. Morfar kommer inte alltid ihåg V
 Och Viktor har lärt sig att det är nog.
 ---
 demens = dementia
-nycklarna > nyckel = key
 hälsade > hälsa = say hello, greet; health
-fisk = fish
+tyst = quiet
+lyste > lysa = shine, be lit
 abborre = perch
 sjön > sjö = lake
 fiskespön > fiskespö = fishing rod
@@ -184,7 +184,7 @@ På ridskolan fanns tjugo hästar. Noor tittade på dem i stallet. Det fanns en 
 
 Gubben var den äldsta hästen på ridskolan. Han var tjugofem år. Han var grå i ansiktet och gick väldigt långsamt. Han sov nästan när han stod upp.
 
-Noor blev besviken. Hon ville rida Storm. Eller Blixt.
+Noor blev **besviken**. Hon ville rida Storm. Eller Blixt.
 
 – Alla börjar med Gubben, sa Karin. Han lär dig.
 
@@ -194,7 +194,7 @@ På lektionen var alla andra snabbare. Noor och Gubben gick sist. Långsamt. Run
 
 Men efter några veckor märkte Noor något. Gubben lyssnade på henne. Om hon satt rätt gick han fint. Om hon satt fel stannade han. Han var som en lärare. Han visade henne när hon gjorde fel.
 
-En dag blev en annan häst **rädd**. Det var Blixt. Han hoppade och sprang. Flickan på hans rygg skrek. Alla hästar i ridhuset blev oroliga.
+En dag blev en annan häst rädd. Det var Blixt. Han hoppade och sprang. Flickan på hans rygg skrek. Alla hästar i ridhuset blev oroliga.
 
 Utom Gubben. Han stod helt stilla. Han tittade på Blixt med lugna ögon. Sakta lugnade Blixt ner sig. Han gick fram och ställde sig bredvid Gubben.
 
@@ -212,8 +212,8 @@ ridskola = riding school
 ponny = pony
 Gubben > gubbe = old man
 ridläraren > ridlärare = riding teacher
+besviken = disappointed
 ridhuset > ridhus = indoor riding arena
-rädd = afraid, scared
 gnäggar > gnägga = neigh, whinny
 
 # 85

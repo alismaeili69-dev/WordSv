@@ -3,7 +3,7 @@ title: Påskäggsjakten
 topic: Säsonger
 context: Every Easter, Grandpa hides a big paper egg full of sweets in the garden and draws a treasure map. This year, the grandchildren decide to trick him.
 ---
-Varje påsk gjorde morfar samma sak. Han **gömde** ett stort **påskägg** av papper i trädgården. Det var fullt av godis. Sedan ritade han en **karta** till barnbarnen. Kartan hade **ledtrådar** och pilar och ett stort kryss.
+Varje påsk gjorde morfar samma sak. Han **gömde** ett stort **påskägg** av papper i **trädgården**. Det var fullt av godis. Sedan ritade han en **karta** till barnbarnen. Kartan hade ledtrådar och pilar och ett stort kryss.
 
 Barnbarnen, Ines, Leo och Vilgot, älskade det. De sprang runt i trädgården i en timme och letade. Morfar satt på verandan med kaffe och skrattade åt dem.
 
@@ -49,8 +49,8 @@ Det tog dem en timme att hitta det. Morfar satt på verandan, åt lakrits och va
 ---
 gömde > gömma = hide
 påskägg = Easter egg
+trädgården > trädgård = garden
 karta = map
-ledtrådar > ledtråd = clue
 lakrits = liquorice
 fågelbordet > fågelbord = bird table
 smarta > smart = clever, smart
@@ -60,25 +60,25 @@ title: Tjejmiddagen
 topic: Vänner
 context: Four old school friends meet for dinner once a year. This year, one of them has big news, and she is afraid to tell them.
 ---
-Varje år i november hade Sanna, Moa, Tove och Jasmine en **tjejmiddag**. De hade varit bästa kompisar i gymnasiet. Nu var de trettiofem och bodde i olika städer. Men en gång om året träffades de.
+Varje år i november hade Sanna, Moa, Tove och Jasmine en **tjejmiddag**. De hade varit bästa kompisar i **gymnasiet**. Nu var de trettiofem och bodde i olika städer. Men en gång om året träffades de.
 
-I år var middagen hemma hos Moa i Uppsala. Hon hade **lagat** lasagne. De drack vin och pratade om allt. Jobb, barn, män, föräldrar.
+I år var middagen hemma hos Moa i Uppsala. Hon hade **lagat** lasagne. De drack **vin** och pratade om allt. Jobb, barn, män, föräldrar.
 
 Jasmine var **tyst** den här gången. Hon åt nästan ingenting. De andra märkte det.
 
 – Är något fel? frågade Tove.
 
-Jasmine tittade ner på sin tallrik.
+Jasmine tittade ner på sin **tallrik**.
 
 – Jag har något att berätta, sa hon. Men jag vet inte hur ni kommer att ta det.
 
-Det blev tyst runt **bordet**.
+Det blev tyst runt bordet.
 
 – Jag har sagt upp mig från jobbet, sa Jasmine. Jag har sålt min lägenhet. Jag ska flytta till Portugal och öppna ett litet **pensionat** vid havet.
 
 Ingen sa något. Jasmine var advokat i Stockholm. Hon hade ett stort jobb och en fin lägenhet. Hon hade alltid varit den försiktiga i gänget.
 
-– Jag vet att det låter galet, sa Jasmine. Jag är **rädd**. Jag tror att ni tycker att jag är dum.
+– Jag vet att det låter galet, sa Jasmine. Jag är rädd. Jag tror att ni tycker att jag är dum.
 
 Sanna var den första som sa något.
 
@@ -92,7 +92,7 @@ Jasmine tänkte.
 
 Sedan började Moa klappa händerna. Tove också. Sedan hela bordet.
 
-– Vi är inte **arga**, sa Tove. Vi är avundsjuka!
+– Vi är inte arga, sa Tove. Vi är avundsjuka!
 
 Jasmine började gråta. Sedan skratta. De andra kramade henne.
 
@@ -109,21 +109,21 @@ De hade den i Portugal. På en terrass vid havet, med solnedgång och nygrillad 
 De har bestämt att tjejmiddagen ska vara där varje år nu.
 ---
 tjejmiddag = girls' dinner
+gymnasiet > gymnasium = upper secondary school, high school
 lagat > laga = cook; repair
+vin = wine
 tyst = quiet
-bordet > bord = table
+tallrik = plate
 pensionat = guesthouse, B&B
-rädd = scared
-arga > arg = angry
 
 # 54
 title: Grannfesten
 topic: Vardag
 context: In a block of flats in Västerås, nobody knows each other. New tenant Ibrahim puts a note in the stairwell inviting everyone to a party.
 ---
-Ibrahim hade bott i huset i en månad. Det var ett stort hus med fyrtio **lägenheter**. Han hade inte pratat med en enda **granne**.
+Ibrahim hade bott i huset i en månad. Det var ett stort hus med fyrtio lägenheter. Han hade inte pratat med en enda **granne**.
 
-Folk sa hej i trappan. Ibland. Men ingen stannade. Ingen pratade. Alla hade bråttom.
+Folk sa hej i trappan. Ibland. Men ingen stannade. Ingen pratade. Alla hade **bråttom**.
 
 I Syrien, där Ibrahim hade vuxit upp, kände alla varandra i huset. Barnen **lekte** tillsammans. Grannarna åt middag hos varandra. Man lånade socker och salt och ägg.
 
@@ -159,8 +159,8 @@ Nu har huset grannfest två gånger om året. Ibrahim lagar alltid hummus.
 
 Och Gunvor bakar alltid samma tårta. Hon säger att det är husets tradition nu.
 ---
-lägenheter > lägenhet = flat, apartment
 granne = neighbour
+bråttom = in a hurry (ha bråttom)
 lekte > leka = play
 trapphuset > trapphus = stairwell
 gården > gård = farm; yard
@@ -235,13 +235,13 @@ Det var september och det var val i Sverige. Selin hade fyllt arton i maj. Det v
 
 Hon hade läst om partierna. Hon hade tittat på debatter på tv. Hon hade gjort tester på nätet. Hon hade diskuterat med sina kompisar. Hon visste vad hon tyckte.
 
-Hennes **mormor** Ayten ville följa med till **vallokalen**. Mormor var sjuttioåtta. Hon hade kommit till Sverige från Turkiet för trettio år sedan. Hon hade blivit svensk medborgare för tio år sedan.
+Hennes mormor Ayten ville följa med till **vallokalen**. Mormor var sjuttioåtta. Hon hade kommit till Sverige från Turkiet för trettio år sedan. Hon hade blivit svensk medborgare för tio år sedan.
 
 – Jag vill se dig rösta, sa mormor. Det är viktigt.
 
 Vallokalen var i Selins gamla skola. Det var en lång **kö**. Där fanns gamla och unga, familjer med barn, en man i rullstol. Alla väntade **lugnt**.
 
-När det var Selins tur visade hon sin **legitimation**. En kvinna kontrollerade hennes namn i en lista. Sedan gick Selin bakom en skärm. Där låg valsedlar för alla partier.
+När det var Selins tur visade hon sin **legitimation**. En kvinna kontrollerade hennes namn i en lista. Sedan gick Selin bakom en **skärm**. Där låg valsedlar för alla partier.
 
 Hon tog sina sedlar. Hon lade dem i kuverten. Ingen kunde se vad hon valde. Det var **hemligt**. Sedan lade hon kuverten i lådan.
 
@@ -269,10 +269,10 @@ Hon har röstat i varje val sedan dess. Hon har tagit med mormor varje gång, s�
 
 Det har blivit deras tradition.
 ---
-mormor = grandmother (mother's mother)
 vallokalen > vallokal = polling station
 kö = queue
 lugnt > lugn = calm, quiet
 legitimation = ID (card)
+skärm = screen
 hemligt > hemlig = secret
 gråter > gråta = cry, weep

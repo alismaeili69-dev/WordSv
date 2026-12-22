@@ -3,17 +3,17 @@ title: Kökets kung
 topic: Mat
 context: Four friends in Uppsala hold a cooking competition every month. Erik always wins. This time, the quietest friend has a secret weapon.
 ---
-Det började som ett skämt. Fyra kompisar som hade bott i samma korridor under studietiden ville fortsätta träffas efter examen. Någon föreslog en **matlagningstävling**. En gång i månaden skulle de träffas hemma hos någon. Alla skulle laga en rätt. Sedan skulle de rösta om vem som var bäst.
+Det började som ett skämt. Fyra kompisar som hade bott i samma korridor under **studietiden** ville fortsätta träffas efter examen. Någon föreslog en **matlagningstävling**. En gång i månaden skulle de träffas hemma hos någon. Alla skulle laga en rätt. Sedan skulle de rösta om vem som var bäst.
 
 Vinnaren fick en liten plastkrona och titeln ”Kökets kung”.
 
 Erik vann nästan varje gång. Han hade jobbat på en restaurang i två år och tog allt på största allvar. Han köpte dyra **råvaror**, hade speciella knivar och pratade om saker som ”umami” och ”syra”. Hans rätter såg ut som konstverk.
 
-De andra var inte lika bra. Fatima gjorde god mat men den såg inte så fin ut. Jonas brände alltid något. Och Leo, den tystaste i gänget, lagade nästan alltid **pasta**.
+De andra var inte lika bra. Fatima gjorde god mat men den såg inte så fin ut. Jonas brände alltid något. Och Leo, den tystaste i gänget, lagade nästan alltid pasta.
 
 – Du måste anstränga dig mer, sa Erik till Leo en gång. Det är en tävling.
 
-Leo ryckte bara på axlarna.
+Leo ryckte bara på **axlarna**.
 
 I november var det Leos tur att vara värd. De kom till hans lilla lägenhet. Det luktade något fantastiskt redan i trappan.
 
@@ -39,7 +39,7 @@ Erik smakade. Sedan blev han tyst. Han tog en tugga till.
 
 – Det här, sa han långsamt. Det här är … Var har du lärt dig det?
 
-– Av min farmor, sa Leo. Hon dog i somras. Det här var hennes **recept**. Jag har försökt i tre månader att få det rätt. Det här är första gången jag har lyckats.
+– Av min farmor, sa Leo. Hon dog i somras. Det här var hennes recept. Jag har försökt i tre månader att få det rätt. Det här är första gången jag har lyckats.
 
 Det blev tyst runt bordet.
 
@@ -55,11 +55,11 @@ Men varje november lagar han kåldolmar. Och Erik har bett honom om receptet. Le
 
 – Det är en **familjehemlighet**, säger han.
 ---
+studietiden > studietid = student years
 matlagningstävling = cooking competition
 råvaror > råvara = ingredient, raw material
-pasta = pasta
+axlarna > axel = shoulder
 kåldolmar > kåldolme = cabbage roll
-recept = recipe
 enhälligt > enhällig = unanimous
 familjehemlighet = family secret
 
@@ -68,9 +68,9 @@ title: Kollegan som slutade
 topic: Jobb
 context: When Maria's closest colleague quits, the office feels empty. Maria realises she never told her what she meant to her.
 ---
-Maria och Sanna hade jobbat bredvid varandra i sju år. De satt på samma kontor på ett försäkringsbolag i Malmö. De hade börjat samma vecka, varit nervösa tillsammans och lärt sig allt tillsammans.
+Maria och Sanna hade jobbat bredvid varandra i sju år. De satt på samma kontor på ett **försäkringsbolag** i Malmö. De hade börjat samma vecka, varit nervösa tillsammans och lärt sig allt tillsammans.
 
-De åt lunch tillsammans varje dag. De drack kaffe klockan tio och klockan tre. De visste allt om varandra. Sannas skilsmässa. Marias pappas sjukdom. Barnens första ord. De hade skrattat och gråtit vid samma skrivbord.
+De åt lunch tillsammans varje dag. De drack kaffe klockan tio och klockan tre. De visste allt om varandra. Sannas **skilsmässa**. Marias pappas sjukdom. Barnens första ord. De hade skrattat och gråtit vid samma skrivbord.
 
 En måndag i april kom Sanna in med ett allvarligt ansikte.
 
@@ -78,7 +78,7 @@ En måndag i april kom Sanna in med ett allvarligt ansikte.
 
 Maria visste inte vad hon skulle säga.
 
-– Grattis, sa hon till slut. Det är **jättebra**.
+– Grattis, sa hon till slut. Det är jättebra.
 
 Hon menade det. Men hon kände också något annat. En tomhet i magen.
 
@@ -88,13 +88,13 @@ På Sannas sista dag hade kontoret en liten fest. Det var tårta och tal. Chefen
 
 Maria ville säga något. Men hon kunde inte. Hon var rädd att hon skulle börja gråta inför alla.
 
-På kvällen kramades de utanför kontoret.
+På kvällen **kramades** de utanför kontoret.
 
 – Vi hörs, sa Sanna.
 
 – Självklart, sa Maria.
 
-Men de hördes inte så mycket. Sanna var **upptagen** med nytt jobb och ny stad. Maria var upptagen med sitt liv. Ett **sms** i juli. Ett i september.
+Men de hördes inte så mycket. Sanna var upptagen med nytt jobb och ny stad. Maria var upptagen med sitt liv. Ett **sms** i juli. Ett i september.
 
 Kontoret kändes tomt. Maria åt lunch ensam. Fikat var tråkigt. Hon märkte hur mycket Sanna hade betytt. Inte bara som kollega. Som vän.
 
@@ -116,10 +116,11 @@ Och Maria har börjat äta lunch med Viktor. Han är inte så tyst när man lär
 
 – Säg det till folk, säger Maria nu. Innan de går. Vänta inte tills det är för sent.
 ---
-jättebra = really good
+försäkringsbolag = insurance company
+skilsmässa = divorce
 noggrannhet = thoroughness
 referensbrev = letter of reference
-upptagen = busy
+kramades > krama = hug, squeeze
 sms = text message
 mittemellan = in the middle, halfway
 
@@ -140,15 +141,15 @@ I flera år hade barnen tjatat om en hund. Ella var tolv och Oscar var nio. De h
 
 Till slut var det mamma Karin och pappa Fredrik som gav med sig. De köpte en valp. En golden **retriever** som var tio veckor gammal och såg ut som ett **gosedjur**. Barnen **döpte** honom till Charlie.
 
-De första dagarna var **magiska**. Barnen lekte med Charlie hela tiden. De gick ut med honom. De gav honom mat. De tog hundratals bilder.
+De första dagarna var **magiska**. Barnen lekte med Charlie hela tiden. De gick ut med honom. De gav honom mat. De tog **hundratals** bilder.
 
 Efter två veckor började det förändras.
 
 Charlie vaknade klockan fem varje morgon och ville ut. Barnen sov. Det var pappa som gick upp.
 
-Charlie **bet** sönder skor, sladdar och en soffkudde. Det var mamma som **städade**.
+Charlie **bet** sönder skor, sladdar och en soffkudde. Det var mamma som städade.
 
-Charlie kissade på mattan i **hallen** tre gånger om dagen. Det var föräldrarna som torkade.
+Charlie kissade på mattan i hallen tre gånger om dagen. Det var föräldrarna som **torkade**.
 
 Det regnade i oktober. Barnen ville inte gå ut. Det var mamma som gick ut med Charlie i regnet, varje kväll.
 
@@ -186,20 +187,20 @@ retriever = retriever (dog)
 gosedjur = cuddly toy
 döpte > döpa = baptise
 magiska > magisk = magic, magical
+hundratals > hundratal = about a hundred
 bet > bita = bite
-städade > städa = clean, tidy up
-hallen > hall = hall
+torkade > torka = dry
 
 # 24
 title: Akuten en lördagsnatt
 topic: Hälsa
 context: Ahmed cuts his hand badly while cooking late on a Saturday. He spends the night in the emergency room in Göteborg, watching the world go by.
 ---
-Det var lördag kväll och klockan var elva. Ahmed stod i köket och skar lök till en sen middag. Han var trött och **kniven** var vass.
+Det var lördag kväll och klockan var elva. Ahmed stod i köket och skar lök till en sen middag. Han var trött och kniven var vass.
 
-Den **gled**. Det blev ett djupt snitt i handen, mellan tummen och **pekfingret**. Det blödde mycket.
+Den **gled**. Det blev ett djupt snitt i handen, mellan tummen och **pekfingret**. Det **blödde** mycket.
 
-Han lindade en handduk runt handen och ringde 1177. En **sjuksköterska** sa att han måste åka till **akuten**. Han behövde nog sys.
+Han lindade en handduk **runt** handen och ringde 1177. En **sjuksköterska** sa att han måste åka till akuten. Han behövde nog sys.
 
 Han tog en taxi till Sahlgrenska. Klockan halv tolv satt han i väntrummet med en blodig handduk runt handen.
 
@@ -241,11 +242,11 @@ Han tänkte på alla han hade sett. Alla som satt i samma rum med sina olika pro
 
 En vecka senare skrev han ett brev till akuten. Han ville bara säga tack.
 ---
-kniven > kniv = knife
 gled > glida = slide, slip
 pekfingret > pekfinger = index finger
+blödde > blöda = bleed
+runt > rund = round, plump
 sjuksköterska = nurse
-akuten = A&E, emergency room
 handfängsel = handcuffs
 stukat > stuka = sprain
 

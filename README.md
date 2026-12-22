@@ -15,11 +15,9 @@ A WordUp-style app for learning Swedish vocabulary at every level (A1–C1) with
   - **Mixed practice** (default): the exercise changes as a word gets stronger. New words are recognised (Swedish → meaning); then you fill the word into a sentence, type it from the English meaning, or recognise it by ear. Typed answers are checked straight away (small typos and missing å/ä/ö dots count as “almost”), and the app suggests which way to swipe. *Flashcards only* in Settings brings back the plain cards.
   - Each day's reviews come in a shuffled order.
 - **My words**: search your words and see each word's progress and next review date. Switch to **All words** to search the whole bank (Swedish or English) and add words directly.
-- **Moments** (sign-in required): pick a public username and avatar, add friends by username, and share the words you learn as styled, Instagram-style text stories that last 24 hours (8 colour themes, 5 fonts, emoji, alignment), or take a **photo with the camera** (or pick one from the library) and put your word on top of it. Tap a friend's ring to watch their stories, react with emoji, and add their word to your own list with one tap. Includes a weekly friends leaderboard.
-- **Dagens ord**: a word of the day from your levels, in Learn and Moments.
-- **Me**: stats plus 20 badges (streaks, word counts, mastered words, friends, moments…) with confetti when you unlock one. Settings are under Me → ⚙︎.
-- **Stats**: daily streak, reviews per day, what's coming up in the next 7 days, how strong your words are, and progress per level.
-- **Undo**: every swipe can be taken back for a few seconds (handy after a mis-swipe).
+- **Dagens ord**: a word of the day from your levels, in Learn.
+- **Me**: a staircase from A1 to C1 that fills as you add words (with a flag on the level you're working on), this week's streak and today's numbers, how well you know your words, the reviews coming up, an activity map, the words that keep slipping (tap one to look at it again) and badges: the ones you've earned, the next two within reach, and all 20 folded away. Settings are under Me → ⚙︎.
+- **Undo**: every swipe can be taken back for a few seconds (handy after a mis-swipe). While the undo bar is up, the answer buttons glide up above it, so it never covers them.
 - **My words** has three lists: Learning, Learned and All words.
 - **Keyboard** (web on a computer): ← / → to swipe, space to reveal, K = I know it, U = undo.
 - **Settings**: review style, word packs, levels for Learn, daily review limit, auto-read aloud, export/import a backup.
@@ -35,8 +33,7 @@ Progress is stored in your browser on that device (`localStorage`). Optionally, 
 - Apple and Google sign-in use Firebase Authentication (Apple needs a Services ID and key from an Apple Developer account, set up under Firebase → Authentication → Sign-in method → Apple); progress is stored in Cloud Firestore, one document per user at `users/{uid}`.
 - `src/firebase-config.js` holds the public web config. `firestore.rules` holds the security rules (paste them into Firebase console → Firestore Database → Rules → Publish).
 - Sync merges instead of overwriting: every word has a change time, removals leave a tombstone, and the newest change wins per word (`src/merge.js`, tested in `tests/merge.test.js`). Syncs run a few seconds after changes, when the app opens or comes back to the foreground, and on “Sync now”.
-- Social data lives in `usernames/{name}`, `profiles/{uid}`, `friendships/{uidA_uidB}` and `moments/{id}`; `firestore.rules` enforces unique usernames, that only friends at posting time can read a moment, and that friends can only add their own reaction.
-- Photos are cropped to 9:16, resized and JPEG-compressed in the browser (`src/photo.js`, max ~280 KB) and stored inline in the moment document. This keeps the project on the free Spark plan; Cloud Storage for Firebase needs the paid Blaze plan.
+- Moments (word stories with friends) were removed in December 2026. Data the old feature stored (`usernames/{name}`, `profiles/{uid}`, `friendships/{uidA_uidB}`, `moments/{id}`) is still covered by `firestore.rules` and is deleted with the account (`src/social.js`).
 - The Firebase SDK is loaded from Google's CDN only when someone signs in, so the app stays light for everyone else.
 
 ## Install on iPhone
@@ -47,7 +44,8 @@ Progress is stored in your browser on that device (`localStorage`). Optionally, 
 
 ## Word lists
 
-- `data/words.json`: 104 hand-picked B2/C1 words with example sentences written for this app.
+- `data/words.json`: hand-picked B2/C1 words with example sentences written for this app.
+- `data/everyday.json`: about 180 everyday words the Kelly list leaves out or ranks too high (finnas, ännu, varsågod, diskmaskin, kanelbulle, tvättstuga, vabba …), written for this app from `tools/packs/everyday.txt`. They are always on, not a pack.
 - `data/kelly.json`: all A1–C1 words from the **Swedish Kelly list** (6,930 words, ordered by level and frequency), with English translations, inflections and example phrases from **Folkets lexikon**. It is generated by `tools/build_kelly.py`. Translations for the ~270 words Folkets lacks are in `tools/kelly_extra_translations.json`. Every word has example sentences: for about 2,900 words they were written for this app (`tools/examples/*.tsv`, which also correct a few dictionary translations), and the rest come from Folkets lexikon.
 
 Sources and licences:
@@ -61,13 +59,19 @@ Because they include Folkets lexikon content, `data/kelly.json` and `data/contex
 
 ```
 python tools/build_kelly.py sv.csv folkets_sv_en_public.xml data/kelly.json   # Kelly list + Folkets
-python tools/build_packs.py        # tools/packs/*.tsv  -> data/phrasal.json, data/slang.json
+python tools/build_packs.py        # tools/packs/* -> data/phrasal.json, data/slang.json, data/everyday.json
 python tools/enrich_bank.py        # tools/examples/register_*.tsv -> labelled pairs in kelly.json; merge duplicates
-python3 tools/fix_content.py      # tools/content_fixes*.txt -> hand-checked translations and examples (run last)
-python tools/build_context.py folkets_sv_en_public.xml data/context.json data/kelly.json data/words.json data/phrasal.json data/slang.json
+python3 tools/fix_content.py      # tools/content_fixes*.txt -> hand-checked translations, examples and levels
+python3 tools/dedupe_bank.py      # tools/merges.txt -> one card per word; data/aliases.json (run last)
+python tools/build_context.py folkets_sv_en_public.xml data/context.json data/kelly.json data/words.json data/everyday.json data/phrasal.json data/slang.json
 ```
 
 `data/context.json` (definitions, notes, synonyms, idioms, compounds, particle verbs) is loaded in the background after start-up.
+
+### Duplicates and levels
+
+- **Duplicates**: the Kelly list files some words once per word class (*upp* as a particle and as an adverb, *exakt* as an adjective and an adverb, *hel* and *hela*), and some words were in two lists (*komma överens* in the main list and in the phrasal verbs). `tools/merges.txt` lists 128 such pairs; `tools/dedupe_bank.py` folds each into one card (examples from both, the lower level) and writes `data/aliases.json`, so the app moves any progress on an old card to the merged one (`src/aliases.js`, tested in `tests/aliases.test.js`). `python3 tools/dedupe_bank.py --report` lists the words that still share a spelling; the rest are real homographs (*lag* law / team, *vår* our / spring).
+- **Levels**: Kelly ranks words by how often they appear in web text, so words of daily life ended up far too high (*kylskåp*, *banan* and *handduk* were C1). `tools/content_fixes_levels.txt` moves about 230 of them to the level a learner meets them at, checked against the most frequent words in Swedish subtitles. `tools/check/missing_common.mjs` lists frequent words that no card covers.
 
 ### Checking the content
 
@@ -117,16 +121,15 @@ index.html            app shell
 styles.css            styles (light + dark mode)
 manifest.webmanifest  PWA metadata
 sw.js                 service worker (offline)
-src/app.js            views: Learn, Review, My words, Settings
+src/app.js            views: Learn, Review, My words, Me, Settings
 src/srs.js            spaced-repetition logic
 src/storage.js        save / export (share sheet) / import
 src/stats.js          streaks, forecast, accuracy (pure functions)
 src/merge.js          merging progress between devices (pure functions)
 src/sync.js           Apple/Google sign-in and Firestore sync
-src/social.js         usernames, friends, moments, leaderboard (Firestore)
-src/moments-ui.js     Moments tab: story rings, composer, viewer, friends
+src/social.js         deletes data of the old Moments feature with the account
+src/aliases.js        moves progress from merged duplicate cards (pure function)
 src/badges.js         badges and word of the day (pure functions)
-src/photo.js          camera/library photo → small story image
 src/firebase-config.js Firebase project config (public)
 firestore.rules       database security rules
 tests/                unit tests (node --test)

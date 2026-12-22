@@ -3,9 +3,9 @@ title: Hemmakontoret
 topic: Jobb
 context: Since the pandemic, Linus and Emma both work from home in their small flat in Göteborg. They love each other. They are starting to hate each other's work habits.
 ---
-När Linus och Emma började jobba **hemifrån** tyckte de att det var en dröm. Inga tidiga morgnar. Ingen **trängsel** på **spårvagnen**. Lunch tillsammans varje dag.
+När Linus och Emma började jobba **hemifrån** tyckte de att det var en dröm. Inga tidiga morgnar. Ingen **trängsel** på spårvagnen. Lunch tillsammans varje dag.
 
-Det var två år sedan. Nu var drömmen på väg att bli en mardröm.
+Det var två år sedan. Nu var drömmen på väg att bli en **mardröm**.
 
 Problemet var lägenheten. Den var på femtiofem kvadratmeter. Två rum och kök. Linus satt vid köksbordet. Emma satt vid ett litet skrivbord i sovrummet. Mellan dem fanns bara en **tunn** vägg.
 
@@ -19,11 +19,11 @@ Emma var programmerare. Hon behövde tystnad för att kunna koncentrera sig. Hon
 
 Det blev tyst resten av dagen. På riktigt tyst. Ingen pratade med någon.
 
-Men Linus hade också sina klagomål. Emma lämnade kaffekoppar överallt. Hon åt chips under sina möten, så att det knastrade i hans telefonsamtal genom väggen. Och hon hade alltid sina möten exakt när han behövde köket.
+Men Linus hade också sina **klagomål**. Emma lämnade kaffekoppar överallt. Hon åt chips under sina möten, så att det knastrade i hans telefonsamtal genom väggen. Och hon hade alltid sina möten exakt när han behövde köket.
 
 Efter ett tag märkte de båda att de inte längre såg fram emot lunchen tillsammans. De åt var för sig, framför sina datorer.
 
-En söndag satt de i **soffan** och pratade om det. Det var Emma som tog initiativet.
+En söndag satt de i soffan och pratade om det. Det var Emma som tog initiativet.
 
 – Jag älskar dig, sa hon. Men jag kan inte jobba med dig.
 
@@ -49,10 +49,10 @@ Det var hans sätt att säga att han höll med.
 ---
 hemifrån = from home
 trängsel = crowding, crush
-spårvagnen > spårvagn = tram
+mardröm = nightmare
 tunn = thin
 gestikulerade > gestikulera = gesture, gesticulate
-soffan > soffa = sofa
+klagomål = complaint
 kontorshotell = coworking space, serviced office
 
 # 2
@@ -72,13 +72,13 @@ Och **snubblade** på en stol.
 
 Han tappade balansen och tog tag i bordet för att inte **ramla**. Bordet välte. Jonnas kaffe hamnade i hennes knä. Hela kaféet tittade på dem.
 
-– Åh nej, sa Viktor. **Förlåt**! Förlåt, förlåt!
+– Åh nej, sa Viktor. Förlåt! Förlåt, förlåt!
 
-Jonna satt med kaffe på sina vita byxor. Det var varmt och **brunt** och **pinsamt**. Hon visste inte om hon skulle skratta eller gråta.
+Jonna satt med kaffe på sina vita byxor. Det var varmt och brunt och **pinsamt**. Hon visste inte om hon skulle skratta eller gråta.
 
 Hon skrattade.
 
-Viktor tittade på henne. Sedan började han också skratta. De skrattade så mycket att de fick tårar i ögonen. Personalen kom med servetter och en ny kaffe.
+Viktor tittade på henne. Sedan började han också skratta. De skrattade så mycket att de fick **tårar** i ögonen. Personalen kom med servetter och en ny kaffe.
 
 – Det var en bra start, sa Jonna.
 
@@ -92,7 +92,7 @@ Det kändes skönt att höra. Jonna hade trott att hon var den enda.
 
 Efter det blev det lättare. All den där **nervositeten** var borta. De hade redan gjort det värsta som kunde hända. Nu kunde de bara vara sig själva.
 
-De pratade i tre timmar. Om böcker, om resor, om sina familjer. Viktor berättade om en gång när han hade gått vilse i fjällen. Jonna berättade om sin galna mormor som spelade poker varje torsdag. De hade samma humor. Samma sätt att se på världen.
+De pratade i tre timmar. Om böcker, om resor, om sina familjer. Viktor berättade om en gång när han hade gått vilse i fjällen. Jonna berättade om sin galna mormor som spelade **poker** varje torsdag. De hade samma humor. Samma sätt att se på världen.
 
 När kaféet stängde gick de en promenad längs ån. Det var kallt, och Jonna frös i sina blöta byxor. Viktor gav henne sin jacka.
 
@@ -109,10 +109,10 @@ Jonna vet att det inte är sant. Men hon låter honom tro att hon tror på det.
 dejtingapp = dating app
 snubblade > snubbla = trip, stumble
 ramla = fall (over)
-Förlåt > förlåta = forgive
-brunt > brun = brown
 pinsamt > pinsam = embarrassing
+tårar > tår = tear
 nervositeten > nervositet = nervousness
+poker = poker
 
 # 3
 title: Syskonen och sommarhuset
@@ -178,23 +178,23 @@ Det började med en **lapp** i Kalles brevlåda.
 
 *Det är mycket ljud från din lägenhet på kvällarna. Snälla, tänk på grannarna. /Lägenhet 1102*
 
-Kalle läste lappen och blev irriterad. Han var inte en högljudd person. Han lyssnade på musik ibland. Han tittade på fotboll. Det var allt.
+Kalle läste lappen och blev irriterad. Han var inte en **högljudd** person. Han lyssnade på musik ibland. Han tittade på fotboll. Det var allt.
 
 En vecka senare kom en ny lapp.
 
-*Du går som en elefant. Det ekar i hela taket. Har du inga **tofflor**?*
+*Du går som en elefant. Det ekar i hela taket. Har du inga tofflor?*
 
 Kalle köpte inte tofflor. Han tyckte att det var **löjligt**.
 
 Lapparna fortsatte. En i veckan. De handlade om allt. Om när han duschade sent. Om när han dammsög på söndagen. Om när han hade fest och fem kompisar kom på middag. Lapparna blev längre och argare.
 
-Kalle började bli **paranoid**. Han gick på tå i sin egen lägenhet. Han tittade på klockan innan han spolade på **toaletten**. Han kände sig som en fånge.
+Kalle började bli **paranoid**. Han gick på tå i sin egen lägenhet. Han tittade på klockan innan han spolade på toaletten. Han kände sig som en fånge.
 
-Till slut fick han nog. En lördag gick han ner en **trappa** och knackade på dörren till 1102.
+Till slut fick han nog. En lördag gick han ner en trappa och knackade på dörren till 1102.
 
 Han hade förberett vad han skulle säga. Att han hade rätt att leva i sin egen lägenhet. Att hon inte kunde bestämma över honom.
 
-Dörren öppnades långsamt. Där stod en gammal kvinna. Hon var liten och mager och hade en filt runt axlarna. Bakom henne var lägenheten mörk.
+Dörren öppnades **långsamt**. Där stod en gammal kvinna. Hon var liten och mager och hade en filt **runt** axlarna. Bakom henne var lägenheten mörk.
 
 – Ja? sa hon.
 
@@ -223,11 +223,11 @@ Men en dag, efter flera månader, låg det en ny lapp i hans brevlåda.
 Kalle skrattade högt. Sedan satte han på musik. Lagom högt.
 ---
 lapp = note, label
-tofflor > toffel = slipper
+högljudd = loud
 löjligt > löjlig = ridiculous
 paranoid = paranoid
-toaletten > toalett = WC, toilet
-trappa = staircase, flight of stairs
+långsamt = slowly
+runt > rund = round, plump
 skamsen = ashamed
 
 # 5
@@ -245,9 +245,9 @@ Den första kunden ringde efter tre dagar. Det var en kvinna som hette Agneta. H
 
 – Han heter Kung Gustav, sa hon. Han är lite speciell.
 
-Kung Gustav var en tax. Han var liten, lång och mycket säker på sin egen betydelse. När Amir kom till Agnetas lägenhet satt Gustav i **soffan** och tittade på honom som om Amir var en **tjänare**.
+Kung Gustav var en tax. Han var liten, lång och mycket säker på sin egen betydelse. När Amir kom till Agnetas lägenhet satt Gustav i soffan och tittade på honom som om Amir var en **tjänare**.
 
-– Han äter bara kycklingfilé, sa Agneta. Kokad, inte stekt. Han går bara promenad i parken, inte på gatan. Och han sover i min säng.
+– Han äter bara kycklingfilé, sa Agneta. **Kokad**, inte stekt. Han går bara promenad i parken, inte på gatan. Och han sover i min säng.
 
 – I din säng? sa Amir.
 
@@ -284,7 +284,7 @@ Men hans svans avslöjade honom.
 hundvakt = dog-sitter
 lappar > lapp = note, label
 profil = profile
-soffan > soffa = sofa
 tjänare = servant
+Kokad > koka = boil
 djurplågare = animal abuser
 låtsades > låtsas = pretend

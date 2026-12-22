@@ -21,7 +21,7 @@ def slug(s):
 
 def main():
     bank = []
-    for f in ['kelly', 'words', 'phrasal', 'slang']:
+    for f in ['kelly', 'words', 'everyday', 'phrasal', 'slang']:
         bank += json.loads((ROOT / f'data/{f}.json').read_text())
     bank_by = {}
     for w in bank:

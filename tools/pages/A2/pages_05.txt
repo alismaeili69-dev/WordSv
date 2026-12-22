@@ -58,7 +58,7 @@ title: Doktorn i telefonen
 topic: Teknik
 context: Seventy-year-old Kerstin has a rash on her arm. Her grandson says she can see a doctor on her phone. She doesn't believe him.
 ---
-Kerstin hade fått utslag på **armen**. Det var rött och kliade. Det hade inte gått över på en vecka.
+Kerstin hade fått utslag på armen. Det var rött och kliade. Det hade inte gått över på en vecka.
 
 Hon ringde vårdcentralen. Det var lång kö. Den första tiden hon kunde få var om tre veckor.
 
@@ -66,7 +66,7 @@ Hon ringde vårdcentralen. Det var lång kö. Den första tiden hon kunde få va
 
 – Du kan träffa en **doktor** i mobilen, sa Elias. I dag. Kanske om en halvtimme.
 
-Kerstin tittade på honom som om han hade sagt något dumt.
+Kerstin tittade på honom som om han hade sagt något **dumt**.
 
 – En doktor i mobilen? Hur ska han kunna se min arm?
 
@@ -82,7 +82,7 @@ Kerstin höll upp armen framför kameran. Hon höll den för nära. Sedan för l
 
 Läkaren tittade noga.
 
-– Det ser ut som **eksem**, sa hon. Har du bytt tvättmedel nyligen?
+– Det ser ut som **eksem**, sa hon. Har du bytt **tvättmedel** nyligen?
 
 Kerstin tänkte efter. Ja! Hon hade köpt ett nytt tvättmedel för två veckor sedan. Det hade varit på extrapris.
 
@@ -92,7 +92,7 @@ Samtalet tog sju minuter.
 
 Kerstin satt kvar med telefonen i handen. Hon kunde inte riktigt tro det.
 
-– Sju minuter, sa hon. Och jag behövde inte ens ta på mig **skorna**.
+– Sju minuter, sa hon. Och jag behövde inte ens ta på mig skorna.
 
 Hon hämtade salvan på apoteket samma eftermiddag. Efter en vecka var utslagen borta.
 
@@ -102,13 +102,13 @@ Nu berättar Kerstin för alla sina väninnor om doktorn i mobilen. Hon har visa
 
 Elias håller med. Han tycker att mormor är ganska modern ändå.
 ---
-armen > arm = arm
 doktor = doctor
+dumt > dum = stupid
 kameran > kamera = camera
 telefon = phone
 eksem = eczema
+tvättmedel = washing powder
 salva = ointment, cream
-skorna > sko = shoe
 
 # 34
 title: Farmor och BankID
@@ -182,13 +182,13 @@ context: Samir is going to meet his Swedish girlfriend's parents for the first t
 ---
 Samir hade varit tillsammans med Linnea i ett år. Nu skulle han träffa hennes föräldrar för första gången. De bodde i en liten stad i Dalarna.
 
-Han var nervös. Han hade frågat sina svenska **kollegor** om allt. Vad ska man ta med? **Blommor**, sa de. Eller choklad. Vad ska man prata om? **Vädret**, sa de. Och inte om pengar. Ska man ta av sig **skorna**? Ja, alltid.
+Han var **nervös**. Han hade frågat sina svenska **kollegor** om allt. Vad ska man ta med? **Blommor**, sa de. Eller choklad. Vad ska man prata om? **Vädret**, sa de. Och inte om pengar. Ska man ta av sig skorna? Ja, alltid.
 
 – Var bara dig själv, sa Linnea.
 
 Samir tyckte att det var ett dåligt råd. Han var mycket nervös när han var sig själv.
 
-De åkte **tåg** till Dalarna. Linneas pappa Lars mötte dem på stationen. Han var lång och tyst och hade en stor mustasch. Han tog Samirs hand och sa:
+De åkte tåg till Dalarna. Linneas pappa Lars mötte dem på stationen. Han var lång och tyst och hade en stor mustasch. Han tog Samirs hand och sa:
 
 – Lars.
 
@@ -198,7 +198,7 @@ Linneas mamma Eva var annorlunda. Hon kramade Samir direkt och pratade hela tide
 
 Middagen var lite stel. Eva pratade. Linnea pratade. Lars åt och sa ingenting. Samir försökte prata om vädret. Det tog fem minuter.
 
-Efter maten gick Lars ut i garaget. Linnea gav Samir en blick.
+Efter maten gick Lars ut i **garaget**. Linnea gav Samir en blick.
 
 – Gå ut till honom, viskade hon.
 
@@ -226,12 +226,12 @@ Eva och Linnea satt i soffan och skrattade.
 
 Det var det längsta Linnea hade hört sin pappa säga om en pojkvän.
 ---
+nervös = nervous
 kollegor > kollega = colleague
 Blommor > blomma = flower
 Vädret > väder = weather
-skorna > sko = shoe
-tåg = train
 lagat > laga = cook; repair
+garaget > garage = garage
 förgasaren > förgasare = carburettor
 
 # 36
@@ -249,7 +249,7 @@ Först måste de bjuda alla. Pappa skapade en grupp i en app. Han bjöd in fyrti
 
 Han märkte det efter två minuter. Han tog bort henne direkt. Hon hade inte sett det. Tror de.
 
-Sedan måste de **gömma** saker. **Ballonger**, pappersfat, presenter. Allt låg i garaget under en presenning. Mamma gick in i garaget en gång för att hämta en **cykel**. Pappa sprang efter henne och började prata om bilen. Han pratade så mycket att hon glömde cykeln.
+Sedan måste de **gömma** saker. **Ballonger**, pappersfat, presenter. Allt låg i **garaget** under en presenning. Mamma gick in i garaget en gång för att hämta en cykel. Pappa sprang efter henne och började prata om bilen. Han pratade så mycket att hon glömde cykeln.
 
 Dottern Klara, som var åtta, var den största risken. Hon hade aldrig hållit en hemlighet i hela sitt liv.
 
@@ -291,7 +291,7 @@ Pappa stönade.
 misstag = mistake
 gömma = hide
 Ballonger > ballong = balloon
-cykel = bicycle, cycle
+garaget > garage = garage
 fest = party
 tyst = quiet
 
@@ -304,7 +304,7 @@ Oskar hade köpt en ring. Den var av guld med en liten blå sten. Han hade burit
 
 Han och Fanny skulle åka till fjällen i Jämtland. De skulle åka skidor upp till en **topp**, där man kunde se långt åt alla håll. Där skulle han fria.
 
-Det var en fin dag. Solen sken och **snön** glittrade. De åkte upp i liften och skidade sedan sista biten upp till toppen. Oskar var så nervös att hans händer svettades i handskarna.
+Det var en fin dag. Solen sken och snön glittrade. De åkte upp i liften och skidade sedan sista biten upp till toppen. Oskar var så nervös att hans händer svettades i handskarna.
 
 På toppen var det vackert. Fjäll överallt. Himlen var blå.
 
@@ -314,7 +314,7 @@ Oskar tog av sig handsken. Han tog fram ringen ur fickan. Han gick ner på ett *
 
 Och då tappade han den.
 
-Ringen föll ur hans kalla fingrar. Den landade i snön och försvann. Snön var djup och lös.
+Ringen föll ur hans kalla **fingrar**. Den landade i snön och försvann. Snön var djup och lös.
 
 – Nej, sa Oskar. Nej, nej, nej.
 
@@ -355,8 +355,8 @@ Nu har de en bild på väggen hemma. Två personer på knä i snön, röda i ans
 Det är deras **förlovningsbild**.
 ---
 topp = top
-snön > snö = snow
 knä = knee, lap (i knät = on one's lap)
+fingrar > finger = finger
 grävde > gräva = dig
 ordentligt = properly
 hål = hole

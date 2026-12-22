@@ -29,7 +29,7 @@ Bandet gick upp på scenen. Publiken jublade. Den första låten var snabb och g
 
 – Nej, sa Alva.
 
-Men Theo hade redan rest sig. Han ställde sig mitt på filten och började dansa. Det var inte vacker dans. Det var en sjuårings dans – han hoppade, **viftade** med armarna, snurrade runt och nästan ramlade. Folk runt omkring började titta och le. En äldre dam applåderade.
+Men Theo hade redan rest sig. Han ställde sig mitt på filten och började dansa. Det var inte vacker dans. Det var en sjuårings dans – han hoppade, **viftade** med armarna, **snurrade** runt och nästan ramlade. Folk runt omkring började titta och le. En äldre dam applåderade.
 
 Alva ville **sjunka genom jorden**.
 
@@ -61,7 +61,7 @@ Resten av konserten var den konstigaste och bästa kvällen i Alvas liv. Vincent
 
 Det var lätt att prata med honom. Mycket lättare än hon hade trott. Kanske för att hon inte hade hunnit bli nervös. Theo hade **avväpnat** henne.
 
-När konserten var slut gick de mot **spårvagnen** tillsammans. Vincent bar Theo på axlarna. Vid hållplatsen sa han:
+När konserten var slut gick de mot spårvagnen tillsammans. Vincent bar Theo på axlarna. Vid hållplatsen sa han:
 
 – Ska vi ses i morgon? Jag kan visa Theo några ackord. Och… du kan ju också komma.
 
@@ -84,11 +84,11 @@ När de kom hem frågade mamma hur det hade varit.
 läxor > läxa = homework
 spanade > spana = keep a lookout
 viftade > vifta = wag, wave
+snurrade > snurra = whirl, spin
 sjunka genom jorden = want the ground to swallow you
 rytmkänsla = sense of rhythm
 tålmodigt > tålmodig = patient
 avväpnat > avväpna = disarm
-spårvagnen > spårvagn = tram
 
 # 52
 title: Bröllopstalet
@@ -115,7 +115,7 @@ Oskar lade på och gick ut. Det var en ljus sommarkväll och ringmuren lyste gul
 
 Vad kände han egentligen om Klara?
 
-Hon var fyra år äldre. När de var små hade hon varit hans största förebild och hans värsta **plåga**. Hon hade lärt honom cykla och samtidigt låst in honom i **garderoben**. Hon hade försvarat honom mot mobbare i skolan och sedan själv kallat honom ”snorunge” i tio år. När han var femton och mamma och pappa skilde sig hade Klara varit den enda han kunde prata med. Hon hade kört honom till skolan varje morgon i sin gamla Volvo, och de hade inte pratat om **skilsmässan** en enda gång, men hon hade alltid haft hans favoritmusik på.
+Hon var fyra år äldre. När de var små hade hon varit hans största förebild och hans värsta **plåga**. Hon hade lärt honom cykla och samtidigt låst in honom i garderoben. Hon hade försvarat honom mot mobbare i skolan och sedan själv kallat honom ”snorunge” i tio år. När han var femton och mamma och pappa skilde sig hade Klara varit den enda han kunde prata med. Hon hade kört honom till skolan varje morgon i sin gamla Volvo, och de hade inte pratat om **skilsmässan** en enda gång, men hon hade alltid haft hans favoritmusik på.
 
 Han hade aldrig sagt tack för det.
 
@@ -123,7 +123,7 @@ Oskar stannade vid en mur och tog fram telefonen. Han raderade alla sex versione
 
 Nästa dag var bröllopet perfekt. Klara var vacker i en enkel vit klänning. Fredrik grät när hon kom gående längs kyrkgången. Prästen pratade om kärlek och tålamod och höll på lite för länge.
 
-Sedan var det middag. Oskar åt nästan ingenting av förrätten. När toastmastern knackade på glaset och sa hans namn kändes det som om hjärtat skulle hoppa ut ur bröstet.
+Sedan var det middag. Oskar åt nästan ingenting av förrätten. När toastmastern **knackade** på glaset och sa hans namn kändes det som om hjärtat skulle hoppa ut ur bröstet.
 
 Han reste sig. Hundra ansikten tittade på honom.
 
@@ -141,7 +141,7 @@ Han vände sig mot Fredrik. – Och Fredrik. Hon kommer att låsa in dig i garde
 
 Han höjde glaset. – Skål för Klara och Fredrik.
 
-Salen exploderade i applåder. Klara reste sig, gick runt bordet och kramade honom så hårt att han tappade glaset. Det gick sönder på golvet. Ingen brydde sig.
+Salen **exploderade** i applåder. Klara reste sig, gick runt bordet och kramade honom så hårt att han tappade glaset. Det gick sönder på golvet. Ingen brydde sig.
 
 – Din idiot, viskade hon i hans öra. Nu har du förstört mitt smink.
 
@@ -149,7 +149,7 @@ Salen exploderade i applåder. Klara reste sig, gick runt bordet och kramade hon
 
 – Nej, sa hon. Tack.
 
-Senare på kvällen kom en äldre man fram till Oskar vid baren. Det var Fredriks **farfar**.
+Senare på kvällen kom en äldre man fram till Oskar vid baren. Det var Fredriks farfar.
 
 – Det var det bästa bröllopstal jag har hört, sa han, och jag har varit på femtio bröllop.
 
@@ -161,11 +161,11 @@ Farfadern nickade **eftertänksamt**.
 ---
 sentimental = sentimental
 plåga = torment
-garderoben > garderob = wardrobe
 skilsmässan > skilsmässa = divorce
 tummarna > tumme = thumb
+knackade > knacka = knock
 salen > sal = hall, room
-farfar = grandfather
+exploderade > explodera = explode
 eftertänksamt > eftertänksam = thoughtful
 
 # 53
@@ -173,7 +173,7 @@ title: Kantarellerna
 topic: Natur
 context: Every family in Sweden has a secret chanterelle spot. Ebba's grandfather has never revealed his. Now he is eighty-nine.
 ---
-**Morfar** Harry hade ett **kantarellställe**. Det var familjens största hemlighet.
+Morfar Harry hade ett **kantarellställe**. Det var familjens största hemlighet.
 
 Varje år i augusti försvann han ut i skogen bakom huset i Dalarna med en korg och en kniv. Han kom tillbaka efter tre timmar med korgen full av gula, **doftande** kantareller. Ingen visste var han hade varit. Han hade aldrig tagit med sig någon. Inte mormor, när hon levde. Inte mamma. Inte Ebba.
 
@@ -189,13 +189,13 @@ En morgon i slutet av augusti ringde han henne i Stockholm.
 
 – Kom hit i helgen, sa han. Ta med dig stövlar.
 
-Ebba tog tåget till Mora på fredagskvällen. På lördagsmorgonen stod morfar i hallen, fullt påklädd i sin gamla gröna jaktjacka, med rollatorn och korgen.
+Ebba tog tåget till Mora på fredagskvällen. På lördagsmorgonen stod morfar i hallen, fullt påklädd i sin gamla gröna **jaktjacka**, med rollatorn och korgen.
 
 – Morfar, du kan inte gå i skogen.
 
 – Jag ska inte gå, sa han. Du ska köra mig.
 
-Det visade sig att han hade lånat en gammal terrängrullstol av en granne. Den hade stora hjul och såg ut som någonting från en militärövning. Ebba fick skjuta honom längs en traktorväg, sedan längs en stig, sedan längs något som knappt kunde kallas stig. Det tog en timme. Hon var svettig och andfådd och hade fått **myggbett** överallt.
+Det visade sig att han hade lånat en gammal terrängrullstol av en granne. Den hade stora hjul och såg ut som någonting från en **militärövning**. Ebba fick skjuta honom längs en traktorväg, sedan längs en stig, sedan längs något som knappt kunde kallas stig. Det tog en timme. Hon var svettig och andfådd och hade fått **myggbett** överallt.
 
 Morfar dirigerade henne hela vägen. – Vänster vid den stora stenen. Rakt fram förbi tallen som ser ut som en gubbe. Höger vid diket.
 
@@ -227,7 +227,7 @@ Ebba sa ingenting. Hon förstod plötsligt att det aldrig hade handlat om svampa
 
 – Jag lovar.
 
-– Inte ens för din **pojkvän**.
+– Inte ens för din pojkvän.
 
 – Jag har ingen pojkvän, morfar.
 
@@ -241,13 +241,13 @@ I augusti åkte hon till Dalarna och gick till skogen. Vänster vid stenen. För
 
 Kantarellerna var där. De var alltid där.
 ---
-morfar = grandfather
 kantarellställe = chanterelle spot
 doftande = fragrant
+jaktjacka = hunting jacket
+militärövning = military exercise
 myggbett = mosquito bite
 glänta = clearing (in a forest)
 löven > löv = leaf
-pojkvän = boyfriend
 belåtet > belåten = satisfied, pleased
 
 # 54
@@ -265,7 +265,7 @@ Vid incheckningsdisken stod fem personer som alla hade samma problem.
 
 Lisa, trettiotvå, som skulle hem till sina föräldrar för första gången på tre år. Hon hade en stor väska full av julklappar.
 
-Ahmad, tjugofem, som skulle överraska sin **flickvän**. Hon visste inte att han kom.
+Ahmad, tjugofem, som skulle **överraska** sin flickvän. Hon visste inte att han kom.
 
 Gunnel, sjuttiotvå, som skulle till sin dotter och sina barnbarn. Hon hade en bricka med hemgjord knäck i handbagaget.
 
@@ -329,7 +329,7 @@ högtalarrösten > högtalarröst = voice over the loudspeaker
 stön = groan, moan
 julafton = Christmas eve
 norrut = towards the north, northwards
-flickvän = girlfriend
+överraska = surprise
 gruvan > gruva = mine
 uppsyn = expression (on one's face), look
 singel = single (record)
@@ -351,13 +351,13 @@ Ali trodde att det skulle vara lätt. Det var det inte.
 
 Den första timmen klarade han av. Det kom några familjer, några pensionärer, en hund som fick en gratis kula vanilj i en pappmugg. Sedan kom **lunchrusningen**. Solen **sken**, stranden var full, och plötsligt stod det trettio personer i kö. Alla ville ha olika saker. Två kulor i strut. Tre kulor i bägare. Mjukglass med strössel. En kula päron, men bara om den inte var för söt. Någon ville veta exakt vilka **ingredienser** det fanns i pistageglassen. Någon annan ville betala med en tusenlapp.
 
-Ali svettades. Han tappade en strut på golvet. Han gav fel **växel**. En liten flicka började gråta för att hennes **glass** hade fel färg.
+Ali svettades. Han tappade en strut på golvet. Han gav fel **växel**. En liten flicka började gråta för att hennes glass hade fel färg.
 
 Siv kom ut från lagret och tog över. Hon arbetade som en maskin. Hon **skopade**, räknade, pratade och skämtade, allt på samma gång. Kön försvann på tio minuter.
 
 – Du tänker för mycket, sa hon till Ali efteråt. Sluta tänka. Bara gör.
 
-Det tog en vecka innan han förstod vad hon menade. Sedan började det gå av sig självt. Händerna lärde sig rörelserna. Han lärde sig att man skulle doppa skopan i vatten mellan varje kula. Att jordgubbsglassen tog slut först varje dag. Att man skulle ha extra servetter till barnfamiljer.
+Det tog en vecka innan han förstod vad hon menade. Sedan började det gå av sig självt. Händerna lärde sig rörelserna. Han lärde sig att man skulle doppa skopan i vatten mellan varje kula. Att jordgubbsglassen tog slut först varje dag. Att man skulle ha extra servetter till **barnfamiljer**.
 
 Men det viktigaste lärde han sig av att titta på Siv.
 
@@ -404,6 +404,6 @@ lunchrusningen > lunchrusning = lunch rush
 sken = light, glow
 ingredienser > ingrediens = ingredient
 växel = change (money)
-glass = ice cream
 skopade > skopa = scoop
+barnfamiljer > barnfamilj = family with children
 pålitlig = reliable

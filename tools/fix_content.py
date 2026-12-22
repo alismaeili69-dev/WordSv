@@ -14,9 +14,12 @@ import glob
 import json
 import re
 import sys
+from pathlib import Path
 
-FILES = ['data/kelly.json', 'data/words.json', 'data/phrasal.json', 'data/slang.json']
+FILES = ['data/kelly.json', 'data/words.json', 'data/everyday.json', 'data/phrasal.json', 'data/slang.json']
 
+
+ALIASES = json.loads((Path(__file__).resolve().parent.parent / 'data/aliases.json').read_text(encoding='utf-8')) if (Path(__file__).resolve().parent.parent / 'data/aliases.json').exists() else {}
 
 def load_fixes():
     fixes = []
@@ -28,6 +31,10 @@ def load_fixes():
             parts = [p.strip() for p in line.split(' | ', 2)]
             if len(parts) != 3:
                 sys.exit(f'{path}:{n}: expected "id | field | value"')
+            if parts[1] == 'level':  # "kelly-1 | level | A1  # andra": the comment is for people
+                parts[2] = parts[2].split('#')[0].strip()
+                if parts[2] not in ('A1', 'A2', 'B1', 'B2', 'C1'):
+                    sys.exit(f'{path}:{n}: level must be A1–C1')
             fixes.append((path, n, *parts))
     return fixes
 
@@ -77,10 +84,12 @@ def main():
     adds = {}  # id -> examples to put first, in file order
     for path, n, wid, field, value in load_fixes():
         w = byid.get(wid)
+        if not w and wid in ALIASES:
+            continue  # merged into another card by dedupe_bank.py
         if not w:
             sys.exit(f'{path}:{n}: no word with id {wid}')
         exs = w.setdefault('examples', [])
-        if field in ('en', 'pos', 'note'):
+        if field in ('en', 'pos', 'note', 'level'):
             if w.get(field) != value:
                 w[field] = value
                 changed += 1

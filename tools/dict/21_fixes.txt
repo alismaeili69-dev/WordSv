@@ -36,3 +36,9 @@ a | x | A1 | (English) a; the letter a
 en politiker | n | B1 | politician | politikerna, politikernas
 i våras | x | A2 | last spring | våras
 ett papper | n | A1 | paper | papperen
+
+# Forms that belonged to duplicate cards merged by tools/dedupe_bank.py (tools/merges.txt)
+komma ihåg | pv | A1 | remember | ihåg
+mycket | adv | A1 | very, a lot, much | mesta
+helan | n | B2 | the first snaps of a meal (Helan går = the traditional snaps song)
+appa | v | C1 | (slang) do with an app, use apps

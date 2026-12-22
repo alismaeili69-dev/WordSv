@@ -960,30 +960,6 @@
 "source": "wordsv"
 },
 {
-"id": "sl-spann",
-"sv": "spänn",
-"en": "kronor, bucks",
-"pos": "expression",
-"forms": "",
-"level": "B1",
-"note": "Informal for kronor: “femtio spänn” = fifty kronor.",
-"pack": "slang",
-"tag": "everyday",
-"examples": [
-{
-"sv": "Den kostade bara hundra spänn.",
-"en": "It only cost a hundred kronor.",
-"r": "i"
-},
-{
-"sv": "Kan du låna mig femtio spänn?",
-"en": "Can you lend me fifty kronor?",
-"r": "i"
-}
-],
-"source": "wordsv"
-},
-{
 "id": "sl-lax",
 "sv": "lax",
 "en": "a thousand kronor",
@@ -1074,30 +1050,6 @@
 {
 "sv": "Han är så chill.",
 "en": "He's so laid-back.",
-"r": "i"
-}
-],
-"source": "wordsv"
-},
-{
-"id": "sl-hanga",
-"sv": "hänga",
-"en": "hang out",
-"pos": "expression",
-"forms": "",
-"level": "B1",
-"note": "Spend time together: “Ska vi hänga?”",
-"pack": "slang",
-"tag": "everyday",
-"examples": [
-{
-"sv": "Ska vi hänga efter jobbet?",
-"en": "Shall we hang out after work?",
-"r": "i"
-},
-{
-"sv": "Vi brukar hänga hos Linnea.",
-"en": "We usually hang out at Linnea's.",
 "r": "i"
 }
 ],
@@ -1842,54 +1794,6 @@
 {
 "sv": "Du skojar, eller?",
 "en": "You're joking, right?",
-"r": "i"
-}
-],
-"source": "wordsv"
-},
-{
-"id": "sl-dra",
-"sv": "dra",
-"en": "leave, go",
-"pos": "expression",
-"forms": "",
-"level": "B1",
-"note": "“Jag drar nu” = I'm off now. “Dra!” = get lost (rude).",
-"pack": "slang",
-"tag": "slang",
-"examples": [
-{
-"sv": "Jag drar nu, hej!",
-"en": "I'm off now, bye!",
-"r": "i"
-},
-{
-"sv": "Vi drog till stan efter middagen.",
-"en": "We headed into town after dinner.",
-"r": "i"
-}
-],
-"source": "wordsv"
-},
-{
-"id": "sl-sticka",
-"sv": "sticka",
-"en": "leave, go",
-"pos": "expression",
-"forms": "",
-"level": "B1",
-"note": "“Nu sticker jag” = I'm off. “Stick!” = go away (rude).",
-"pack": "slang",
-"tag": "slang",
-"examples": [
-{
-"sv": "Jag måste sticka, ses imorgon!",
-"en": "I've got to go, see you tomorrow!",
-"r": "i"
-},
-{
-"sv": "Han stack hem tidigt.",
-"en": "He went home early.",
 "r": "i"
 }
 ],

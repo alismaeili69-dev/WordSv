@@ -11,7 +11,7 @@ Göran hade alltid haft starka åsikter om elsparkcyklar. De stod överallt, på
 
 – Det är fortfarande en sparkcykel.
 
-Sedan gick bilen sönder. Det var en tisdag i september, och mekanikern sa att det skulle ta minst en vecka. Kopplingen, sa han, och något mer som Göran inte förstod men som lät dyrt. **Spårvagnen** till jobbet tog fyrtio minuter med två byten. Promenaden tog en timme.
+Sedan gick bilen sönder. Det var en tisdag i september, och mekanikern sa att det skulle ta minst en vecka. Kopplingen, sa han, och något mer som Göran inte förstod men som lät dyrt. Spårvagnen till jobbet tog fyrtio minuter med två byten. Promenaden tog en timme.
 
 – Ta en sån där, sa Lena och pekade på en grön elsparkcykel som stod lutad mot deras staket.
 
@@ -61,7 +61,6 @@ Han vet precis vad mannen tänker. Och han vet att det bara är en **tidsfråga*
 ---
 kostym = suit
 susa = whizz; rustle
-Spårvagnen > spårvagn = tram
 tekniskt fel = technical fault
 jätteroligt > jätterolig = super fun
 flugor > fluga = fly
@@ -139,13 +138,13 @@ Mormors kanelbullar var legendariska. Det var ingen överdrift. Folk kom från h
 
 När mormor dog i mars var det första Hanna tänkte på, efter sorgen, att ingen visste hur man gjorde bullarna.
 
-Mormor hade aldrig skrivit ner receptet. Hon hade bakat på känsla. När Hanna var liten och stod bredvid henne i köket och frågade hur mycket mjöl det skulle vara, svarade mormor alltid samma sak:
+Mormor hade aldrig skrivit ner receptet. Hon hade bakat på känsla. När Hanna var liten och stod bredvid henne i köket och frågade hur mycket **mjöl** det skulle vara, svarade mormor alltid samma sak:
 
 – Tills det känns rätt.
 
 I mormors kök hittade Hanna en gammal anteckningsbok med vaxdukspärm. Den var full av recept, nedklottrade i en **spretig** handstil. Bullreceptet fanns där. Det såg ut så här:
 
-*Mjölk – en kastrull. Jäst – en bit. **Smör** – som en **tumme** gånger fyra. Socker – en kopp (den blåa). Kardemumma – mycket! Mjöl – tills det känns rätt.*
+*Mjölk – en kastrull. Jäst – en bit. Smör – som en **tumme** gånger fyra. Socker – en kopp (den blåa). Kardemumma – mycket! Mjöl – tills det känns rätt.*
 
 Hanna läste det tre gånger. Sedan ringde hon sin mamma.
 
@@ -153,7 +152,7 @@ Hanna läste det tre gånger. Sedan ringde hon sin mamma.
 
 – Jag har ingen aning, sa mamma. Jag kunde aldrig baka som hon.
 
-Så Hanna började experimentera. Första lördagen blev bullarna platta som pannkakor. Andra lördagen blev de hårda som stenar. Tredje lördagen jäste degen över kanten på bunken och ut på köksbänken, och hon fick skrapa bort den med en stekspade. Hon brände fingrarna. Hon grät lite över en sats som hade blivit alldeles för söt.
+Så Hanna började experimentera. Första lördagen blev bullarna platta som pannkakor. Andra lördagen blev de hårda som stenar. Tredje lördagen jäste **degen** över kanten på bunken och ut på köksbänken, och hon fick skrapa bort den med en stekspade. Hon brände fingrarna. Hon grät lite över en sats som hade blivit alldeles för söt.
 
 Men hon gav inte upp.
 
@@ -182,9 +181,10 @@ Hanna log.
 – Tills det känns rätt, sa hon.
 ---
 bakade > baka = bake
+mjöl = flour
 spretig = sticking out, scattered
-smör = butter
 tumme = thumb
+degen > deg = dough
 spricka = crack
 mortlade > mortla = grind with a mortar
 pepparaktiga > pepparaktig = peppery
@@ -208,7 +208,7 @@ context: On Christmas Eve, half of Sweden watches the same Disney cartoon at 3 p
 
 Sophie tittade på honom som om han hade berättat att svenskar firade jul genom att dansa runt en gran. Vilket de förstås också gjorde, men det hade hon inte fått veta än.
 
-Det var hennes första jul i Sverige. De skulle fira hos Adams föräldrar i Örebro, och Adam hade försökt förbereda henne. Han hade förklarat om julbordet, om sillen och skinkan och Janssons frestelse. Han hade förklarat om tomten, som i Sverige kom på julafton och inte genom skorstenen utan genom ytterdörren. Men det var Kalle Anka hon inte kunde förstå.
+Det var hennes första jul i Sverige. De skulle fira hos Adams föräldrar i Örebro, och Adam hade försökt förbereda henne. Han hade förklarat om julbordet, om sillen och skinkan och Janssons **frestelse**. Han hade förklarat om tomten, som i Sverige kom på julafton och inte genom skorstenen utan genom ytterdörren. Men det var Kalle Anka hon inte kunde förstå.
 
 – Förklara igen, sa hon i bilen. Varför?
 
@@ -224,7 +224,7 @@ Adam tänkte efter. – Det började på sextiotalet. Det fanns bara en tv-kanal
 
 Sophie suckade.
 
-Hemma hos Adams föräldrar var det fullt av folk. Mamma, pappa, två systrar, en **svåger**, tre barn och en farmor. Allt gick enligt ett **schema** som tydligen var hugget i sten. Klockan tolv: risgrynsgröt. Klockan ett: promenad. Klockan halv tre: alla samlades i **vardagsrummet**.
+Hemma hos Adams föräldrar var det fullt av folk. Mamma, pappa, två systrar, en **svåger**, tre barn och en farmor. Allt gick enligt ett **schema** som tydligen var hugget i sten. Klockan tolv: risgrynsgröt. Klockan ett: promenad. Klockan halv tre: alla samlades i vardagsrummet.
 
 Sophie såg hur hela familjen ställde in sig. Pappa satte sig i sin fåtölj. Mamma tog med kaffe och pepparkakor. Barnen satte sig på golvet framför tv:n. Farmor fick den bästa platsen i soffan. Någon **släckte** taklampan.
 
@@ -236,7 +236,7 @@ Men det var familjen hon tittade på, inte tv:n.
 
 De sa repliker högt innan de kom. När Tjuren Ferdinand luktade på blommorna sa farmor ”åh” precis samtidigt som hon gjorde det varje år, enligt Adams syster. När Piff och Puff gömde sig i Musse Piggs julgran skrattade pappa så att han fick hicka. När Benjamin Syrsa sjöng ”Ser du stjärnan i det blå” i slutet blev det plötsligt alldeles tyst i rummet, och Sophie såg att Adams mamma torkade en tår.
 
-– Varför gråter hon? viskade Sophie.
+– Varför gråter hon? **viskade** Sophie.
 
 – Hon gör det varje år, viskade Adam. Hon tittade på det här med sin mamma när hon var liten.
 
@@ -257,21 +257,22 @@ Adam log. – Välkommen till Sverige.
 Nästa jul var hon den som satte på tv:n klockan tre. Hon kunde alla replikerna. Och när Tjuren Ferdinand luktade på blommorna sa hon ”åh” samtidigt som farmor.
 ---
 julafton = Christmas eve
+frestelse = temptation, lure
 svåger = brother-in-law
 schema = schedule
-vardagsrummet > vardagsrum = living room
 släckte > släcka = extinguish, put out
 dubbade > dubba = dub (a film)
 sammanhang = context
+viskade > viska = whisper
 
 # 40
 title: Nyårslöftet
 topic: Hälsa
 context: Every New Year, Malin promises to start running. Every year she quits by February. This year her nine-year-old son decides to hold her to it.
 ---
-Malin hade lovat sig själv att börja springa varje **nyår** i åtta år. Hon hade köpt löparskor tre gånger. Hon hade laddat ner fem olika appar. Hon hade skrivit upp sig på ett **vårrus** två gånger och inte dykt upp någon av gångerna.
+Malin hade lovat sig själv att börja springa varje nyår i åtta år. Hon hade köpt löparskor tre gånger. Hon hade laddat ner fem olika appar. Hon hade skrivit upp sig på ett **vårrus** två gånger och inte dykt upp någon av gångerna.
 
-Varje år var det samma sak. Första januari var hon full av **motivation**. Hon sprang tre kilometer i snöslasket och kom hem röd och stolt. Andra januari var hon trött. Tredje januari regnade det. Sedan var det februari, och löparskorna stod längst in i **garderoben**.
+Varje år var det samma sak. Första januari var hon full av **motivation**. Hon sprang tre kilometer i snöslasket och kom hem röd och stolt. Andra januari var hon trött. Tredje januari regnade det. Sedan var det februari, och löparskorna stod längst in i garderoben.
 
 I år hörde hennes son Elias när hon sa det vid nyårsmiddagen.
 
@@ -283,9 +284,9 @@ Men Elias, nio år, skrattade inte. Han tittade allvarligt på sin mamma.
 
 – Jag ska se till att du gör det, sa han.
 
-Malin trodde att han **skämtade**. Han skämtade inte.
+Malin trodde att han skämtade. Han skämtade inte.
 
-Morgonen därpå stod Elias i hallen klockan åtta, fullt påklädd i overall och **mössa**, med hennes löparskor i handen.
+Morgonen därpå stod Elias i hallen klockan åtta, fullt påklädd i overall och mössa, med hennes löparskor i handen.
 
 – Kom, sa han.
 
@@ -295,7 +296,7 @@ Morgonen därpå stod Elias i hallen klockan åtta, fullt påklädd i overall oc
 
 Hon sprang två kilometer. Elias cyklade bredvid henne och ropade uppmuntrande saker som ”Snabbare!” och ”Du ser trött ut!”.
 
-Han gjorde ett **schema** och satte upp det på kylskåpet. Måndag, onsdag och lördag: löpning. Varje gång hon hade sprungit fick hon ett klistermärke. Han utformade systemet själv, med stjärnor för vanliga pass och en dinosaurie för extra långa. Han tog det på största allvar. Om hon försökte smita undan – ”jag har ont i huvudet”, ”det är för halt” – så stod han där med armarna i kors och tittade på henne tills hon gav upp.
+Han gjorde ett **schema** och satte upp det på kylskåpet. Måndag, onsdag och lördag: löpning. Varje gång hon hade sprungit fick hon ett klistermärke. Han utformade systemet själv, med stjärnor för vanliga pass och en dinosaurie för extra långa. Han tog det på största allvar. Om hon försökte **smita** undan – ”jag har ont i huvudet”, ”det är för **halt**” – så stod han där med armarna i kors och tittade på henne tills hon gav upp.
 
 – Du är värre än en personlig tränare, sa Malin.
 
@@ -311,7 +312,7 @@ Hon kom i mål efter trettiotvå minuter. Det var långt ifrån en prestation so
 
 – Du klarade det! skrek han.
 
-– Vi klarade det, sa Malin och kramade honom så hårt att han protesterade.
+– Vi klarade det, sa Malin och **kramade** honom så hårt att han protesterade.
 
 Nu är det november. Malin springer fortfarande tre gånger i veckan. Klistermärkena täcker hela kylskåpet. Hon har börjat fundera på ett halvmaraton till våren.
 
@@ -325,11 +326,10 @@ Johan, som satt bredvid och läste tidningen, sänkte den långsamt.
 
 – Lycka till, sa Malin.
 ---
-nyår = New Year
 vårrus = spring fever
 motivation = motivation
-garderoben > garderob = wardrobe
-skämtade > skämta = joke, jest
-mössa = hat, beanie
 schema = timetable, schedule
+smita = sneak off
+halt = level, concentration
+kramade > krama = hug, squeeze
 noggrant > noggrann = careful, thorough

@@ -23,7 +23,7 @@ Han tog ifrån henne såsen och ställde den i **skåpet**. Sedan tog han fram t
 
 Kenji kom ut ur sitt rum och följde doften. Sedan Fatou och Awa. Sedan Jonas, med gitarren.
 
-De stod och åt pasta direkt ur kastrullen, med gafflar, i ett tyst och andäktigt samförstånd.
+De stod och åt pasta direkt ur kastrullen, med gafflar, i ett tyst och **andäktigt** samförstånd.
 
 – Vi borde göra det här oftare, sa Fatou.
 
@@ -31,7 +31,7 @@ De stod och åt pasta direkt ur kastrullen, med gafflar, i ett tyst och andäkti
 
 Lukas, som hade kommit sist, tog fram telefonen och började genast göra ett schema.
 
-Den första söndagen lagade Marco lasagne. Den andra lagade Fatou och Awa thieboudienne, en senegalesisk rätt med fisk och ris som tog fyra timmar och som var det godaste någon av dem någonsin hade ätit. Kenji gjorde ramen från grunden, med buljong som han hade kokat i två dagar. Lukas gjorde schnitzel och potatissallad och var mycket **nervös**. Jonas gjorde tacos, för det var det enda han kunde, och sa att det var en svensk nationalrätt, vilket ingen trodde på förrän Linnea bekräftade att det faktiskt var sant.
+Den första söndagen lagade Marco lasagne. Den andra lagade Fatou och Awa thieboudienne, en senegalesisk rätt med fisk och ris som tog fyra timmar och som var det godaste någon av dem någonsin hade ätit. Kenji gjorde ramen från grunden, med buljong som han hade kokat i två dagar. Lukas gjorde schnitzel och potatissallad och var mycket nervös. Jonas gjorde tacos, för det var det enda han kunde, och sa att det var en svensk nationalrätt, vilket ingen trodde på förrän Linnea bekräftade att det faktiskt var sant.
 
 Tilde gjorde köttbullar, med lingon och potatismos och gräddsås. Hon hade ringt sin mormor tre gånger under dagen för att fråga om receptet. Det blev perfekt. Marco tog tre portioner.
 
@@ -53,7 +53,7 @@ schema = timetable, schedule
 disk = washing-up; counter
 skåpet > skåp = cupboard
 korridoren > korridor = corridor
-nervös = nervous
+andäktigt > andäktig = reverent, rapt
 ekonomitenta = economics exam
 bakade > baka = bake
 utspridda > utspridd = scattered, spread out
@@ -125,7 +125,7 @@ title: Skolavslutningen
 topic: Säsonger
 context: The last day of school before summer. Swedish children sing the same old hymn in church every year. Teacher Mats has heard it thirty-one times. This year it means something different.
 ---
-Det var samma sak varje år. Den sista dagen före sommarlovet samlades hela skolan i kyrkan. Barnen hade finkläder: flickorna i ljusa klänningar, pojkarna i **skjortor** som var för stora eller för små. Föräldrarna stod längs väggarna med telefonerna redo. Rektorn höll ett kort tal. Prästen höll ett lite längre tal. Och sedan sjöng alla ”Den blomstertid nu kommer”.
+Det var samma sak varje år. Den sista dagen före sommarlovet samlades hela skolan i kyrkan. Barnen hade finkläder: flickorna i ljusa klänningar, pojkarna i skjortor som var för stora eller för små. Föräldrarna stod längs väggarna med telefonerna redo. Rektorn höll ett kort tal. Prästen höll ett lite längre tal. Och sedan sjöng alla ”Den blomstertid nu kommer”.
 
 Mats hade varit lärare på Hagaskolan i Örebro i trettioett år. Han hade hört den psalmen trettioett gånger i den här kyrkan. Han kunde den baklänges. Han brukade stå längst **bak** och tänka på vad han skulle grilla på kvällen.
 
@@ -135,13 +135,13 @@ Han skulle gå i pension. Han hade inte berättat det för klassen förrän i ma
 
 Hans klass var en sexa. Tjugofyra elever, tolv år gamla. Han hade haft dem sedan de var tio. De var en besvärlig klass, hade alla sagt. Högljudda, **rastlösa**, svåra att få tyst på. Mats hade älskat dem från första dagen.
 
-Nu satt de i de främre **bänkarna** i kyrkan. Han kunde se deras **nackar**. Wilma, som hade varit så blyg att hon inte sa ett ord på hela fyran, och som nu var klassens ordförande. Omar, som hade kommit från Syrien i trean utan att kunna svenska, och som nu läste mer än någon annan i klassen. Liam, som hade skrikit, slagits och vägrat göra **läxor**, och som i våras hade skrivit en novell om sin **farfar** som hade fått Mats att gråta.
+Nu satt de i de främre **bänkarna** i kyrkan. Han kunde se deras **nackar**. Wilma, som hade varit så blyg att hon inte sa ett ord på hela fyran, och som nu var klassens ordförande. Omar, som hade kommit från Syrien i trean utan att kunna svenska, och som nu läste mer än någon annan i klassen. Liam, som hade skrikit, slagits och vägrat göra **läxor**, och som i våras hade skrivit en novell om sin farfar som hade fått Mats att gråta.
 
 Prästen avslutade sitt tal. **Organisten** började spela de första tonerna.
 
 Och sedan hände något som inte stod i programmet.
 
-Wilma reste sig. Hon gick fram till prästen och viskade något. Prästen nickade och gjorde en gest åt organisten att vänta.
+Wilma reste sig. Hon gick fram till prästen och viskade något. Prästen **nickade** och gjorde en gest åt organisten att vänta.
 
 – Innan vi sjunger, sa Wilma i mikrofonen, med en röst som darrade lite, vill klass 6B säga något.
 
@@ -153,7 +153,7 @@ Folk i kyrkan skrattade.
 
 – Vi har gjort en sak till dig, sa Omar och höll upp en stor bok. Det är en bok. Vi har skrivit i den allihop. Om vad du har lärt oss.
 
-Liam gick genom mittgången och lämnade över boken. Han var röd i ansiktet. Han sa ingenting. Han kramade bara Mats, snabbt och lite klumpigt, och sprang tillbaka till sin plats.
+Liam gick genom **mittgången** och lämnade över boken. Han var röd i ansiktet. Han sa ingenting. Han kramade bara Mats, snabbt och lite klumpigt, och sprang tillbaka till sin plats.
 
 Mats stod med boken i händerna. Han kunde inte se klart.
 
@@ -169,14 +169,14 @@ Men varje år, den sista dagen före sommarlovet, går han till kyrkan och står
 
 Han tänker på tjugofyra nackar i de främre bänkarna.
 ---
-skjortor > skjorta = shirt
 bak = at the back, behind
 rastlösa > rastlös = restless
 bänkarna > bänk = bench
 nackar > nacke = neck, back of the head
 läxor > läxa = homework
-farfar = grandfather
 Organisten > organist = organist
+nickade > nicka = nod
+mittgången > mittgång = aisle
 
 # 99
 title: Seniorkursen
@@ -251,7 +251,7 @@ title: Sista sidan
 topic: Kultur
 context: Maryam came to Göteborg three years ago without a word of Swedish. Tonight she is about to finish the first Swedish novel she has ever read. It has taken her eight months.
 ---
-Det var en tisdag kväll i november. Regnet smattrade mot fönstret i lägenheten i Biskopsgården. Barnen sov. Maryams man satt i **vardagsrummet** och tittade på fotboll med ljudet nästan avstängt. Och Maryam satt vid köksbordet med en kopp te och en bok.
+Det var en tisdag kväll i november. Regnet **smattrade** mot fönstret i lägenheten i Biskopsgården. Barnen sov. Maryams man satt i vardagsrummet och tittade på fotboll med ljudet nästan avstängt. Och Maryam satt vid köksbordet med en kopp te och en bok.
 
 Hon hade fyra sidor kvar.
 
@@ -259,7 +259,7 @@ Boken var en roman om en kvinna som växer upp i en liten stad i Norrland. Den h
 
 Första sidan hade tagit henne en timme.
 
-Hon kom ihåg det tydligt. Hon hade suttit vid samma bord med boken, en ordbok och en anteckningsbok. Hon hade slagit upp nästan vartannat ord. Meningarna var långa och krokiga, och verben hamnade på konstiga ställen. Hon hade förstått att kvinnan i boken hette Ingrid och att det snöade. Mer än så förstod hon inte.
+Hon kom ihåg det tydligt. Hon hade suttit vid samma bord med boken, en **ordbok** och en anteckningsbok. Hon hade slagit upp nästan vartannat ord. Meningarna var långa och krokiga, och verben hamnade på konstiga ställen. Hon hade förstått att kvinnan i boken hette Ingrid och att det snöade. Mer än så förstod hon inte.
 
 Hon hade nästan gett upp.
 
@@ -319,7 +319,8 @@ Men hon börjar aldrig en ny bok utan att först tänka på den där tisdagskvä
 
 Den var en början.
 ---
-vardagsrummet > vardagsrum = living room
+smattrade > smattra = rattle, patter
+ordbok = dictionary
 apotekare = pharmacist
 persisk = Persian
 utantill = by heart

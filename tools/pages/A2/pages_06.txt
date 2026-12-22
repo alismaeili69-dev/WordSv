@@ -3,7 +3,7 @@ title: Kollektivet
 topic: Vänner
 context: Five young people share a big old flat in Uppsala. They have a whiteboard in the kitchen with rules. Nobody follows the rules.
 ---
-I en stor gammal **lägenhet** i Uppsala bodde fem personer. Det var ett **kollektiv**. Alla var mellan tjugo och tjugofem år. De hade ett **kök**, ett badrum och en stor whiteboard på kylskåpet.
+I en stor gammal lägenhet i Uppsala bodde fem personer. Det var ett **kollektiv**. Alla var mellan tjugo och tjugofem år. De hade ett kök, ett badrum och en stor whiteboard på kylskåpet.
 
 På whiteboarden stod reglerna. Lukas hade skrivit dem. Han var den mest ordentliga.
 
@@ -22,11 +22,11 @@ En kväll var han så trött på allt att han satte sig i köket och väntade. N
 
 – Vi måste ha ett **husmöte**.
 
-De satte sig runt köksbordet. Lukas pratade om disken, mjölken, gitarren och badrummet. Han var **arg**. De andra tittade ner i bordet.
+De satte sig runt köksbordet. Lukas pratade om disken, mjölken, gitarren och badrummet. Han var arg. De andra tittade ner i bordet.
 
 Sedan sa Amira:
 
-– Lukas, vi vet. Vi är **slarviga**. Förlåt.
+– Lukas, vi vet. Vi är **slarviga**. **Förlåt**.
 
 – Men, sa Klara, kanske är reglerna inte rätt regler?
 
@@ -34,9 +34,9 @@ Alla tittade på henne.
 
 – Vi har regler om vad vi inte ska göra, sa Klara. Men inga regler om vad vi vill göra tillsammans.
 
-Det blev tyst. Sedan började de prata. På riktigt. Om vad de ville ha i kollektivet. Det tog tre timmar.
+Det blev **tyst**. Sedan började de prata. På riktigt. Om vad de ville ha i kollektivet. Det tog tre timmar.
 
-Nästa dag var whiteboarden tom. Sedan skrev Lukas något nytt.
+Nästa dag var whiteboarden **tom**. Sedan skrev Lukas något nytt.
 
 *1. Söndagsmiddag. Alla lagar mat tillsammans.*
 *2. Den som lagar mat slipper diska.*
@@ -51,12 +51,12 @@ Och Lukas har lärt sig att det finns viktigare saker än en ren **diskbänk**.
 
 Nästan.
 ---
-lägenhet = flat, apartment
 kollektiv = shared house, collective
-kök = kitchen
 husmöte = house meeting
-arg = angry
 slarviga > slarvig = careless, sloppy
+Förlåt > förlåta = forgive
+tyst = quiet
+tom = empty
 diskbänk = kitchen sink, counter
 
 # 39
@@ -284,7 +284,7 @@ Det var sent på kvällen i oktober. Lina körde hem från jobbet i Lycksele. V�
 
 Hon var trött. Hon hade jobbat tolv timmar på sjukhuset. Hon lyssnade på radio för att hålla sig vaken.
 
-Längs vägen fanns det skyltar. **Gula** trianglar med en svart älg. Hon hade sett dem tusen gånger. Hon tänkte inte på dem längre.
+Längs vägen fanns det skyltar. Gula trianglar med en svart **älg**. Hon hade sett dem tusen gånger. Hon tänkte inte på dem längre.
 
 Plötsligt såg hon något.
 
@@ -323,7 +323,7 @@ Nu tittar Lina på de gula skyltarna. Varje gång.
 mörkt > mörk = dark
 strålkastare = headlight
 framför > framföra = present, give
-Gula > gul = yellow
+älg = moose, elk
 lugna > lugn = calm, quiet
 kalv = calf
 kilometer = kilometre
@@ -343,11 +343,11 @@ Hon öppnade det inte. Hon lade det på köksbordet och tittade på det. Hon tä
 
 Hon sov dåligt den natten.
 
-Nästa dag tog hon med sig kuvertet till jobbet. På **lunchen** visade hon det för sin **kollega** Ingela, som var femtio och hade jobbat där i tjugo år.
+Nästa dag tog hon med sig kuvertet till jobbet. På lunchen visade hon det för sin **kollega** Ingela, som var femtio och hade jobbat där i tjugo år.
 
 – Jag vågar inte öppna det, sa Nour.
 
-Ingela tittade på kuvertet. Hon log.
+Ingela tittade på kuvertet. Hon **log**.
 
 – Ska jag öppna det?
 
@@ -379,8 +379,8 @@ Det var första gången någon på avdelningen hade sett någon tacka Skatteverk
 ---
 räkningar > räkning = bill
 Skatteverket = the Swedish Tax Agency
-lunchen > lunch = lunch
 kollega = colleague
+log > le = smile
 skrattade > skratta = laugh
 skatteåterbäring = tax refund
 avdelningen > avdelning = ward, department

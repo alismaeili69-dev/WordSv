@@ -3,7 +3,7 @@ title: Bokcirkeln
 topic: Kultur
 context: Six neighbours in a Linköping housing association start a book club. Nobody actually reads the books. It works anyway.
 ---
-Det var Gunilla i trapphus B som kom på idén. Hon satte upp en lapp i tvättstugan: ”Bokcirkel! Första torsdagen varje månad. Vi läser en bok och pratar om den. Alla välkomna. **Fika** finns.”
+Det var Gunilla i trapphus B som kom på idén. Hon satte upp en lapp i tvättstugan: ”Bokcirkel! Första torsdagen varje månad. Vi läser en bok och pratar om den. Alla välkomna. Fika finns.”
 
 Sex personer dök upp första gången. Gunilla själv, **pensionerad** bibliotekarie. Hassan från trean, som jobbade på Saab. Ett ungt par, Wilma och Noah, som just hade flyttat in. Den **tystlåtna** Lennart från bottenvåningen. Och Ylva, som hade en hund som **skällde** på alla och som ingen i huset riktigt tyckte om. Varken hunden eller Ylva.
 
@@ -39,7 +39,7 @@ Det blev tyst runt bordet.
 
 – Får vi höra en? frågade Gunilla **varsamt**.
 
-Lennart **tvekade** länge. Sedan tog han fram ett vikt papper ur innerfickan och läste en kort dikt om ljuset i november, när det kommer snett genom fönstret och lägger sig på golvet som en katt. Hans röst darrade.
+Lennart **tvekade** länge. Sedan tog han fram ett vikt papper ur **innerfickan** och läste en kort dikt om ljuset i november, när det kommer snett genom fönstret och lägger sig på golvet som en katt. Hans röst darrade.
 
 När han var klar var det ingen som sa något på flera sekunder. Sedan började Ylva applådera. Sedan alla.
 
@@ -55,7 +55,6 @@ Fast ibland, bara för principens skull, frågar hon fortfarande:
 
 Och alla skakar på huvudet.
 ---
-fika = coffee break
 pensionerad > pensionera = retire, pension off
 tystlåtna > tystlåten = quiet, taciturn
 skällde > skälla = bark
@@ -63,6 +62,7 @@ nobelpristagare = Nobel laureate
 bakat > baka = bake
 varsamt > varsam = gentle, careful
 tvekade > tveka = hesitate
+innerfickan > innerficka = inside pocket
 
 # 42
 title: Busschauffören
@@ -71,9 +71,9 @@ context: Kjell drives the number 4 bus in Umeå. He knows every passenger. One m
 ---
 Kjell hade kört linje fyra i Umeå i nitton år. Han kunde varje gata, varje gupp, varje hållplats. Och han kände sina passagerare. Inte deras namn, oftast, men deras vanor. Vem som alltid satt längst **bak**. Vem som alltid sprang de sista metrarna. Vem som sa hej och vem som bara **stirrade** i sin telefon.
 
-Klockan 06.52 varje vardagsmorgon klev en gammal kvinna på vid Ålidhem. Hon hade grön kappa och en brun handväska och en **mössa** som hon hade stickat själv. Hon gick alltid långsamt fram till Kjell, visade sitt busskort och sa samma sak:
+Klockan 06.52 varje vardagsmorgon klev en gammal kvinna på vid Ålidhem. Hon hade grön **kappa** och en brun handväska och en mössa som hon hade stickat själv. Hon gick alltid långsamt fram till Kjell, visade sitt busskort och sa samma sak:
 
-– God morgon, chaffis.
+– God morgon, **chaffis**.
 
 Ingen annan sa chaffis längre. Det var ett gammalt ord. Kjell gillade det.
 
@@ -125,7 +125,8 @@ Den första morgonen hon stod vid hållplatsen igen, med käpp nu men i samma gr
 ---
 bak = at the back, behind
 stirrade > stirra = stare
-mössa = hat, beanie
+kappa = coat
+chaffis = bus driver (slang)
 ömhet = tenderness
 efternamn = surname
 sken = light, glow
@@ -228,13 +229,13 @@ Jesper var trettiofyra och jobbade som **it-konsult**. Han hade tre telefoner, t
 
 Så han hyrde en stuga i Jämtland. Annonsen sa: ”Enkel fjällstuga. Ingen el. Ingen täckning. Vedspis. Vatten från bäcken.” Han läste det som ett äventyr. Det var först när han körde de sista fem milen på grusväg som han förstod att det var en varning.
 
-Stugan låg vid en liten sjö, omgiven av fjäll. Den var mindre än hans **badrum** hemma. Det fanns en säng, ett bord, en vedspis, en **fotogenlampa** och ett utedass trettio meter bort.
+Stugan låg vid en liten sjö, omgiven av fjäll. Den var mindre än hans badrum hemma. Det fanns en säng, ett bord, en vedspis, en **fotogenlampa** och ett utedass trettio meter bort.
 
 Jesper tittade på sin telefon. Ingen täckning. Inte ett enda streck.
 
 Han fick panik.
 
-Första dagen var hemsk. Han visste inte vad han skulle göra med händerna. Han tog upp telefonen hela tiden av ren vana, tittade på den tomma skärmen och lade tillbaka den. Han försökte tända vedspisen och fyllde stugan med rök. Han gick till bäcken och halkade och blev blöt upp till knäna. På kvällen blev det mörkt klockan sju, och det enda ljuset var fotogenlampan. Han låg i sängen och lyssnade på tystnaden. Den var så kompakt att det susade i öronen.
+Första dagen var hemsk. Han visste inte vad han skulle göra med händerna. Han tog upp telefonen hela tiden av ren vana, tittade på den tomma skärmen och lade tillbaka den. Han försökte tända vedspisen och fyllde stugan med rök. Han gick till bäcken och halkade och blev **blöt** upp till knäna. På kvällen blev det mörkt klockan sju, och det enda ljuset var fotogenlampan. Han låg i sängen och lyssnade på tystnaden. Den var så kompakt att det susade i öronen.
 
 Andra dagen var lite bättre. Han lyckades tända spisen. Han kokade kaffe på den, och det tog fyrtio minuter, och det var det godaste kaffe han hade druckit i hela sitt liv. Han satt på trappan och drack det och tittade på sjön, där en lom simmade fram och tillbaka.
 
@@ -267,8 +268,8 @@ föreslog > föreslå = suggest, propose
 notiserna > notis = notification
 it-konsult = IT consultant
 puls = pulse
-badrum = bathroom
 fotogenlampa = paraffin lamp
+blöt = wet
 ved = firewood, wood
 
 # 45

@@ -3,9 +3,9 @@ title: Ridlägret
 topic: Djur
 context: Twelve-year-old Ines from Stockholm goes to horse riding camp in Skåne. She has only ridden twice. She is given the oldest, laziest horse on the farm.
 ---
-Alla andra på ridlägret hade ridit i flera år. Det märkte Ines redan första dagen. De andra tjejerna pratade om **galopp** och hinderhoppning och dressyr med ord som hon inte förstod. De hade egna ridhjälmar med glitter och ridbyxor i **matchande** färger. Ines hade lånat sin kusins gamla hjälm och hade vanliga **jeans**.
+Alla andra på ridlägret hade ridit i flera år. Det märkte Ines redan första dagen. De andra tjejerna pratade om **galopp** och hinderhoppning och dressyr med ord som hon inte förstod. De hade egna ridhjälmar med glitter och ridbyxor i **matchande** färger. Ines hade lånat sin kusins gamla hjälm och hade vanliga jeans.
 
-Hon hade ridit två gånger. Båda gångerna på en ponny i Hagaparken, som hade letts av en tant med en lina.
+Hon hade ridit två gånger. Båda gångerna på en ponny i Hagaparken, som hade letts av en tant med en **lina**.
 
 Ridlägret låg på en gård utanför Ystad, med vita stallbyggnader och stora **hagar** som sträckte sig ner mot havet. Där fanns tjugo hästar. Ines hoppades på en vacker svart häst, som i filmerna.
 
@@ -61,7 +61,7 @@ När hon kommer gnäggar han. Det gör han inte för någon annan.
 ---
 galopp = gallop
 matchande > matcha = match
-jeans = jeans
+lina = rope, line
 hagar > hage = paddock, pasture
 travade > trava = trot
 mulen > mule = muzzle (of a horse)
@@ -97,7 +97,7 @@ Folk började hjälpa varandra.
 
 Facket ordnade möten varje vecka. Det kom folk från Arbetsförmedlingen och från ett omställningsföretag som skulle hjälpa dem att hitta nya jobb. Det var mycket papper och mycket väntan. Men det var också en känsla av att man inte var ensam.
 
-Grannarna som inte hade blivit **uppsagda** kom med mat. Frisören i centrum erbjöd gratis klippning till alla som skulle på anställningsintervju. Pizzerian hade ett ”varselerbjudande”: två **pizzor** för priset av en, för alla med fabrikens **passerkort**.
+Grannarna som inte hade blivit **uppsagda** kom med mat. Frisören i centrum erbjöd gratis klippning till alla som skulle på anställningsintervju. Pizzerian hade ett ”varselerbjudande”: två pizzor för priset av en, för alla med fabrikens **passerkort**.
 
 Pernilla började gå på omställningsföretagets kurser. Hon lärde sig skriva ett CV. Hon lärde sig att hennes tjugotvå år på fabriken inte bara handlade om att sätta ihop delar. Hon hade varit **skyddsombud** i tio år. Hon hade lärt upp nyanställda. Hon hade lett ett förbättringsarbete som sparat företaget miljoner. Det hade hon aldrig tänkt på som kompetens. Det hade bara varit jobbet.
 
@@ -133,7 +133,6 @@ lastpall = pallet
 huslån = mortgage
 mekade > meka = tinker (with engines)
 uppsagda > uppsagd = laid off, dismissed
-pizzor > pizza = pizza
 passerkort = key card
 skyddsombud = safety representative
 coach = coach
@@ -145,17 +144,17 @@ context: Construction worker Dragan has worked on building sites in Stockholm fo
 ---
 Klockan nio varje morgon, på varenda byggarbetsplats i Sverige, händer samma sak. Borrmaskinerna tystnar. Kranarna stannar. Snickare, elektriker, rörmokare och **betongarbetare** lägger ner sina verktyg och går till **boden**. Där finns kaffe, mackor och en halvtimme av helig vila.
 
-Det heter **fika**. Och på bygget är det heligt.
+Det heter fika. Och på bygget är det heligt.
 
-Dragan hade jobbat som snickare i trettio år. Han hade kommit från Bosnien som ung, under kriget, och fått sitt första jobb på ett bygge i Tensta. Han kunde knappt svenska då. Det var i fikaboden han hade lärt sig. Där hade han lärt sig svära, **skämta**, prata om hockey och klaga på chefen. Där hade han fått sina första svenska vänner.
+Dragan hade jobbat som snickare i trettio år. Han hade kommit från Bosnien som ung, under kriget, och fått sitt första jobb på ett bygge i Tensta. Han kunde knappt svenska då. Det var i fikaboden han hade lärt sig. Där hade han lärt sig svära, skämta, prata om hockey och klaga på chefen. Där hade han fått sina första svenska vänner.
 
-Nu byggde de ett nytt bostadsområde i Hagastaden. Det var ett stort projekt med hundratals arbetare. Och i mars fick de en ny platschef.
+Nu byggde de ett nytt **bostadsområde** i Hagastaden. Det var ett stort projekt med hundratals arbetare. Och i mars fick de en ny platschef.
 
 Han hette Viktor. Han var tjugonio, civilingenjör från KTH och hade aldrig hållit i en hammare. Han hade en surfplatta och en Excel-fil för allt. Den första veckan gick han runt på bygget med ett stoppur.
 
 På fredagen kallade han till möte.
 
-– Jag har analyserat våra **arbetsflöden**, sa han. Vi förlorar mycket tid. Fikarasterna är ett problem. Om vi kortar dem från trettio till femton minuter sparar vi motsvarande fyra arbetsveckor på hela projektet.
+– Jag har analyserat våra **arbetsflöden**, sa han. Vi förlorar mycket tid. Fikarasterna är ett problem. Om vi **kortar** dem från trettio till femton minuter sparar vi motsvarande fyra arbetsveckor på hela projektet.
 
 Det blev tyst i boden. Dragan satte ner sin kaffekopp mycket långsamt.
 
@@ -205,9 +204,9 @@ Viktor är platschef på ett nytt bygge nu. Han har slängt sitt stoppur. Han s�
 ---
 betongarbetare = concrete worker
 boden > bod = site hut, shed
-fika = coffee break
-skämta = joke, jest
+bostadsområde = residential area
 arbetsflöden > arbetsflöde = workflow
+kortar > korta = shorten
 krigsförklaring = declaration of war
 tidsplanen > tidsplan = schedule
 underskatta = underestimate
@@ -219,7 +218,7 @@ context: A snowstorm cuts power to a small village in Hälsingland for three day
 ---
 Strömmen gick klockan tre på eftermiddagen. Först flimrade lamporna. Sedan blev allt svart. Kylskåpet tystnade. Elementen började kallna.
 
-Det var den värsta snöstormen i Hälsingland på trettio år. Snön hade fallit i två dygn. Vägarna var **oframkomliga**. Träd hade fallit över **elledningarna** i hela regionen. På radion, som Lisa lyssnade på via en gammal batteriradio hon hittat i förrådet, sa de att det kunde ta flera dagar innan strömmen kom tillbaka.
+Det var den värsta snöstormen i Hälsingland på trettio år. Snön hade fallit i två dygn. Vägarna var **oframkomliga**. Träd hade fallit över **elledningarna** i hela regionen. På radion, som Lisa lyssnade på via en gammal **batteriradio** hon hittat i förrådet, sa de att det kunde ta flera dagar innan strömmen kom tillbaka.
 
 Byn hette Norrbo och hade fjorton hus. De flesta var moderna, med bergvärme eller elpanna. Utan el fanns ingen värme. Det var minus tjugotvå grader ute.
 
@@ -247,7 +246,7 @@ Elvy tittade på henne länge. Sedan öppnade hon dörren **på vid gavel**.
 
 – Hämta alla, sa hon.
 
-Inom en timme var Elvys kök fullt av människor. Hela byn, nästan. Tjugoåtta personer, varav nio barn och tre hundar. Elvy hade en gammal vedspis i köket och en **kakelugn** i **vardagsrummet**. Hon hade **ved** för en hel vinter i vedboden. Hon hade alltid haft det. Hon litade inte på el, sa hon.
+Inom en timme var Elvys kök fullt av människor. Hela byn, nästan. Tjugoåtta personer, varav nio barn och tre hundar. Elvy hade en gammal vedspis i köket och en **kakelugn** i vardagsrummet. Hon hade **ved** för en hel vinter i vedboden. Hon hade alltid haft det. Hon litade inte på el, sa hon.
 
 – Den där elen, sa hon och fnös. Den har aldrig varit **pålitlig**.
 
@@ -279,10 +278,10 @@ Och alla i Norrbo har köpt vedspisar.
 ---
 oframkomliga > oframkomlig = impassable
 elledningarna > elledning = power line
+batteriradio = battery radio
 läskig = scary, creepy
 på vid gavel = wide open
 kakelugn = tiled stove
-vardagsrummet > vardagsrum = living room
 ved = firewood, wood
 pålitlig = reliable
 
@@ -331,13 +330,13 @@ Klockan nio hade punkt nio pågått i två timmar. Kakorna var slut. Karl-Erik s
 
 – Vi måste ha en omröstning, sa han.
 
-Men det gick inte så lätt. Först måste man rösta om vilka färger som skulle vara med i omröstningen. Sedan blev det oenighet om huruvida man skulle rösta med handuppräckning eller slutna sedlar. Sedan visade det sig att två personer hade fullmakter från grannar som inte var där, och att den ena fullmakten var skriven på en servett.
+Men det gick inte så lätt. Först måste man rösta om vilka färger som skulle vara med i omröstningen. Sedan blev det oenighet om huruvida man skulle rösta med handuppräckning eller **slutna** sedlar. Sedan visade det sig att två personer hade fullmakter från grannar som inte var där, och att den ena fullmakten var skriven på en servett.
 
 – Är en servett giltig? frågade Bengt.
 
 Karl-Erik tittade i stadgarna. Det stod ingenting om servetter.
 
-Klockan tio var det fortfarande inte avgjort. Folk hade börjat ringa hem till sina familjer. Någon hade beställt **pizza** till lokalen. Det var inte längre en stämma. Det var en folkfest.
+Klockan tio var det fortfarande inte avgjort. Folk hade börjat ringa hem till sina familjer. Någon hade beställt pizza till lokalen. Det var inte längre en stämma. Det var en folkfest.
 
 Och någonstans där, mellan pizza nummer två och tre, hände något oväntat. Folk började prata med varandra. Inte om cykelförrådet. Om allt möjligt. Helena och Bengt, som hade varit de värsta motståndarna, upptäckte att de båda kom från Arboga och hade gått i samma skola. Den unge mannen från trappuppgång A, som hette Samir, visade sig vara konstnär. Karl-Erik berättade en historia från sin tid som revisor som fick hela rummet att skratta.
 
@@ -369,5 +368,5 @@ noggrann = careful, thorough
 pensionerad > pensionera = retire, pension off
 viskning = whisper
 föreslår > föreslå = suggest, propose
-pizza = pizza
+slutna > sluten = closed
 långsidan > långsida = long side

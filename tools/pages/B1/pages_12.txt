@@ -3,7 +3,7 @@ title: Provfilmningen
 topic: Kultur
 context: Amateur cook Hassan applies to a TV cooking show as a joke. He gets called in for a screen test.
 ---
-Hassan lagade mat varje dag. Han hade lärt sig av sin mamma i Bagdad, och sedan hade han lärt sig svensk mat av sin **svärmor** i Västerås. Han gjorde de bästa köttbullarna i hela släkten. Och den bästa **biryanin**.
+Hassan lagade mat varje dag. Han hade lärt sig av sin mamma i Bagdad, och sedan hade han lärt sig svensk mat av sin svärmor i Västerås. Han gjorde de bästa köttbullarna i hela släkten. Och den bästa **biryanin**.
 
 Hans dotter Leila tittade på ett **matlagningsprogram** på tv. Det hette ”Sveriges bästa **hemmakock**”. Amatörer tävlade mot varandra i ett stort kök.
 
@@ -37,7 +37,7 @@ Han berättade om henne medan han lagade. Om hur hon alltid sjöng när hon laga
 
 När han serverade dolman var det tyst i köket. Domarna smakade.
 
-Kvinnan från Göteborg torkade sina ögon.
+Kvinnan från Göteborg **torkade** sina ögon.
 
 – Det här, sa hon, är inte bara mat. Det är en berättelse.
 
@@ -53,13 +53,13 @@ Han tystnar en stund.
 
 – Och sedan hade hon sagt att jag använde för lite citron.
 ---
-svärmor = mother-in-law
 biryanin > biryani = biryani (rice dish)
 matlagningsprogram = cookery programme
 hemmakock = home cook
 provfilmning = screen test
 matskribent = food writer
 vinblad = vine leaf
+torkade > torka = dry
 
 # 62
 title: Hundpromenaden
@@ -74,17 +74,17 @@ Hans syster tyckte att han var för ensam.
 
 Erik skaffade en hund. En svart labrador som hette Doris. Hon var två år och älskade alla människor.
 
-Han hade tänkt gå korta promenader runt **kvarteret**. Men Doris hade andra planer.
+Han hade tänkt gå korta promenader **runt** **kvarteret**. Men Doris hade andra planer.
 
 Första veckan drog hon honom fram till en äldre man på en parkbänk. Mannen hade en **påse** med bröd. Doris satte sig framför honom och tittade på honom med stora ögon.
 
 – Hon vill nog ha bröd, sa mannen och skrattade.
 
-– **Förlåt**, sa Erik. Hon är lite **påträngande**.
+– Förlåt, sa Erik. Hon är lite **påträngande**.
 
 Mannen hette Göran. Han var åttio och hade haft labradorer i hela sitt liv. Han satt på samma bänk varje morgon. Erik satte sig bredvid honom. De pratade i en **halvtimme**.
 
-Andra veckan drog Doris honom till en ung kvinna som satt i **gräset** med en bok. Doris lade sig bredvid henne och lade huvudet i hennes knä.
+Andra veckan drog Doris honom till en ung kvinna som satt i gräset med en bok. Doris lade sig bredvid henne och lade huvudet i hennes knä.
 
 – Förlåt, sa Erik igen.
 
@@ -92,9 +92,9 @@ Andra veckan drog Doris honom till en ung kvinna som satt i **gräset** med en b
 
 Hon hette Sara. Hon studerade på universitetet. Hon frågade om hon kunde gå med på promenaden ibland. Hon saknade att ha en hund.
 
-Tredje veckan träffade de en grupp hundägare som gick tillsammans varje lördag. Doris ville leka med alla hundarna. Erik blev inbjuden att gå med.
+Tredje veckan träffade de en grupp **hundägare** som gick tillsammans varje lördag. Doris ville leka med alla hundarna. Erik blev inbjuden att gå med.
 
-Efter tre månader hade Erik ett helt nytt liv. Han träffade Göran på bänken varje morgon. Han gick med Sara på onsdagar. På lördagar gick han med hundgruppen och drack kaffe efteråt.
+Efter tre månader hade Erik ett helt nytt liv. Han träffade Göran på bänken varje morgon. Han gick med Sara på onsdagar. På lördagar gick han med **hundgruppen** och drack kaffe efteråt.
 
 Han var fortfarande blyg. Men det var lättare nu. Han behövde inte veta vad han skulle säga. Doris öppnade alltid dörren. Människor ville prata om henne. Och sedan pratade de om annat.
 
@@ -104,7 +104,7 @@ Han var fortfarande blyg. Men det var lättare nu. Han behövde inte veta vad ha
 
 Sara och Erik började träffas oftare. Inte bara på onsdagar. De gick på bio. De lagade middag tillsammans.
 
-En kväll i oktober satt de på hans **soffa** med Doris mellan sig.
+En kväll i oktober satt de på hans soffa med Doris mellan sig.
 
 – Vet du, sa Sara. Jag gick inte bara med på promenaderna för att jag saknade min hund.
 
@@ -116,13 +116,13 @@ Erik och Sara tittade på varandra. Sedan skrattade de båda och flyttade närma
 
 Doris suckade nöjt på golvet. Uppdraget var slutfört.
 ---
+runt > rund = round, plump
 kvarteret > kvarter = block, neighbourhood
 påse = bag
-Förlåt > förlåta = forgive
 påträngande = pushy, intrusive
 halvtimme = half-hour, half an hour
-gräset > gräs = grass
-soffa = sofa
+hundägare = dog owner
+hundgruppen > hundgrupp = dog group
 
 # 63
 title: Utvecklingssamtalet
@@ -220,7 +220,7 @@ Men Jesper kunde inte säga nej till Kalle. Han förde över pengarna samma kvä
 
 Juni kom. Kalle sa ingenting om pengarna. Juli kom. Inget.
 
-Jesper skickade ett **försiktigt** sms i augusti. *Hur går det med jobbet? Kan du börja betala tillbaka?*
+Jesper skickade ett försiktigt **sms** i augusti. *Hur går det med jobbet? Kan du börja betala tillbaka?*
 
 Kalle svarade inte på två dagar. Sedan: *Snart. Det har varit lite **rörigt**.*
 
@@ -262,7 +262,7 @@ bröllop = wedding
 hyran > hyra = rent
 vräkt > vräka = evict
 vänskap = friendship
-försiktigt > försiktig = careful
+sms = text message
 rörigt > rörig = messy, chaotic
 avbetalning = (repayment) instalment
 

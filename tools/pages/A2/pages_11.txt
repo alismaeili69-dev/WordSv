@@ -3,7 +3,7 @@ title: Snöskottning
 topic: Vardag
 context: After a big snowfall in Sundsvall, everyone on Elias's street shovels their own driveway. Except the old woman at number 12.
 ---
-Det hade snöat i två dagar. Det låg en halv meter **snö** **överallt**. På lördag morgon gick alla på gatan ut med sina **spadar**. Det var en tradition. Man skottade sin egen **uppfart** och sin egen trottoar.
+Det hade snöat i två dagar. Det låg en halv meter snö **överallt**. På lördag morgon gick alla på gatan ut med sina **spadar**. Det var en tradition. Man skottade sin egen **uppfart** och sin egen trottoar.
 
 Elias var sjutton år. Hans pappa hade väckt honom klockan åtta.
 
@@ -13,7 +13,7 @@ Elias **klagade**. Men han tog på sig jackan och gick ut.
 
 Det var tungt. Snön var blöt och tung. Efter en halvtimme hade Elias ont i armarna. Efter en timme var de klara.
 
-Elias tittade längs gatan. Alla hade skottat. Alla utom ett hus. Nummer tolv. Där bodde en gammal dam som hette Gerd. Hon var åttiofem år och gick med käpp.
+Elias tittade längs gatan. Alla hade skottat. Alla utom ett hus. Nummer tolv. Där bodde en gammal **dam** som hette Gerd. Hon var åttiofem år och gick med käpp.
 
 Snön låg orörd framför hennes dörr. Hennes uppfart var helt vit.
 
@@ -45,12 +45,12 @@ Och varje gång väntar Gerd med varm choklad.
 
 Ingen har någonsin klagat.
 ---
-snö = snow
 överallt = everywhere
 spadar > spade = spade
 uppfart = driveway
 skotta = shovel (snow)
 klagade > klaga = complain
+dam = lady
 betalningen > betalning = payment
 
 # 71
@@ -58,11 +58,11 @@ title: Vårstädning
 topic: Vardag
 context: Every spring, Anneli cleans the whole house. This year she finds a box in the attic that she has never seen before.
 ---
-Det var april och solen sken in genom de smutsiga **fönstren**. Anneli bestämde sig. Det var dags för **vårstädning**.
+Det var april och solen sken in genom de smutsiga fönstren. Anneli bestämde sig. Det var dags för **vårstädning**.
 
-Hon tvättade fönster. Hon **dammsög** under **sängarna**. Hon tvättade gardiner. Hon rensade garderoberna och lade gamla kläder i en påse till second hand.
+Hon tvättade fönster. Hon **dammsög** under sängarna. Hon tvättade **gardiner**. Hon rensade **garderoberna** och lade gamla kläder i en påse till second hand.
 
-Sist gick hon upp på **vinden**. Det var **mörkt** och dammigt där. Hon och hennes man Göran hade bott i huset i tjugo år, men de gick nästan aldrig upp på vinden. Det fanns kartonger med julpynt, gamla skidor och en trasig barnvagn.
+Sist gick hon upp på vinden. Det var **mörkt** och dammigt där. Hon och hennes man Göran hade bott i huset i tjugo år, men de gick nästan aldrig upp på vinden. Det fanns kartonger med **julpynt**, gamla skidor och en trasig barnvagn.
 
 Längst in i ett hörn stod en liten trälåda. Anneli hade aldrig sett den förut. Den var gammal och hade ett **lås** som var rostigt.
 
@@ -98,12 +98,12 @@ Anneli har städat vinden varje vår sedan dess. Hon har inte hittat fler lådor
 
 Men hon letar alltid lite extra.
 ---
-fönstren > fönster = window
 vårstädning = spring cleaning
 dammsög > dammsuga = vacuum, hoover
-sängarna > säng = bed
-vinden > vind = attic, loft
+gardiner > gardin = drapery, curtain
+garderoberna > garderob = wardrobe
 mörkt > mörk = dark
+julpynt = Christmas decorations
 lås = lock
 
 # 72
@@ -257,7 +257,7 @@ De grillade korv och tittade på solnedgången. De pratade länge. Sedan kröp d
 
 Klockan tre på natten började det regna.
 
-Det regnade mycket. Det smattrade på tältet. Först var det mysigt. Sedan kändes det blött under Saras **sovsäck**. Sedan droppade det på Johannas ansikte.
+Det regnade mycket. Det smattrade på tältet. Först var det **mysigt**. Sedan kändes det blött under Saras **sovsäck**. Sedan droppade det på Johannas ansikte.
 
 Tältet läckte. Överallt.
 
@@ -269,7 +269,7 @@ Sedan började Sara skratta. Hon kunde inte sluta. Ahmed började också. Sedan 
 
 – Vi är de sämsta campare i hela Sverige, sa Johanna.
 
-De sov i bilen resten av natten. På morgonen slutade **regnet**. Solen kom fram. De hängde upp allt på tork i träden.
+De sov i bilen resten av natten. På morgonen slutade regnet. Solen kom fram. De hängde upp allt på tork i träden.
 
 Ahmed tog fram instruktionen. Han läste den med hjälp av sin telefon.
 
@@ -285,9 +285,9 @@ tältat > tälta = camp (in a tent)
 prova = try out, test
 sjö = lake
 snett > sned = crooked
+mysigt > mysig = cosy
 sovsäck = sleeping bag
 regnskyddet > regnskydd = rain cover (flysheet)
-regnet > regn = rain
 
 # 75
 title: Pingisturneringen

@@ -160,9 +160,9 @@ Studien gällde ett nytt läkemedel mot migrän. Den var i det som kallades fas 
 
 Han fick komma på ett informationsmöte. En sjuksköterska och en läkare gick igenom allt. Hur länge studien skulle pågå, vilka prover som skulle tas, vilka **biverkningar** man kunde förvänta sig och vilka risker som fanns. Läkaren var noggrann. Hon betonade upprepade gånger att deltagandet var frivilligt och att man kunde avbryta när som helst, utan att behöva förklara varför, och att man ändå skulle få ersättning för den tid man hade deltagit.
 
-Oskar skrev under på samtycket. Han fick ett nummer. Han blev försöksperson nummer sju.
+Oskar skrev under på samtycket. Han fick ett nummer. Han blev **försöksperson** nummer sju.
 
-Studien pågick i tre veckor. De första dagarna bodde han på en klinik i Uppsala tillsammans med elva andra frivilliga. De fick **tabletter** på bestämda tider, och blodprover togs varannan timme. Det var tråkigt men lätt. Han spelade kort med de andra, pluggade till en tenta och sov mer än han hade gjort på flera år.
+Studien pågick i tre veckor. De första dagarna bodde han på en klinik i Uppsala tillsammans med elva andra frivilliga. De fick tabletter på bestämda tider, och blodprover togs varannan timme. Det var tråkigt men lätt. Han spelade kort med de andra, pluggade till en tenta och sov mer än han hade gjort på flera år.
 
 På den femte dagen började han må konstigt.
 
@@ -200,7 +200,7 @@ klinisk = clinical
 civilingenjör = Master of Engineering
 laboratorier > laboratorium = laboratory
 biverkningar > biverkning = side effect
-tabletter > tablett = tablet, pill
+försöksperson = test subject, trial participant
 yrsel = dizziness
 förhöjd = elevated, raised
 dosering = dosage

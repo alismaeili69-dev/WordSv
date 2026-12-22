@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs';
 import { buildIndex, find, splitCompound, numberWord, withExtra, WORD_RE } from '../src/lexicon.js';
 
 const load = (f) => JSON.parse(readFileSync(new URL(`../data/${f}.json`, import.meta.url), 'utf8'));
-const bank = ['words', 'kelly', 'phrasal', 'slang'].flatMap(load);
+const bank = ['words', 'kelly', 'everyday', 'phrasal', 'slang'].flatMap(load);
 const idx = buildIndex(bank);
 const lemmas = (w) => (find(idx, w) || []).map((x) => x.sv);
 

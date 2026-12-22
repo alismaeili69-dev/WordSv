@@ -127,19 +127,19 @@ title: Kärleksbrevet
 topic: Kärlek
 context: Shy sixteen-year-old Oscar writes a love letter to a girl in his class. He doesn't sign it. She decides to find out who wrote it.
 ---
-Oscar hade varit **kär** i Tilde i två år. Hon gick i hans klass. Hon hade rött **hår** och **skrattade** högt. Hon spelade fiol i skolans orkester. Oscar hade aldrig pratat med henne. Han var för blyg.
+Oscar hade varit **kär** i Tilde i två år. Hon gick i hans klass. Hon hade rött hår och **skrattade** högt. Hon spelade fiol i skolans orkester. Oscar hade aldrig pratat med henne. Han var för **blyg**.
 
 En kväll skrev han ett brev. Med penna och **papper**. Han skrev om hennes skratt. Om hur hon spelade fiol. Om hur hon alltid hjälpte andra i klassen. Han skrev inte sitt namn.
 
 Nästa morgon lade han brevet i hennes skåp. Hans hjärta slog så hårt att han trodde att alla kunde höra det.
 
-På **lunchen** såg han Tilde läsa brevet. Hon blev röd i ansiktet. Hon läste det igen. Hon visade det för sina kompisar. De skrek och skrattade.
+På lunchen såg han Tilde läsa brevet. Hon blev röd i ansiktet. Hon läste det igen. Hon visade det för sina kompisar. De **skrek** och skrattade.
 
 Oscar ville försvinna.
 
 Nästa dag satt det en lapp på Tildes skåp. Alla i skolan kunde se den.
 
-*Till den som skrev brevet: Jag vill veta vem du är. Ge mig en **ledtråd**. /T*
+*Till den som skrev brevet: Jag vill veta vem du är. Ge mig en ledtråd. /T*
 
 Oscar läste lappen tio gånger. Han tänkte hela dagen. Sedan skrev han en ny lapp och lade den i hennes skåp.
 
@@ -153,7 +153,7 @@ Nästa dag satt en ny lapp på skåpet. *Mer!*
 
 Tre av de sex hade grön ryggsäck.
 
-Det blev ett spel. Hela klassen pratade om det. Vem var det? Folk gissade. Någon trodde att det var Emil. Någon trodde att det var Noah.
+Det blev ett spel. Hela klassen pratade om det. Vem var det? Folk **gissade**. Någon trodde att det var Emil. Någon trodde att det var Noah.
 
 Efter en vecka skrev Oscar den sista ledtråden.
 
@@ -184,11 +184,11 @@ Tilde har kvar brevet. Hon säger att det är det finaste hon har fått.
 Oscar har lärt sig att prata. Lite.
 ---
 kär = in love
-hår = hair
 skrattade > skratta = laugh
+blyg = shy
 papper = paper
-lunchen > lunch = lunch
-ledtråd = clue, hint
+skrek > skrika = scream, shout
+gissade > gissa = guess
 fontänen > fontän = fountain
 
 # 89
@@ -202,9 +202,9 @@ De hade köpt nya **kängor** och nya ryggsäckar. De hade planerat i månader. 
 
 Första dagen var fantastisk. Solen sken. Fjällen var gröna och bruna. De såg renar. De drack vatten direkt från en bäck. Det var kallt och gott.
 
-På kvällen kom de till en **fjällstuga**. Det var en liten stuga av trä med fyra **sängar**, en **vedspis** och ett **bord**. Den var tom.
+På kvällen kom de till en **fjällstuga**. Det var en liten stuga av trä med fyra sängar, en **vedspis** och ett bord. Den var **tom**.
 
-På natten började det blåsa. På morgonen var det storm. Det snöade fast det var augusti. Man kunde inte se tio meter framför sig.
+På natten började det **blåsa**. På morgonen var det storm. Det snöade fast det var augusti. Man kunde inte se tio meter framför sig.
 
 – Vi kan inte gå ut i det här, sa Hugo. Det är farligt.
 
@@ -231,9 +231,9 @@ De går till samma stuga varje år nu. Deras text finns kvar i boken.
 vandra = hike, walk
 kängor > känga = boot
 fjällstuga = mountain cabin
-sängar > säng = bed
 vedspis = wood-burning stove
-bord = table
+tom = empty
+blåsa = blow
 gästbok = guestbook
 
 # 90

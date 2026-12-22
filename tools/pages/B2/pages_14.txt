@@ -11,7 +11,7 @@ Hon gick försiktigt in i köket. Kaffebryggaren var varm. Någon hade bryggt ka
 
 Hjärtat bultade. Hon ringde polisen med darrande fingrar.
 
-Två poliser kom efter tjugo minuter. De gick igenom hela lägenheten. Ingen var där. Det fanns inga spår av inbrott. Fönstren var hela och stängda. Låset var **oskadat**. Ingenting var stulet. Hennes dator stod kvar på **skrivbordet**. Smyckena låg i lådan.
+Två poliser kom efter tjugo minuter. De gick igenom hela lägenheten. Ingen var där. Det fanns inga spår av inbrott. Fönstren var hela och stängda. Låset var oskadat. Ingenting var stulet. Hennes dator stod kvar på skrivbordet. Smyckena låg i lådan.
 
 – Är du säker på att du inte bryggde kaffe i morse? frågade den ena polisen.
 
@@ -41,7 +41,7 @@ Det var inte han.
 
 Men det fanns en reservnyckel på fastighetskontoret. Och på fastighetskontoret jobbade en **vikarie** i sommar. En ung man som hette Elias.
 
-Ronja gick dit. Elias satt bakom en disk och sorterade papper. Han var kanske tjugotvå, med glasögon och en skjorta som var perfekt struken. Pennorna på hans skrivbord låg i rad, efter storlek.
+Ronja gick dit. Elias satt bakom en **disk** och sorterade papper. Han var kanske tjugotvå, med **glasögon** och en skjorta som var perfekt struken. Pennorna på hans skrivbord låg i rad, efter storlek.
 
 Hon behövde inte fråga. När han såg henne blev han kritvit.
 
@@ -69,13 +69,13 @@ Ronja gick till bokhyllan. Den var ett kaos igen. Hon log.
 
 Men kryddorna har hon behållit i alfabetisk ordning. Det var faktiskt ganska praktiskt.
 ---
-oskadat > oskadd = unharmed, undamaged
-skrivbordet > skrivbord = desk
 glömsk = forgetful
 bokhyllan > bokhylla = bookshelf
 alfabetisk = alphabetical
 fastighetsskötare = caretaker, building superintendent
 vikarie = substitute, supply teacher
+disk = washing-up; counter
+glasögon = glasses
 tvångssyndrom = obsessive-compulsive disorder (OCD)
 
 # 67
@@ -93,7 +93,7 @@ Den andra veckan började han omorganisera köket.
 
 – Just det. Det är dags för en förändring.
 
-Den tredje veckan började han följa med henne till affären. Han hade synpunkter på allt. Varför hon köpte det dyra **smöret**. Varför hon inte tittade på jämförpriset. Varför hon alltid gick runt butiken medsols när det var effektivare att gå motsols.
+Den tredje veckan började han följa med henne till affären. Han hade synpunkter på allt. Varför hon köpte det dyra smöret. Varför hon inte tittade på **jämförpriset**. Varför hon alltid gick runt butiken medsols när det var effektivare att gå motsols.
 
 Den fjärde veckan ringde Gun till sin dotter Annelie i Karlskrona.
 
@@ -142,7 +142,7 @@ Hon tänkte efter.
 hemifrån = from home
 skåpet > skåp = cupboard
 bryggaren > bryggare = brewer
-smöret > smör = butter
+jämförpriset > jämförpris = unit price
 driva mig till vansinne > driva någon till vansinne = drive someone crazy
 vilsen = lost, disoriented
 modelljärnvägsklubb = model railway club
@@ -159,7 +159,7 @@ Hon hoppade upp och ner i köket. Sedan insåg hon att hon inte hade en aning om
 
 Hon hade vuxit upp i en lägenhet i Hjällbo. Hennes mamma hade haft krukväxter på fönsterbrädan, men det var allt. Nadia hade dödat varenda kaktus hon någonsin ägt.
 
-Lott nummer 47 var en liten tomt med en röd stuga stor som en **garderob**, en vattentunna och ett ogräs som var midjehögt. Den förra ägaren hade dött året innan, och ingen hade skött om den sedan dess.
+Lott nummer 47 var en liten tomt med en röd stuga stor som en garderob, en vattentunna och ett ogräs som var midjehögt. Den förra ägaren hade dött året innan, och ingen hade skött om den sedan dess.
 
 Nadia stod vid grinden första lördagen i april och kände sig helt **överväldigad**.
 
@@ -209,19 +209,19 @@ I augusti hade hon potatis, bönor, morötter, sallad och zucchini. Så mycket z
 
 Hon tog med sig till Bertil också. Han hade sin egen zucchini, men han tog emot den ändå.
 
-Nästa vår planterade Nadia blommor på lott 47. Dahlior och luktärter och solrosor längs staketet mot nummer 48.
+Nästa vår **planterade** Nadia blommor på lott 47. Dahlior och luktärter och solrosor längs staketet mot nummer 48.
 
 Bertil sa ingenting när han såg dem. Men han ställde en bänk på sin sida av staketet, precis framför solrosorna.
 
 Han sitter där varje kväll nu och **beundrar** dem.
 ---
 mejlet > mejl = email
-garderob = wardrobe
 överväldigad = overwhelmed
 blåställ = blue overalls
 plantskola = plant nursery
 Fröer > frö = seed
 grönsakerna > grönsak = vegetable
+planterade > plantera = plant
 beundrar > beundra = admire
 
 # 69
@@ -237,7 +237,7 @@ Hon var fyrtiotre år och jobbade på en bank. Hon var den typen av människa so
 
 Annika målade en hel **stadsmiljö** på stora **träskivor**. Hon målade ett kafé och en busshållplats och en himmel med stjärnor. Hon satt i salongen under repetitionerna och lyssnade. Efter två månader kunde hon varenda replik, varenda sång, varenda steg i koreografin. Hon sjöng med tyst för sig själv när hon cyklade hem.
 
-Två veckor före premiären **halkade** Caroline på isen utanför sitt hus och bröt benet.
+Två veckor före premiären halkade Caroline på isen utanför sitt hus och bröt benet.
 
 Regissören, en energisk man med mustasch som hette Rolf, samlade hela gruppen.
 
@@ -269,7 +269,7 @@ När hon slutade var det tyst i **salen**. Sedan började Rolf applådera. Sedan
 
 – Du har rollen, sa Rolf.
 
-De två veckorna var de mest skrämmande i Annikas liv. Hon repeterade varje kväll. Hon låg vaken på nätterna och var säker på att hon skulle glömma allt. Hon övervägde att ringa in sjuk på premiären. Två gånger hade hon telefonen i handen.
+De två veckorna var de mest skrämmande i Annikas liv. Hon repeterade varje kväll. Hon låg vaken på nätterna och var säker på att hon skulle glömma allt. Hon **övervägde** att ringa in sjuk på premiären. Två gånger hade hon telefonen i handen.
 
 Men hon gjorde det inte.
 
@@ -301,10 +301,10 @@ amatörteatern > amatörteater = amateur theatre
 kulisser > kuliss = (stage) scenery, set
 stadsmiljö = urban environment
 träskivor > träskiva = wooden board
-halkade > halka = slip
 vers = verse
 ställa in = cancel
 salen > sal = hall, room
+övervägde > överväga = consider
 
 # 70
 title: Ny bana vid femtio
@@ -335,9 +335,9 @@ Första dagen satt han i ett **klassrum** med tjugo andra elever. Han var äldst
 
 – Nej, sa Thomas. Jag är elev.
 
-Robin tittade på honom en stund. – **Modigt**, sa han till slut.
+Robin tittade på honom en stund. – Modigt, sa han till slut.
 
-Det var svårt. Matematiken hade han glömt. Ellära var helt nytt. Han satt uppe på kvällarna och räknade på Ohms lag tills det **snurrade** i huvudet. Hans fingrar var stela och klumpiga när han skulle skala kablar. De unga killarna gjorde det på halva tiden.
+Det var svårt. Matematiken hade han glömt. Ellära var helt nytt. Han satt uppe på kvällarna och räknade på Ohms lag tills det **snurrade** i huvudet. Hans fingrar var stela och klumpiga när han skulle skala **kablar**. De unga killarna gjorde det på halva tiden.
 
 Men han hade andra saker. Han kom alltid i tid. Han läste allt som stod i boken. Han kunde prata med vem som helst, för det hade han gjort i tjugofem år. När de var ute på praktik och en irriterad villaägare klagade på att jobbet tog för lång tid var det Thomas som lugnade ner honom. När Robin hade problem hemma och höll på att hoppa av var det Thomas som satte sig med honom i fikarummet och lyssnade.
 
@@ -362,6 +362,6 @@ Pennor > penna = pen
 uppsagd = laid off, dismissed
 yrkesutbildning = vocational training
 klassrum = classroom
-Modigt > modig = brave
 snurrade > snurra = whirl, spin
+kablar > kabel = cable
 hitta hem = find one's way home; find where one belongs

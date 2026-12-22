@@ -163,7 +163,7 @@ title: Matematikern
 topic: Studier
 context: Sixty-two-year-old retired bus driver Kerstin enrols in a university mathematics course. Her young classmates are puzzled, and she has to prove, mostly to herself, that she belongs.
 ---
-Kerstin hade alltid älskat matematik. Det var hennes hemlighet. Som barn i Gällivare hade hon varit bäst i klassen. Hennes lärare hade sagt att hon borde läsa vidare. Men hennes föräldrar hade inte råd, och det fanns inget gymnasium i närheten med den inriktning hon behövde. Hon började jobba på ett **kafé** vid sexton, flyttade till Luleå vid tjugo och tog busskörkort vid tjugofem.
+Kerstin hade alltid älskat matematik. Det var hennes hemlighet. Som barn i Gällivare hade hon varit bäst i klassen. Hennes lärare hade sagt att hon borde läsa vidare. Men hennes föräldrar hade inte råd, och det fanns inget gymnasium i närheten med den inriktning hon behövde. Hon började jobba på ett kafé vid sexton, flyttade till Luleå vid tjugo och tog busskörkort vid tjugofem.
 
 Hon körde buss i trettiosju år.
 
@@ -181,7 +181,7 @@ Salen var full av tjugoåringar. De satt med sina datorer och sina energidrycker
 
 Det blev tyst.
 
-De första veckorna var svåra. Föreläsaren pratade fort. Han använde begrepp som hon aldrig hade hört. De andra studenterna verkade förstå allt omedelbart. Kerstin satt hemma på kvällarna och läste om varje föreläsning tre gånger. Hon kände sig dum. Hon kände sig gammal. Hon funderade på att ge upp.
+De första veckorna var svåra. **Föreläsaren** pratade fort. Han använde begrepp som hon aldrig hade hört. De andra studenterna verkade förstå allt omedelbart. Kerstin satt hemma på kvällarna och läste om varje föreläsning tre gånger. Hon kände sig dum. Hon kände sig gammal. Hon funderade på att ge upp.
 
 Hon tänkte på vad hennes mamma brukade säga. *Det är inte för sådana som oss.*
 
@@ -221,10 +221,10 @@ Hon har en lapp på kylskåpet. Den är skriven med hennes egen handstil. *Det �
 
 Hon har strukit över ett ord med röd penna. Det står nu: *Det är för oss.*
 ---
-kafé = café
 bränsleförbrukningen > bränsleförbrukning = fuel consumption
 synkroniserade > synkronisera = synchronise
 linjär = linear
+Föreläsaren > föreläsare = lecturer, speaker
 vektor = vector
 intuition = intuition
 studiekamrat = study partner

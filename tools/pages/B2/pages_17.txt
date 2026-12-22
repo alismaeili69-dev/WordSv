@@ -81,7 +81,7 @@ Hon tryckte på alla knappar. Hon laddade den. Ingenting. Skärmen var svart. Ho
 
 Hon fick panik.
 
-Alicia hade trehundratusen **följare** på Instagram. Hon postade tre gånger om dagen: frukostar, outfits, träningspass, **solnedgångar**. Hon hade avtal med fyra företag som betalade henne för att visa deras produkter. Hennes liv såg perfekt ut. Hennes lägenhet på Södermalm var vit och ren och full av växter. Hennes kaffe hade alltid ett hjärta i mjölkskummet.
+Alicia hade trehundratusen **följare** på Instagram. Hon postade tre gånger om dagen: frukostar, **outfits**, träningspass, **solnedgångar**. Hon hade avtal med fyra företag som betalade henne för att visa deras produkter. Hennes liv såg perfekt ut. Hennes lägenhet på Södermalm var vit och ren och full av växter. Hennes kaffe hade alltid ett hjärta i mjölkskummet.
 
 Det var hennes jobb. Och nu hade hon ingen telefon.
 
@@ -95,7 +95,7 @@ Första dagen var hemsk. Hon visste inte vad klockan var. Hon visste inte hur ma
 
 Andra dagen gick hon ut på en promenad. Det var första gången på flera år hon hade gått ut utan att fotografera något. Hon gick längs Söder Mälarstrand och tittade på vattnet. Det var vackert. Hon kunde inte visa det för någon. Det kändes konstigt. Nästan som om det inte riktigt hade hänt.
 
-Tredje dagen gick hon till ett **kafé** och beställde kaffe. Det kom utan hjärta i mjölkskummet. Hon drack det ändå. Det smakade likadant.
+Tredje dagen gick hon till ett kafé och beställde kaffe. Det kom utan hjärta i mjölkskummet. Hon drack det ändå. Det smakade likadant.
 
 Fjärde dagen ringde det på dörren. Det var hennes gamla bästa kompis från gymnasiet, Petra. De hade inte setts på ett år.
 
@@ -128,11 +128,11 @@ Petra och hon ses varje vecka. De tar inga bilder.
 Det är det enda i Alicias liv som inte finns på internet.
 ---
 följare = follower
+outfits > outfit = outfit
 solnedgångar > solnedgång = sunset
 reparationsbutik = repair shop
 lösenord = password
 medlidande = pity, sympathy
-kafé = café
 events > event = event
 notiser > notis = notification
 
@@ -319,7 +319,7 @@ Jamal stod tyst. Han hade inte vetat att mannen hette Stefan. Han hade inte veta
 
 – Det hoppas vi, sa kvinnan.
 
-Jamal köpte en tidning av henne. Han läste den på **spårvagnen** hem. Den var bättre än han hade trott. Det fanns reportage om Göteborg, intervjuer, texter skrivna av försäljarna själva. Det fanns en kort text i slutet av tidningen, skriven av en försäljare som hette Stefan. Den handlade om att säga god morgon.
+Jamal köpte en tidning av henne. Han läste den på spårvagnen hem. Den var bättre än han hade trott. Det fanns reportage om Göteborg, intervjuer, texter skrivna av försäljarna själva. Det fanns en kort text i slutet av tidningen, skriven av en försäljare som hette Stefan. Den handlade om att säga god morgon.
 
 Han skrev att det var det viktigaste han gjorde på dagarna. Att han sa god morgon till kanske tvåtusen människor varje dag, och att kanske tjugo svarade. Att det inte gjorde något. Att han fortsatte säga det ändå. För en dag, skrev han, kommer någon som behöver höra det.
 
@@ -333,7 +333,7 @@ Jamal stannade. Han tog av sig hörlurarna.
 
 – God morgon, sa han. Välkommen tillbaka.
 
-Stefan tittade på honom med förvåning. Sedan log han. Han hade ett leende som tog upp hela ansiktet.
+Stefan tittade på honom med **förvåning**. Sedan log han. Han hade ett leende som tog upp hela ansiktet.
 
 – Tack, sa han. Känner vi varandra?
 
@@ -357,5 +357,5 @@ revisionsbolag = auditing firm
 obekvämt > obekväm = uncomfortable, awkward
 nickade > nicka = nod
 mjuknade > mjukna = soften
-spårvagnen > spårvagn = tram
 blekare > blek = pale
+förvåning = surprise

@@ -334,7 +334,7 @@ kelly-5446 | en | bang; smack; (ta smällen) take the hit
 kelly-5464 | en | pale
 kelly-5474 | en | change, vary; shift
 kelly-5475 | en | (informal) kronor: tio spänn = ten kronor; (på spänn) tense
-kelly-5477 | en | slip; skid
+# kelly-5477 en: see content_fixes_levels.txt
 kelly-5532 | en | party (especially a children's or birthday party)
 kelly-5545 | en | change (money); gear; switchboard
 

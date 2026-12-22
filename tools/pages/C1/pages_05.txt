@@ -3,7 +3,7 @@ title: Krogen som överlevde
 topic: Mat
 context: A family restaurant in Gothenburg nearly goes bankrupt during a hard winter. The owner's teenage son comes up with an unexpected idea to save it.
 ---
-Krogen Ankaret hade legat vid Järntorget i Göteborg sedan 1962. Den hade öppnats av Stefans farfar, en före detta sjöman som kunde laga tre rätter: sillbricka, **kalops** och pannbiff med **lök**. Menyn hade utökats en del sedan dess, men inte mycket. Stamgästerna ville inte ha det på något annat sätt.
+Krogen Ankaret hade legat vid Järntorget i Göteborg sedan 1962. Den hade öppnats av Stefans farfar, en före detta sjöman som kunde laga tre rätter: sillbricka, **kalops** och pannbiff med lök. Menyn hade utökats en del sedan dess, men inte mycket. Stamgästerna ville inte ha det på något annat sätt.
 
 Problemet var att stamgästerna blev färre för varje år. Många av dem var gamla hamnarbetare och sjömän som hade ätit lunch där i femtio år. De dog, eller flyttade till äldreboenden, och ingen ersatte dem. De unga som bodde i området gick hellre till de nya restaurangerna som serverade poké bowls och **naturvin**.
 
@@ -11,21 +11,21 @@ Vintern det sista året var katastrofal. Elpriserna rusade i höjden. Råvarorna
 
 Hans son, Leo, var sexton år och jobbade i köket på helgerna. Han var inte särskilt intresserad av restaurangen. Han var intresserad av sin mobil, av musik och av att filma korta videoklipp som han lade upp på nätet.
 
-En lördag i februari stod Leo och filmade sin farfar, som fortfarande kom in och hjälpte till ibland trots att han var åttiofyra. Farfar stod vid **spisen** och lagade kalops på det gamla sättet. Han pratade hela tiden medan han lagade maten, på bred göteborgska, om hur hans egen far hade lärt honom receptet, om varför man aldrig får ha för **bråttom** med **lagerbladen** och om att kalops är ”kärlek som fått tid att koka”.
+En lördag i februari stod Leo och filmade sin farfar, som fortfarande kom in och hjälpte till ibland trots att han var åttiofyra. Farfar stod vid spisen och lagade kalops på det gamla sättet. Han pratade hela tiden medan han lagade maten, på bred göteborgska, om hur hans egen far hade lärt honom receptet, om varför man aldrig får ha för bråttom med **lagerbladen** och om att kalops är ”kärlek som fått tid att koka”.
 
 Leo lade upp klippet utan att tänka så mycket på det.
 
 På söndagsmorgonen hade det fått trettiotusen visningar. På måndagen hade det fått trehundratusen.
 
-Folk älskade det. De älskade farfars dialekt, hans torra humor och hans totala ointresse för att vara trendig. Kommentarerna strömmade in. *Var ligger den här restaurangen? Jag måste dit. Det här är det mest äkta jag har sett på hela året.*
+Folk älskade det. De älskade farfars dialekt, hans torra humor och hans totala **ointresse** för att vara trendig. Kommentarerna strömmade in. *Var ligger den här restaurangen? Jag måste dit. Det här är det mest äkta jag har sett på hela året.*
 
 Leo filmade ett klipp till. Farfar som gjorde pannbiff. Sedan ett där han förklarade varför sill måste ligga i **lake** i minst tre dagar. Sedan ett där han berättade om sin tid till sjöss och om hur man lagade mat i en storm i Biscayabukten.
 
 Inom tre veckor hade klippen setts av över två miljoner människor.
 
-Krogen fylldes. Först kom unga människor från Göteborg som ville se farfar på riktigt. Sedan kom de från Stockholm och Malmö. Sedan kom de från Norge och Danmark. Det bildades köer utanför dörren redan innan lunchserveringen öppnade. Folk beställde kalops och fotograferade den som om det var en **delikatess** från en stjärnkrog.
+Krogen fylldes. Först kom unga människor från Göteborg som ville se farfar på riktigt. Sedan kom de från Stockholm och Malmö. Sedan kom de från Norge och Danmark. Det bildades köer utanför dörren redan innan lunchserveringen öppnade. Folk beställde kalops och fotograferade den som om det var en **delikatess** från en **stjärnkrog**.
 
-Stefan var överväldigad. Han fick anställa två nya kockar och en servitris. Han kunde betala tillbaka lånet på huset. För första gången på tio år gick krogen med vinst.
+Stefan var överväldigad. Han fick anställa två nya **kockar** och en servitris. Han kunde betala tillbaka lånet på huset. För första gången på tio år gick krogen med vinst.
 
 Men det fanns också en baksida. Några av de gamla stamgästerna kände sig **undanträngda**. En av dem, en gammal hamnarbetare som hette Rune och som hade ätit lunch på samma plats vid fönstret i fyrtio år, kom in en dag och fann sitt bord upptaget av tre influencers som filmade sin mat.
 
@@ -46,13 +46,13 @@ Farfar dog två år senare. Hans begravning blev omskriven i tidningarna, och fo
 Han har fortfarande inte bråttom med lagerbladen.
 ---
 kalops = Swedish beef stew
-lök = onion
 naturvin = natural wine
-spisen > spis = stove, cooker
-bråttom = in a hurry (ha bråttom)
 lagerbladen > lagerblad = bay leaf
+ointresse = lack of interest
 lake = brine
 delikatess = delicacy
+stjärnkrog = Michelin-starred restaurant
+kockar > kock = cook, chef
 undanträngda > undanträngd = pushed aside, displaced
 
 # 22
@@ -62,7 +62,7 @@ context: After her mother's death, Amira tries to recreate her mother's famous S
 ---
 Amiras mamma hade aldrig skrivit ner ett enda recept. Hon lagade mat efter känsla, efter doft, efter något som hon kallade ”händernas minne”. Om man frågade hur mycket kryddor hon tog svarade hon ”lagom” eller ”tills det känns rätt”. Det hade varit en källa till ständig frustration för Amira under uppväxten. Nu var det en källa till sorg.
 
-Mamma hade dött i november efter en kort sjukdom. Hon hade varit sextiotvå år. Hon hade kommit till Sverige från Aleppo på nittiotalet och hade öppnat en liten cateringfirma i Västerås. Hon var känd i hela stan för sin kibbeh, men det var en annan rätt som var familjens hjärta. Den hette **yalanji**: vinblad fyllda med ris, **tomat**, mynta och citron, som långsamt kokades i olivolja tills de smälte i munnen.
+Mamma hade dött i november efter en kort sjukdom. Hon hade varit sextiotvå år. Hon hade kommit till Sverige från Aleppo på nittiotalet och hade öppnat en liten cateringfirma i Västerås. Hon var känd i hela stan för sin kibbeh, men det var en annan rätt som var familjens hjärta. Den hette **yalanji**: vinblad fyllda med ris, tomat, mynta och citron, som långsamt kokades i olivolja tills de smälte i munnen.
 
 Mamma lagade den varje fredag. Hela släkten kom. Det var i det köket som Amira hade lärt sig både arabiska och svenska, både att lyssna och att säga emot.
 
@@ -76,7 +76,7 @@ Amira gjorde ett första försök. Det smakade gott, men det smakade inte som ma
 
 Hon satt på köksgolvet efter det fjärde **misslyckade** försöket och grät. Det kändes som att hon förlorade mamma en gång till, bit för bit, varje gång en kastrull blev fel.
 
-Det var hennes dotter Lina, nio år, som hittade henne där.
+Det var hennes dotter **Lina**, nio år, som hittade henne där.
 
 – Varför gråter du, mamma?
 
@@ -94,13 +94,13 @@ Amira tittade på henne.
 
 Lina reste sig och gick till sitt rum. Hon kom tillbaka med sin surfplatta. Hon hade filmat. Det var bara några minuter, skakigt och med alldeles för mycket fokus på Linas egna fingrar. Men där var mamma. Hennes händer. Hennes röst, som pratade arabiska och svenska om vartannat.
 
-Amira tittade på filmen tio gånger. Hon såg saker hon aldrig hade lagt märke till. Mamma lade en tunn skiva potatis i botten av kastrullen så att vinbladen inte skulle bränna fast. Hon pressade citronen direkt i handen och lät kärnorna rinna mellan fingrarna. Och hon tog en nypa av något från en liten burk utan etikett och strödde över allt.
+Amira tittade på filmen tio gånger. Hon såg saker hon aldrig hade lagt märke till. Mamma lade en tunn skiva potatis i botten av kastrullen så att vinbladen inte skulle bränna fast. Hon pressade citronen direkt i handen och lät kärnorna rinna mellan fingrarna. Och hon tog en nypa av något från en liten **burk** utan etikett och strödde över allt.
 
 – Vad är det där? frågade Amira.
 
 Lina ryckte på axlarna.
 
-Amira letade igenom mammas **skafferi**, som ingen hade orkat tömma ännu. Längst in hittade hon burken. Den luktade bekant på ett sätt som fick henne att **kippa efter andan**. Det var torkad mynta, men inte vanlig mynta. Det var mynta som mamma hade odlat själv i en **kruka** på balkongen och torkat i **ugnen**. Den hade en djupare, nästan rökig doft.
+Amira letade igenom mammas **skafferi**, som ingen hade orkat tömma ännu. Längst in hittade hon burken. Den luktade bekant på ett sätt som fick henne att **kippa efter andan**. Det var torkad mynta, men inte vanlig mynta. Det var mynta som mamma hade odlat själv i en **kruka** på balkongen och torkat i ugnen. Den hade en djupare, nästan rökig doft.
 
 Hon lagade yalanji en gång till, med potatisen i botten, citronen pressad i handen och mammas egen mynta. Hon lät den koka långsamt i två timmar.
 
@@ -113,14 +113,14 @@ Efteråt skrev Amira ner receptet för första gången. Hon skrev ner allt, så 
 Hon och Lina har börjat odla mynta på balkongen.
 ---
 yalanji = yalanji (stuffed vine leaves in olive oil)
-tomat = tomato
 granatäppelsirap = pomegranate molasses
 fyllningen > fyllning = filling, stuffing
 misslyckade > misslyckad = unsuccessful
+lina = rope, line
+burk = tin, jar
 skafferi = pantry, larder
 kippa efter andan = gasp for breath
 kruka = pot
-ugnen > ugn = oven
 
 # 23
 title: Inlandsbanan
@@ -202,7 +202,7 @@ Det var tre veckor kvar till deras årsdag, och Elias hade exakt fyrahundratolv 
 
 Han hade räknat flera gånger. Hyran var betald, liksom busskortet. Matbudgeten för resten av månaden var redan ansträngd. Och CSN:s nästa utbetalning skulle inte komma förrän tre dagar efter årsdagen.
 
-Hans flickvän, Sofia, var inte i någon bättre situation. Hon pluggade till **socionom** och jobbade extra på ett **kafé**, men hennes timmar hade dragits ner när kaféet fick ekonomiska problem. Hon hade nyligen fått betala en tandläkarräkning som hade ätit upp hela hennes **buffert**.
+Hans flickvän, Sofia, var inte i någon bättre situation. Hon pluggade till **socionom** och jobbade extra på ett kafé, men hennes timmar hade dragits ner när kaféet fick ekonomiska problem. Hon hade nyligen fått betala en tandläkarräkning som hade ätit upp hela hennes **buffert**.
 
 Det var **dyrtider**. Alla pratade om det. Matpriserna hade stigit, hyrorna hade stigit, och de som pluggade fick vända på varenda krona.
 
@@ -228,7 +228,7 @@ De skrattade båda två. Det var som om något **lossnade**.
 
 De började planera. Det blev en lek. De satte en regel: ingenting fick kosta mer än hundra kronor, och de skulle försöka göra så mycket som möjligt gratis.
 
-Dagen började med frukost på stranden i Ribersborg. De hade bakat bullar själva kvällen innan, i Sofias korridorkök, med billigt mjöl och kardemumma som hennes korridorgranne lånade ut. Det blåste kallt från Öresund, och de satt **inlindade** i en filt och såg på Öresundsbron i morgondiset.
+Dagen började med frukost på stranden i Ribersborg. De hade bakat bullar själva kvällen innan, i Sofias korridorkök, med billigt **mjöl** och kardemumma som hennes korridorgranne lånade ut. Det blåste kallt från Öresund, och de satt **inlindade** i en filt och såg på Öresundsbron i morgondiset.
 
 Sedan gick de på stadsbiblioteket, där det var gratis utställning, och letade upp de böcker de hade läst som barn. De läste högt för varandra i ett hörn tills en bibliotekarie vänligt bad dem sänka rösterna.
 
@@ -247,12 +247,12 @@ Långt senare, när de båda hade fått jobb och hade råd med restauranger, cha
 Vinylskivan hänger nu inramad i deras hall. Den kostade tjugo kronor. Elias brukar säga att det är den bästa investering han någonsin har gjort.
 ---
 socionom = social worker (degree)
-kafé = café
 buffert = (financial) buffer
 dyrtider = times of high prices
 snabblån = payday loan
 dumdristigt > dumdristig = reckless, foolhardy
 lossnade > lossna = come loose
+mjöl = flour
 inlindade > inlindad = wrapped up
 strumplästen > i strumplästen = in one's stocking feet
 

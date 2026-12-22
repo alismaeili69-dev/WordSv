@@ -103,13 +103,13 @@ title: Morfars cykel
 topic: Familj
 context: In Grandpa's garage, sixteen-year-old Theo finds an old rusty bicycle. They decide to repair it together.
 ---
-Theo var hos morfar i Västerås under sportlovet. Han hade **tråkigt**. Morfar hade inte wifi. Han hade bara en gammal tv med fyra kanaler.
+Theo var hos morfar i Västerås under **sportlovet**. Han hade **tråkigt**. Morfar hade inte wifi. Han hade bara en gammal tv med fyra kanaler.
 
 – Kom, sa morfar en dag. Jag ska visa dig något.
 
-De gick ut i garaget. Det var fullt av saker. Verktyg, gamla lampor, lådor med tidningar. Längst in, under en filt, stod en **cykel**.
+De gick ut i garaget. Det var fullt av saker. Verktyg, gamla lampor, lådor med tidningar. Längst in, under en filt, stod en cykel.
 
-Den var gammal och rostig. Däcken var platta. Kedjan var borta. Men man kunde se att den hade varit fin en gång. Den var **blå** och hade en lampa fram.
+Den var gammal och rostig. Däcken var platta. Kedjan var borta. Men man kunde se att den hade varit fin en gång. Den var blå och hade en lampa fram.
 
 – Den här köpte jag när jag var sexton, sa morfar. 1966. Jag sparade pengar i ett år.
 
@@ -127,7 +127,7 @@ De började på måndagen. Först tog de isär hela cykeln. Morfar visste namnet
 
 De slipade bort **rosten**. De köpte nya däck och en ny kedja på en cykelaffär. Morfar visade hur man bytte slang och hur man spände kedjan. Theo fick olja på händerna och på tröjan.
 
-Under arbetet pratade de. Morfar berättade om när han var ung. Om flickan som han cyklade till varje lördag. Det var mormor. Hon bodde tre mil bort.
+Under arbetet pratade de. Morfar berättade om när han var ung. Om flickan som han cyklade till varje lördag. Det var mormor. Hon bodde tre **mil** bort.
 
 – Tre mil? sa Theo. Varje lördag?
 
@@ -147,11 +147,11 @@ Theo cyklar på den varje dag till skolan. Folk frågar ofta var han har köpt d
 
 – Den är ett **arv**, säger Theo.
 ---
+sportlovet = winter sports holiday (February)
 tråkigt > tråkig = boring (ha tråkigt = be bored)
-cykel = bicycle, cycle
-blå = blue
 laga = cook; repair
 rosten > rost = rust
+mil = Swedish mile (10 km)
 vinglade > vingla = wobble
 arv = inheritance, heirloom
 
@@ -160,11 +160,11 @@ title: Brutet ben
 topic: Hälsa
 context: Twenty-year-old Kevin breaks his leg playing football. For six weeks he can't do anything he likes.
 ---
-Det hände i den sista matchen före sommaren. Kevin sprang efter **bollen**. En försvarare kom från sidan. De krockade. Kevin föll och hörde ett ljud som han aldrig skulle glömma.
+Det hände i den sista matchen före sommaren. Kevin sprang efter **bollen**. En försvarare kom från sidan. De krockade. Kevin föll och hörde ett **ljud** som han aldrig skulle glömma.
 
 Krack.
 
-På sjukhuset tog de **röntgen**. **Benet** var brutet på två ställen.
+På sjukhuset tog de **röntgen**. Benet var brutet på två ställen.
 
 – Sex veckor med gips, sa läkaren. Ingen **fotboll** på tre månader.
 
@@ -199,8 +199,8 @@ Och på söndagarna spelar han schack med Amira. Han har till och med gått med 
 Kompisarna tror honom inte. Men han har vunnit två turneringar.
 ---
 bollen > boll = ball
+ljud = sound, noise
 röntgen = X-ray
-Benet > ben = leg; bone
 fotboll = football
 kryckor > krycka = crutch
 klubb = club
@@ -276,7 +276,7 @@ Läraren hette Mona. Hon var glad och pratade högt.
 
 – I dag gör vi något enkelt, sa hon. Köttbullar och potatismos.
 
-Bengt fick en kniv och en lök. Han tittade på löken. Han visste inte hur man skulle börja.
+Bengt fick en **kniv** och en lök. Han tittade på löken. Han visste inte hur man skulle börja.
 
 Mona kom fram och visade honom. Hur man håller kniven. Hur man skär utan att skära sig själv. Bengt grät, men det var bara löken.
 
@@ -286,7 +286,7 @@ Men han hade lagat det själv. Han satt vid bordet i skolköket och åt. Det var
 
 Han kom tillbaka nästa tisdag. Och nästa. De lagade fisk, soppa, kyckling och **pannkakor**. Bengt blev bättre. Han började laga mat hemma också.
 
-Efter kursen bjöd han Sara på **middag**. Han hade lagat Mariannes gamla recept på kalops. Han hade hittat det i en låda i köket. Det var skrivet med hennes handstil.
+Efter kursen bjöd han Sara på middag. Han hade lagat Mariannes gamla recept på kalops. Han hade hittat det i en låda i köket. Det var skrivet med hennes handstil.
 
 Sara **smakade**. Hon blev tyst.
 
@@ -302,8 +302,8 @@ lagat > laga = cook; repair
 kastrullerna > kastrull = saucepan
 matlagningskurs = cooking course
 Kursen > kurs = course
+kniv = knife
 pannkakor > pannkaka = pancake
-middag = dinner
 smakade > smaka = taste
 
 # 22
@@ -378,13 +378,13 @@ Han hade trott att det skulle vara lätt. Han skulle läsa böcker när Wilma so
 
 Det blev inte så.
 
-Wilma sov bara en timme om dagen. Resten av tiden ville hon göra saker. Hon ville gå, fast hon inte kunde. Hon ville äta allt hon hittade på **golvet**. Hon ville ha **uppmärksamhet** hela tiden.
+Wilma sov bara en timme om dagen. Resten av tiden ville hon göra saker. Hon ville gå, fast hon inte kunde. Hon ville äta allt hon hittade på golvet. Hon ville ha **uppmärksamhet** hela tiden.
 
 Martin läste inga böcker. Han lagade mest pasta. Han lärde sig inte gitarr. Han lärde sig byta **blöja** på trettio **sekunder**.
 
 Han var trött. Han kände sig ensam. Alla hans kompisar var på jobbet.
 
-En dag gick han till en öppen förskola. Det är ett ställe där föräldrar och små barn kan träffas och leka. Han var nervös. Han trodde att det bara skulle vara mammor där.
+En dag gick han till en öppen **förskola**. Det är ett ställe där föräldrar och små barn kan träffas och leka. Han var nervös. Han trodde att det bara skulle vara mammor där.
 
 Men där fanns fyra andra pappor. De satt på golvet med sina barn och pratade.
 
@@ -414,10 +414,10 @@ Martin tänkte efter.
 ---
 pappaledig = on paternity leave
 laga = cook; repair
-golvet > golv = floor
 uppmärksamhet = attention
 blöja = nappy, diaper
 sekunder > sekund = second
+förskola = preschool
 klubben > klubb = club
 
 # 24
@@ -429,9 +429,9 @@ I januari bestämde Emma sig för något. Hon skulle inte köpa några nya kläd
 
 – Du klarar det inte, sa hennes kompis Linnea. Du köper ju nya kläder varje vecka.
 
-Det var sant. Emma älskade att shoppa. Hon hade en garderob som var så full att hon inte kunde stänga dörren. Men hon hade sett en dokumentär om hur kläder **tillverkas**. Om **fabriker**, om vatten och om hur mycket som **slängs**. Hon kunde inte sluta tänka på den.
+Det var sant. Emma älskade att shoppa. Hon hade en **garderob** som var så full att hon inte kunde stänga dörren. Men hon hade sett en dokumentär om hur kläder **tillverkas**. Om **fabriker**, om vatten och om hur mycket som **slängs**. Hon kunde inte sluta tänka på den.
 
-Första månaden var svår. Hon gick förbi sina **favoritaffärer** och tittade i **fönstren**. Hon såg en jacka som hon ville ha. Hon gick vidare.
+Första månaden var svår. Hon gick förbi sina **favoritaffärer** och tittade i fönstren. Hon såg en jacka som hon ville ha. Hon gick vidare.
 
 I stället gick hon till second hand-butiker. Det fanns många i Göteborg. Vissa var stora och luktade gamla kläder. Vissa var små och fina och sorterade allt efter färg.
 
@@ -457,11 +457,11 @@ Hennes motto är enkelt:
 
 – De bästa kläderna har redan haft ett liv.
 ---
+garderob = wardrobe
 tillverkas > tillverka = make, manufacture
 fabriker > fabrik = factory
 slängs > slänga = throw away
 favoritaffärer > favoritaffär = favourite shop
-fönstren > fönster = window
 perfekt = perfect
 begagnat > begagnad = second-hand, used
 
@@ -470,9 +470,9 @@ title: Spårvagnen
 topic: Stad
 context: On a tram in Göteborg, an elderly tourist from Japan is lost. Teenager Wilma decides to help, even though she will be late.
 ---
-Wilma satt på spårvagnen linje 6 på väg till skolan. Hon hade hörlurar i **öronen** och tittade ut genom **fönstret**. Hon var sen, som vanligt.
+Wilma satt på **spårvagnen** linje 6 på väg till skolan. Hon hade hörlurar i öronen och tittade ut genom fönstret. Hon var sen, som vanligt.
 
-Vid Järntorget **klev** ett äldre par på. De var japaner. De hade en stor **karta** och tittade oroligt på den. De pratade lågt med varandra.
+Vid Järntorget **klev** ett äldre par på. De var japaner. De hade en stor **karta** och tittade **oroligt** på den. De pratade lågt med varandra.
 
 Mannen gick fram till Wilma. Han visade kartan.
 
@@ -510,10 +510,10 @@ Wilma har pappersfågeln på sitt skrivbord nu. Hon fick ett mejl från Hiroshi 
 
 *Kom och hälsa på oss*, stod det. *Vi visar dig rätt väg.*
 ---
-öronen > öra = ear
-fönstret > fönster = window
+spårvagnen > spårvagn = tram
 klev > kliva = step, climb
 karta = map
+oroligt > orolig = worried
 trädgården > trädgård = garden
 trana = crane (bird)
 ursäkt = excuse; apology

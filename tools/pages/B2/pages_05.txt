@@ -127,19 +127,19 @@ context: Moa and Jakob have bought their first flat together and throw a housewa
 
 – Det är så man gör om man är feg.
 
-De hade köpt en trea i en bostadsrättsförening i Västra Frölunda, och trots att lägenheten hade orange **köksluckor** från sjuttiotalet och ett **badrum** som luktade som en **grotta** var de oerhört stolta. Det var deras. Deras första riktiga hem.
+De hade köpt en trea i en bostadsrättsförening i Västra Frölunda, och trots att lägenheten hade orange **köksluckor** från sjuttiotalet och ett badrum som luktade som en **grotta** var de oerhört stolta. Det var deras. Deras första riktiga hem.
 
-Moa skrev lappen för hand och satte upp den vid **hissen**: ”Hej grannar! Vi är nya på våning 4. Vi har inflyttningsfest på lördag från kl 19 och vill gärna att ni kommer förbi och hälsar! Välkomna! /Moa och Jakob”
+Moa skrev lappen för hand och satte upp den vid hissen: ”Hej grannar! Vi är nya på våning 4. Vi har inflyttningsfest på lördag från kl 19 och vill gärna att ni kommer förbi och hälsar! Välkomna! /Moa och Jakob”
 
 – Ingen kommer att komma, sa Jakob. Det är Sverige.
 
 Han hade fel.
 
-Klockan 19.02 ringde det på dörren. Det var Bengt från våning 2, en pensionerad bussförare med en flaska julmust i handen trots att det var april.
+Klockan 19.02 ringde det på dörren. Det var Bengt från våning 2, en **pensionerad** bussförare med en flaska julmust i handen trots att det var april.
 
 – Det var den enda jag hade, sa han ursäktande.
 
-Klockan 19.15 kom familjen Okafor från våning 3, med tre barn och en gryta jollofris som var så god att Jakob åt fyra portioner. Klockan halv åtta kom Siv från våning 5, som var nittio år och hade bott i huset sedan det byggdes 1968. Hon hade med sig ett fotoalbum.
+Klockan 19.15 kom familjen Okafor från våning 3, med tre barn och en gryta **jollofris** som var så god att Jakob åt fyra portioner. Klockan halv åtta kom Siv från våning 5, som var nittio år och hade bott i huset sedan det byggdes 1968. Hon hade med sig ett fotoalbum.
 
 – Jag tänkte att ni ville se hur det såg ut här förut, sa hon.
 
@@ -170,9 +170,9 @@ I hela trappuppgången finns det nu en sorts **samhörighet** som ingen kan för
 – Det behövdes bara en lapp, säger hon. Och lite mod.
 ---
 köksluckor > kökslucka = kitchen cupboard door
-badrum = bathroom
 grotta = cave
-hissen > hiss = lift, elevator
+pensionerad > pensionera = retire, pension off
+jollofris = jollof rice (West African dish)
 andäktigt > andäktig = reverent, rapt
 klagomålet > klagomål = complaint
 burk = tin, jar
@@ -187,7 +187,7 @@ Nora hade sett henne i flera månader innan hon tog mod till sig. Varje kväll v
 
 Hon var liten och hade en grå **kappa** som såg dyr ut men gammal. Nora gissade att hon var runt sjuttiofem.
 
-En kväll i november, när det regnade, tog Nora på sig **jackan** och gick ner med en påse.
+En kväll i november, när det regnade, tog Nora på sig jackan och gick ner med en påse.
 
 – Hej, sa hon. Ursäkta. Jag har några burkar. Vill du ha dem?
 
@@ -203,7 +203,7 @@ Hon hette Gunvor. Hon hade varit undersköterska i fyrtio år och gått i pensio
 
 – Jo, **bostadstillägg**. Det hjälper. Men det räcker inte för det lilla extra. En födelsedagspresent till barnbarnet. En biobiljett. Ett nytt par skor när de gamla går sönder.
 
-Hon förklarade att en burk gav en krona i **pant**, en plastflaska två. En bra kväll kunde hon samla ihop till femtio kronor. På en fotbollskväll, när folk satt i parken, ibland hundra.
+Hon förklarade att en burk gav en krona i pant, en plastflaska två. En bra kväll kunde hon samla ihop till femtio kronor. På en fotbollskväll, när folk satt i parken, ibland hundra.
 
 – Det är inte mycket, sa Gunvor. Men det är mitt. Jag tar inte från någon.
 
@@ -213,11 +213,11 @@ Hon berättade om Gunvor för sina vänner. Någon tyckte att det var hemskt. N�
 
 Nora gjorde något litet. Hon började samla burkar i en påse vid dörren och gå ner med dem på kvällarna. Hon frågade grannarna, och snart hade fyra lägenheter i huset egna påsar. Ägaren till pizzerian på hörnet började ställa ut sina burkar i en back vid bakdörren.
 
-Gunvor tackade varje gång, men aldrig mer än nödvändigt. Hon var noga med att det inte skulle bli välgörenhet.
+Gunvor tackade varje gång, men aldrig mer än nödvändigt. Hon var noga med att det inte skulle bli **välgörenhet**.
 
 – Jag är inte fattig på det sättet, sa hon en gång. Jag har en lägenhet, jag har mina barnbarn, jag har mina böcker. Jag har bara ont om pengar. Det är en skillnad.
 
-En kväll i mars kom hon fram till Nora med något inslaget i tidningspapper. Det var en virkad grytlapp, röd och vit.
+En kväll i mars kom hon fram till Nora med något inslaget i tidningspapper. Det var en **virkad** grytlapp, röd och vit.
 
 – Den har jag gjort, sa hon. Som tack.
 
@@ -226,11 +226,11 @@ Nora har den i köket fortfarande. Hon använder den varje dag, och varje gång 
 burk = tin, jar
 tomhänt = empty-handed
 kappa = coat
-jackan > jacka = jacket
 förödmjukat > förödmjukad = humiliated
 bitterhet = bitterness
 bostadstillägg = housing supplement (for pensioners)
-pant = deposit (on cans and bottles)
+välgörenhet = charity
+virkad = crocheted
 
 # 25
 title: Bandyfinalen
@@ -243,7 +243,7 @@ Hans svärfar Lennart tittade på honom som om han just hade förolämpat hela f
 
 – Det är det **ädlaste** av alla sporter, sa han. Det är fotboll på is. Det är Sveriges själ.
 
-Sam hade bott i Sverige i ett år och lärt sig att det fanns vissa saker man inte **skämtade** om. Kungafamiljen, ibland. Allemansrätten, absolut. Och tydligen bandy.
+Sam hade bott i Sverige i ett år och lärt sig att det fanns vissa saker man inte skämtade om. Kungafamiljen, ibland. Allemansrätten, absolut. Och tydligen bandy.
 
 Så när Lennart **föreslog** att de skulle åka till Uppsala och se finalen tillsammans sa Sam ja. Det var ett sätt att komma närmare svärfar, som annars inte sa särskilt mycket. Hans fru Emma skrattade när hon hörde det.
 
@@ -253,9 +253,9 @@ Sam tog på sig två par **långkalsonger**, en ylletröja, en dunjacka och de v
 
 – Du kommer att frysa, sa han, och räckte över en termos och en filt.
 
-Arenan var en öppen plan med läktare och ett hav av människor i **mössor** och halsdukar i lagets färger. Det var minus tolv grader. **Andedräkten** stod som rök ur alla munnar. Någon sålde **korv** och kaffe från ett stånd, och kön var längre än till toaletterna.
+Arenan var en öppen plan med läktare och ett hav av människor i mössor och halsdukar i lagets färger. Det var minus tolv grader. **Andedräkten** stod som rök ur alla munnar. Någon sålde korv och kaffe från ett stånd, och kön var längre än till toaletterna.
 
-Matchen började, och Sam förstod direkt varför Lennart kallade det fotboll på is. Planen var enorm, lika stor som en fotbollsplan. Spelarna åkte skridskor med en hastighet som var nästan skrämmande och slog den lilla orangea bollen med böjda klubbor. Det gick så fort att Sam knappt hann följa med.
+Matchen började, och Sam förstod direkt varför Lennart kallade det fotboll på is. Planen var enorm, lika stor som en fotbollsplan. Spelarna åkte skridskor med en hastighet som var nästan skrämmande och slog den lilla orangea bollen med **böjda** klubbor. Det gick så fort att Sam knappt hann följa med.
 
 – Varför är bollen orange? frågade han.
 
@@ -265,7 +265,7 @@ Matchen började, och Sam förstod direkt varför Lennart kallade det fotboll p�
 
 – Ibland. Det är en del av charmen.
 
-Efter tjugo minuter kände Sam inte sina tår. Efter fyrtio minuter kände han inte sitt ansikte. Lennart verkade inte frysa alls. Han satt orörlig, som en staty, och muttrade saker som ”nej, nej, nej” och ”där, där, DÄR” beroende på vad som hände.
+Efter tjugo minuter kände Sam inte sina tår. Efter fyrtio minuter kände han inte sitt ansikte. Lennart verkade inte frysa alls. Han satt **orörlig**, som en **staty**, och muttrade saker som ”nej, nej, nej” och ”där, där, DÄR” beroende på vad som hände.
 
 I paus drack de kaffe ur termosen och åt kanelbullar som Lennarts fru hade bakat. Det var den godaste kanelbullen Sam någonsin hade ätit, och han misstänkte att det var för att han var så kall.
 
@@ -290,10 +290,10 @@ På väg hem satt de tysta i bilen med värmen på max. Sam kände hur blodet l�
 Lennart skrattade. Det var första gången Sam fick honom att skratta. Han tänkte att det var värt varje förfrusen tå.
 ---
 ädlaste > ädel = noble
-skämtade > skämta = joke, jest
 föreslog > föreslå = suggest, propose
 långkalsonger > långkalsong = long johns
-mössor > mössa = hat, beanie
 Andedräkten > andedräkt = breath
-korv = sausage
+böjda > böja = bend, inflect
+orörlig = motionless
+staty = statue
 insläppt > släppa in = let in

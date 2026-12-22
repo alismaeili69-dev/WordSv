@@ -343,15 +343,15 @@ title: Dödsboet
 topic: Familj
 context: After their mother's death, siblings Eva and Thomas must empty the family house in Eskilstuna. Among the things they argue about, they find a box of letters that changes how they see their parents.
 ---
-Huset i Eskilstuna hade varit deras barndomshem. Ett gult tegelhus från femtiotalet med en trädgård full av äppelträd och en **källare** full av saker. Deras pappa hade dött för tio år sedan. Deras mamma hade bott kvar ensam tills hon dog i mars, nittio år gammal.
+Huset i Eskilstuna hade varit deras barndomshem. Ett gult tegelhus från femtiotalet med en trädgård full av äppelträd och en källare full av saker. Deras pappa hade dött för tio år sedan. Deras mamma hade bott kvar ensam tills hon dog i mars, nittio år gammal.
 
 Nu skulle **dödsboet** delas upp. Eva och Thomas hade fått tre veckor på sig innan huset skulle visas för köpare.
 
-De hade inte setts på länge. Eva bodde i Stockholm och arbetade som jurist. Thomas bodde i Luleå och var ingenjör på ett gruvbolag. De hade aldrig varit särskilt nära. De hade olika personligheter. Eva var organiserad, effektiv och lite kontrollerande. Thomas var **avslappnad**, sentimental och lite oorganiserad.
+De hade inte setts på länge. Eva bodde i Stockholm och arbetade som jurist. Thomas bodde i Luleå och var **ingenjör** på ett gruvbolag. De hade aldrig varit särskilt nära. De hade olika personligheter. Eva var organiserad, effektiv och lite kontrollerande. Thomas var **avslappnad**, sentimental och lite oorganiserad.
 
 Det märktes direkt.
 
-Eva hade gjort ett **schema**. Hon hade delat upp huset i zoner. Varje dag skulle de **tömma** en zon. Hon hade beställt en container, kontaktat en firma för auktioner och bokat tid på kommunens återvinningscentral.
+Eva hade gjort ett **schema**. Hon hade delat upp huset i **zoner**. Varje dag skulle de **tömma** en zon. Hon hade beställt en container, kontaktat en firma för auktioner och bokat tid på kommunens återvinningscentral.
 
 Thomas ville gå igenom varje sak. Han ville hålla i den, berätta om den, minnas.
 
@@ -403,7 +403,7 @@ Eva kom tillbaka på kvällen. Hon hade gråtit. Thomas satt vid köksbordet med
 
 – Jag också, sa Eva.
 
-Han visade henne breven. De satt i köket och läste tills långt efter **midnatt**. De turades om att läsa högt. Ibland skrattade de. Ibland grät de.
+Han visade henne breven. De satt i köket och läste tills långt efter midnatt. De turades om att läsa högt. Ibland skrattade de. Ibland grät de.
 
 I ett av breven skrev mamma om sina blivande barn. *Jag hoppas att de blir olika. En som är stark och en som är mjuk. Då kan de ta hand om varandra.*
 
@@ -425,12 +425,12 @@ De tog med sig ett av mammas brev. Det där hon skrev om sin dröm. De läste de
 
 – Ja, sa Thomas. Genom oss.
 ---
-källare = basement, cellar
 dödsboet > dödsbo = estate of a deceased person
+ingenjör = engineer
 avslappnad = relaxed
 schema = timetable, schedule
+zoner > zon = zone
 tömma = empty
 gräl = quarrel
 skokartong = shoebox
 hemmafru = housewife
-midnatt = midnight

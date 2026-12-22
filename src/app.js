@@ -4,13 +4,12 @@ import { makeSwipeable } from './swipe.js';
 import { streakDays, bestStreak, lastDays, forecast, accuracy } from './stats.js';
 import { mergeStates } from './merge.js';
 import * as sync from './sync.js';
-import * as social from './social.js';
 import { BADGES, newlyEarned, badgeById, wordOfDay } from './badges.js';
 import { pageTransition, closeOverlay, fadeAway, SPEAKER_SVG, morph, flyToTab, countUp } from './motion.js';
 import { levelPill, stageMeter, scene } from './art.js';
 import { exerciseFor, gapFor, checkAnswer } from './practice.js';
 import { initPages, renderPages, leavePages } from './pages.js';
-import { initMoments, renderMoments, openComposer, refresh as refreshMoments, resetMoments, socialCounts } from './moments-ui.js';
+import { moveAliased } from './aliases.js';
 
 const view = document.getElementById('view');
 const statsEl = document.getElementById('stats');
@@ -19,6 +18,7 @@ const dueBadge = document.getElementById('dueBadge');
 let state = store.load();
 let bank = [];            // built-in words
 let index = new Map();    // id -> word (built-in + custom)
+let ALIASES = {};         // merged duplicate cards: old id -> the card it was merged into
 let tab = 'review';
 let session = { reviewedToday: 0, learnIndex: 0, wordsMode: 'mine', wordsQuery: '', revealId: null };
 let undoTimer = null;
@@ -67,9 +67,6 @@ function badgeContext() {
     sentences: state.custom.filter((n) => n.note && !n.deleted && n.sv).length,
     phrasal: Object.keys(state.progress).filter((id) => wordById(id)?.pack === 'phrasal').length,
     slang: Object.keys(state.progress).filter((id) => wordById(id)?.pack === 'slang').length,
-    hasUsername: !!c.hasUsername,
-    friends: c.friends || 0,
-    momentsPosted: c.momentsPosted || 0,
     wotdAdded: c.wotdAdded || 0,
     pagesRead: Object.keys((state.settings.pages || {}).read || {}).length,
   };
@@ -119,22 +116,6 @@ function confetti() {
   setTimeout(() => box.remove(), 3500);
 }
 
-// a floating emoji, e.g. after reacting to a moment
-function burst(emoji, fromEl) {
-  const r = fromEl.getBoundingClientRect();
-  for (let i = 0; i < 6; i++) {
-    const e = document.createElement('span');
-    e.className = 'burst';
-    e.textContent = emoji;
-    e.style.left = r.left + r.width / 2 + 'px';
-    e.style.top = r.top + 'px';
-    e.style.setProperty('--x', (Math.random() * 120 - 60) + 'px');
-    e.style.animationDelay = i * 0.05 + 's';
-    document.body.appendChild(e);
-    setTimeout(() => e.remove(), 1400);
-  }
-}
-
 function todaysWordOfDay() {
   const enabled = enabledLevels();
   const pool = allWords().filter((w) => enabled.includes(w.level) && !String(w.id).startsWith('custom-'));
@@ -147,32 +128,6 @@ function todaysWords() {
     .filter(([, c]) => c.added === d || c.last === d)
     .sort((a, b) => (b[1].t || 0) - (a[1].t || 0))
     .map(([id]) => wordById(id)).filter(Boolean);
-}
-
-function isoWeekDays() {
-  const now = new Date();
-  const dow = (now.getDay() + 6) % 7; // Monday = 0
-  const out = [];
-  for (let i = 0; i <= dow; i++) { const x = new Date(now); x.setDate(now.getDate() - i); out.push(todayStr(x)); }
-  return out;
-}
-
-function publicStats() {
-  const cards = Object.values(state.progress);
-  return {
-    streak: streakDays(state.log),
-    words: cards.length,
-    mastered: cards.filter((c) => c.mastered).length,
-    weekReviews: isoWeekDays().reduce((t, d) => t + ((state.log[d] || {}).reviews || 0), 0),
-    weekKey: social.weekKey(),
-  };
-}
-
-function setMomentsBadge(n) {
-  const b = document.getElementById('momentsBadge');
-  if (!b) return;
-  b.hidden = !n;
-  b.textContent = n > 9 ? '9+' : n;
 }
 
 // mark a word as changed now (or removed), for syncing between devices
@@ -193,6 +148,7 @@ function applySynced(remoteMerged) {
   const before = JSON.stringify([state.progress, state.custom, state.settings]);
   const m = mergeStates(syncedState(), remoteMerged);
   state = { ...state, ...m };
+  if (moveAliased(state, ALIASES)) sync.schedulePush();
   lastSettings = settingsKey();
   store.save(state);
   reindex();
@@ -201,19 +157,8 @@ function applySynced(remoteMerged) {
   if (changed && !document.querySelector('.sheet-backdrop:not(.closing)') && !(tab === 'review' && view.querySelector('.card.revealed'))) go(tab);
 }
 
-let lastSocialRefresh = 0;
-const lastSocial = { incoming: 0 };
 function onSyncStatus(st) {
-  const authChanged = syncStatus.signedIn !== st.signedIn || syncStatus.restoring !== st.restoring;
-  if (syncStatus.signedIn && !st.signedIn) { resetMoments(); social.resetCache(); setMomentsBadge(0); }
-  // keep the Moments badge fresh: right after sign-in, then at most every 2 minutes
-  if (st.signedIn && (!syncStatus.signedIn || Date.now() - lastSocialRefresh > 120000)) {
-    lastSocialRefresh = Date.now();
-    syncStatus = st;
-    refreshMoments().catch(() => {});
-  }
   syncStatus = st;
-  if (authChanged && tab === 'moments') renderMoments(view);
   updateChrome();
   const box = document.getElementById('account');
   if (box) renderAccount(box);
@@ -233,7 +178,8 @@ const PACKS = { phrasal: 'Phrasal verbs', slang: 'Slang' };
 const TAGS = { everyday: 'Everyday speech', slang: 'Slang', youth: 'Youth slang', swear: 'Swearing', greeting: 'Greeting', filler: 'Filler word' };
 const REG = { i: 'Informal', f: 'Formal' };
 function packsOn() { return { phrasal: true, slang: true, swear: false, ...(state.settings.packs || {}) }; }
-const isPackWord = (w) => w.pack && !String(w.id).startsWith('kelly-'); // pack entries of their own (Kelly words can belong to a pack too)
+// pack entries of their own (Kelly words can belong to a pack too; core pack words are always on)
+const isPackWord = (w) => w.pack && !w.core && !String(w.id).startsWith('kelly-');
 function packAllowed(w) {
   const p = packsOn();
   if (w.tag === 'swear' && !p.swear) return false;
@@ -336,7 +282,7 @@ function openSentenceEditor(w, after) {
     toast('Sentence saved ✍️');
   };
 }
-function wordById(id) { return index.get(id); }
+function wordById(id) { return index.get(id) || index.get(ALIASES[id]); }
 
 function logEvent(field, n = 1) {
   const d = todayStr();
@@ -422,12 +368,28 @@ function updateChrome() {
   const total = Object.keys(state.progress).length;
   const streak = streakDays(state.log);
   const cloud = syncStatus.signedIn ? (syncStatus.syncing ? '⟳' : syncStatus.error ? '⚠︎' : '☁︎') : '';
+  // header pills: kept in place, so only the one that changed moves
   const pills = [
-    cloud && `<span class="stat cloud" aria-label="${syncStatus.error ? 'Sync problem' : 'Synced'}">${cloud}</span>`,
-    streak && `<span class="stat streak" aria-label="${streak} day streak">🔥 ${streak}</span>`,
-    `<span class="stat">${total} words</span>`,
-  ].filter(Boolean).join('');
-  if (statsEl.dataset.html !== pills) { statsEl.innerHTML = pills; statsEl.dataset.html = pills; }
+    cloud && { k: 'cloud', cls: 'stat cloud', label: syncStatus.error ? 'Sync problem' : 'Synced', text: cloud, go: 'settings' },
+    streak && { k: 'streak', cls: 'stat streak', label: `${streak} day streak`, text: `🔥 ${streak}`, go: 'me' },
+    { k: 'count', cls: 'stat', label: `${total} words, open My words`, text: `${total} words`, go: 'words' },
+  ].filter(Boolean);
+  const keep = new Set(pills.map((p) => p.k));
+  statsEl.querySelectorAll('[data-k]').forEach((el) => { if (!keep.has(el.dataset.k)) el.remove(); });
+  pills.forEach((p, i) => {
+    let el = statsEl.querySelector(`[data-k="${p.k}"]`);
+    if (!el) {
+      el = document.createElement('button');
+      el.type = 'button'; el.dataset.k = p.k;
+      el.onclick = () => { if (tab !== p.go) { hideUndo(); go(p.go); } };
+    } else if (el.textContent !== p.text) {
+      el.classList.remove('bump'); void el.offsetWidth; el.classList.add('bump');
+    }
+    el.className = p.cls + (el.classList.contains('bump') ? ' bump' : '');
+    el.setAttribute('aria-label', p.label);
+    el.textContent = p.text;
+    if (statsEl.children[i] !== el) statsEl.insertBefore(el, statsEl.children[i] || null);
+  });
   statsEl.title = syncStatus.signedIn ? (syncStatus.error || `Synced as ${syncStatus.user?.email || ''}`) : '';
   const active = tab === 'settings' ? 'me' : tab;
   document.querySelectorAll('.tabbar button').forEach((b, i) => {
@@ -482,6 +444,7 @@ function offerUndo(snap, label) {
   bar.innerHTML = `<span>${esc(label)}</span><button type="button">↶ Undo</button>`;
   bar.querySelector('button').onclick = () => undo(snap);
   document.body.appendChild(bar);
+  document.body.classList.add('has-undo');
   session.undo = snap;
   undoTimer = setTimeout(hideUndo, 6000);
 }
@@ -489,6 +452,7 @@ function offerUndo(snap, label) {
 function hideUndo(instant = false) {
   clearTimeout(undoTimer);
   document.querySelectorAll('.undo-bar').forEach((b) => (instant ? b.remove() : fadeAway(b, 260)));
+  if (!instant) document.body.classList.remove('has-undo');
   session.undo = null;
 }
 
@@ -1121,7 +1085,6 @@ function openWord(id, { wotd = false } = {}) {
             : '<button class="btn ghost" data-x="known">✓ I know it</button><button class="btn primary" data-x="add">+ Add to my words</button>'}
         <button class="btn ${c ? 'primary' : 'ghost'}" data-x="close">Close</button>
       </div>
-      ${syncStatus.signedIn ? '<button class="btn ghost wide share-btn" data-x="share">✨ Share as moment</button>' : ''}
     </div>`;
   document.body.appendChild(dlg);
   dlg.querySelectorAll('.speak').forEach((b) => b.onclick = () => speak(b.dataset.say, b));
@@ -1143,8 +1106,6 @@ function openWord(id, { wotd = false } = {}) {
     touch(id);
     persist(); close(); toast(`“${w.sv}” is back in your reviews, starting tomorrow`); go(tab);
   };
-  const shareBtn = dlg.querySelector('[data-x="share"]');
-  if (shareBtn) shareBtn.onclick = () => { close(); openComposer({ wordObj: w }); };
   if (addBtn) addBtn.onclick = () => doAdd(false);
   if (knownBtn) knownBtn.onclick = () => doAdd(true);
   const ed = dlg.querySelector('[data-x="edit"]');
@@ -1190,37 +1151,184 @@ function barChart(items, { value, label, tip, title, caption }) {
     </figure>`;
 }
 
+// how far along each badge is, for "next up" (badges without a count are left out)
+const BADGE_GOALS = {
+  'words-25': ['words', 25], 'words-100': ['words', 100], 'words-500': ['words', 500],
+  'streak-3': ['bestStreak', 3], 'streak-7': ['bestStreak', 7], 'streak-30': ['bestStreak', 30],
+  'reviews-100': ['reviews', 100], 'reviews-1000': ['reviews', 1000], 'day-50': ['bestDay', 50],
+  'pages-1': ['pagesRead', 1], 'pages-10': ['pagesRead', 10], 'sentences-5': ['sentences', 5],
+  'phrasal-10': ['phrasal', 10], 'slang-10': ['slang', 10], 'polyglot': ['levelsTouched', 5],
+};
+const STEP_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 22V3"/><path d="M7 3.5h12l-3 4.25 3 4.25H7z"/></svg>';
+
+// the level you're working on: where most of your recent words come from
+function workingLevel() {
+  const recent = Object.entries(state.progress).sort((a, b) => String(b[1].added).localeCompare(String(a[1].added))).slice(0, 25);
+  const n = {};
+  for (const [id] of recent) { const l = wordById(id)?.level; if (LEVELS.includes(l)) n[l] = (n[l] || 0) + 1; }
+  const best = Object.entries(n).sort((a, b) => b[1] - a[1])[0];
+  return best ? best[0] : enabledLevels()[0];
+}
+
 function renderMe() {
-  renderStats();
+  const cards = Object.entries(state.progress).map(([id, c]) => ({ id, c, w: wordById(id) })).filter((x) => x.w);
+  const today = todayStr();
+  const streak = streakDays(state.log);
+  const best = Math.max(streak, bestStreak(state.log));
+  const acc = accuracy(lastDays(state.log, 14));
+  const totalReviews = Object.values(state.log).reduce((t, e) => t + (e.reviews || 0), 0);
+  const fc = forecast(cards.map((x) => x.c), 7);
+  const todayLog = state.log[today] || {};
+  const due = dueList().length;
   const ctxB = badgeContext();
   const got = BADGES.filter((b) => state.badges[b.id]);
-  const head = document.createElement('div');
-  head.className = 'me-head';
-  head.innerHTML = `
-    <div>
-      <b>${syncStatus.signedIn ? esc(syncStatus.user?.name || 'Me') : 'Me'}</b>
-      <span class="small muted">${got.length} of ${BADGES.length} badges</span>
+  const here = workingLevel();
+
+  // --- the staircase: one step per level, filled by how much of that level you have
+  const per = {};
+  for (const l of LEVELS) per[l] = { total: 0, have: 0, strong: 0 };
+  for (const w of allWords()) if (per[w.level]) per[w.level].total++;
+  for (const { c, w } of cards) {
+    const p = per[w.level]; if (!p) continue;
+    p.have++;
+    if (isLearned(c) || c.stage >= 8) p.strong++;
+  }
+  const steps = LEVELS.map((l, i) => {
+    const p = per[l];
+    const share = p.total ? p.have / p.total : 0;
+    const fill = p.have ? Math.max(0.06, share) : 0;
+    const known = p.have ? (p.strong / p.have) * fill : 0;
+    return `
+      <li class="step${l === here ? ' here' : ''}" style="--h:${0.36 + i * 0.16};--fill:${fill.toFixed(3)};--known:${known.toFixed(3)};--i:${i}">
+        ${l === here ? `<span class="step-flag">${STEP_SVG}</span>` : ''}
+        <div class="step-block" role="img" aria-label="${l}: ${p.have} of ${p.total} words, ${p.strong} known well">
+          <i class="step-have"></i><i class="step-known"></i>
+        </div>
+        <b>${l}</b><small><span data-count="${p.have}">${p.have}</span> / ${p.total.toLocaleString('sv-SE')}</small>
+      </li>`;
+  }).join('');
+  const hp = per[here];
+  const left = Math.max(0, hp.total - hp.have);
+
+  // --- this week: a dot per day, Monday first
+  const now = new Date();
+  const monday = new Date(now.getFullYear(), now.getMonth(), now.getDate() - ((now.getDay() + 6) % 7));
+  const week = Array.from({ length: 7 }, (_, i) => {
+    const d = todayStr(new Date(monday.getFullYear(), monday.getMonth(), monday.getDate() + i));
+    const e = state.log[d] || {};
+    const on = (e.reviews || 0) + (e.added || 0) > 0;
+    return `<li class="${on ? 'on' : ''}${d === today ? ' today' : ''}${d > today ? ' later' : ''}" title="${d}"><span>${'MTWTFSS'[i]}</span><i></i></li>`;
+  }).join('');
+
+  // --- memory: one bar, split by how strong the words are
+  const studying = cards.filter((x) => !isLearned(x.c));
+  const groups = [
+    { k: 'new', name: 'New', hint: 'steps 1–4', n: studying.filter((x) => x.c.stage <= 3).length },
+    { k: 'grow', name: 'Growing', hint: 'steps 5–8', n: studying.filter((x) => x.c.stage >= 4 && x.c.stage <= 7).length },
+    { k: 'strong', name: 'Strong', hint: 'steps 9–12', n: studying.filter((x) => x.c.stage >= 8).length },
+    { k: 'learned', name: 'Learned', hint: 'not reviewed', n: cards.filter((x) => isLearned(x.c)).length },
+  ];
+  const all = Math.max(1, cards.length);
+
+  // --- words that keep slipping
+  const slipping = studying.filter((x) => (x.c.lapses || 0) >= 2)
+    .sort((a, b) => (b.c.lapses - a.c.lapses) || (a.c.stage - b.c.stage)).slice(0, 5);
+
+  // --- badges: earned ones, and the next ones within reach
+  const next = BADGES.filter((b) => !state.badges[b.id] && BADGE_GOALS[b.id])
+    .map((b) => { const [k, goal] = BADGE_GOALS[b.id]; const v = Math.min(goal, ctxB[k] || 0); return { b, v, goal, r: v / goal }; })
+    .sort((a, b) => b.r - a.r).slice(0, 2);
+
+  view.innerHTML = `
+    <div class="me-head">
+      <div><b>${syncStatus.signedIn ? esc(syncStatus.user?.name || 'Me') : 'Me'}</b>
+        <span class="small muted">${cards.length.toLocaleString('sv-SE')} words · ${got.length} badges</span></div>
+      <button class="btn ghost sm" id="openSettings">⚙︎ Settings</button>
     </div>
-    <button class="btn ghost sm" id="openSettings">⚙︎ Settings</button>`;
-  view.prepend(head);
-  const sec = document.createElement('section');
-  sec.className = 'panel';
-  sec.innerHTML = `
-    <h3>Badges</h3>
-    <div class="badge-grid">
-      ${BADGES.map((b) => {
-        const on = !!state.badges[b.id];
-        return `<div class="badge-item ${on ? 'on' : ''}" title="${esc(b.desc)}${on ? ' · ' + state.badges[b.id] : ''}">
-          <span class="badge-icon">${b.icon}${on ? '' : '<i class="badge-lock" aria-label="Locked"></i>'}</span><b>${esc(b.name)}</b><small>${esc(b.desc)}</small></div>`;
-      }).join('')}
-    </div>
-    <p class="small muted">${ctxB.bestStreak ? `Best streak: ${ctxB.bestStreak} days · ` : ''}${ctxB.reviews} reviews in total</p>`;
-  const act = view.querySelector('.activity-panel');
-  act.after(sec);
+
+    <section class="panel me-climb">
+      <div class="climb-text">
+        <h3>${cards.length ? `Working on ${here}` : 'Your way to C1'}</h3>
+        <p class="small muted">${cards.length
+          ? `${LEVEL_INFO[here]} · ${left.toLocaleString('sv-SE')} ${here} words still to meet`
+          : 'Add words in Learn and watch each level fill up.'}</p>
+      </div>
+      <ol class="climb">${steps}</ol>
+      <p class="climb-key small muted" aria-hidden="true"><i class="k-have"></i> in your words <i class="k-known"></i> known well</p>
+    </section>
+
+    <section class="panel me-week">
+      <div class="week-top">
+        <div class="streak-big"><b data-count="${streak}">${streak}</b><span>${streak === 1 ? 'day' : 'days'} in a row${best > streak ? `<br><small class="muted">best ${best}</small>` : ''}</span></div>
+        <ol class="week-dots" aria-label="This week">${week}</ol>
+      </div>
+      <dl class="today-row">
+        <div><dt>Reviewed today</dt><dd data-count="${todayLog.reviews || 0}">${todayLog.reviews || 0}</dd></div>
+        <div><dt>Still due</dt><dd data-count="${due}">${due}</dd></div>
+        <div><dt>New today</dt><dd data-count="${todayLog.added || 0}">${todayLog.added || 0}</dd></div>
+      </dl>
+    </section>
+
+    <section class="panel me-memory">
+      <h3>How well you know them</h3>
+      <div class="mem-bar" role="img" aria-label="${groups.map((g) => `${g.name}: ${g.n}`).join(', ')}">
+        ${groups.filter((g) => g.n).map((g) => `<i class="m-${g.k}" style="flex:${g.n}" title="${g.name}: ${g.n}"></i>`).join('') || '<i class="m-empty" style="flex:1"></i>'}
+      </div>
+      <ul class="mem-key">
+        ${groups.map((g) => `<li><i class="m-${g.k}"></i><span>${g.name} <small class="muted">${g.hint}</small></span><b>${g.n}</b><small class="muted">${Math.round((100 * g.n) / all)}%</small></li>`).join('')}
+      </ul>
+      <p class="small muted mem-foot">${acc === null ? 'Review a few words to see how much you remember.' : `You remembered <b>${acc}%</b> of your reviews in the last 14 days`} · ${totalReviews.toLocaleString('sv-SE')} reviews in all</p>
+    </section>
+
+    <section class="panel me-coming">
+      ${barChart(fc, {
+        title: 'Coming up', caption: 'reviews due',
+        value: (d) => d.count,
+        label: (d) => (d.date === today ? 'Today' : shortDay(d.date)),
+        tip: (d) => `${d.date === today ? 'Today' : d.date}: ${d.count} due`,
+      })}
+    </section>
+
+    <section class="panel activity-panel">${activityMap(state.log)}</section>
+
+    ${slipping.length ? `
+    <section class="panel me-slipping">
+      <h3>Words that keep slipping</h3>
+      <p class="small muted">Forgotten most often. Tap one to look at it again.</p>
+      <ul class="slip-list">
+        ${slipping.map(({ id, c, w }) => `
+          <li><button type="button" data-word="${esc(id)}">
+            <span class="slip-sv">${esc(w.sv)}</span><span class="slip-en muted">${esc(String(w.en).split(';')[0])}</span>
+            <span class="slip-n" title="Forgotten ${c.lapses} times">${c.lapses}×</span>
+          </button></li>`).join('')}
+      </ul>
+    </section>` : ''}
+
+    <section class="panel me-badges">
+      <h3>Badges <small class="muted">${got.length} of ${BADGES.length}</small></h3>
+      ${got.length ? `<ul class="badge-row">${got.map((b) => `<li title="${esc(b.desc)} · ${state.badges[b.id]}"><span>${b.icon}</span><b>${esc(b.name)}</b></li>`).join('')}</ul>` : ''}
+      ${next.length ? `<div class="next-badges">${next.map(({ b, v, goal }) => `
+        <div class="next-badge"><span class="nb-icon">${b.icon}</span>
+          <div><b>${esc(b.name)}</b><small class="muted">${esc(b.desc)}</small>
+            <div class="meter"><i style="width:${(100 * v) / goal}%"></i></div></div>
+          <small class="nb-count">${v} / ${goal}</small></div>`).join('')}</div>` : ''}
+      <details class="all-badges"><summary>All badges</summary>
+        <div class="badge-grid">
+          ${BADGES.map((b) => {
+            const on = !!state.badges[b.id];
+            return `<div class="badge-item ${on ? 'on' : ''}" title="${esc(b.desc)}${on ? ' · ' + state.badges[b.id] : ''}">
+              <span class="badge-icon">${b.icon}${on ? '' : '<i class="badge-lock" aria-label="Locked"></i>'}</span><b>${esc(b.name)}</b><small>${esc(b.desc)}</small></div>`;
+          }).join('')}
+        </div>
+      </details>
+    </section>`;
+
+  view.querySelector('#openSettings').onclick = () => go('settings');
+  view.querySelectorAll('[data-word]').forEach((b) => b.onclick = () => openWord(b.dataset.word));
   // as many weeks as fit with squares about 21px wide
+  const act = view.querySelector('.activity-panel');
   const weeks = Math.max(14, Math.min(26, Math.floor((act.clientWidth - 36) / 21)));
   if (weeks !== 18) act.innerHTML = activityMap(state.log, weeks);
-  view.querySelector('#openSettings').onclick = () => go('settings');
   countUp(view);
 }
 
@@ -1256,82 +1364,6 @@ function activityMap(log, weeks = 18) {
       </div>
       <div class="act-key muted small" aria-hidden="true">Less <i class="l0"></i><i class="l1"></i><i class="l2"></i><i class="l3"></i><i class="l4"></i> More</div>
     </figure>`;
-}
-
-function renderStats() {
-  const cards = Object.values(state.progress);
-  const streak = streakDays(state.log);
-  const best = Math.max(streak, bestStreak(state.log));
-  const days14 = lastDays(state.log, 14);
-  const acc = accuracy(days14);
-  const totalReviews = Object.values(state.log).reduce((s, e) => s + (e.reviews || 0), 0);
-  const mastered = cards.filter((c) => c.mastered).length;
-  const learned = cards.filter(isLearned).length;
-  const studying = cards.filter((c) => !isLearned(c));
-  const fc = forecast(cards, 7);
-
-  const counts = {}, added = {};
-  allWords().forEach((w) => {
-    counts[w.level] = (counts[w.level] || 0) + 1;
-    if (state.progress[w.id]) added[w.level] = (added[w.level] || 0) + 1;
-  });
-
-  // stage groups: learning (steps 1–4), getting there (5–8), strong (9–12)
-  const groups = [
-    { name: 'New (steps 1–4)', n: studying.filter((c) => c.stage <= 3).length },
-    { name: 'Growing (steps 5–8)', n: studying.filter((c) => c.stage >= 4 && c.stage <= 7).length },
-    { name: 'Strong (steps 9–12)', n: studying.filter((c) => c.stage >= 8).length },
-    { name: 'Learned, not reviewed', n: learned },
-  ];
-
-  view.innerHTML = `
-    <div class="tiles">
-      <div class="tile"><span class="tile-label">Streak</span><b data-count="${streak}">${streak ? '🔥 ' : ''}${streak}</b><span class="tile-sub">day${streak === 1 ? '' : 's'} · best ${best}</span></div>
-      <div class="tile"><span class="tile-label">My words</span><b data-count="${cards.length}">${cards.length}</b><span class="tile-sub">${learned} learned, ${mastered} mastered</span></div>
-      <div class="tile"><span class="tile-label">Due today</span><b data-count="${fc[0].count}">${fc[0].count}</b><span class="tile-sub">${totalReviews} reviews total</span></div>
-      <div class="tile"><span class="tile-label">Remembered</span><b data-count="${acc ?? ''}">${acc === null ? '–' : acc + '%'}</b><span class="tile-sub">last 14 days</span></div>
-    </div>
-
-    <section class="panel activity-panel">${activityMap(state.log)}</section>
-
-    <section class="panel">
-      ${barChart(days14, {
-        title: 'Reviews per day', caption: 'last 14 days',
-        value: (d) => d.reviews,
-        label: (d) => shortDay(d.date).slice(0, 2),
-        tip: (d) => `${d.date}: ${d.reviews} reviews, ${d.correct} remembered, ${d.added} new words`,
-      })}
-    </section>
-
-    <section class="panel">
-      ${barChart(fc, {
-        title: 'Coming up', caption: 'reviews due in the next 7 days',
-        value: (d) => d.count,
-        label: (d, i) => (d.date === todayStr() ? 'Today' : shortDay(d.date)),
-        tip: (d) => `${d.date === todayStr() ? 'Today' : d.date}: ${d.count} due`,
-      })}
-    </section>
-
-    <section class="panel">
-      <h3>Where your words are</h3>
-      ${groups.map((g) => `
-        <div class="meter-row">
-          <span>${g.name}</span><b>${g.n}</b>
-          <div class="meter" role="img" aria-label="${g.n} of ${cards.length}"><i style="width:${cards.length ? (100 * g.n) / cards.length : 0}%"></i></div>
-        </div>`).join('')}
-    </section>
-
-    <section class="panel">
-      <h3>Progress by level</h3>
-      ${LEVELS.map((l) => {
-        const a = added[l] || 0, t = counts[l] || 0;
-        return `
-        <div class="meter-row">
-          <span>${l} <small class="muted">${LEVEL_INFO[l]}</small></span><b>${a} / ${t}</b>
-          <div class="meter" role="img" aria-label="${a} of ${t} ${l} words added"><i style="width:${t ? (100 * a) / t : 0}%"></i></div>
-        </div>`;
-      }).join('')}
-    </section>`;
 }
 
 // ---------- Account (sign in & sync) ----------
@@ -1537,9 +1569,9 @@ function toast(msg) {
   setTimeout(() => fadeAway(t), 1900);
 }
 
-const TAB_ORDER = ['learn', 'review', 'pages', 'moments', 'words', 'me', 'settings'];
+const TAB_ORDER = ['learn', 'review', 'pages', 'words', 'me', 'settings'];
 function go(t) {
-  if (t === 'stats') t = 'me';
+  if (t === 'stats' || t === 'moments') t = 'me';
   const from = TAB_ORDER.indexOf(tab), to = TAB_ORDER.indexOf(t);
   const switching = from !== to && view.childElementCount > 0;
   const render = () => {
@@ -1548,7 +1580,7 @@ function go(t) {
     document.body.dataset.tab = t === 'settings' ? 'me' : t;
     updateChrome();
     view.scrollTop = 0;
-    ({ learn: renderLearn, review: renderReview, pages: () => renderPages(view), moments: () => renderMoments(view), words: renderWords, me: renderMe, settings: renderSettings })[t]();
+    ({ learn: renderLearn, review: renderReview, pages: () => renderPages(view), words: renderWords, me: renderMe, settings: renderSettings })[t]();
     // the page itself slides in, so the card shouldn't also rise from the deck
     if (switching) view.querySelectorAll('.stack').forEach((s) => s.classList.add('settled'));
   };
@@ -1561,7 +1593,7 @@ document.querySelectorAll('.tabbar button').forEach((b) => b.addEventListener('c
 // Keyboard shortcuts (web on a computer): ← again/skip, → knew it/add, space reveal, K I know it, U undo
 document.addEventListener('keydown', (e) => {
   if (e.target.closest('input, select, textarea') || e.metaKey && e.key !== 'z' || e.altKey) return;
-  if (document.querySelector('.sheet-backdrop:not(.closing), .composer:not(.closing), .viewer:not(.closing)')) return;
+  if (document.querySelector('.sheet-backdrop:not(.closing)')) return;
   const click = (sel) => { const b = view.querySelector(sel); if (b) { e.preventDefault(); b.click(); } };
   if (e.key === 'ArrowRight') click('[data-act="right"]');
   else if (e.key === 'ArrowLeft') click('[data-act="left"]');
@@ -1577,14 +1609,16 @@ document.addEventListener('keydown', (e) => {
 
 async function init() {
   try {
-    const files = ['data/words.json', 'data/kelly.json', 'data/phrasal.json', 'data/slang.json'];
+    const files = ['data/words.json', 'data/kelly.json', 'data/everyday.json', 'data/phrasal.json', 'data/slang.json'];
     const lists = await Promise.all(files.map((f) => fetch(f).then((r) => r.json()).catch(() => [])));
     const seen = new Set();
     bank = lists.flat().filter((w) => (seen.has(w.id) ? false : seen.add(w.id)));
+    ALIASES = await fetch('data/aliases.json').then((r) => r.json()).catch(() => ({}));
   } catch {
     bank = [];
   }
   reindex();
+  if (moveAliased(state, ALIASES)) store.save(state);
   loadContext();
   // Count reviews already done today (so the daily limit survives reloads)
   const today = todayStr();
@@ -1619,30 +1653,8 @@ async function init() {
     },
     onRead: () => {},
   });
-  initMoments({
-    esc, toast, googleIcon, confetti, burst,
-    signIn: (p) => sync.signIn(p),
-    signInButtons, wireSignIn,
-    status: () => syncStatus,
-    uid: () => sync.currentUser()?.uid,
-    currentTab: () => tab,
-    rerender: () => go(tab),
-    wordById, searchWords: searchBank, todaysWords,
-    isAdded: (id) => !!state.progress[id],
-    wordOfDay: todaysWordOfDay,
-    addWordOfDay: (w) => { addWord(w); bump('wotdAdded'); persist(); toast(`“${w.sv}” added — first review tomorrow`); },
-    addWordById: (id) => { const w = wordById(id); if (w && !state.progress[id]) { addWord(w); persist(); } },
-    onPosted: () => { bump('momentsPosted'); persist(); confetti(); },
-    onUsername: () => { bump('hasUsername', 1, true); persist(); },
-    onSocial: ({ friends, incoming, unseen }) => {
-      if (friends !== undefined) { bump('friends', friends, true); persist(); }
-      setMomentsBadge((incoming ?? (lastSocial.incoming || 0)) + (unseen ?? 0));
-      if (incoming !== undefined) lastSocial.incoming = incoming;
-    },
-    publicStats,
-    pushStats: () => social.updateStats(publicStats()),
-  });
-  sync.onDeleteAccount(() => social.deleteSocialData());
+  // old Moments data (usernames, friends, stories) goes with the account
+  sync.onDeleteAccount(() => import('./social.js').then((m) => m.deleteSocialData()));
   go(Object.keys(state.progress).length ? 'review' : 'learn');
   setTimeout(checkBadges, 1500);
   sync.initSync({ getState: syncedState, applyState: applySynced, onStatus: onSyncStatus });

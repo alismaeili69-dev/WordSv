@@ -5,7 +5,7 @@ context: Fourteen-year-old Liam plays video games all day. His grandfather think
 ---
 Liam spelade **tv-spel** varje dag efter skolan. Tre timmar, ibland fyra. Han spelade ett spel där man byggde världar och utforskade dem tillsammans med andra spelare över hela världen.
 
-Hans farfar Gösta bodde hos familjen sedan **farmor** dog. Han var åttio och tyckte att tv-spel var slöseri med tid.
+Hans farfar Gösta bodde hos familjen sedan farmor dog. Han var åttio och tyckte att tv-spel var slöseri med tid.
 
 – När jag var fjorton, sa han, var jag ute och byggde riktiga saker. Inte på en **skärm**.
 
@@ -35,7 +35,7 @@ Farfar tvekade. Sedan tog han tangentbordet.
 
 Han var hemsk i början. Han visste inte hur man rörde sig i spelet. Han föll ner i floden fyra gånger. Liam skrattade. Farfar skrattade också.
 
-Men han lärde sig. Efter en vecka kunde han röra sig i spelet. Efter två veckor byggde han egna saker. En **stuga**. En väderkvarn. En exakt kopia av huset där han hade vuxit upp i Värmland.
+Men han lärde sig. Efter en vecka kunde han röra sig i spelet. Efter två veckor byggde han egna saker. En **stuga**. En **väderkvarn**. En exakt kopia av huset där han hade vuxit upp i Värmland.
 
 Liams kompisar i spelet började märka honom. Han hade ett **användarnamn** som Liam hade hittat på: *IngenjörGösta80*. Folk från Tyskland, Brasilien och Japan frågade honom om råd. Hur bygger man en hållbar bro? Hur gör man ett tak som inte rasar?
 
@@ -56,10 +56,10 @@ Nu spelar de tillsammans två kvällar i veckan. Farfar säger fortfarande att t
 Men han säger det inte lika **övertygande** längre.
 ---
 tv-spel = video game
-farmor = grandmother
 skärm = screen
 bågar > båge = bow (for arrows); arch
 stuga = cottage, cabin
+väderkvarn = windmill
 användarnamn = username
 övertygande = convincingly
 
@@ -112,7 +112,7 @@ Alla smakade. Sill-tapasen tog slut först av allt. Till och med tonåringarna �
 
 – Det här är genialt, sa Per. Varför har vi inte gjort så förut?
 
-Efter maten dansade de runt midsommarstången som vanligt. De sjöng om små grodor som vanligt. Och Anna och Lisa satt på verandan på kvällen med ett glas vin och skrattade åt hela **bråket**.
+Efter maten dansade de **runt** midsommarstången som vanligt. De sjöng om små grodor som vanligt. Och Anna och Lisa satt på verandan på kvällen med ett glas vin och skrattade åt hela **bråket**.
 
 Nu är sill-tapas den nya traditionen. Elsa och Noah gör den varje år.
 
@@ -125,6 +125,7 @@ chockad = shocked
 Tonåringarna > tonåring = teenager
 sill-tapas = herring tapas
 kompromiss = compromise
+runt > rund = round, plump
 bråket > bråk = row, trouble
 
 # 43
@@ -156,9 +157,9 @@ Det blev ett mysterium. Folk började prata om det. Vem vattnade växten? När? 
 
 Jonas bestämde sig för att lösa mysteriet. Han satte en liten kamera på sin **skärm**, riktad mot hörnet. Den skulle filma hela natten.
 
-Nästa morgon tittade han på filmen tillsammans med halva kontoret. De satt runt hans dator med kaffe i händerna.
+Nästa morgon tittade han på filmen tillsammans med halva kontoret. De satt **runt** hans dator med kaffe i händerna.
 
-Klockan sju på kvällen släcktes **lamporna**. Klockan nio kom städaren in. Det var en äldre kvinna som hette Gunvor. Hon dammsög. Hon tömde **papperskorgar**.
+Klockan sju på kvällen släcktes lamporna. Klockan nio kom städaren in. Det var en äldre kvinna som hette Gunvor. Hon dammsög. Hon tömde **papperskorgar**.
 
 Sedan gick hon fram till fikusen. Hon tog fram en liten kanna från sin vagn. Hon vattnade växten. Hon torkade av bladen med en trasa, ett efter ett. Hon pratade med den. Man kunde inte höra vad hon sa, men man såg att hennes mun rörde sig.
 
@@ -193,7 +194,7 @@ Och fikusen har fått ett namn. Den heter **Gunvors**. Den har en egen skylt.
 vattnade > vattna = water
 frodig = lush, thriving
 skärm = screen
-lamporna > lampa = lamp
+runt > rund = round, plump
 papperskorgar > papperskorg = wastepaper basket
 hedersgäst = guest of honour
 Gunvors = Gunvor's (here the plant's name)

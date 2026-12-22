@@ -17,9 +17,9 @@ De hade romantiska drömmar. De skulle **odla** grönsaker. De skulle skaffa hö
 
 Verkligheten var annorlunda.
 
-Det första problemet var vattnet. Huset hade en egen brunn, och den första veckan blev vattnet **brunt**. Det **luktade** som ruttna ägg. En man från kommunen kom och testade det. Det var för mycket järn i det. De fick köpa ett filter för trettiotusen kronor.
+Det första problemet var vattnet. Huset hade en egen brunn, och den första veckan blev vattnet brunt. Det luktade som ruttna ägg. En man från kommunen kom och testade det. Det var för mycket järn i det. De fick köpa ett filter för trettiotusen kronor.
 
-Det andra problemet var internet. Det fanns nästan inget. Marcus satt i ladan med sin dator på en hink, för det var det enda stället där han fick täckning. Han hade möten med kollegorna i Stockholm medan en katt satt i hans knä och höns sprang runt hans fötter.
+Det andra problemet var internet. Det fanns nästan inget. Marcus satt i ladan med sin dator på en hink, för det var det enda stället där han fick täckning. Han hade möten med kollegorna i Stockholm medan en katt satt i hans knä och höns sprang **runt** hans fötter.
 
 Det tredje problemet var vintern. Den kom i oktober och stannade till april. Det var mörkt klockan tre. De fick skotta snö varje morgon. En gång **frös** **vattenledningen** och de hade inget vatten i tre dagar.
 
@@ -49,15 +49,15 @@ Men de skulle aldrig flytta tillbaka. Och när deras vänner från stan kommer o
 
 – Hur står ni ut med vintern?
 
-– Man vänjer sig, säger Ida. Och sedan kommer juni.
+– Man **vänjer** sig, säger Ida. Och sedan kommer juni.
 ---
 odla = grow (plants), cultivate
-brunt > brun = brown
-luktade > lukta = smell
+runt > rund = round, plump
 frös > frysa = freeze
 vattenledningen > vattenledning = water pipe
 smälte > smälta = melt, smelt
 fiber = fibre broadband
+vänjer > vänja = accustom
 
 # 17
 title: Löparklubben
@@ -127,23 +127,23 @@ context: Retired widow Barbro rents out a room in her large Stockholm flat to a 
 ---
 Barbro var sjuttiofyra och bodde ensam i en stor femma på Östermalm. Hennes man hade dött för tre år sedan. Barnen bodde i London och Göteborg. Lägenheten kändes för stor och för tyst.
 
-Hennes dotter föreslog att hon skulle ta en **inneboende**, någon som hyrde ett av rummen.
+Hennes dotter **föreslog** att hon skulle ta en **inneboende**, någon som hyrde ett av rummen.
 
 – Det finns så många studenter som inte hittar boende, sa dottern. Och du skulle få lite sällskap.
 
-Barbro var tveksam. Hon ville inte ha en främling i sitt hem. Men hon var också ensam. Mer ensam än hon ville erkänna.
+Barbro var tveksam. Hon ville inte ha en **främling** i sitt hem. Men hon var också ensam. Mer ensam än hon ville erkänna.
 
-Hon satte in en annons. Det kom fyrtio svar på en dag. Hon valde en ung man som hette Chidi. Han var tjugofyra och kom från Lagos i Nigeria. Han studerade medicin på Karolinska institutet. I hans mejl stod det att han var lugn, **städade** efter sig och inte festade. Han spelade schack.
+Hon satte in en annons. Det kom fyrtio svar på en dag. Hon valde en ung man som hette Chidi. Han var tjugofyra och kom från Lagos i Nigeria. Han studerade medicin på Karolinska institutet. I hans mejl stod det att han var lugn, städade efter sig och inte festade. Han spelade schack.
 
 Barbro tyckte om schack.
 
 Chidi flyttade in i september. De första veckorna var lite stela. De sa hej i köket. Han lagade mat på kvällarna och åt i sitt rum. Hon läste i vardagsrummet. Han var artig och tyst. Hon var artig och reserverad.
 
-En kväll i oktober **luktade** det något fantastiskt från köket. Barbro gick dit. Chidi stod vid spisen och rörde i en stor gryta.
+En kväll i oktober luktade det något fantastiskt från köket. Barbro gick dit. Chidi stod vid spisen och rörde i en stor gryta.
 
 – Vad lagar du? frågade hon.
 
-– Jollofris, sa Chidi. Det är min mammas **recept**. Vill du smaka?
+– Jollofris, sa Chidi. Det är min mammas recept. Vill du smaka?
 
 Hon smakade. Det var starkt och kryddigt och fullt av smak. Hon hade aldrig ätit något liknande.
 
@@ -165,7 +165,7 @@ Hon vann. Tre gånger i rad.
 
 Efter det åt de middag tillsammans två gånger i veckan. Chidi lagade **nigeriansk** mat. Barbro lagade svensk **husmanskost**. Han lärde sig äta sill och dricka glögg. Hon lärde sig dansa till nigeriansk musik i köket, mycket **långsamt**.
 
-De spelade schack varje söndag. Chidi vann sitt första parti efter fyra månader. Han var så glad att han dansade runt bordet.
+De spelade schack varje söndag. Chidi vann sitt första parti efter fyra månader. Han var så glad att han dansade **runt** bordet.
 
 När Chidi tog examen tre år senare satt Barbro på första raden. Hans föräldrar hade flugit från Lagos. De kramade henne som om hon var en del av familjen.
 
@@ -177,13 +177,13 @@ Chidi jobbar nu som läkare på ett sjukhus i Stockholm. Han har en egen lägenh
 
 För schackets skull, säger han.
 ---
+föreslog > föreslå = suggest, propose
 inneboende = lodger
-städade > städa = clean, tidy up
-luktade > lukta = smell
-recept = recipe
+främling = stranger
 nigeriansk = Nigerian
 husmanskost = traditional Swedish home cooking
 långsamt = slowly
+runt > rund = round, plump
 
 # 19
 title: Tävlingsmamman
@@ -192,9 +192,9 @@ context: Single mother Jenny is very competitive about her eight-year-old daught
 ---
 Jenny hade alltid varit **tävlingsinriktad**. I skolan ville hon vara bäst i allt. På jobbet ville hon vara den som sålde mest. Och nu, när hennes dotter Lova var åtta år och hade börjat med gymnastik, ville hon att Lova skulle vara bäst.
 
-Hon körde Lova till träningen fyra gånger i veckan. Hon satt på läktaren och tittade på varje övning. Hon filmade allt och gick igenom filmerna hemma. Hon gav Lova råd. Massor av råd.
+Hon körde Lova till träningen fyra gånger i veckan. Hon satt på läktaren och tittade på varje övning. Hon **filmade** allt och gick igenom filmerna hemma. Hon gav Lova råd. Massor av råd.
 
-– Du måste sträcka på tårna mer. Du måste hålla armarna rakt. Du var för **långsam** på **bommen**.
+– Du måste sträcka på **tårna** mer. Du måste hålla armarna rakt. Du var för **långsam** på **bommen**.
 
 Vid tävlingar var Jenny ännu värre. Hon satt längst fram och skrek. Hon diskuterade med domarna. En gång blev hon så arg på en poäng att **tränaren** fick be henne gå ut.
 
@@ -226,7 +226,7 @@ Jenny förstod något som hon inte ville förstå. Hon hade gjort gymnastiken ti
 
 Nästa dag satte hon sig ner med Lova.
 
-– **Förlåt**, sa hon. Jag har varit dum. Vad vill du göra?
+– Förlåt, sa hon. Jag har varit dum. Vad vill du göra?
 
 Lova tänkte länge.
 
@@ -253,11 +253,12 @@ Lova tittade på henne som om det var en dum fråga.
 Jenny har skrivit ner det och satt upp det på kylskåpet. Hon behöver påminnas ibland.
 ---
 tävlingsinriktad = competitive
+filmade > filma = film, dive
+tårna > tå = toe
 långsam = slow
 bommen > bom = (balance) beam
 tränaren > tränare = coach, trainer
 elitlag = elite team
-Förlåt > förlåta = forgive
 
 # 20
 title: Biljetten
@@ -266,7 +267,7 @@ context: On the night train to Luleå, student Noah realises he has bought a tic
 ---
 Noah satt på nattåget från Stockholm till Luleå. Han skulle hem till sina föräldrar över jul. Han hade en plats i en **sovvagn** med fem andra personer. Han hade precis lagt sig i sin **brits** när **konduktören** knackade på dörren.
 
-– **Biljetterna**, tack.
+– Biljetterna, tack.
 
 Noah visade sin telefon. Konduktören tittade på **skärmen**. Hon tittade länge.
 
@@ -286,7 +287,7 @@ Han satt på britsen med telefonen i handen och visste inte vad han skulle göra
 
 – Hur mycket fattas? sa en röst ovanför honom.
 
-Det var en äldre kvinna i den övre britsen. Hon hade grått hår i en fläta och läsglasögon på näsan. Hon hade lyssnat på allt.
+Det var en äldre kvinna i den övre britsen. Hon hade grått hår i en **fläta** och läsglasögon på näsan. Hon hade lyssnat på allt.
 
 – Nästan tusen kronor, sa Noah. Det är okej. Jag går av.
 
@@ -323,7 +324,7 @@ Noah tog fram sin plånbok.
 sovvagn = sleeping car
 brits = bunk
 konduktören > konduktör = (train) conductor
-Biljetterna > biljett = ticket
 skärmen > skärm = screen
+fläta = plait, braid
 plånbok = wallet
 restaurangvagnen > restaurangvagn = dining car

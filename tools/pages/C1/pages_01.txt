@@ -3,7 +3,7 @@ title: Remissvaret
 topic: Byråkrati
 context: Civil servant Gunilla has spent thirty-one years writing formal consultation responses for a Swedish government agency. On her last day, she writes one more, slightly different from the rest.
 ---
-Gunilla Lindqvist hade arbetat på myndigheten i trettioett år. Under den tiden hade hon **författat** uppskattningsvis fyrahundra **remissvar**. Hon kunde skriva dem i sömnen, och ibland misstänkte hon att hon faktiskt hade gjort det.
+Gunilla Lindqvist hade arbetat på myndigheten i trettioett år. Under den tiden hade hon **författat** **uppskattningsvis** fyrahundra **remissvar**. Hon kunde skriva dem i sömnen, och ibland misstänkte hon att hon faktiskt hade gjort det.
 
 Ett remissvar är svenska statens sätt att låtsas lyssna. När regeringen vill ändra en lag skickar den ett förslag till myndigheter, kommuner och organisationer, som får tycka till. Svaren ska vara sakliga, **välavvägda** och skrivna på ett språk som ingen människa någonsin har talat högt.
 
@@ -11,7 +11,7 @@ Ett remissvar är svenska statens sätt att låtsas lyssna. När regeringen vill
 
 Den meningen hade Gunilla skrivit, med små variationer, ungefär trehundra gånger. Den betydde ingenting. Det var just därför den var så användbar.
 
-Nu var det hennes sista dag. Kollegorna hade köpt en **tårta** med marsipan och en blombukett som var lite för stor för hennes skrivbord. Avdelningschefen, en ambitiös man i fyrtioårsåldern som hette Fredrik, hade hållit ett tal där han beskrev henne som ”en klippa” och ”myndighetens institutionella minne”. Gunilla hade lett artigt och tänkt att hon hellre hade blivit beskriven som en människa.
+Nu var det hennes sista dag. Kollegorna hade köpt en tårta med marsipan och en blombukett som var lite för stor för hennes skrivbord. Avdelningschefen, en ambitiös man i fyrtioårsåldern som hette Fredrik, hade hållit ett tal där han beskrev henne som ”en klippa” och ”myndighetens institutionella minne”. Gunilla hade lett artigt och tänkt att hon hellre hade blivit beskriven som en människa.
 
 På eftermiddagen, när tårtan var uppäten, kom Fredrik fram till hennes skrivbord med en tunn pärm.
 
@@ -50,9 +50,9 @@ Gunilla läste meningen flera gånger. Sedan gick hon ut på balkongen och titta
 Det var, tänkte hon, det första remissvaret hon någonsin hade skrivit som faktiskt hade **gjort skillnad**.
 ---
 författat > författa = write, compose (formal)
+uppskattningsvis = approximately
 remissvar = consultation response (to a government proposal)
 välavvägda > välavvägd = well-balanced, carefully weighed
-tårta = cake, gateau
 digitalisering = digitalisation
 blåklint = cornflower
 avstyrker > avstyrka = advise against, reject (formal)

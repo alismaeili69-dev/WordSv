@@ -64,11 +64,11 @@ Hennes senaste uppdrag var hennes mest **prestigefyllda** hittills. En roman av 
 
 Boken var lysande. Den var också **djävulskt** svår att översätta.
 
-Problemet låg i det sista kapitlet. Huvudpersonen, en gammal kvinna i Buenos Aires, säger **farväl** till sin döende syster. Hela scenen vilar på ett enda ord, ett lokalt slanguttryck som betyder ungefär ”vi ses” men som också, i en viss dialekt, används när man pratar om döden. Det är på en gång vardagligt och djupt sorgligt. Hela romanens känslomässiga **klimax** hänger på den **dubbelheten**.
+Problemet låg i det sista kapitlet. Huvudpersonen, en gammal kvinna i Buenos Aires, säger farväl till sin döende syster. Hela scenen vilar på ett enda ord, ett lokalt slanguttryck som betyder ungefär ”vi ses” men som också, i en viss dialekt, används när man pratar om döden. Det är på en gång vardagligt och djupt sorgligt. Hela romanens känslomässiga **klimax** hänger på den **dubbelheten**.
 
 Det fanns inget svenskt ord som gjorde samma sak.
 
-Elin provade allt. ”Vi ses.” För platt. ”Hej då.” För lätt. ”Farväl.” För **högtidligt**, och dessutom tappade det **vardagligheten**. Hon provade omskrivningar, fotnoter, att lämna ordet på spanska. Inget fungerade. Varje lösning förlorade antingen sorgen eller enkelheten.
+Elin provade allt. ”Vi ses.” För platt. ”Hej då.” För lätt. ”Farväl.” För **högtidligt**, och dessutom tappade det **vardagligheten**. Hon provade **omskrivningar**, fotnoter, att lämna ordet på spanska. Inget fungerade. Varje lösning förlorade antingen sorgen eller enkelheten.
 
 Hon låg sömnlös i flera nätter. Hon pratade med kollegor. En av dem, en äldre översättare som hette Lars, sa något som stannade hos henne.
 
@@ -102,11 +102,11 @@ Hon sparade ett kort mejl från författaren, som hade fått ett exemplar av den
 ---
 prestigefyllda > prestigefylld = prestigious
 djävulskt > djävulsk = devilishly, fiendishly
-farväl = farewell, goodbye
 klimax = climax
 dubbelheten > dubbelhet = ambiguity, double meaning
 högtidligt > högtidlig = solemn, ceremonial
 vardagligheten > vardaglighet = ordinariness, everydayness
+omskrivningar > omskrivning = paraphrase
 förräderi = betrayal
 utförligt > utförlig = detailed, thorough
 

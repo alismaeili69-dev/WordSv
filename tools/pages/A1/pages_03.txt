@@ -239,7 +239,7 @@ title: En vanlig dag
 topic: Jobb
 context: Kristina drives a bus in Jönköping. This is a normal day in her life.
 ---
-Kristina är **busschaufför**. Hon **kör** buss nummer ett i Jönköping. Hon har gjort det i tolv år.
+Kristina är busschaufför. Hon **kör** **buss** nummer ett i Jönköping. Hon har gjort det i tolv år.
 
 Hennes dag börjar tidigt. **Klockan** fyra ringer **väckarklockan**. Hon äter frukost: gröt, ett ägg och en stor kopp kaffe. Klockan fem är hon på **jobbet**.
 
@@ -261,8 +261,8 @@ Ibland frågar folk om hon tycker att jobbet är tråkigt. Samma **väg**, varje
 
 – Nej, säger Kristina. Vägen är samma. Men människorna är aldrig samma.
 ---
-busschaufför = bus driver
 kör > köra = drive
+buss = bus
 Klockan > klocka = clock, watch (klockan sju = at seven o'clock)
 väckarklockan > väckarklocka = alarm clock
 jobbet > jobb = job

@@ -43,7 +43,7 @@ def senses(sv, pos):
     return same or cands
 
 rows, stats = [], {'match': 0, 'differs': 0, 'missing': 0}
-for f in ['words', 'kelly', 'phrasal', 'slang']:
+for f in ['words', 'kelly', 'everyday', 'phrasal', 'slang']:
     for w in json.load(open(f'data/{f}.json')):
         ss = senses(w['sv'], w.get('pos'))
         theirs = [g for s in ss for t in s['t'] for g in glosses(t)]

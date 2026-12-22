@@ -7,13 +7,13 @@ Mira hade bott i sin nya lägenhet i Majorna i exakt nio dagar när hon gick ner
 
 Det gjorde de inte.
 
-Tvättstugan låg i **källaren**, bakom en tung **ståldörr** som gnisslade. Det luktade fukt och sköljmedel. På väggen hängde en bokningstavla med små **plastcylindrar**, och bredvid den satt en lapp skriven för hand med stora, arga bokstäver: ”DU SOM GLÖMMER ATT RENSA **LUDDFILTRET** – SKÄMS!”
+Tvättstugan låg i källaren, bakom en tung **ståldörr** som gnisslade. Det luktade fukt och sköljmedel. På väggen hängde en bokningstavla med små **plastcylindrar**, och bredvid den satt en lapp skriven för hand med stora, arga bokstäver: ”DU SOM GLÖMMER ATT RENSA **LUDDFILTRET** – SKÄMS!”
 
 Mira läste lappen två gånger. Sen kollade hon luddfiltret i torktumlaren. Det var fullt av grått **ludd**. Inte hennes ludd, tänkte hon, men hon rensade det ändå. Bäst att inte ta några risker.
 
 Hon hade bokat tiden mellan sju och elva på kvällen. Det var den enda lediga tiden hela veckan. Hon stoppade in två maskiner, tryckte på knappen och satte sig på en pall med mobilen. Allt kändes ganska lugnt. Nästan mysigt, faktiskt.
 
-Klockan halv nio öppnades dörren. En äldre man i morgonrock och tofflor stod i dörröppningen och tittade på henne som om hon hade **inkräktat** i hans **vardagsrum**.
+Klockan halv nio öppnades dörren. En äldre man i morgonrock och tofflor stod i dörröppningen och tittade på henne som om hon hade **inkräktat** i hans vardagsrum.
 
 – Är det du som har tiden? frågade han.
 
@@ -21,11 +21,11 @@ Klockan halv nio öppnades dörren. En äldre man i morgonrock och tofflor stod 
 
 – Hm. Han gick fram till tavlan och granskade den länge. Sen vände han sig om. – Det är bara det att jag alltid tvättar på tisdagar. Har gjort det i tjugotvå år.
 
-Mira visste inte riktigt vad hon skulle säga. Hon hade ju bokat. Det stod hennes lägenhetsnummer på cylindern, svart på vitt.
+Mira visste inte riktigt vad hon skulle säga. Hon hade ju bokat. Det stod hennes lägenhetsnummer på **cylindern**, svart på vitt.
 
 – Okej, sa hon försiktigt. Men jag bokade den här tiden i söndags.
 
-– Jo, jo. Mannen nickade långsamt. – Det är helt korrekt. Jag säger inget om det.
+– Jo, jo. Mannen **nickade** långsamt. – Det är helt korrekt. Jag säger inget om det.
 
 Men han gick inte. Han blev stående och tittade på tvättmaskinerna, som om de skulle gå fortare om han höll koll på dem.
 
@@ -50,20 +50,20 @@ När Mira gick upp till lägenheten vid elva hade hon ren tvätt, en lista på g
 Nästa tisdag bokade hon samma tid. Gunnar var redan där, med två koppar kaffe.
 ---
 överdrev > överdriva = exaggerate
-källaren > källare = basement, cellar
 ståldörr = steel door
 plastcylindrar > plastcylinder = plastic cylinder
 luddfiltret > luddfilter = lint filter
 ludd = fluff, lint
 inkräktat > inkräkta = intrude, trespass
-vardagsrum = living room
+cylindern > cylinder = cylinder
+nickade > nicka = nod
 
 # 2
 title: Konsensus
 topic: Jobb
 context: Amir has a second interview at a tech company in Stockholm. He has prepared for every question, but not for how Swedish workplaces make decisions.
 ---
-Amir hade förberett sig i tre veckor. Han hade läst allt om företaget, övat på svåra frågor framför **spegeln** och till och med strukit sin **skjorta** två gånger. Den första intervjun hade gått bra. Nu var det dags för den andra, och han var övertygad om att det var nu det skulle avgöras.
+Amir hade förberett sig i tre veckor. Han hade läst allt om företaget, övat på svåra frågor framför spegeln och till och med strukit sin skjorta två gånger. Den första intervjun hade gått bra. Nu var det dags för den andra, och han var övertygad om att det var nu det skulle avgöras.
 
 Receptionisten visade in honom i ett rum med stora fönster och utsikt över Södermalm. Där satt inte en, inte två, utan sex personer runt ett långt bord. Alla log vänligt. En av dem **hällde** upp kaffe åt honom utan att fråga.
 
@@ -79,7 +79,7 @@ Amir tänkte efter. I hans förra jobb hade svaret varit enkelt: man frågade ch
 
 – Jag skulle nog försöka förstå hans perspektiv först, sa han långsamt. Och sen kanske vi kunde hitta en lösning som tar det bästa från båda idéerna.
 
-Han såg hur flera av dem nickade och utbytte blickar. Pia skrev något i sitt block.
+Han såg hur flera av dem nickade och **utbytte** blickar. Pia skrev något i sitt block.
 
 Efter en timme tackade de honom och sa att de skulle återkomma. Amir gick ut i **novembermörkret** och kände sig förvirrad. Hade det gått bra? Han hade ingen aning.
 
@@ -97,20 +97,20 @@ På sjätte dagen ringde Pia. Amir höll andan.
 
 – Vi har haft en lång diskussion, sa hon, och alla i teamet är eniga. Vi skulle gärna vilja att du börjar hos oss.
 
-Amir tackade så många gånger att det nästan blev pinsamt. När han lade på stod han kvar mitt på trottoaren och log som en idiot.
+Amir tackade så många gånger att det nästan blev pinsamt. När han lade på stod han kvar mitt på **trottoaren** och log som en idiot.
 
 Senare samma kväll skickade han ett sms till Darya: ”Fick jobbet! Alla var eniga.” Hon svarade direkt: ”Grattis! Nu får du vara med på mötena själv. Lycka till.”
 
 Han förstod inte riktigt vad hon menade. Inte än. Men efter tre månader på jobbet, när han satt i sitt fjärde möte om vilken färg en knapp skulle ha, började han ana det.
 ---
-spegeln > spegel = mirror
-skjorta = shirt
 hällde > hälla = pour
 teamledare = team leader
 nickade > nicka = nod
 avslappnad = relaxed
 skägg = beard
+utbytte > utbyta = exchange
 novembermörkret > novembermörker = November darkness
+trottoaren > trottoar = pavement, sidewalk
 
 # 3
 title: Sill och svärföräldrar
@@ -123,7 +123,7 @@ context: Lena is spending Midsummer Eve with her boyfriend Erik's family in Dala
 
 – Jag vet. Ta ändå.
 
-Huset var rött med vita **knutar**, precis som på ett vykort. På gräsmattan stod redan en midsommarstång som låg ner på marken, omringad av barn som klädde den med björklöv och blommor. Lena hade köpt en bukett och en flaska vin och bytt kläder tre gånger innan de åkte. Hon var **nervös** på ett sätt som hon inte hade varit sedan studenten.
+Huset var rött med vita **knutar**, precis som på ett vykort. På gräsmattan stod redan en midsommarstång som låg ner på marken, omringad av barn som klädde den med björklöv och blommor. Lena hade köpt en bukett och en flaska vin och bytt kläder tre gånger innan de åkte. Hon var nervös på ett sätt som hon inte hade varit sedan studenten.
 
 Eriks mamma Birgitta kom ut på trappan med förkläde och ett stort leende.
 
@@ -135,17 +135,17 @@ Sen kom pappan, Lasse. Han tog i hand, **nickade** kort och sa: – Jaha. Det va
 
 Vid tvåtiden reste de stången. Alla hjälptes åt att lyfta den, och när den äntligen stod rakt applåderade någon. Sedan började dansen. Lena hade sett videor på nätet, men inget hade förberett henne på att se vuxna människor hoppa runt i en ring och låtsas vara små grodor. Birgitta tog hennes hand och drog in henne i ringen, och efter en stund hoppade Lena också. Hon skrattade så mycket att hon nästan föll.
 
-Sen var det dags för maten. Bordet stod ute i trädgården, dukat med vit duk och fullt av fat: nypotatis, gräddfil, gräslök, ägg, **lax** och – så klart – fem sorters sill.
+Sen var det dags för maten. Bordet stod ute i trädgården, dukat med vit duk och fullt av fat: nypotatis, gräddfil, gräslök, ägg, lax och – så klart – fem sorters sill.
 
 – Du måste smaka min **senapssill**, sa Birgitta och höll fram fatet. Det är farmors recept.
 
 Lena kastade en snabb blick på Erik. Han nickade nästan omärkligt.
 
-Hon tog en bit. Hon tuggade. Och till sin stora **förvåning** var det… gott. Sött, kryddigt och inte alls så fiskigt som hon hade **befarat**.
+Hon tog en bit. Hon tuggade. Och till sin stora **förvåning** var det… gott. Sött, kryddigt och inte alls så **fiskigt** som hon hade **befarat**.
 
 – Mm, sa hon och menade det. Det här är faktiskt jättegott.
 
-Birgitta strålade. Och då hände något märkligt. Lasse, som hade suttit tyst i andra änden av bordet, sträckte fram sitt glas.
+Birgitta strålade. Och då hände något märkligt. Lasse, som hade suttit tyst i andra **änden** av bordet, sträckte fram sitt glas.
 
 – Skål för det, sa han. Sen började han sjunga. Alla föll in i sången, en snapsvisa som Lena inte kunde orden till men som hon nynnade med i ändå.
 
@@ -168,13 +168,13 @@ När de körde hem nästa dag frågade Erik hur hon tyckte att det hade gått.
 Erik tittade på henne med stora ögon. – Det är ett rekord.
 ---
 knutar > knut = corner (of a timber house)
-nervös = nervous
 kramade > krama = hug, squeeze
 nickade > nicka = nod
-lax = salmon
 senapssill = mustard herring
 förvåning = surprise
+fiskigt > fiskig = fishy
 befarat > befara = fear, dread
+änden > ände = end
 
 # 4
 title: Mörkret
@@ -199,11 +199,11 @@ Johanna räknade på fingrarna. – D-vitamin. Ut i dagsljuset när det väl fin
 
 Elif skrattade, men hon köpte ändå en påse med hundra värmeljus på ICA samma kväll. Hon ställde dem i fönstret, på bordet och på hyllan. Rummet förvandlades. Det blev varmt och gult och lite mindre ensamt.
 
-Nästa dag följde hon med Johanna ut på lunchen. De **promenerade** längs älven i den korta, **blåaktiga** dagen. Snön **knarrade** under skorna. Luften var så kall att det sved i näsan, men himlen var fantastisk: rosa, orange och lila på samma gång, fast klockan bara var halv ett.
+Nästa dag följde hon med Johanna ut på lunchen. De promenerade längs älven i den korta, **blåaktiga** dagen. Snön **knarrade** under skorna. Luften var så kall att det sved i näsan, men himlen var fantastisk: rosa, orange och lila på samma gång, fast klockan bara var halv ett.
 
 – Det här är det ingen som berättar om, sa Johanna. Mörkret är jobbigt, men ljuset som finns är så vackert. Man lär sig att **uppskatta** det.
 
-Under de följande veckorna började Elif bygga upp rutiner. Hon gick upp samtidigt varje morgon, även på helgerna. Hon tränade på universitetets gym tre gånger i veckan. Hon började baka – lussekatter, självklart – och bjöd in hela korridoren på fika. Och hon lärde sig skidåkning, eller i alla fall att ta sig fram utan att ramla hela tiden.
+Under de följande veckorna började Elif bygga upp rutiner. Hon gick upp samtidigt varje morgon, även på helgerna. Hon tränade på universitetets **gym** tre gånger i veckan. Hon började baka – lussekatter, självklart – och bjöd in hela korridoren på fika. Och hon lärde sig skidåkning, eller i alla fall att ta sig fram utan att ramla hela tiden.
 
 En kväll i januari ringde Johanna på dörren.
 
@@ -227,10 +227,10 @@ horisonten > horisont = skyline, horizon
 blek = pale
 immun = immune
 inredning = interior, furnishings
-promenerade > promenera = walk, stroll
 blåaktiga > blåaktig = bluish
 knarrade > knarra = creak
 uppskatta = appreciate
+gym = gym
 
 # 5
 title: Tåget till bröllopet

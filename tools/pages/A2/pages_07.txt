@@ -3,15 +3,15 @@ title: Svampskogen
 topic: Natur
 context: Lena takes her neighbour Tariq from Iraq mushroom picking for the first time. He finds a lot of mushrooms. Not all of them are good.
 ---
-Lena hade **plockat** svamp i hela sitt liv. Hennes mamma hade lärt henne när hon var liten. Varje september gick hon ut i skogen med en korg och en kniv.
+Lena hade **plockat** **svamp** i hela sitt liv. Hennes mamma hade lärt henne när hon var liten. Varje september gick hon ut i skogen med en korg och en kniv.
 
 I år frågade hon sin **granne** Tariq om han ville följa med. Tariq kom från Irak och hade bott i Sverige i tre år. Han hade aldrig plockat svamp.
 
-– I Irak köper vi svamp i **affären**, sa han. Är det inte farligt att plocka själv?
+– I Irak köper vi svamp i affären, sa han. Är det inte farligt att plocka själv?
 
 – Jo, sa Lena. Om man inte vet vad man gör. Därför ska du bara plocka det jag säger. Och du ska aldrig äta något som jag inte har kontrollerat.
 
-De åkte till en skog utanför Borlänge. Det var en fin dag. Det luktade mossa och fuktig jord. Lena visade Tariq de **gula** **kantarellerna**. Hur de såg ut. Hur de luktade. Var de brukade växa.
+De åkte till en skog utanför Borlänge. Det var en fin dag. Det **luktade** mossa och fuktig jord. Lena visade Tariq de gula **kantarellerna**. Hur de såg ut. Hur de luktade. Var de brukade växa.
 
 Tariq var duktig. Han hade bra ögon. Han hittade kantareller under granar och i mossan vid stenar.
 
@@ -42,9 +42,9 @@ Nu har Tariq köpt en egen **svampbok**. Han läser den på kvällarna. Nästa �
 Lena tycker att det är det **klokaste** han har sagt.
 ---
 plockat > plocka = pick, gather
+svamp = mushroom, fungus
 granne = neighbour
-affären > affär = shop
-gula > gul = yellow
+luktade > lukta = smell
 kantarellerna > kantarell = chanterelle
 svampbok = mushroom guide (book)
 klokaste > klok = wisest
@@ -60,13 +60,13 @@ Det var alltid samma människor där. Fyra eller fem mammor som satt på en bän
 
 Mammorna var trevliga. De sa hej. Men de pratade inte med honom. De pratade med varandra om sömn, om mat, om **förskolor**. Daniel stod vid gungorna och gungade Alice. Han kände sig lite utanför.
 
-Han hade tagit **föräldraledigt** i ett år. Hans fru var läkare och hade ett viktigt jobb. Det var hans tur att vara hemma. Han tyckte om det. Men han var ofta ensam.
+Han hade tagit föräldraledigt i ett år. Hans fru var läkare och hade ett viktigt jobb. Det var hans tur att vara hemma. Han tyckte om det. Men han var ofta ensam.
 
 En dag i oktober hände något.
 
-En liten pojke föll från klätterställningen. Han landade på **armen** och började skrika. Hans mamma sprang dit. Hon satte sig på knä. Hon var rädd. Hon visste inte vad hon skulle göra.
+En liten pojke föll från **klätterställningen**. Han landade på armen och började skrika. Hans mamma sprang dit. Hon satte sig på knä. Hon var rädd. Hon visste inte vad hon skulle göra.
 
-Daniel sprang också dit. Han var sjuksköterska. Han hade jobbat på akuten i tio år.
+Daniel sprang också dit. Han var sjuksköterska. Han hade jobbat på **akuten** i tio år.
 
 – Får jag titta? frågade han.
 
@@ -94,8 +94,8 @@ Daniel tycker inte att det är **jobbigt**. Han tycker att det är fint att vara
 ---
 lekparken > lekpark = playground
 förskolor > förskola = preschool
-föräldraledigt > föräldraledig = on parental leave
-armen > arm = arm
+klätterställningen > klätterställning = climbing frame
+akuten = A&E, emergency room
 stukning = sprain
 gänget > gäng = gang, group of friends
 jobbigt > jobbig = tiresome, annoying
@@ -107,17 +107,17 @@ context: Fifteen-year-old Wilma babysits for the first time. The children are tw
 ---
 Wilma var femton år. Hon ville tjäna pengar. Familjen Andersson på hennes gata behövde en **barnvakt** på lördag kväll. De skulle gå på bröllop. Wilma sa ja.
 
-– Det är lätt, sa mamma Andersson. Tvillingarna äter klockan sex. Sedan tittar de på en film. Sedan borstar de **tänderna** och lägger sig klockan åtta. Vi kommer hem klockan elva.
+– Det är lätt, sa mamma Andersson. Tvillingarna äter klockan sex. Sedan tittar de på en film. Sedan borstar de tänderna och lägger sig klockan åtta. Vi kommer hem klockan elva.
 
-Tvillingarna hette Hugo och Vera. De var fyra år. De såg söta och snälla ut när föräldrarna gick.
+Tvillingarna hette Hugo och Vera. De var fyra år. De såg **söta** och snälla ut när föräldrarna gick.
 
 Dörren stängdes. Hugo och Vera tittade på Wilma. Sedan tittade de på varandra.
 
 Sedan började kaoset.
 
-Hugo sprang upp för trappan. Vera sprang ner i källaren. Wilma visste inte vem hon skulle springa efter. När hon hittade Hugo hade han klätt ut sig till en tiger. När hon hittade Vera hade hon tagit fram alla kastruller i **köket**.
+Hugo sprang upp för trappan. Vera sprang ner i **källaren**. Wilma visste inte vem hon skulle springa efter. När hon hittade Hugo hade han klätt ut sig till en tiger. När hon hittade Vera hade hon tagit fram alla **kastruller** i köket.
 
-Vid **middagen** åt de ingenting. De ville bara ha glass. Wilma sa nej. Hugo **grät**. Vera kastade en köttbulle på katten.
+Vid middagen åt de ingenting. De ville bara ha glass. Wilma sa nej. Hugo **grät**. Vera kastade en köttbulle på katten.
 
 Filmen gick bättre. De satt still i tio minuter. Sedan ville de se en annan film. Sedan en tredje.
 
@@ -148,9 +148,9 @@ Wilma tänkte efter i en timme. Sedan svarade hon ja.
 Men den här gången tog hon med sig fem **sagoböcker**.
 ---
 barnvakt = babysitter
-tänderna > tand = tooth
-köket > kök = kitchen
-middagen > middag = dinner
+söta > söt = sweet, cute
+källaren > källare = basement, cellar
+kastruller > kastrull = saucepan
 grät > gråta = cry, weep
 saga = fairy tale, bedtime story
 sagoböcker > sagobok = storybook
@@ -174,7 +174,7 @@ Första veckan skulle hon springa en minut och gå en och en halv minut. Åtta g
 
 En minut. Det lät lätt.
 
-Det var inte lätt. Efter en minut hade hon svårt att **andas**. Hennes **ben** var tunga. Hennes ansikte var rött. Folk tittade på henne. Hon ville sluta.
+Det var inte lätt. Efter en minut hade hon svårt att **andas**. Hennes ben var tunga. Hennes ansikte var rött. Folk tittade på henne. Hon ville sluta.
 
 Men hon fortsatte. Hennes dotter sprang bredvid och pratade. Det hjälpte.
 
@@ -182,7 +182,7 @@ Andra veckan sprang hon en och en halv minut. Tredje veckan tre minuter. Fjärde
 
 Det blev inte lätt. Men det blev lättare. Hon andades bättre. Hon sov bättre på nätterna. Hon började se fram emot passen. Det var konstigt. Hon hade aldrig sett fram emot att springa.
 
-Vecka åtta sprang hon tjugo minuter utan att stanna. Hon stod på gatan efteråt och grät lite. Hon hade aldrig trott att hon kunde.
+Vecka åtta sprang hon tjugo minuter utan att stanna. Hon stod på gatan **efteråt** och grät lite. Hon hade aldrig trott att hon kunde.
 
 Loppet var en söndag i april. Det fanns tusen löpare. Ulrika var nervös. Hennes dotter höll hennes hand vid starten.
 
@@ -203,7 +203,7 @@ lopp = race
 kilometer = kilometre
 skrattade > skratta = laugh
 andas > anda = spirit, atmosphere; breath
-ben = leg; bone
+efteråt = afterwards
 mållinjen > mållinje = finish line
 
 # 49
@@ -213,7 +213,7 @@ context: Six-year-old Hampus loses his first tooth. He puts it under his pillow 
 ---
 Hampus var sex år. En kväll när han åt ett äpple hände något. Han kände något hårt i munnen. Han spottade ut det.
 
-Det var en **tand**. Hans första tand.
+Det var en tand. Hans första tand.
 
 – Mamma! Pappa! **skrek** han. Min tand har ramlat ut!
 
@@ -243,7 +243,7 @@ Då hade pappa en idé.
 
 – Vet du vad, sa han. Vi skriver ett brev till tandfen. Då hittar hon hit i natt.
 
-De skrev ett brev tillsammans. Hampus ritade en **karta**. Han ritade huset, trädet i trädgården och sitt fönster. Han skrev med stora bokstäver: HEJ TANDFEN. JAG BOR HÄR. MIN TAND ÄR UNDER KUDDEN. HÄLSNINGAR HAMPUS 6 ÅR.
+De skrev ett brev tillsammans. Hampus **ritade** en **karta**. Han ritade huset, trädet i trädgården och sitt fönster. Han skrev med stora bokstäver: HEJ TANDFEN. JAG BOR HÄR. MIN TAND ÄR UNDER KUDDEN. HÄLSNINGAR HAMPUS 6 ÅR.
 
 De lade brevet bredvid asken.
 
@@ -255,12 +255,12 @@ Hampus läste brevet hundra gånger. Han sparar det i sin skrivbordslåda.
 
 Mamma och pappa har skrivit en påminnelse i telefonen. Det står: *TANDFEN!!!* Den ringer varje gång Hampus har en lös tand.
 ---
-tand = tooth
 skrek > skrika = scream, shout
 stolt = proud
 hålet > hål = hole
 tandfen > tandfe = tooth fairy
 somna = fall asleep, drop off
+ritade > rita = draw, design
 karta = map
 
 # 50
@@ -276,7 +276,7 @@ Då blev skärmen svart.
 
 Datorn stängdes av. Han tryckte på knappen. Ingenting hände. Han tryckte igen. Ett konstigt **ljud**. Sedan ingenting.
 
-Han **kopplade** in **laddaren**. Han väntade. Han försökte igen. Datorn startade inte.
+Han **kopplade** in laddaren. Han väntade. Han försökte igen. Datorn startade inte.
 
 Arvid satt helt stilla. Femton sidor. Två veckor. Allt var i datorn.
 
@@ -288,9 +288,9 @@ Han ringde sin kompis Fatima. Hon studerade **data**.
 
 – Kom hit, sa Fatima. Ta med datorn.
 
-Han cyklade till hennes korridor. Det var midnatt. Hon tog isär datorn på sitt skrivbord. Hon tog ut hårddisken. Hon kopplade den till sin egen dator med en sladd.
+Han cyklade till hennes korridor. Det var **midnatt**. Hon tog isär datorn på sitt **skrivbord**. Hon tog ut hårddisken. Hon kopplade den till sin egen dator med en sladd.
 
-Det tog en timme. Arvid satt och tittade på henne. Han drack tre koppar **kaffe**.
+Det tog en timme. Arvid satt och tittade på henne. Han drack tre koppar kaffe.
 
 Klockan halv två sa Fatima:
 
@@ -317,10 +317,10 @@ Fatima tycker att det är lite överdrivet. Men hon förstår.
 vikingarna > viking = Viking
 ljud = sound, noise
 kopplade > koppla = connect
-laddaren > laddare = charger
 säkerhetskopia = backup
 data = data
-kaffe = coffee
+midnatt = midnight
+skrivbord = desk
 
 # 51
 title: Domaren

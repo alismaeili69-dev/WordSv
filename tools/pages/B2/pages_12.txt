@@ -13,7 +13,7 @@ Men en vecka senare hittade hon en till. Den låg i en bok av Tove Jansson.
 
 *Den här meningen skrevs för dig. Läs den två gånger.*
 
-Meningen ovanför lappen var understruken med blyerts, mycket lätt. Den handlade om att det är **modigt** att vara rädd och göra något ändå.
+Meningen ovanför lappen var understruken med blyerts, mycket lätt. Den handlade om att det är modigt att vara rädd och göra något ändå.
 
 Amanda blev nyfiken. Hon började leta. Varje gång en bok lämnades tillbaka **bläddrade** hon igenom den. Under en månad hittade hon nio lappar till. Alla var skrivna med samma prydliga blyertshandstil. Alla låg i böcker som hade lånats och lämnats tillbaka. Och alla var riktade till någon som skulle läsa boken efteråt.
 
@@ -62,7 +62,6 @@ Veckan efter hittade Amanda en lapp i en bok som någon helt annan hade lämnat 
 Amanda stod länge vid disken med lappen i handen. Sedan lade hon tillbaka den i boken och ställde den på hyllan, där nästa låntagare skulle hitta den.
 ---
 blyerts = pencil lead; pencil
-modigt > modig = brave
 bläddrade > bläddra = browse through, turn the pages
 disken > disk = washing-up; counter
 främling = stranger
@@ -159,7 +158,7 @@ title: Cykeln på Blocket
 topic: Stad
 context: Moa's beloved bike is stolen outside Malmö Central. Two weeks later, she finds it for sale on Blocket, Sweden's biggest second-hand marketplace.
 ---
-Moas cykel var inte vilken cykel som helst. Den var en gammal grön Crescent från 1978, som hon hade ärvt efter sin **farfar**. Den hade en korg fram, en ringklocka som lät som en kyrkklocka och en sadel som var **lappad** med **silvertejp**. Den var tung och långsam och helt omöjlig att byta ut.
+Moas cykel var inte vilken cykel som helst. Den var en gammal grön Crescent från 1978, som hon hade ärvt efter sin farfar. Den hade en korg fram, en ringklocka som lät som en kyrkklocka och en sadel som var **lappad** med **silvertejp**. Den var tung och långsam och helt omöjlig att byta ut.
 
 En tisdag i oktober låste hon den utanför Malmö Central. När hon kom tillbaka två timmar senare var den borta. Låset låg kvar på marken, avklippt.
 
@@ -187,9 +186,9 @@ Sanna tyckte att det var en dålig idé. – Tänk om det är någon farlig?
 
 – Då tar jag med dig, sa Moa.
 
-Klockan sex stod de utanför ett hyreshus i Rosengård. Moa var **nervös**. Hon hade ingen plan. Hon visste inte vad hon skulle säga.
+Klockan sex stod de utanför ett hyreshus i Rosengård. Moa var nervös. Hon hade ingen plan. Hon visste inte vad hon skulle säga.
 
-En kille kom ut ur porten. Han var kanske femton år, smal, med för stor **jacka**. Han ledde cykeln. När han såg Moa och Sanna såg han osäker ut.
+En kille kom ut ur porten. Han var kanske femton år, smal, med för stor jacka. Han ledde cykeln. När han såg Moa och Sanna såg han osäker ut.
 
 – Är det ni som ska köpa? frågade han.
 
@@ -197,7 +196,7 @@ Moa tittade på honom. Han såg inte ut som en **tjuv**. Han såg ut som en ton�
 
 – Det här är min cykel, sa hon lugnt. Den blev stulen vid Centralen för två veckor sedan.
 
-Killen blev blek. – Va? Nej. Jag köpte den. Av en kille på Möllan. För femhundra.
+Killen blev **blek**. – Va? Nej. Jag köpte den. Av en kille på Möllan. För femhundra.
 
 Han såg verkligen chockad ut. Moa trodde honom, märkligt nog.
 
@@ -209,11 +208,11 @@ Killen tittade länge på bilderna. Han hette Yusuf, visade det sig. Han hade k�
 
 Det blev tyst. Moa hade två val. Hon kunde ringa polisen, eller hon kunde göra något annat.
 
-– Vet du vad, sa hon. Du förlorade femhundra kronor. Jag fick tillbaka min farfars cykel. Jag tycker att det är mitt ansvar att du inte ska förlora något.
+– Vet du vad, sa hon. Du förlorade femhundra kronor. Jag fick tillbaka min farfars cykel. Jag tycker att det är mitt **ansvar** att du inte ska förlora något.
 
 Hon tog fram telefonen och swishade honom femhundra kronor.
 
-Yusuf stirrade på henne. – Varför gör du det?
+Yusuf **stirrade** på henne. – Varför gör du det?
 
 – För att du inte stal den, sa Moa. Och för att min farfar hade gjort samma sak.
 
@@ -225,14 +224,14 @@ Moa skrattade och svarade med en tumme upp.
 
 Hon har ett nytt lås nu. Det väger två kilo och kostade nästan lika mycket som cykeln är värd i pengar. Men cykeln är inte värd pengar. Den är värd betydligt mer.
 ---
-farfar = grandfather
 lappad = patched
 silvertejp = duct tape
 polisanmälan = police report
-nervös = nervous
-jacka = jacket
 tjuv = thief
 obekväm = uncomfortable, awkward
+blek = pale
+ansvar = responsibility
+stirrade > stirra = stare
 
 # 59
 title: Hundra år
@@ -277,11 +276,11 @@ Så en **karavan** med sex bilar körde över Ölandsbron i den sena eftermiddag
 
 De körde förbi ruinen och vidare längs en smal grusväg. Signe pekade. Vänster. Höger. Stanna här.
 
-De var vid en liten **strandäng** där havet låg platt och silvrigt. Det fanns en gammal sten där. Ingenting annat.
+De var vid en liten **strandäng** där havet låg **platt** och silvrigt. Det fanns en gammal sten där. Ingenting annat.
 
 Signe ville ut. Barnbarnen lyfte ut rullstolen och sköt den fram till stenen. Hela släkten stod bakom och väntade.
 
-– Här träffade jag er pappa, sa Signe till sina döttrar. **Midsommar** 1943. Det var krig i världen. Han var soldat, **förlagd** här på Öland. Jag var arton och hade cyklat hit med mina väninnor. Han satt på den här stenen och spelade munspel.
+– Här träffade jag er pappa, sa Signe till sina döttrar. Midsommar 1943. Det var krig i världen. Han var soldat, **förlagd** här på Öland. Jag var arton och hade cyklat hit med mina väninnor. Han satt på den här stenen och spelade munspel.
 
 Kerstin och Barbro tittade på varandra. Det hade de aldrig hört.
 
@@ -307,7 +306,7 @@ knackade > knacka = knock
 karavan = caravan, procession
 slottsruinen > slottsruin = castle ruin
 strandäng = seaside meadow
-midsommar = Midsummer
+platt = flat, trite
 förlagd = stationed (of soldiers)
 
 # 60
@@ -317,7 +316,7 @@ context: Every Sunday morning in winter, a group of people in Luleå cut a hole 
 ---
 – Det är bra för immunförsvaret, sa Jenny. Och för psyket. Och för blodcirkulationen. Och för allt.
 
-Fredrik tittade på henne över **skrivbordet**. – Du vill att jag ska hoppa ner i ett hål i isen. I januari. I Luleå.
+Fredrik tittade på henne över skrivbordet. – Du vill att jag ska hoppa ner i ett hål i isen. I januari. I Luleå.
 
 – Ja.
 
@@ -327,13 +326,13 @@ Fredrik tittade på henne över **skrivbordet**. – Du vill att jag ska hoppa n
 
 Fredrik hade flyttat till Luleå från Lund i höstas, för ett jobb på ett **teknikföretag**. Han hade inte förstått hur mörkt det skulle bli. I december gick solen upp klockan halv tio och ner klockan halv ett. Han kände sig trött hela tiden. Han sov dåligt. Han hade börjat äta choklad till frukost.
 
-Jenny var hans kollega, född och uppvuxen i Luleå, och hon hade en **orubblig** tro på vinterbad.
+Jenny var hans kollega, född och uppvuxen i Luleå, och hon hade en **orubblig** tro på **vinterbad**.
 
 – Prova en gång, sa hon. Om du hatar det behöver du aldrig göra det igen.
 
-Så söndag morgon klockan nio stod Fredrik vid havet utanför stan. Det var fortfarande mörkt. Isen låg vit och tjock över hela fjärden. Någon hade sågat upp en rektangel i isen, ungefär två gånger tre meter, och vattnet i den var svart och rykande. Det fanns en liten stege ner i hålet och en bastu på stranden, en gammal trästuga med en skorsten som pustade rök.
+Så söndag morgon klockan nio stod Fredrik vid havet utanför stan. Det var fortfarande mörkt. Isen låg vit och tjock över hela fjärden. Någon hade **sågat** upp en rektangel i isen, ungefär två gånger tre meter, och vattnet i den var svart och rykande. Det fanns en liten stege ner i hålet och en bastu på stranden, en gammal trästuga med en skorsten som **pustade** rök.
 
-Där fanns kanske femton personer. De flesta var äldre än Fredrik. En kvinna i sjuttioårsåldern stod i bara baddräkt och **mössa** och pratade glatt om sina barnbarn, som om det var en vanlig sommardag.
+Där fanns kanske femton personer. De flesta var äldre än Fredrik. En kvinna i sjuttioårsåldern stod i bara baddräkt och mössa och pratade glatt om sina barnbarn, som om det var en vanlig sommardag.
 
 – Det är Ulla, sa Jenny. Hon har badat varje söndag i fyrtio år.
 
@@ -369,7 +368,7 @@ De gick tillbaka till bastun. Sedan doppade de sig en gång till. Och en tredje 
 
 Fredrik hade aldrig känt sig så levande.
 
-Han sov tio timmar den natten. På måndagen var han **pigg** på jobbet för första gången sedan oktober.
+Han sov tio timmar den natten. På måndagen var han pigg på jobbet för första gången sedan oktober.
 
 Han har badat varje söndag sedan dess. Han har köpt en egen mössa. Den är stickad, med en tofs.
 
@@ -385,11 +384,11 @@ Det blev tyst i telefonen en lång stund.
 
 – Har du tagit **D-vitamin**? frågade hon till slut. Jag tror att mörkret har gått åt huvudet på dig.
 ---
-skrivbordet > skrivbord = desk
 teknikföretag = tech company
 orubblig = unshakeable
-mössa = hat, beanie
+vinterbad = winter swim
+sågat > såga = saw
+pustade > pusta = pant, puff
 endorfinerna > endorfin = endorphin
-pigg = alert, full of energy
 isvak = hole in the ice
 D-vitamin = vitamin D

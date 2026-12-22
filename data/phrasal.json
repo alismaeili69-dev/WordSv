@@ -754,9 +754,14 @@
 "sv": "Sökande bör komma ihåg att bifoga betyg.",
 "en": "Applicants should remember to attach their grades.",
 "r": "f"
+},
+{
+"sv": "komma ihåg (\"minnas\")",
+"en": "call to mind (\"recall\")"
 }
 ],
-"source": "wordsv"
+"source": "wordsv",
+"core": true
 },
 {
 "id": "pv-komma-fram",
@@ -924,7 +929,7 @@
 "sv": "komma överens",
 "en": "agree; get along",
 "pos": "phrasal verb",
-"forms": "kommer överens, kom överens, kommit överens",
+"forms": "kommer överens, kom överens, kommit överens, kommer, kom",
 "level": "B1",
 "note": "“Komma överens om något” = reach agreement. “Komma överens med någon” = get along.",
 "pack": "phrasal",
@@ -938,6 +943,14 @@
 "sv": "Parterna kom överens om ett nytt avtal under natten.",
 "en": "The parties reached a new agreement overnight.",
 "r": "f"
+},
+{
+"sv": "Vi kommer bra överens.",
+"en": "We get along well."
+},
+{
+"sv": "De kom överens om ett datum.",
+"en": "They agreed on a date."
 }
 ],
 "source": "wordsv"
@@ -1775,7 +1788,7 @@
 "sv": "lägga märke till",
 "en": "notice",
 "pos": "phrasal verb",
-"forms": "lägger märke till, la(de) märke till, lagt märke till",
+"forms": "lägger märke till, la(de) märke till, lagt märke till, lägger, lade",
 "level": "B1",
 "note": "",
 "pack": "phrasal",
@@ -1789,6 +1802,10 @@
 "sv": "Vittnet lade märke till en mörk bil utanför huset.",
 "en": "The witness noticed a dark car outside the house.",
 "r": "f"
+},
+{
+"sv": "Ingen lade märke till felet.",
+"en": "Nobody noticed the mistake."
 }
 ],
 "source": "wordsv"

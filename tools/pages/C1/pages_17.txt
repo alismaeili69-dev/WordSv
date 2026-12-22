@@ -272,11 +272,11 @@ De satt som vanligt med sina telefoner och sina kaffemuggar. Ingen sa något sä
 
 Dagen gick. Tur efter tur. Saltholmen, Asperö, Styrsö, Donsö, Vrångö och tillbaka. Lasse stod vid ratten och tittade ut över vattnet. Han tänkte på allt han hade varit med om.
 
-Stormen 1999, när han hade fått vänta i sex timmar vid Donsö innan han kunde gå ut. Natten när en ung kvinna hade fått värkar på färjan och han hade kört snabbare än någonsin till Saltholmen, där **ambulansen** väntade. Hon hade fött en pojke en timme senare. Pojken var tjugofem nu och jobbade som däcksman på en annan linje.
+Stormen 1999, när han hade fått vänta i sex timmar vid Donsö innan han kunde gå ut. Natten när en ung kvinna hade fått värkar på färjan och han hade kört snabbare än någonsin till Saltholmen, där ambulansen väntade. Hon hade fött en pojke en timme senare. Pojken var tjugofem nu och jobbade som däcksman på en annan linje.
 
 Han tänkte på de gamla öborna som han hade kört till sjukhuset och som aldrig kom tillbaka. På skolbarnen som han hade sett bli tonåringar som rökte i smyg på **akterdäck**. På turisterna som blev sjösjuka.
 
-Han tänkte på alla soluppgångar. Alla solnedgångar. Alla gånger havet hade varit spegelblankt och han hade tänkt att han hade världens bästa jobb.
+Han tänkte på alla soluppgångar. Alla **solnedgångar**. Alla gånger havet hade varit spegelblankt och han hade tänkt att han hade världens bästa jobb.
 
 Den sista turen gick från Saltholmen klockan sex på kvällen. Det var mörkt. Dimman hade lättat. Det fanns ovanligt många passagerare.
 
@@ -318,8 +318,8 @@ strömvirvel = eddy, whirlpool
 Färjan > färja = ferry
 maskinisten > maskinist = engineer (on a ship)
 förlossningar > förlossning = childbirth, delivery
-ambulansen > ambulans = ambulance
 akterdäck = aft deck
+solnedgångar > solnedgång = sunset
 banderoll = banner
 
 # 85

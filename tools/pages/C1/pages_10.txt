@@ -147,11 +147,11 @@ Det var i vandringsgruppen som hon träffade Göran.
 
 Han var femtioåtta, änkeman sedan fyra år och pensionerad **brandman**. Han hade ett skratt som hördes över hela skogen och en **ovana** att stanna och fotografera varje svamp han såg. Marianne tyckte först att han var lite **påfrestande**. Sedan började hon se fram emot hans skratt.
 
-Det tog ett halvår innan de förstod vad som höll på att hända. Det började med att de gick bredvid varandra på vandringarna. Sedan med fika efteråt. Sedan med middagar. En kväll i oktober, när han följde henne hem, **kysste** han henne i porten.
+Det tog ett halvår innan de förstod vad som höll på att hända. Det började med att de gick bredvid varandra på vandringarna. Sedan med fika efteråt. Sedan med middagar. En kväll i oktober, när han följde henne hem, kysste han henne i porten.
 
 Hon kände sig som sexton. Det var både underbart och **genant**.
 
-Hon hade inte räknat med att bli nyförälskad. Hon hade glömt hur det kändes. Hjärtat som slog när telefonen plingade. Sömnlösheten. Den fåniga lyckan när man vaknade. Hon kom på sig själv med att sjunga i duschen.
+Hon hade inte räknat med att bli nyförälskad. Hon hade glömt hur det kändes. Hjärtat som slog när telefonen plingade. Sömnlösheten. Den **fåniga** lyckan när man vaknade. Hon kom på sig själv med att sjunga i duschen.
 
 Det svåra var att berätta det för barnen.
 
@@ -169,7 +169,7 @@ Det tog två veckor innan Johan hörde av sig. Han föreslog att de skulle ses, 
 
 – Jag är inte arg, sa han till slut. Jag vet inte riktigt vad jag är.
 
-Han berättade att han hade haft svårt att se sina föräldrar som separata människor. Att skilsmässan hade varit som att något grundläggande gick sönder. Att han, kanske barnsligt, hade hoppats att de skulle hitta tillbaka till varandra. Nu förstod han att det inte skulle hända.
+Han berättade att han hade haft svårt att se sina föräldrar som separata människor. Att skilsmässan hade varit som att något grundläggande gick sönder. Att han, kanske **barnsligt**, hade hoppats att de skulle hitta tillbaka till varandra. Nu förstod han att det inte skulle hända.
 
 – Och det känns konstigt att du är kär, sa han. Jag vet att det är dumt. Men du är min mamma.
 
@@ -191,7 +191,7 @@ Han träffade Göran en månad senare. Det var **stelt** i början. Men Göran v
 
 Det var det bästa Marianne kunde ha hoppats på.
 
-Marianne och Göran har varit tillsammans i sex år nu. De bor inte ihop. Det har de bestämt. De är **särbos**, som det heter. Han bor kvar i sitt hus i Köping, hon bor kvar i sin lägenhet i Västerås. De ses flera gånger i veckan och reser tillsammans. Johan har sagt att det är en modernare relation än den han själv har.
+Marianne och Göran har varit tillsammans i sex år nu. De bor inte ihop. Det har de bestämt. De är särbos, som det heter. Han bor kvar i sitt hus i Köping, hon bor kvar i sin lägenhet i Västerås. De ses flera gånger i veckan och reser tillsammans. Johan har sagt att det är en modernare relation än den han själv har.
 
 Marianne har lärt sig något som hon önskar att hon hade vetat tidigare. Att kärlek inte bara är för unga. Att den kanske är ännu finare när man är äldre, när man vet vem man är och vad man vill ha. När man inte längre behöver en annan människa för att bli hel, utan väljer att dela sitt liv ändå.
 
@@ -202,10 +202,10 @@ väninnor > väninna = (female) friend
 brandman = firefighter
 ovana = bad habit
 påfrestande = trying, exhausting
-kysste > kyssa = kiss
 genant = embarrassing
+fåniga > fånig = silly
+barnsligt > barnslig = childlike, childish
 stelt > stel = stiff, awkward
-särbos > särbo = partner living apart (LAT relationship)
 
 # 49
 title: Klassresan
@@ -283,7 +283,7 @@ Mats hade tänkt att det viktigaste var tydliga regler. Det var så de hade gjor
 
 Det var Carina som först förstod.
 
-En kväll i oktober kom hon in i köket och såg Isak stå vid **kylskåpet**. Han hade öppnat dörren och stod bara och tittade in. Han tog ingenting. Han stod bara där.
+En kväll i oktober kom hon in i köket och såg Isak stå vid kylskåpet. Han hade öppnat dörren och stod bara och tittade in. Han tog ingenting. Han stod bara där.
 
 – Är du hungrig? frågade hon.
 
@@ -303,7 +303,7 @@ De slutade fokusera så mycket på regler. I stället fokuserade de på **förut
 
 Mats, som var **snickare**, frågade om Isak ville hjälpa till i verkstaden en lördag. Isak ryckte på axlarna men följde med. De byggde en fågelholk. Isak sa nästan ingenting. Men han kom tillbaka nästa lördag. Och lördagen efter det.
 
-Det var i verkstaden som det första riktiga samtalet ägde rum. De höll på att slipa en **bräda**. Utan förvarning sa Isak:
+Det var i verkstaden som det första riktiga samtalet ägde rum. De höll på att slipa en **bräda**. Utan **förvarning** sa Isak:
 
 – Hur länge får jag stanna?
 
@@ -342,9 +342,9 @@ Carina har sagt att det var det finaste ögonblicket i hennes liv. Mats säger i
 socialsekreteraren > socialsekreterare = social worker
 familjehem = foster home, foster family
 axelryckning = shrug
-kylskåpet > kylskåp = fridge
 förutsägbarhet = predictability
 snickare = carpenter
 bräda = board, plank
+förvarning = warning (in advance)
 bakslag = setback
 blåmesar > blåmes = blue tit

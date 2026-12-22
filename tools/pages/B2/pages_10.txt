@@ -133,7 +133,7 @@ De hade träffats på färjan mellan Kiel och Göteborg. Det var storm, och båt
 
 Det var två år sedan nu. Sedan dess hade de haft ett **distansförhållande**.
 
-Det fungerade bättre än man kunde tro. De ringde varje kväll. De tittade på samma serier samtidigt och skickade meddelanden under avsnitten. Varannan helg åkte en av dem till den andras stad – flyg, tåg, eller ibland den långa färjan igen, för **nostalgins** skull. Elin kunde nu hitta i Berlins tunnelbana utan karta. Jonas hade lärt sig säga ”**fika**” och ”lagom” och en hel del svenska svordomar.
+Det fungerade bättre än man kunde tro. De ringde varje kväll. De tittade på samma serier samtidigt och skickade meddelanden under avsnitten. Varannan helg åkte en av dem till den andras stad – flyg, tåg, eller ibland den långa färjan igen, för **nostalgins** skull. Elin kunde nu hitta i Berlins tunnelbana utan karta. Jonas hade lärt sig säga ”fika” och ”lagom” och en hel del svenska svordomar.
 
 Men det var **tröttsamt**. Alla avsked på flygplatser. Alla söndagskvällar med en tom säng. Alla gånger hon ville berätta något och han inte var där.
 
@@ -147,15 +147,15 @@ Elin älskade Göteborg. Hon hade sitt jobb på ett **arkitektkontor** vid Järn
 
 Jonas älskade Berlin. Han hade växt upp där. Han hade sin studio där han gjorde musik, sina kompisar från skolan, sin favoritbar i Neukölln. Han pratade svenska som en fyraåring och visste att det skulle bli svårt att hitta jobb.
 
-De diskuterade det i månader. De gjorde listor med för- och nackdelar. De **bråkade**. De försonades. De bråkade igen. Det kändes som ett **olösligt** problem.
+De diskuterade det i månader. De gjorde listor med för- och **nackdelar**. De bråkade. De försonades. De bråkade igen. Det kändes som ett **olösligt** problem.
 
-En helg i november var Elin i Berlin. De satt på en **balkong** i Kreuzberg och drack glögg som Jonas hade försökt göra själv efter ett svenskt recept. Den smakade konstigt, men hon sa inget.
+En helg i november var Elin i Berlin. De satt på en balkong i Kreuzberg och drack glögg som Jonas hade försökt göra själv efter ett svenskt recept. Den smakade konstigt, men hon sa inget.
 
 – Jag har tänkt på en sak, sa Jonas. Varför måste en av oss offra allt?
 
 – Vad menar du?
 
-– Vad sägs om att vi båda flyttar? Någon annanstans. Ett nytt ställe. Där ingen av oss har hemmaplan.
+– Vad sägs om att vi båda flyttar? Någon annanstans. Ett nytt ställe. Där ingen av oss har **hemmaplan**.
 
 Elin tittade på honom. Det hade hon aldrig tänkt på.
 
@@ -181,12 +181,11 @@ Det är deras.
 ---
 distansförhållande = long-distance relationship
 nostalgins > nostalgi = nostalgia
-fika = coffee break
 tröttsamt > tröttsam = tiresome
 arkitektkontor = architect's office
-bråkade > bråka = argue, quarrel
+nackdelar > nackdel = disadvantage
 olösligt > olöslig = unsolvable
-balkong = balcony
+hemmaplan = home ground
 
 # 49
 title: Häcken
@@ -217,7 +216,7 @@ I juni klippte Lars-Olof toppen av häcken, fast det egentligen var Kents år. H
 
 I juli hade häcken **krympt** till en meter. Ingen av dem ville ge sig.
 
-Grannarna började lägga märke till det. Det blev en **snackis** i hela området. Folk tog promenader förbi bara för att se hur det gick. Någon startade en grupp på Facebook som hette ”Häckkriget på Lövstigen”. Den fick tvåhundra medlemmar på en vecka. Folk postade foton varje dag. Någon gjorde ett diagram över häckens höjd.
+Grannarna började lägga märke till det. Det blev en **snackis** i hela området. Folk tog promenader förbi bara för att se hur det gick. Någon startade en grupp på Facebook som hette ”Häckkriget på Lövstigen”. Den fick tvåhundra medlemmar på en vecka. Folk postade foton varje dag. Någon gjorde ett **diagram** över häckens höjd.
 
 – Det här är pinsamt, sa Annika till Lars-Olof. Alla skrattar åt er.
 
@@ -227,7 +226,7 @@ I augusti var häcken sjuttio centimeter hög. Den såg ut som en tunn grön mur
 
 Och det var då något hände.
 
-En kväll satt Lars-Olof på sin altan och grillade. Han såg att Kent satt på sin altan och grillade också. Båda hade samma sorts **korv**. Båda hade samma sorts öl. Båda satt ensamma, för fruarna hade åkt till Gekås tillsammans – de hade blivit goda vänner under konflikten, av ren solidaritet.
+En kväll satt Lars-Olof på sin altan och grillade. Han såg att Kent satt på sin altan och grillade också. Båda hade samma sorts korv. Båda hade samma sorts öl. Båda satt ensamma, för fruarna hade åkt till Gekås tillsammans – de hade blivit goda vänner under konflikten, av ren solidaritet.
 
 Lars-Olof tittade på Kent. Kent tittade på Lars-Olof. Det var omöjligt att låtsas att de inte såg varandra över den låga häcken.
 
@@ -264,7 +263,7 @@ häcksax = hedge trimmer
 motorsåg = chainsaw
 krympt > krympa = shrink
 snackis = talking point (slang)
-korv = sausage
+diagram = diagram
 
 # 50
 title: Nattpasset
@@ -273,9 +272,9 @@ context: Nurse Sara works the night shift on a ward at Sahlgrenska hospital. It 
 ---
 Klockan var 21.30 när Sara gick in genom **personalingången** till Sahlgrenska. Det var hennes fjärde nattpass i rad. Hon hade sovit sju timmar under dagen, med mörkläggningsgardiner och öronproppar, men kroppen förstod ändå inte riktigt vad som pågick. Den trodde att det var morgon.
 
-Hon bytte om i omklädningsrummet. Vita byxor, vit tunika, bekväma skor. Hon drack en kopp kaffe ur termosen hon hade med sig hemifrån. Sjukhusets kaffe var **odrickbart**.
+Hon bytte om i omklädningsrummet. Vita byxor, vit tunika, **bekväma** skor. Hon drack en kopp kaffe ur termosen hon hade med sig hemifrån. Sjukhusets kaffe var **odrickbart**.
 
-Rapporten från kvällspersonalen tog en kvart. Avdelningen hade tjugotvå patienter. De flesta var stabila. En gammal man i **sal** fyra hade varit orolig och förvirrad. En kvinna i sal nio hade **feber** som de höll ögonen på. En ung kille i sal två hade opererats för blindtarmsinflammation och ville gå hem.
+Rapporten från kvällspersonalen tog en kvart. Avdelningen hade tjugotvå patienter. De flesta var stabila. En gammal man i **sal** fyra hade varit orolig och förvirrad. En kvinna i sal nio hade feber som de höll ögonen på. En ung kille i sal två hade opererats för blindtarmsinflammation och ville gå hem.
 
 – Lugn natt, förhoppningsvis, sa kvällssköterskan och gick hem.
 
@@ -318,9 +317,9 @@ Hon tänkte på kvinnan i sal nio. Hon visste inte ens vad hon hette. Kvinnan sk
 Det gjorde ingenting. Hon somnade på två minuter.
 ---
 personalingången > personalingång = staff entrance
+bekväma > bekväm = comfortable, handy
 odrickbart > odrickbar = undrinkable
 sal = hall, room
-feber = fever
 korridorens > korridor = corridor
 sepsis = sepsis
 intensiven = intensive care (informal)

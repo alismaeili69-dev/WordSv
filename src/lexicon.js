@@ -19,6 +19,8 @@ const IRREGULAR = {
   ser: 'se', såg: 'se', sett: 'se', går: 'gå', gick: 'gå', gått: 'gå', står: 'stå', stod: 'stå', stått: 'stå',
   dör: 'dö', dog: 'dö', dött: 'dö', ger: 'ge', gav: 'ge', gett: 'ge', sover: 'sova', sov: 'sova', sovit: 'sova',
   syns: 'synas', syntes: 'synas', synts: 'synas',
+  nån: 'någon', nåt: 'någon', nåra: 'någon', nånting: 'någonting', nånsin: 'någonsin', nånstans: 'någonstans',
+  sån: 'sådan', sånt: 'sådan', såna: 'sådan', tillbaks: 'tillbaka', gamle: 'gammal', lille: 'liten', käre: 'kär',
   själva: 'själv', självt: 'själv', sådana: 'sådan', sådant: 'sådan', stan: 'stad', värre: 'dålig', värst: 'dålig', värsta: 'dålig',
   // adjectives that change a lot
   större: 'stor', störst: 'stor', största: 'stor', bättre: 'bra', bäst: 'bra', bästa: 'bra',
@@ -36,14 +38,8 @@ const IRREGULAR = {
   möss: 'mus', gäss: 'gås', kor: 'ko', korna: 'ko', människor: 'människa', människorna: 'människa',
 };
 
-// a few everyday words the word list doesn't have
-const EXTRA = [
-  { id: 'x-finnas', sv: 'finnas', en: 'exist, be found; det finns = there is, there are', pos: 'verb', forms: 'finns, fanns, funnits', level: 'A1' },
-  { id: 'x-annu', sv: 'ännu', en: 'yet, still; even (ännu bättre = even better)', pos: 'adverb', forms: '', level: 'A2' },
-  { id: 'x-tv', sv: 'tv', en: 'TV, television', pos: 'noun', forms: 'en tv, tv:n, tv-apparater', level: 'A1' },
-  { id: 'x-app', sv: 'app', en: 'app', pos: 'noun', forms: 'en app, appen, appar', level: 'A1' },
-  { id: 'x-kilo', sv: 'kilo', en: 'kilo, kilogram', pos: 'noun', forms: 'ett kilo, kilot, kilo', level: 'A1' },
-];
+// everyday words the word list didn't have now live in data/everyday.json
+const EXTRA = [];
 const ONLY = { finns: 'finnas', fanns: 'finnas', funnits: 'finnas' }; // not "finna" (find)
 
 const WORD = /\p{L}+(?:[-'’]\p{L}+)*(?::\p{Ll}{1,3}(?!\p{L}))?/gu; // also tv:n, sms:et, Lucía, piñata

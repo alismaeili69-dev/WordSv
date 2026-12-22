@@ -3,7 +3,7 @@ title: Cykelhjälmen
 topic: Hälsa
 context: Seventeen-year-old Elin thinks bike helmets look stupid. She never wears one. Then she falls.
 ---
-Elin tyckte att **cykelhjälmar** var fula. De förstörde håret. Ingen av hennes kompisar hade hjälm. Det var bara barn och gamla människor som hade hjälm, tyckte hon.
+Elin tyckte att **cykelhjälmar** var **fula**. De förstörde håret. Ingen av hennes kompisar hade hjälm. Det var bara barn och gamla människor som hade hjälm, tyckte hon.
 
 Hennes mamma tjatade varje dag.
 
@@ -23,7 +23,7 @@ Hon kom inte ihåg själva fallet. Hon kom bara ihåg att hon låg på marken oc
 
 Kvinnan ringde efter en ambulans.
 
-På **sjukhuset** sydde de sex **stygn** i pannan. Hon hade en **hjärnskakning**. Hon fick ligga kvar i två dagar.
+På sjukhuset sydde de sex **stygn** i pannan. Hon hade en **hjärnskakning**. Hon fick ligga kvar i två dagar.
 
 Läkaren var en äldre man. Han satt på hennes säng och tittade på henne.
 
@@ -48,7 +48,7 @@ Elin log.
 – Den är snygg, sa hon.
 ---
 cykelhjälmar > cykelhjälm = bike helmet
-sjukhuset > sjukhus = hospital
+fula > ful = ugly
 stygn = stitch
 hjärnskakning = concussion
 tråkigaste > tråkig = most boring
@@ -66,9 +66,9 @@ Det var juli och det var trettio grader varmt i Stockholm. Hannes kom hem från 
 
 Det hade gått **sönder**.
 
-I kylskåpet fanns mat för en vecka. Han hade handlat dagen innan. **Kött**, **fisk**, mjölk, ost, grönsaker. Och i frysen fanns glass som nu var soppa.
+I kylskåpet fanns mat för en vecka. Han hade handlat dagen innan. Kött, fisk, mjölk, ost, grönsaker. Och i frysen fanns glass som nu var soppa.
 
-Han ringde hyresvärden. Det var en röst som sa att kontoret var stängt för semester. *Vid akuta ärenden, ring jourservice.*
+Han ringde hyresvärden. Det var en röst som sa att kontoret var stängt för semester. *Vid **akuta** ärenden, ring jourservice.*
 
 Han ringde jourservice. En trött man svarade.
 
@@ -82,7 +82,7 @@ Sedan fick han en idé. Han skrev en lapp och satte den i trapphuset.
 
 *Mitt kylskåp har gått sönder. Jag har för mycket mat. Grillfest på **gården** i kväll klockan sju. Alla välkomna!*
 
-Han bar ut sin gamla grill. Han tände den. Han lagade allt kött och all fisk. Han gjorde en stor sallad av grönsakerna.
+Han bar ut sin gamla grill. Han tände den. Han **lagade** allt kött och all fisk. Han gjorde en stor sallad av grönsakerna.
 
 Klockan sju kom **grannarna**. Först en, sedan fem, sedan femton. En del tog med sig saker. Bröd, dryck, en tårta. En granne tog med sig kalla läsk från sitt eget kylskåp. En annan granne tog med sig en **kylväska** med is.
 
@@ -102,9 +102,9 @@ Hannes tackade Olle med en flaska vin.
 ---
 öl = beer
 sönder = broken (gå sönder = break)
-kött = meat, flesh
-fisk = fish
+akuta > akut = urgent
 gården > gård = farm; yard
+lagade > laga = cook; repair
 grannarna > granne = neighbour
 kylväska = cool bag
 
@@ -113,13 +113,13 @@ title: Restaurangköket
 topic: Jobb
 context: Dawit gets a job as a dishwasher in a busy restaurant in Göteborg. The chef shouts all the time. Dawit stays calm.
 ---
-Dawit fick sitt första jobb i Sverige som **diskare** på en **restaurang** i Göteborg. Det var en populär restaurang vid hamnen. Den var full varje kväll.
+Dawit fick sitt första jobb i Sverige som **diskare** på en restaurang i Göteborg. Det var en populär restaurang vid hamnen. Den var full varje kväll.
 
-**Köket** var varmt och trångt. Det luktade stekt **fisk** och vitlök. Det var ljud överallt. Pannor, knivar, folk som ropade.
+Köket var varmt och trångt. Det luktade stekt fisk och vitlök. Det var ljud överallt. Pannor, **knivar**, folk som ropade.
 
 Kocken hette Magnus. Han var stor och röd i ansiktet och **skrek** hela tiden.
 
-– Snabbare! Var är tallrikarna? Jag behöver rena **kastruller**! Nu!
+– Snabbare! Var är **tallrikarna**? Jag behöver rena **kastruller**! Nu!
 
 Den första kvällen var Dawit chockad. Han hade aldrig varit i ett kök som det här. Han diskade så snabbt han kunde. Hans händer blev röda av det varma vattnet.
 
@@ -137,7 +137,7 @@ Magnus tittade på honom.
 
 – Du? Du är diskare.
 
-– I Eritrea jobbade jag på ett hotell, sa Dawit. Jag lagade mat i fem år.
+– I Eritrea jobbade jag på ett hotell, sa Dawit. Jag **lagade** mat i fem år.
 
 Magnus tvekade en sekund. Sedan räckte han honom en kniv.
 
@@ -160,11 +160,11 @@ Det sista löftet höll han inte. Men Dawit fick jobbet.
 Nu, tre år senare, har Dawit en egen meny på restaurangen en gång i månaden. Det är eritreansk mat. Det är alltid **fullbokat**.
 ---
 diskare = dishwasher (person)
-restaurang = restaurant
-Köket > kök = kitchen
-fisk = fish
+knivar > kniv = knife
 skrek > skrika = scream, shout
+tallrikarna > tallrik = plate
 kastruller > kastrull = saucepan
+lagade > laga = cook; repair
 fullbokat > fullbokad = fully booked
 
 # 60
@@ -182,9 +182,9 @@ Första dagen stod hon **framför** klassen. Läraren hette Ingrid.
 
 Tjugo barn tittade på Ruby. Hon ville försvinna.
 
-Lektionerna var svåra. Alla pratade snabbt. Hon förstod kanske **hälften**. På matematiken förstod hon siffrorna men inte orden. På svenskan förstod hon nästan ingenting.
+Lektionerna var svåra. Alla pratade snabbt. Hon förstod kanske **hälften**. På matematiken förstod hon siffrorna men inte orden. På **svenskan** förstod hon nästan ingenting.
 
-På rasten stod hon ensam vid **väggen**. Ingen pratade med henne. Hon tänkte på sina kompisar i London. Hon var nära att gråta.
+På rasten stod hon ensam vid väggen. Ingen pratade med henne. Hon tänkte på sina kompisar i London. Hon var nära att gråta.
 
 Sedan kom en tjej fram. Hon hade glasögon och en **fotboll** under armen.
 
@@ -217,7 +217,7 @@ Han nickade.
 telefon = phone
 framför > framföra = present, give
 hälften > hälft = half
-väggen > vägg = wall
+svenskan > svenska = Swedish (language)
 fotboll = football
 svordomar > svordom = swear word
 blicken > blick = look, gaze
@@ -241,7 +241,7 @@ Det var tjugosju grader den dagen. Jack svettades i sin tröja.
 
 Under veckan gjorde kusinerna många upptäckter.
 
-De upptäckte att det inte blev mörkt på natten. Mia kunde inte sova. Hon satt vid fönstret klockan ett och tittade ut på den ljusa himlen.
+De upptäckte att det inte blev **mörkt** på natten. Mia kunde inte sova. Hon satt vid fönstret klockan ett och tittade ut på den ljusa himlen.
 
 – Varför går inte solen ner? frågade hon.
 
@@ -271,7 +271,7 @@ Sista kvällen satt alla tre på bryggan vid sjön. Solen hängde lågt över va
 
 – Det är kallt på **vintern**, sa Ebba.
 
-– Då kommer vi tillbaka på vintern, sa Mia. Jag vill se **snö**.
+– Då kommer vi tillbaka på vintern, sa Mia. Jag vill se snö.
 
 Ebba lovade att visa dem snö. I gengäld lovade de att visa henne kängurur.
 
@@ -280,19 +280,19 @@ Nästa jul åker Ebba till Australien. Där är det sommar i december.
 Hon har packat en bikini och solkräm. Och, för säkerhets skull, en mössa.
 ---
 australisk = Australian
+mörkt > mörk = dark
 sjöar > sjö = lake
 krokodiler > krokodil = crocodile
 surströmming = fermented herring
 myggor > mygga = mosquito
 vintern > vinter = winter
-snö = snow
 
 # 62
 title: Turisten
 topic: Stad
 context: An American tourist asks Malin for directions in Stockholm's Old Town. She ends up spending the whole afternoon showing him around.
 ---
-Malin satt på en bänk i Gamla stan och åt en macka. Det var **lunch** och hon hade en timme. Hon jobbade på en bank i **närheten**.
+Malin satt på en bänk i Gamla stan och åt en **macka**. Det var lunch och hon hade en timme. Hon jobbade på en bank i **närheten**.
 
 En äldre man kom fram till henne. Han hade en stor **kamera** runt halsen och en karta i handen. Han såg förvirrad ut.
 
@@ -336,7 +336,7 @@ Två månader senare kom ett paket till banken. Det var en bok om svenskar i Min
 
 Malin har inte åkt till Minnesota än. Men hon har boken på sitt **nattduksbord**.
 ---
-lunch = lunch
+macka = sandwich
 närheten > närhet = neighbourhood, vicinity
 kamera = camera
 Nobelmuseet = the Nobel Prize Museum

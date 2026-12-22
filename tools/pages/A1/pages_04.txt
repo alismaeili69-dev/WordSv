@@ -101,7 +101,7 @@ Moa älskar sport. Hon spelar fotboll tre gånger i veckan. Hon **springer**, ho
 
 Ida älskar böcker. Hon **läser** hela tiden. Hon läser på bussen, i sängen och vid middagen. Mamma säger att hon ska lägga bort boken. Ida läser ändå.
 
-Moa är **högljudd**. Hon skrattar högt och pratar högt. Ida är tyst. Hon tänker mycket.
+Moa är högljudd. Hon skrattar högt och pratar högt. Ida är tyst. Hon tänker mycket.
 
 Moa har alltid bråttom. Ida har aldrig bråttom.
 
@@ -109,7 +109,7 @@ Ibland bråkar de. Moa tycker att Ida är tråkig. Ida tycker att Moa är jobbig
 
 En dag i skolan har Moa ett prov i **svenska**. Hon är dålig på svenska. Hon är nervös. Ida är bra på svenska.
 
-– Hjälp mig, säger Moa på kvällen.
+– **Hjälp** mig, säger Moa på kvällen.
 
 Ida hjälper henne. De sitter i köket i tre timmar. Ida förklarar och Moa lär sig.
 
@@ -126,8 +126,8 @@ De är olika. Men tillsammans är de ett bra **lag**.
 skillnaden > skillnad = difference
 springer > springa = run
 läser > läsa = read
-högljudd = loud
 svenska > svensk = Swedish
+Hjälp > hjälpa = help
 lag = team
 
 # 34
@@ -187,9 +187,9 @@ title: Simhallen
 topic: Hälsa
 context: Fatima is 35 years old. She never learned to swim as a child. Now she wants to learn.
 ---
-Fatima är trettiofem år. Hon kan inte simma. Hon lärde sig aldrig när hon var barn.
+Fatima är trettiofem år. Hon kan inte **simma**. Hon lärde sig aldrig när hon var barn.
 
-Hennes två **söner** kan simma. De lärde sig i skolan. På **sommaren** badar de i sjön. Fatima sitter på stranden och tittar. Hon är lite **avundsjuk**.
+Hennes två **söner** kan simma. De lärde sig i skolan. På **sommaren** badar de i sjön. Fatima sitter på stranden och tittar. Hon är lite avundsjuk.
 
 En dag ser hon en lapp på biblioteket. *Simskola för **vuxna**. **Måndagar** klockan sju. Simhallen.*
 
@@ -217,9 +217,9 @@ I augusti går hon till sjön med sina söner. Hon går i vattnet. Hon simmar ti
 
 Sönerna applåderar från stranden.
 ---
+simma = swim
 söner > son = son
 sommaren > sommar = summer
-avundsjuk = jealous, envious
 vuxna > växa = grow
 Måndagar > måndag = Monday
 vattnet > vatten = water
@@ -233,7 +233,7 @@ Max är åtta år. Han och pappa är i Värmland. De bor i en stuga i **skogen**
 
 – Jag vill se en älg, säger Max.
 
-– Det är svårt, säger pappa. Älgar är **blyga**. De gömmer sig.
+– Det är svårt, säger pappa. Älgar är blyga. De gömmer sig.
 
 – Men jag vill!
 
@@ -249,7 +249,7 @@ Pappa skrattar.
 
 – Det finns älgar, säger han. Men de vill inte **träffa** oss.
 
-De sitter tysta. De äter **smörgåsar** och dricker saft.
+De sitter tysta. De **äter** **smörgåsar** och dricker saft.
 
 Då hör de ett ljud. Krasch. Någonting stort går i skogen. Grenar knäcks.
 
@@ -270,9 +270,9 @@ Max tittar på pappa. Pappa tittar på Max.
 De pratar inte om något annat resten av semestern.
 ---
 skogen > skog = forest
-blyga > blyg = shy
 trött = tired
 träffa = meet, hit
+äter > äta = eat
 smörgåsar > smörgås = sandwich
 enorm = enormous, huge
 

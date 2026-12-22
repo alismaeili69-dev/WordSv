@@ -5,7 +5,7 @@ context: In 1985, twelve-year-old Karin from Sundsvall got a pen pal in Japan. F
 ---
 När Karin var tolv år fick hela klassen en **brevvän** i ett annat land. Det var 1985. Karin fick en flicka i Japan som hette Yuki.
 
-De skrev brev till varandra. Långa brev, på dålig engelska, med **teckningar** och **fotografier**. Karin berättade om snön i Sundsvall, om sin hund och om sin jobbiga lillebror. Yuki berättade om körsbärsblommor, om sin skola i Osaka och om sin **mormor** som gjorde de bästa nudlarna i världen.
+De skrev brev till varandra. Långa brev, på dålig engelska, med **teckningar** och **fotografier**. Karin berättade om snön i Sundsvall, om sin hund och om sin jobbiga lillebror. Yuki berättade om **körsbärsblommor**, om sin skola i Osaka och om sin mormor som gjorde de bästa nudlarna i världen.
 
 Det tog tre veckor för ett brev att komma fram. Karin sprang till brevlådan varje dag.
 
@@ -50,7 +50,7 @@ Nästa år åker Karin till Osaka. Hon ska äta mormors nudlar.
 brevvän = pen pal
 teckningar > teckning = drawing
 fotografier > fotografi = photograph
-mormor = grandmother (mother's mother)
+körsbärsblommor > körsbärsblomma = cherry blossom
 skylt = sign
 låda = box
 barndom = childhood
@@ -141,7 +141,7 @@ Ingvar tittade på henne.
 
 Så började det. Varje lördag förmiddag gick Sara över till Ingvar. Han satt i en stol i trädgården och gav **instruktioner**. Hon gjorde jobbet.
 
-Han lärde henne att **rensa** ogräs. Att **beskära** rosor. Att så frön och sätta **potatis**. Att känna på jorden för att veta om den behövde vatten. Han visste namnen på varenda växt. Han visste när varje blomma skulle blomma.
+Han lärde henne att **rensa** ogräs. Att **beskära** rosor. Att så frön och sätta potatis. Att känna på jorden för att veta om den behövde vatten. Han visste namnen på varenda växt. Han visste när varje blomma skulle blomma.
 
 Sara skrev ner allt i en anteckningsbok. Hon tog bilder. Hon frågade om allt.
 
@@ -163,7 +163,7 @@ I augusti bjöd Ingvar henne på middag. Han hade plockat grönsaker från lande
 
 Ingvar dog två år senare. Han var åttiofyra.
 
-Hans barn sålde huset. Men de frågade Sara om hon ville ha något från trädgården. Hon valde en rosenbuske. Den gamla röda rosen som Ingvar hade planterat när han flyttade in 1972.
+Hans barn sålde huset. Men de frågade Sara om hon ville ha något från trädgården. Hon valde en **rosenbuske**. Den gamla röda rosen som Ingvar hade planterat när han flyttade in 1972.
 
 Den står i hennes trädgård nu. Hon har grävt upp halva gräsmattan och gjort ett eget grönsaksland.
 
@@ -175,7 +175,7 @@ vilda > vild = wild
 instruktioner > instruktion = instruction
 rensa = clean out, clear
 beskära = prune
-potatis = potato
+rosenbuske = rose bush
 
 # 54
 title: Sömnlös
@@ -186,7 +186,7 @@ Daniel hade inte sovit ordentligt på sex månader.
 
 Han somnade klockan elva. Sedan vaknade han klockan två. Och sedan låg han **vaken**. Han tänkte på jobbet, på pengar, på allt han måste göra. Han tittade på klockan. Halv tre. Tre. Halv fyra. Klockan fem somnade han igen. Klockan sex ringde väckarklockan.
 
-Han var trött hela tiden. Han drack sex **koppar** kaffe om dagen. Han glömde saker. Han blev arg på sina kollegor för småsaker.
+Han var trött hela tiden. Han drack sex koppar kaffe om dagen. Han glömde saker. Han blev arg på sina kollegor för **småsaker**.
 
 Han hade försökt allt. Han hade köpt **mörkläggningsgardiner**. Han hade köpt en ny **madrass**. Han hade druckit kamomillte och lyssnat på meditationsappar. Han hade tagit **sömntabletter** som han köpte på apoteket. Inget hjälpte.
 
@@ -235,7 +235,7 @@ Nu ligger telefonen fortfarande i köket på natten. Daniel har läst tolv böck
 – Jag trodde att jag hade ett **sömnproblem**, säger han. Men jag hade ett telefonproblem.
 ---
 vaken = awake
-koppar > kopp = cup
+småsaker > småsak = small thing, trifle
 mörkläggningsgardiner > mörkläggningsgardin = blackout curtain
 madrass = mattress
 sömntabletter > sömntablett = sleeping pill
@@ -307,13 +307,13 @@ context: Kind-hearted Lena can never say no. She bakes for every school event, h
 ---
 Lena kunde inte säga nej. Det hade hon aldrig kunnat.
 
-När skolan frågade om någon kunde baka till julmarknaden, bakade Lena. Tre **plåtar** kanelbullar och en sockerkaka.
+När skolan frågade om någon kunde **baka** till julmarknaden, bakade Lena. Tre **plåtar** kanelbullar och en sockerkaka.
 
 När grannen frågade om någon kunde **vattna** hans blommor under semestern, vattnade Lena. I tre veckor.
 
 När kollegan frågade om någon kunde ta hans pass på lördagen, tog Lena det. Igen.
 
-När föreningen behövde en ny **kassör**, blev Lena kassör.
+När föreningen behövde en ny kassör, blev Lena kassör.
 
 Hon var snäll. Alla tyckte om henne. Alla visste att Lena alltid ställde upp.
 
@@ -343,7 +343,7 @@ Lena ville tro på det. Men det var svårt.
 
 Hon bestämde sig för ett **experiment**. I en månad skulle hon säga nej till en sak varje vecka. Bara en.
 
-Första veckan frågade skolan om hon kunde baka till vårfesten. Hennes mage knöt sig. Hon skrev ett mejl. Hon **raderade** det. Hon skrev det igen.
+Första veckan frågade skolan om hon kunde baka till vårfesten. Hennes mage knöt sig. Hon skrev ett **mejl**. Hon **raderade** det. Hon skrev det igen.
 
 *Tyvärr kan jag inte den här gången.*
 
@@ -363,9 +363,10 @@ Hon bakar fortfarande ibland. Men bara när hon har lust.
 
 – Det är en konst att säga nej, säger hon till sin dotter. Man måste öva. Precis som med allt annat.
 ---
+baka = bake
 plåtar > plåt = sheet metal; baking tray
 vattna = water
-kassör = cashier, treasurer
 utmattad = exhausted
 experiment = experiment
+mejl = email
 raderade > radera = delete

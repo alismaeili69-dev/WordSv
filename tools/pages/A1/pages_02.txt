@@ -397,7 +397,7 @@ Jag heter Ebba. Jag är tolv år. Jag har en lillebror. Han heter Sam och är fe
 
 Sam gör allt som jag gör. Allt.
 
-Om jag **äter** **yoghurt**, vill Sam äta yoghurt. Om jag läser en **bok**, tar Sam en bok. Han kan inte läsa, men han håller boken och tittar på den. Ibland håller han den upp och ner.
+Om jag **äter** **yoghurt**, vill Sam äta yoghurt. Om jag **läser** en **bok**, tar Sam en bok. Han kan inte läsa, men han håller boken och tittar på den. Ibland håller han den upp och ner.
 
 Om jag sjunger, sjunger Sam. Om jag dansar, dansar Sam. Om jag har en röd tröja, vill Sam ha en röd tröja.
 
@@ -413,7 +413,7 @@ En dag ramlar jag med cykeln. Jag får ett stort sår på knät. Det gör ont. J
 
 Sam kommer springande. Han tittar på mitt knä. Sedan springer han in i huset.
 
-Han kommer tillbaka med ett **plåster**. Det har bilder av dinosaurier på sig. Det är hans favoritplåster. Han sätter det på mitt knä.
+Han kommer tillbaka med ett plåster. Det har bilder av dinosaurier på sig. Det är hans favoritplåster. Han sätter det på mitt knä.
 
 – Så, säger han. Nu är det bra.
 
@@ -429,9 +429,9 @@ Men säg inte det till Sam.
 ---
 äter > äta = eat
 yoghurt = yoghurt
+läser > läsa = read
 bok = book
 härmar > härma = copy, imitate
-plåster = plaster, Band-Aid
 gulligt > gullig = sweet, cute
 
 # 20

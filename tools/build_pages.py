@@ -54,7 +54,7 @@ def load_bank():
     """lemma -> every word with that lemma: the word list first, then data/dict_extra.json"""
     bank = {}
     words = []
-    for f in ("data/kelly.json", "data/words.json", "data/phrasal.json", "data/slang.json"):
+    for f in ("data/kelly.json", "data/words.json", "data/everyday.json", "data/phrasal.json", "data/slang.json"):
         words += json.load(open(f, encoding="utf-8"))
     try:
         words += json.load(open("data/dict_extra.json", encoding="utf-8"))["words"]

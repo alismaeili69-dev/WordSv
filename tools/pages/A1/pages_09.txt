@@ -99,9 +99,9 @@ title: Picknick
 topic: Natur
 context: It is the first warm day of spring. Three friends have a picnic in the park. Some uninvited guests arrive.
 ---
-Det är maj. Det är den första varma dagen. Solen skiner. Alla är **ute**.
+Det är maj. Det är den första varma dagen. **Solen** skiner. Alla är **ute**.
 
-Lina, Hamid och Olivia har en **picknick** i parken. De har en stor filt. De har mackor, frukt, kakor och saft. Hamid har bakat en chokladkaka.
+Lina, Hamid och Olivia har en picknick i parken. De har en stor filt. De har mackor, frukt, kakor och saft. Hamid har bakat en chokladkaka.
 
 De sätter sig på filten. Det är skönt i solen. Fåglarna sjunger. Träden är ljusgröna.
 
@@ -137,8 +137,8 @@ Fiskmåsen tar en macka och flyger. De skrattar igen.
 
 Det gör de inte. De har picknick varje lördag hela sommaren.
 ---
+Solen > sol = sun
 ute = outside, outdoors
-picknick = picnic
 livet > liv = life
 myrstack = anthill
 behålla = keep

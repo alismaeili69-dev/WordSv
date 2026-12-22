@@ -5,7 +5,7 @@ context: Sixteen-year-old Saga worries so much about climate change that she can
 ---
 Saga var sexton och tänkte på klimatet hela tiden. Hon läste nyheterna varje dag. Om skogsbränder, översvämningar och **smältande** isar. Om forskare som varnade. Om politiker som inte gjorde tillräckligt.
 
-Hon slutade äta kött. Hon slutade flyga. Hon **cyklade** överallt. Men det kändes inte som nog. Ingenting kändes som nog.
+Hon slutade äta kött. Hon slutade flyga. Hon cyklade överallt. Men det kändes inte som nog. Ingenting kändes som nog.
 
 Hon låg **vaken** på nätterna och kände sig **maktlös**. Vad var poängen med att **plugga**, att planera en framtid, om framtiden ändå var förstörd?
 
@@ -31,7 +31,7 @@ Nästa morgon tog han med henne ut på gården. De gick till en del av marken d�
 
 Han pekade på en bäck som rann genom skogen.
 
-– Där fanns inga fiskar förut. Nu finns det öring. Och där borta har vi en **våtmark** som min son har grävt. Där kommer det fåglar som jag inte har sett på femtio år.
+– Där fanns inga fiskar förut. Nu finns det **öring**. Och där borta har vi en **våtmark** som min son har grävt. Där kommer det fåglar som jag inte har sett på femtio år.
 
 Saga tittade sig omkring. Det var vackert. Fåglarna sjöng.
 
@@ -48,11 +48,11 @@ Hon är fortfarande orolig ibland. Det är kanske rimligt att vara det. Men hon 
 Han har skrivit det på en lapp. Saga har den på sin vägg.
 ---
 smältande > smälta = melt, smelt
-cyklade > cykla = cycle, ride a bike
 vaken = awake
 maktlös = powerless
 plugga = study (informal)
 regnar > regna = rain
+öring = trout
 våtmark = wetland
 
 # 67
@@ -70,11 +70,11 @@ När deras mamma fyllde sjuttio önskade hon sig en sak.
 
 Systrarna tittade på varandra. Det var omöjligt att säga nej till mamma på hennes födelsedag.
 
-I augusti stod de på **stationen** i Abisko med var sin tung ryggsäck. Leden gick från Abisko **söderut** genom fjällen. De skulle gå sex mil på sex dagar och sova i fjällstugor.
+I augusti stod de på stationen i Abisko med var sin tung ryggsäck. Leden gick från Abisko **söderut** genom fjällen. De skulle gå sex mil på sex dagar och sova i fjällstugor.
 
 Första dagen pratade de nästan inte alls. De gick i tystnad genom en dal med en **fors** som brusade bredvid stigen. Det var vackert. Men det var obekvämt.
 
-Andra dagen regnade det. De var blöta och trötta. På kvällen i **stugan** bråkade de om vem som skulle laga maten. Det var ett dumt bråk. Men det var första gången de pratade på riktigt på flera år.
+Andra dagen regnade det. De var blöta och trötta. På kvällen i **stugan** **bråkade** de om vem som skulle laga maten. Det var ett dumt bråk. Men det var första gången de pratade på riktigt på flera år.
 
 Tredje dagen gick de över ett högt pass. Det var brant och stenigt. Lisa halkade och slog i knät. Anna hjälpte henne upp. Hon bar Lisas ryggsäck en bit.
 
@@ -115,10 +115,10 @@ Nu går systrarna en vecka i fjällen varje sommar. De har gått hela Kungsleden
 bråk = row, trouble
 födelsedagar > födelsedag = birthday
 Kungsleden = the King's Trail (hiking trail in Lapland)
-stationen > station = station
 söderut = southwards
 fors = rapids
 stugan > stuga = cottage, cabin
+bråkade > bråka = argue, quarrel
 
 # 68
 title: Sista tåget
@@ -127,7 +127,7 @@ context: Ella misses the last train home from Stockholm to Uppsala. A stranger a
 ---
 Klockan var 00.47. Ella sprang genom Stockholms central. Hon hade varit på en **konsert** med en kompis. Konserten hade dragit ut på tiden. Hon hade glömt bort klockan.
 
-Hon kom fram till perrongen precis när det sista tåget till Uppsala rullade iväg. Hon stod och tittade på de röda ljusen som försvann in i tunneln.
+Hon kom fram till **perrongen** precis när det sista tåget till Uppsala rullade iväg. Hon stod och tittade på de röda ljusen som försvann in i tunneln.
 
 – Nej, sa hon högt. Nej, nej, nej.
 
@@ -147,7 +147,7 @@ De tittade på varandra. Sedan började de skratta. Det var inte roligt. Men det
 
 Han hette Amir. Han studerade musik i Uppsala och spelade på **barer** i Stockholm på helgerna för att tjäna pengar.
 
-**Stationen** höll på att stänga. En vakt sa att de måste gå ut.
+Stationen höll på att stänga. En vakt sa att de måste gå ut.
 
 De gick ut på gatan. Det var kallt. Det var oktober.
 
@@ -186,10 +186,10 @@ Ella log.
 De missade aldrig tåget igen. Nästan aldrig.
 ---
 konsert = concert
+perrongen > perrong = platform
 gitarr = guitar
 uppgivet > uppgiven = resigned, defeated
 barer > bar = bar
-Stationen > station = station
 sjuksköterskor > sjuksköterska = nurse
 nattpass = night shift
 
@@ -198,11 +198,11 @@ title: Den nya i klassen
 topic: Studier
 context: Fifteen-year-old Noor from Syria starts at a school in a small town in Dalarna. One girl decides to make her feel welcome, against her friends' wishes.
 ---
-När Noor kom in i klassrummet första dagen blev det tyst. Alla tittade på henne. Hon hade en blå **sjal** och en ryggsäck som var för stor. Hon tittade ner i golvet.
+När Noor kom in i **klassrummet** första dagen blev det tyst. Alla tittade på henne. Hon hade en blå **sjal** och en ryggsäck som var för stor. Hon tittade ner i golvet.
 
 – Det här är Noor, sa läraren. Hon kommer från Syrien. Hon har bott i Sverige i ett år. Var snälla mot henne.
 
-Noor satte sig längst bak. Ingen satte sig bredvid henne.
+Noor satte sig längst **bak**. Ingen satte sig bredvid henne.
 
 Ebba satt två rader framför. Hon vände sig om och tittade på Noor. Noor såg ensam ut. Och rädd.
 
@@ -232,7 +232,7 @@ Ebbas kompisar tittade på henne som om hon hade gjort något konstigt.
 
 Wilma ryckte på **axlarna** och gick.
 
-Ebba och Noor åt lunch tillsammans varje dag. Det visade sig att Noor var mycket rolig. Hon gjorde **imitationer** av lärarna som fick Ebba att skratta så mycket att hon fick **mjölk** i **näsan**. Hon var bra på **matte**. Hon drömde om att bli läkare.
+Ebba och Noor åt lunch tillsammans varje dag. Det visade sig att Noor var mycket rolig. Hon gjorde **imitationer** av lärarna som fick Ebba att skratta så mycket att hon fick mjölk i näsan. Hon var bra på **matte**. Hon drömde om att bli läkare.
 
 Hon berättade om sitt liv i Aleppo. Om kriget. Om resan till Sverige. Om sin lillebror som var rädd för höga ljud. Ebba lyssnade. Hon förstod att Noor hade varit med om mer än hon själv kunde föreställa sig.
 
@@ -254,12 +254,12 @@ Hon tittade på Ebba.
 
 – Men det räcker med en person som säger hej.
 ---
+klassrummet > klassrum = classroom
 sjal = shawl, scarf
+bak = at the back, behind
 rasten > rast = break
 axlarna > axel = shoulder
 imitationer > imitation = impression, imitation
-mjölk = milk
-näsan > näsa = nose
 matte = maths
 
 # 70
@@ -269,7 +269,7 @@ context: Forty-eight-year-old Göran goes to Systembolaget to buy wine for a din
 ---
 Göran skulle ha **middagsbjudning** på lördagen. Han hade lagat mat i två dagar. Allt var klart. Han behövde bara köpa vin.
 
-Han gick till **Systembolaget**. Det är den enda affären i Sverige som säljer vin och **sprit**. Det var fredag eftermiddag och lång kö.
+Han gick till **Systembolaget**. Det är den enda affären i Sverige som säljer vin och **sprit**. Det var fredag eftermiddag och lång **kö**.
 
 Han tog två **flaskor** rött vin och en flaska vitt. Han ställde sig i kön. Efter tjugo minuter var det hans tur.
 
@@ -307,7 +307,7 @@ Han ringde sin fru. Hon svarade inte. Han ringde sin son. Sonen svarade.
 
 – Pappa?
 
-– Kan du ta mitt körkort från den blå jackan och komma till Systembolaget? Det är **akut**.
+– Kan du ta mitt körkort från den blå jackan och komma till Systembolaget? Det är akut.
 
 – Akut? På Systemet?
 
@@ -338,7 +338,7 @@ Hon har inte gjort det än.
 middagsbjudning = dinner party
 Systembolaget = Systembolaget (state alcohol shop)
 sprit = spirits, alcohol
+kö = queue
 flaskor > flaska = bottle
 plånboken > plånbok = wallet
-akut = urgent
 komplimang = compliment

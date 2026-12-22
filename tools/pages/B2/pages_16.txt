@@ -145,15 +145,15 @@ Saga hade planerat sin **utstyrsel** som påskkärring sedan januari. Hon skulle
 
 – Jag vet faktiskt inte, sa mamma. Det har bara alltid varit så.
 
-På skärtorsdagen klockan fyra var hon klar. Hon tittade på sig själv i hallspegeln och var mycket nöjd. Hon såg ut som en riktig häxa. En snäll häxa, men ändå.
+På skärtorsdagen klockan fyra var hon klar. Hon tittade på sig själv i hallspegeln och var mycket nöjd. Hon såg ut som en riktig **häxa**. En snäll häxa, men ändå.
 
-Hon hade gjort påskkort också. Hon hade ritat tuppar, ägg och **kycklingar** på gula papper och skrivit ”Glad **påsk**!” på dem med så fina bokstäver hon kunde. Hon skulle ge ett kort till varje granne och få godis **i utbyte**. Det var **affärsmodellen**.
+Hon hade gjort påskkort också. Hon hade ritat tuppar, ägg och kycklingar på gula papper och skrivit ”Glad påsk!” på dem med så fina bokstäver hon kunde. Hon skulle ge ett kort till varje granne och få godis **i utbyte**. Det var **affärsmodellen**.
 
 Hon gick från dörr till dörr i radhusområdet. Hos familjen Andersson fick hon en chokladkyckling. Hos tant Berit fick hon en hel påse godis och en kram. Hos de nya grannarna, som var från Tyskland och inte riktigt förstod vad som pågick, fick hon en banan. Det var också okej.
 
 Sedan kom hon till nummer 14. Där bodde herr Holm.
 
-Alla barn i området visste att man inte **knackade** på hos herr Holm. Han var gammal och sur. Han klagade när barnen spelade fotboll på gatan. Han hade en skylt på dörren där det stod ”Ingen reklam. Inga försäljare. Inga barn.” Det sista hade någon lagt till med tusch, och ingen visste om det var han själv eller någon som skämtade.
+Alla barn i området visste att man inte **knackade** på hos herr Holm. Han var gammal och sur. Han klagade när barnen spelade fotboll på gatan. Han hade en skylt på dörren där det stod ”Ingen reklam. Inga **försäljare**. Inga barn.” Det sista hade någon lagt till med tusch, och ingen visste om det var han själv eller någon som skämtade.
 
 Saga stod länge framför dörren. Sedan knackade hon. En riktig påskkärring var inte feg.
 
@@ -205,11 +205,11 @@ Och varje skärtorsdag står det en skål med godis på hans trappa.
 ---
 utstyrsel = outfit, get-up
 förrådet > förråd = storeroom, supply
-kycklingar > kyckling = chicken
-påsk = Easter
+häxa = witch
 i utbyte = in exchange
 affärsmodellen > affärsmodell = business model
 knackade > knacka = knock
+försäljare = salesperson, seller
 buckig = dented
 
 # 79
@@ -217,7 +217,7 @@ title: Farfar och klimatet
 topic: Samhälle
 context: Nineteen-year-old Tove studies environmental science. Her grandfather is a dairy farmer in Västergötland. Every family dinner ends in an argument. Then she spends a summer on the farm.
 ---
-Varje gång Tove och **farfar** Ivar träffades blev det bråk. Det började alltid oskyldigt, vid middagsbordet. Någon nämnde vädret. Någon nämnde en artikel i tidningen. Och sedan var det igång.
+Varje gång Tove och farfar Ivar träffades blev det bråk. Det började alltid oskyldigt, vid middagsbordet. Någon nämnde vädret. Någon nämnde en artikel i tidningen. Och sedan var det igång.
 
 – Ni unga tror att allt är så enkelt, sa farfar. Sluta äta kött, sluta köra bil. Men någon måste producera maten.
 
@@ -235,15 +235,15 @@ Hon studerade **miljövetenskap** på universitetet. Han hade drivit en **mjölk
 
 Sedan blev farfar sjuk. Inget allvarligt, men han hade **opererat** höften och fick inte jobba på två månader. Pappa hade inte möjlighet att ta ledigt. Gården behövde hjälp under sommaren.
 
-– Jag kan åka, sa Tove till allas förvåning. Jag har sommarlov.
+– Jag kan åka, sa Tove till allas **förvåning**. Jag har sommarlov.
 
 Det första hon lärde sig var att det var tungt. Hon gick upp klockan fem varje morgon för att mjölka. Hon skottade **gödsel**. Hon körde traktor, vilket hon var hemsk på i början. Hon var så trött på kvällarna att hon somnade vid middagsbordet.
 
-Farfar satt på verandan med sina kryckor och gav order. De **bråkade** inte. De hade inte energi till det.
+Farfar satt på verandan med sina kryckor och gav order. De bråkade inte. De hade inte energi till det.
 
 Men hon tittade och lyssnade. Och hon började se saker hon inte hade förstått.
 
-Hon såg att farfar visste exakt hur mycket gödsel varje åker behövde, och att han aldrig använde mer. Hon såg att han hade sparat en remsa längs bäcken där han aldrig plöjde, för att vattnet inte skulle bli **förorenat**. Han hade lämnat stenmurarna och åkerholmarna kvar, där fåglar och insekter levde. Han hade planterat ett lövträd för varje träd han hade fällt i femtio år.
+Hon såg att farfar visste exakt hur mycket gödsel varje åker behövde, och att han aldrig använde mer. Hon såg att han hade sparat en **remsa** längs bäcken där han aldrig plöjde, för att vattnet inte skulle bli **förorenat**. Han hade lämnat stenmurarna och åkerholmarna kvar, där fåglar och insekter levde. Han hade planterat ett lövträd för varje träd han hade fällt i femtio år.
 
 – Varför gör du det? frågade hon en kväll.
 
@@ -277,12 +277,12 @@ Förra veckan ringde farfar. Det gjorde han aldrig.
 
 Hon har aldrig hört honom låta så stolt.
 ---
-farfar = grandfather
 miljövetenskap = environmental science
 mjölkgård = dairy farm
 opererat > operera = operate
+förvåning = surprise
 gödsel = manure
-bråkade > bråka = argue, quarrel
+remsa = strip
 förorenat > förorenad = polluted
 observationer > observation = observation
 

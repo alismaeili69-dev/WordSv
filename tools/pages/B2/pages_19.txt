@@ -159,7 +159,7 @@ Hugos mamma Kerstin var den mest vanliga människan han kände. Hon var tandskö
 
 Han älskade henne. Men han tyckte inte att hon var särskilt intressant.
 
-Han var tjugo nu och pluggade i Göteborg. Han var hemma i Lund över jullovet. En kväll när mamma var på julbord med jobbet letade han efter en laddare i hennes **skrivbord**. Längst ner i en låda hittade han en tjock bunt papper. Det var ett manus. Överst stod det: ”Det sista vittnet – kapitel 1–24. **Utkast** 3.”
+Han var tjugo nu och pluggade i Göteborg. Han var hemma i Lund över jullovet. En kväll när mamma var på julbord med jobbet letade han efter en laddare i hennes skrivbord. Längst ner i en låda hittade han en tjock bunt papper. Det var ett manus. Överst stod det: ”Det sista vittnet – kapitel 1–24. **Utkast** 3.”
 
 Han började läsa. Han kunde inte sluta.
 
@@ -175,7 +175,7 @@ När mamma kom hem satt han vid köksbordet med manuset framför sig. Hon stanna
 
 – Ja, sa hon. Det är jag.
 
-De satt uppe till tre på natten. Hon berättade allt. Hon hade börjat skriva när Hugo var liten och hans pappa hade flyttat. Hon hade skrivit på nätterna, när han sov, för att hon behövde något som var hennes. Den första boken hade hon skickat till ett förlag under en **pseudonym**, för att hon skämdes. Den blev antagen. Sedan blev den en succé.
+De satt uppe till tre på natten. Hon berättade allt. Hon hade börjat skriva när Hugo var liten och hans pappa hade flyttat. Hon hade skrivit på nätterna, när han sov, för att hon behövde något som var hennes. Den första boken hade hon skickat till ett förlag under en **pseudonym**, för att hon skämdes. Den blev antagen. Sedan blev den en **succé**.
 
 – Men varför har du aldrig berättat? frågade Hugo.
 
@@ -214,13 +214,13 @@ Den åttonde boken kom ut i höstas. Den är tillägnad ”H., som höll tyst”
 Hugo har den på sitt nattduksbord. Han har läst den fyra gånger.
 ---
 klinik = clinic
-skrivbord = desk
 utkast = draft
 seriemördare = serial killer
 polisarbete = police work
 stirrade > stirra = stare
 deckarserier > deckarserie = crime series
 pseudonym = pseudonym, pen name
+succé = success, hit
 
 # 94
 title: Derbyt
@@ -269,13 +269,13 @@ Och Oscar kunde inte hålla sig.
 
 Det var bara en liten rörelse. En knytnäve som for upp i luften. Ett litet ”JA!” som **slank** ut innan han hann stoppa det.
 
-Det blev helt tyst i **vardagsrummet**.
+Det blev helt tyst i vardagsrummet.
 
 Pappa vände sig långsamt om och tittade på honom. Det var en blick som Ebba aldrig hade sett förut. Den var kall som is.
 
 – Du, sa pappa. Är Djurgårdare.
 
-Oscar svalde. Han tittade på Ebba. Sedan tittade han på pappa. Och sedan gjorde han det enda modiga han kunde göra.
+Oscar **svalde**. Han tittade på Ebba. Sedan tittade han på pappa. Och sedan gjorde han det enda modiga han kunde göra.
 
 – Ja, sa han. Sedan jag var sex år. Förlåt att vi inte sa något.
 
@@ -304,7 +304,7 @@ frid och fröjd = peace and joy, all is well
 vrålade > vråla = roar
 kvitterade > kvittera = equalise (in a match)
 slank = slim
-vardagsrummet > vardagsrum = living room
+svalde > svälja = swallow
 
 # 95
 title: Kylskåpsmysteriet

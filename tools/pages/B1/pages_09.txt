@@ -7,7 +7,7 @@ Moas föräldrar hade skilt sig för tre år sedan. Pappa hade flyttat till Göt
 
 Sedan kom Thomas.
 
-Mamma hade träffat honom på jobbet. Han var lärare, femtio år och skallig. Han hade en hund som hette Bosse och två vuxna barn. Han var snäll. Han var rolig. Han försökte väldigt hårt.
+Mamma hade träffat honom på jobbet. Han var lärare, femtio år och **skallig**. Han hade en hund som hette Bosse och två vuxna barn. Han var snäll. Han var rolig. Han försökte väldigt hårt.
 
 Moa tyckte inte om honom.
 
@@ -19,7 +19,7 @@ Det gjorde det värre. Det kändes som om han försökte muta henne.
 
 – Det är det som är problemet, sa Moa.
 
-Hon var otrevlig mot honom. Inte mycket, men lite. Hon svarade med ett ord när han frågade något. Hon gick till sitt rum när han kom. Hon himlade med ögonen åt hans **skämt**.
+Hon var otrevlig mot honom. Inte mycket, men lite. Hon svarade med ett ord när han frågade något. Hon gick till sitt rum när han kom. Hon himlade med ögonen åt hans skämt.
 
 Mamma märkte det. En kväll satte hon sig på Moas säng.
 
@@ -49,25 +49,25 @@ Moa tittade upp.
 
 – Han var inte min pappa, sa Thomas. Och det försökte han aldrig vara. Han var bara där. Och till slut förstod jag att det var okej att tycka om honom ändå. Utan att det betydde att jag **svek** min pappa.
 
-Han ställde en **kopp** te framför henne.
+Han ställde en kopp te framför henne.
 
 – Jag försöker inte vara din pappa, sa han. Jag vill bara vara någon som du kan stå ut med. Det räcker för mig.
 
 Moa sa ingenting. Men hon drack teet.
 
-Det tog lång tid. Men något förändrades den dagen. Moa slutade himla med ögonen. Hon började skratta åt hans dåliga skämt. Ibland.
+Det tog lång tid. Men något förändrades den dagen. Moa slutade **himla** med ögonen. Hon började skratta åt hans dåliga skämt. Ibland.
 
 Nu bor Thomas hos dem. Bosse också. Moa går ut med Bosse varje kväll. Hon säger att det är för hundens skull.
 
 Thomas vet att det inte bara är det. Men han säger ingenting. Han är klok på det sättet.
 ---
 team = team
+skallig = bald
 present = present
 födelsedag = birthday
-skämt = joke, jest
 axlarna > axel = shoulder
 svek > svika = betray, let down
-kopp = cup
+himla = really, awfully
 
 # 47
 title: Vinprovningen
@@ -80,9 +80,9 @@ En dag fick han en inbjudan. *Vinprovning på fredag! Vi provar sex viner från 
 
 Oskar visste ingenting om vin. Han drack ibland en öl. På fester drack han det som fanns. Men han ville inte verka **okunnig**.
 
-Han googlade i två dagar. Han lärde sig ord som ”tanniner”, ”syra” och ”eftersmak”. Han tittade på videor där män i kavaj snurrade på vinglas och **luktade** på vinet med slutna ögon.
+Han googlade i två dagar. Han lärde sig ord som ”tanniner”, ”syra” och ”eftersmak”. Han tittade på videor där män i kavaj snurrade på vinglas och luktade på vinet med slutna ögon.
 
-På fredagen kom han till vinprovningen. Det var femton kollegor runt ett långt bord. En **sommelier** från en **vinbutik** stod längst fram.
+På fredagen kom han till vinprovningen. Det var femton kollegor **runt** ett långt bord. En **sommelier** från en **vinbutik** stod längst fram.
 
 Det första vinet hälldes upp. Oskar snurrade på glaset. Han luktade. Han slöt ögonen. Han smakade.
 
@@ -125,7 +125,7 @@ Han har faktiskt börjat **intressera** sig för vin. På riktigt. Han har gått
 Med ögonen öppna.
 ---
 okunnig = ignorant, uninformed
-luktade > lukta = smell
+runt > rund = round, plump
 sommelier = sommelier, wine expert
 vinbutik = wine shop
 fnissade > fnissa = giggle
@@ -145,7 +145,7 @@ Den första veckan var fantastisk. Han spelade musik så högt han ville. Han å
 
 Den andra veckan började han märka saker.
 
-Disken diskade inte sig själv. Den stod i **diskhon** och började **lukta**. Tvätten **tvättade** inte sig själv. Han hade inga rena strumpor. Kylskåpet fylldes inte av sig självt. Det var tomt, förutom en **flaska** ketchup och en gammal citron.
+Disken diskade inte sig själv. Den stod i **diskhon** och började lukta. Tvätten tvättade inte sig själv. Han hade inga rena strumpor. Kylskåpet fylldes inte av sig självt. Det var tomt, förutom en **flaska** ketchup och en gammal citron.
 
 Och räkningarna. Det kom räkningar hela tiden. Hyra. El. Internet. **Hemförsäkring**. Han hade inte ens vetat att man behövde en hemförsäkring.
 
@@ -161,7 +161,7 @@ Han ringde mamma.
 
 Mamma skrattade. Inte **elakt**. Men hon skrattade länge.
 
-Hon kom över på lördagen. Hon tog med en kasse med mat och en låda med städgrejer. Men hon städade inte åt honom.
+Hon kom över på lördagen. Hon tog med en kasse med mat och en **låda** med **städgrejer**. Men hon städade inte åt honom.
 
 – Jag visar dig, sa hon. Sedan gör du det själv.
 
@@ -188,12 +188,12 @@ Mamma tittade sig omkring. Hon fick tårar i ögonen.
 Mamma skrattade igen. Men den här gången var hon också stolt.
 ---
 diskhon > diskho = sink
-lukta = smell
-tvättade > tvätta = do the laundry, wash
 flaska = bottle
 hemförsäkring = home insurance
 lagret > lager = stock, storeroom
 elakt > elak = mean, nasty
+låda = box
+städgrejer = cleaning stuff
 
 # 49
 title: Kärlek i kassakön
@@ -285,7 +285,7 @@ Hans dotter visade honom en annons. Ett bibliotek i Rosengård i Malmö sökte v
 
 Bengt anmälde sig.
 
-Första kvällen satt han vid ett bord i biblioteket. En pojke kom och satte sig mittemot. Han hette Yusuf och var fjorton år. Han hade en mattebok och en **sur** min.
+Första kvällen satt han vid ett bord i biblioteket. En pojke kom och satte sig mittemot. Han hette Yusuf och var fjorton år. Han hade en mattebok och en sur min.
 
 – Jag hatar matte, sa Yusuf. Det är **meningslöst**. Jag kommer aldrig att använda det.
 
@@ -299,11 +299,11 @@ Yusuf tittade misstänksamt på honom.
 
 – Okej, sa Bengt. Då pratar vi om fotboll.
 
-Han tog ett papper. Han **ritade** en fotbollsplan. Han pratade om **vinklar**. När man skjuter en straff, vilken vinkel ger störst chans att göra mål? Hur långt är det från **straffpunkten** till målets hörn? Hur snabbt måste bollen gå för att målvakten inte ska hinna?
+Han tog ett papper. Han ritade en fotbollsplan. Han pratade om **vinklar**. När man skjuter en straff, vilken vinkel ger störst chans att göra mål? Hur långt är det från **straffpunkten** till målets hörn? Hur snabbt måste bollen gå för att målvakten inte ska hinna?
 
 Yusuf började lyssna. Sedan började han räkna. Han använde Pythagoras sats utan att veta att det hette så.
 
-– Det här är ju **geometri**, sa Bengt efter en halvtimme.
+– Det här är ju **geometri**, sa Bengt efter en **halvtimme**.
 
 – Är det? sa Yusuf. Det kändes inte som matte.
 
@@ -328,9 +328,8 @@ Bengt läste brevet många gånger. Han har det i en ram på väggen.
 – Det är det bästa jag har byggt, säger han till alla som frågar. Och jag har byggt broar.
 ---
 matte = maths
-sur = grumpy; sour
 meningslöst > meningslös = pointless
-ritade > rita = draw, design
 vinklar > vinkel = angle
 straffpunkten > straffpunkt = penalty spot
 geometri = geometry
+halvtimme = half-hour, half an hour

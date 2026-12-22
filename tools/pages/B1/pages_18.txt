@@ -17,7 +17,7 @@ Det fungerade. I en vecka pratade han nästan inte med någon. När något var r
 
 Hans bästa kompis Arvid märkte att något var fel.
 
-– Vad är det med dig? frågade han på **rasten**. Du är så **sur**.
+– Vad är det med dig? frågade han på **rasten**. Du är så sur.
 
 – Jag är inte sur, sa Hugo med stängd mun.
 
@@ -60,7 +60,6 @@ Det var nästan sant. Förutom den första veckan. Den räknar han inte.
 tandställning = braces
 glänste > glänsa = shine
 rasten > rast = break
-sur = grumpy, sulky
 elakt > elak = mean, nasty
 gummisnoddar > gummisnodd = rubber band
 kola = toffee
@@ -72,7 +71,7 @@ context: Every morning, lonely seventy-five-year-old Birgit listens to a local r
 ---
 Birgit bodde ensam i en lägenhet i Gävle. Hennes man hade dött för fem år sedan. Hennes barn bodde i andra städer. Hon träffade inte så många människor.
 
-Men varje morgon klockan sju satte hon på radion. Det var en lokal kanal. **Programledaren** hette Jonas. Han var kanske fyrtio år och hade en varm och lugn röst. Han spelade gammal musik, pratade om vädret och läste upp meddelanden från lyssnarna.
+Men varje morgon klockan sju satte hon på **radion**. Det var en lokal kanal. **Programledaren** hette Jonas. Han var kanske fyrtio år och hade en varm och lugn röst. Han spelade gammal musik, pratade om vädret och läste upp meddelanden från lyssnarna.
 
 Birgit lyssnade varje dag i tre år. Hon drack sitt kaffe vid köksbordet och lyssnade. Det kändes som om Jonas pratade med henne. Bara med henne.
 
@@ -106,9 +105,9 @@ Det blev tyst i radion en sekund.
 
 – Det gör mig glad att du lyssnar, sa Jonas. Och ledsen att det är så tyst.
 
-De pratade i fem minuter. Om hennes man. Om hennes favoritlåtar. Om hennes **balkong** med **pelargonier**.
+De pratade i fem minuter. Om hennes man. Om hennes favoritlåtar. Om hennes balkong med **pelargonier**.
 
-Efter samtalet ringde telefonen hela dagen. Det var andra lyssnare. Folk som hade hört henne i radion. En kvinna i hennes ålder som bodde tre **kvarter** bort. En man som också var änkling. En ung mamma som undrade om Birgit ville träffa hennes barn ibland, eftersom de inte hade någon **mormor** i närheten.
+Efter samtalet ringde telefonen hela dagen. Det var andra lyssnare. Folk som hade hört henne i radion. En kvinna i hennes ålder som bodde tre **kvarter** bort. En man som också var änkling. En ung mamma som undrade om Birgit ville träffa hennes barn ibland, eftersom de inte hade någon mormor i närheten.
 
 Birgit fick fem nya kontakter på en dag.
 
@@ -122,12 +121,12 @@ Ett år senare ringde hon igen.
 
 – Det är Birgit från Gävle, sa hon. Jag ville bara säga tack.
 ---
+radion > radio = radio
 Programledaren > programledare = presenter, host
 stilla = still
-balkong = balcony
+stilla > still = still, calm
 pelargonier > pelargon = geranium
 kvarter = block, neighbourhood
-mormor = grandmother (mother's mother)
 bakar > baka = bake
 
 # 93
@@ -198,11 +197,11 @@ title: Tågstrejken
 topic: Resor
 context: A train strike leaves hundreds of passengers stranded at Hallsberg station. Four strangers decide to share a hire car to Stockholm.
 ---
-Det var fredag eftermiddag. Hallsbergs **station** var full av människor. På **skärmarna** stod samma ord efter varje tåg: INSTÄLLT.
+Det var fredag eftermiddag. Hallsbergs station var full av människor. På **skärmarna** stod samma ord efter varje tåg: INSTÄLLT.
 
 Det var **strejk**. **Lokförarna** hade slutat jobba. Ingen visste hur länge det skulle hålla på.
 
-Fyra personer stod vid informationsdisken. De ville alla till Stockholm. De kände inte varandra.
+Fyra personer stod vid **informationsdisken**. De ville alla till Stockholm. De kände inte varandra.
 
 Ebba var tjugofem och skulle på sin bästa väns **bröllop** i morgon. Hon skulle hålla tal.
 
@@ -248,10 +247,10 @@ Och Oskar? Han skickade ett meddelande en månad senare. *Tjejen i Göteborg rin
 
 Gruppen svarade med fyrtio hjärtan.
 ---
-station = station
 skärmarna > skärm = screen
 strejk = strike
 lokförarna > lokförare = train driver
+informationsdisken > informationsdisk = information desk
 bröllop = wedding
 barnbarn = grandchild
 biluthyrning = car hire

@@ -151,7 +151,7 @@ context: Fifty-year-old Lennart slips on ice outside a supermarket. A teenager f
 ---
 Lennart var femtio år, arbetade som **revisor** på ett kommunalt bolag i Gävle och hade aldrig i sitt liv velat synas. Han hade inga konton på sociala medier. Han tyckte inte om att bli fotograferad. På firmafesten stod han helst vid väggen.
 
-En tisdag i januari gick han ut från matbutiken med två kassar. Det hade regnat och sedan frusit. **Parkeringen** var som en **skridskobana**.
+En tisdag i januari gick han ut från matbutiken med två kassar. Det hade regnat och sedan frusit. Parkeringen var som en **skridskobana**.
 
 Han halkade. Det var inte ett vanligt fall. Det var en lång, nästan koreograferad serie rörelser där han försökte hålla balansen, viftade med armarna, snurrade ett halvt varv, tappade kassarna och till slut landade på rumpan i en stor pöl. En apelsin rullade sakta bort över isen. Han satt kvar i pölen och tittade efter den med ett uttryck av djup, filosofisk **uppgivenhet**.
 
@@ -193,7 +193,7 @@ Den unge mannen som hade filmat hörde av sig. Han skrev ett mejl och bad om urs
 
 Lennart svarade. Han skrev att han förlät honom. Men han bad honom tänka sig för nästa gång.
 
-Det har gått två år. Videon dyker fortfarande upp ibland. Lennart har lärt sig att leva med det. Han har till och med blivit inbjuden att föreläsa på högstadieskolor om integritet på nätet. Han berättar sin historia och frågar eleverna hur de skulle känna om det var de.
+Det har gått två år. Videon dyker fortfarande upp ibland. Lennart har lärt sig att leva med det. Han har till och med blivit inbjuden att **föreläsa** på högstadieskolor om integritet på nätet. Han berättar sin historia och frågar eleverna hur de skulle känna om det var de.
 
 Han avslutar alltid med samma mening.
 
@@ -202,13 +202,13 @@ Han avslutar alltid med samma mening.
 Han har inte börjat med sociala medier. Men han har köpt **broddar** till skorna.
 ---
 revisor = auditor
-Parkeringen > parkering = parking
 skridskobana = ice rink
 uppgivenhet = resignation
 svanskotan > svanskota = tailbone
 meme = meme
 gråzon = grey area
 förhåller > förhålla sig = relate to, deal with
+föreläsa = lecture, give a talk
 broddar > brodd = ice grip, crampon (for shoes)
 
 # 59

@@ -89,7 +89,7 @@ title: Tandläkarskräck
 topic: Hälsa
 context: Rasmus is thirty-five and hasn't been to the dentist in eleven years. His tooth hurts. He has run out of excuses.
 ---
-Rasmus hade inte varit hos **tandläkaren** på elva år. Det var inte för att han inte hade tid. Det var inte för att det var för dyrt, även om det var dyrt. Det var för att han var livrädd.
+Rasmus hade inte varit hos tandläkaren på elva år. Det var inte för att han inte hade tid. Det var inte för att det var för dyrt, även om det var dyrt. Det var för att han var livrädd.
 
 Det hade börjat när han var nio och en skoltandläkare hade lagat ett hål utan att **bedöva** ordentligt. Han kom fortfarande ihåg ljudet av borren. Lukten. Känslan av att inte kunna röra sig.
 
@@ -115,7 +115,7 @@ Han sov ingenting natten innan. På morgonen hade han ont i magen. Han satt i v�
 
 Tandläkaren var en kvinna i femtioårsåldern med **glasögon** och vänliga ögon. Hon hette Agneta. Hon tittade på honom och såg tydligen precis hur han mådde.
 
-– Är du **nervös**? frågade hon.
+– Är du nervös? frågade hon.
 
 – Ja, sa Rasmus. Väldigt.
 
@@ -127,9 +127,9 @@ Agneta lyssnade utan att avbryta. Sedan sa hon:
 
 – Okej. Det här gör vi. Jag berättar allt jag gör innan jag gör det. Om du vill att jag ska sluta, lyfter du vänster hand. Då slutar jag direkt. Inga frågor. Du bestämmer.
 
-Rasmus nickade. Han trodde inte riktigt på henne.
+Rasmus **nickade**. Han trodde inte riktigt på henne.
 
-Hon började med att bara titta. Hon berättade vad hon såg. Ett stort hål i en kindtand längst bak till vänster. Och tre mindre hål som hon kunde laga senare. Det var inte så illa som det kunde ha varit, sa hon. Han hade haft tur.
+Hon började med att bara titta. Hon berättade vad hon såg. Ett stort hål i en **kindtand** längst bak till vänster. Och tre mindre hål som hon kunde laga senare. Det var inte så illa som det kunde ha varit, sa hon. Han hade haft tur.
 
 Sedan bedövade hon. Hon pratade hela tiden, med lugn röst. Nu kommer ett litet stick. Nu kommer det att kännas domnat. Rasmus höll vänster hand i ett krampaktigt grepp om stolen.
 
@@ -157,14 +157,14 @@ Han har gått dit varje år sedan dess. Han är fortfarande nervös. Han lyfter 
 
 Men han slänger inte kallelserna längre. Han har dem på kylskåpet, som ett bevis på att han är vuxen.
 ---
-tandläkaren > tandläkare = dentist
 bedöva = anaesthetise, numb
 hemifrån = from home
 kallelserna > kallelse = appointment letter, summons
 ilning = twinge, sharp shooting pain
 dunkande > dunka = thump, pound
 glasögon = glasses
-nervös = nervous
+nickade > nicka = nod
+kindtand = molar
 
 # 63
 title: Medeltidsveckan
@@ -255,7 +255,7 @@ Folk frågade ibland hur det var att ha två hem. Vuxna frågade med **sorgsna**
 
 Hos mamma var det lugnt. Mamma bodde ensam, jobbade som bibliotekarie och läste mycket. De åt soppa och lagade mat tillsammans och pratade länge vid middagsbordet. På helgerna gick de på museum eller satt i soffan under samma filt och tittade på gamla filmer. Mamma hade regler för allt. Läggdags halv nio. Ingen telefon vid matbordet. **Grönsaker** till varje middag.
 
-Hos pappa var det kaos. Pappa hade en ny fru, Maria, och Maria hade två söner, Elton och Max, som var fem och åtta. De hade en hund, en katt och ett marsvin som hette Herr Jansson. Det var alltid ljud. Någon skrek, någon grät, någon spelade tv-spel för högt. Läggdags fanns inte riktigt. Middagen var ofta **pizza**.
+Hos pappa var det kaos. Pappa hade en ny fru, Maria, och Maria hade två söner, Elton och Max, som var fem och åtta. De hade en hund, en katt och ett marsvin som hette Herr Jansson. Det var alltid ljud. Någon skrek, någon grät, någon spelade tv-spel för högt. Läggdags fanns inte riktigt. Middagen var ofta pizza.
 
 Leia älskade båda.
 
@@ -297,7 +297,6 @@ fullända = perfect (make perfect)
 sorgsna > sorgsen = sad, sorrowful
 tragedi = tragedy
 Grönsaker > grönsak = vegetable
-pizza = pizza
 inföll > infalla = fall on (a date)
 obekvämt > obekväm = uncomfortable, awkward
 ände = end
@@ -313,7 +312,7 @@ Det var Amir som tog initiativet.
 
 Gruppchatten hette ”Gamla gänget” och bestod av fyra personer som hade känt varandra sedan lågstadiet i Kortedala: Amir, Johan, **Lina** och Tobbe. De var trettiotvå år nu. De bodde i olika delar av stan, hade olika jobb och olika liv, men chatten hade aldrig dött. Det skickades memes, bilder på mat och ibland, när någon hade det svårt, långa meddelanden mitt i natten.
 
-Johan hade blivit lämnad av sin **flickvän** Sofie i januari, efter sex år. Han hade skrivit ett enda meddelande om det: ”Det är slut med Sofie. Orkar inte prata om det.” Sedan ingenting.
+Johan hade blivit lämnad av sin flickvän Sofie i januari, efter sex år. Han hade skrivit ett enda meddelande om det: ”Det är slut med Sofie. Orkar inte prata om det.” Sedan ingenting.
 
 ”Jag har ringt fem gånger”, skrev Lina. ”Han svarar inte.”
 
@@ -333,7 +332,7 @@ Johan öppnade dörren **på glänt**. Han hade skägg, vilket han aldrig hade h
 
 Men Amir hade redan trängt sig förbi honom in i hallen.
 
-Lägenheten var ett **katastrofområde**. Det var pizzakartonger på köksbänken och **disk** som hade stått i veckor. Det luktade instängt. Gardinerna var fördragna. Tvätten låg i en hög på golvet i **sovrummet**, och det var svårt att se vad som var rent och vad som var smutsigt.
+Lägenheten var ett **katastrofområde**. Det var pizzakartonger på köksbänken och **disk** som hade stått i veckor. Det luktade instängt. Gardinerna var fördragna. Tvätten låg i en hög på golvet i sovrummet, och det var svårt att se vad som var rent och vad som var smutsigt.
 
 Johan stod i hallen och skämdes. Det syntes. Han såg ut som om han ville försvinna.
 
@@ -345,9 +344,9 @@ Lina satte ner hinken och **kramade** honom. Han stod stel först. Sedan kramade
 
 Sedan satte de igång.
 
-Amir drog upp gardinerna och öppnade alla fönster. Det var kallt ute, men den friska luften strömmade in. Tobbe tog köket. Han diskade i två timmar, med musik på högt, och sjöng falskt med i gamla låtar från högstadiet. Lina tog badrummet och sedan tvätten. Johan stod först och tittade på, sedan började han hjälpa till. Han bar ner sopor. Han dammsög. Han hittade en strumpa som han hade letat efter sedan jul.
+Amir drog upp gardinerna och öppnade alla fönster. Det var kallt ute, men den friska luften **strömmade** in. Tobbe tog köket. Han diskade i två timmar, med musik på högt, och sjöng falskt med i gamla låtar från högstadiet. Lina tog badrummet och sedan tvätten. Johan stod först och tittade på, sedan började han hjälpa till. Han bar ner sopor. Han dammsög. Han hittade en strumpa som han hade letat efter sedan jul.
 
-De pratade inte om Sofie. De pratade om allt annat. Om när de var tolv och hade byggt en koja i skogen bakom skolan och Tobbe hade ramlat ner från taket. Om när Amir hade färgat håret grönt i nian. Om Linas nya jobb, om Tobbes katt, om hur dåligt IFK hade spelat i höstas.
+De pratade inte om Sofie. De pratade om allt annat. Om när de var tolv och hade byggt en koja i skogen bakom skolan och Tobbe hade ramlat ner från taket. Om när Amir hade **färgat** håret grönt i nian. Om Linas nya jobb, om Tobbes katt, om hur dåligt IFK hade spelat i höstas.
 
 Vid tvåtiden var lägenheten ren. Den luktade såpa och kaffe. Solen sken in genom de rena fönstren. Tobbe hade lagat köttbullar med potatismos, för det var Johans favorit och för att det var det enda Tobbe kunde laga.
 
@@ -376,10 +375,10 @@ Nu har gänget en ny tradition. En gång per år, på våren, har de en städdag
 Det handlar inte om städningen.
 ---
 lina = rope, line
-flickvän = girlfriend
 på glänt = ajar, slightly open
 fläckar > fläck = spot
 katastrofområde = disaster area
 disk = washing-up; counter
-sovrummet > sovrum = bedroom
 kramade > krama = hug, squeeze
+strömmade > strömma = pour, stream
+färgat > färga = dye, colour

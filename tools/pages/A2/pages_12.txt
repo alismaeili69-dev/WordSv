@@ -72,9 +72,9 @@ title: Den lånade bilen
 topic: Humor
 context: Petter borrows his father-in-law's beloved car to drive to IKEA. What could possibly go wrong?
 ---
-Petter och hans fru Lina skulle köpa en ny **säng**. De hade ingen egen bil. Linas pappa Rolf hade en stor Volvo. Den var hans stolthet. Den var tolv år gammal men glänste som ny.
+Petter och hans fru Lina skulle köpa en ny säng. De hade ingen egen bil. Linas pappa Rolf hade en stor Volvo. Den var hans stolthet. Den var tolv år gammal men glänste som ny.
 
-– Får jag låna bilen på lördag? frågade Petter. Vi ska till IKEA.
+– Får jag **låna** bilen på lördag? frågade Petter. Vi ska till IKEA.
 
 Rolf tittade på honom länge.
 
@@ -134,7 +134,7 @@ Rolf tittade på bakluckan. Han nickade.
 
 – Nu har vi en **hemlighet**, sa han.
 ---
-säng = bed
+låna = borrow, lend
 backspegeln > backspegel = rear-view mirror
 buckla = dent
 bakluckan > baklucka = boot lid, tailgate
@@ -206,13 +206,13 @@ title: Hela familjen är förkyld
 topic: Hälsa
 context: It's November. First the youngest child gets a cold, then everyone else. Mum has a big presentation on Friday.
 ---
-Det började med Alfred, som var tre. På måndagen kom han hem från **förskolan** med **rinnande** näsa och hosta.
+Det började med Alfred, som var tre. På måndagen kom han hem från **förskolan** med **rinnande** näsa och **hosta**.
 
 På tisdagen var det storasyster Signe, sju år. Hon hade ont i halsen och ville inte äta.
 
-På onsdagen var det pappa Jonas. Han låg i soffan och sa att han höll på att dö. Han hade trettiosju och tre i feber.
+På onsdagen var det pappa Jonas. Han låg i soffan och sa att han höll på att dö. Han hade trettiosju och tre i **feber**.
 
-Mamma Hanna var den enda som var **frisk**. Och hon hade en viktig presentation på jobbet på fredagen. Den var för styrelsen. Den var den viktigaste presentationen på hela året.
+Mamma Hanna var den enda som var frisk. Och hon hade en viktig presentation på jobbet på fredagen. Den var för styrelsen. Den var den viktigaste presentationen på hela året.
 
 – Jag får inte bli sjuk, sa hon. Jag får inte bli sjuk.
 
@@ -238,7 +238,7 @@ Presentationen var klockan tio. Hanna stod framför tio personer i styrelsen. Ho
 
 Alla tittade på henne.
 
-– Förlåt, viskade hon. Hela min familj är **förkyld**. Nu är det min tur.
+– Förlåt, viskade hon. Hela min familj är förkyld. Nu är det min tur.
 
 Styrelsens ordförande, en kvinna i sextioårsåldern, log.
 
@@ -254,10 +254,10 @@ Hanna åkte hem och sov i fjorton timmar.
 ---
 förskolan > förskola = preschool
 rinnande > rinna = flow, run
-frisk = healthy
+hosta = cough
+feber = fever
 näsdukar > näsduk = tissue, handkerchief
 kråka = crow
-förkyld = with a cold
 minnesvärda > minnesvärd = memorable
 
 # 80
@@ -265,13 +265,13 @@ title: Rean
 topic: Vardag
 context: It is the first day of the January sale. Agnes has queued since six in the morning for a coat she has wanted all year.
 ---
-Agnes hade velat ha kappan i ett helt år. Den hängde i ett skyltfönster på Drottninggatan i Stockholm. Den var mörkgrön, lång och mjuk. Den kostade fyratusen kronor. Det var för dyrt.
+Agnes hade velat ha kappan i ett helt år. Den hängde i ett skyltfönster på Drottninggatan i Stockholm. Den var **mörkgrön**, lång och mjuk. Den kostade fyratusen kronor. Det var för dyrt.
 
-Men nu var det mellandagsrea. Kappan skulle kosta hälften. Agnes visste det, för hon hade frågat i **butiken**.
+Men nu var det mellandagsrea. Kappan skulle kosta **hälften**. Agnes visste det, för hon hade frågat i butiken.
 
-**Rean** började klockan åtta. Agnes stod utanför butiken klockan sex. Det var mörkt och kallt. Det var minus tio grader. Hon var inte ensam. Det stod redan tjugo personer i kön.
+Rean började klockan åtta. Agnes stod utanför butiken klockan sex. Det var **mörkt** och kallt. Det var minus tio grader. Hon var inte ensam. Det stod redan tjugo personer i kön.
 
-Hon hade en termos med **kaffe** och en filt. Hon stampade med fötterna för att hålla dem varma.
+Hon hade en termos med kaffe och en filt. Hon stampade med fötterna för att hålla dem varma.
 
 Bredvid henne stod en äldre dam. Hon hette Gunilla och var sjuttio år. Hon hade stått i reakön varje år i fyrtio år.
 
@@ -311,9 +311,9 @@ Nästa vecka gick de till en **secondhandbutik** som Gunilla kände till. Där h
 
 Den är mycket finare.
 ---
-butiken > butik = shop
-rean > rea = sale
-kaffe = coffee
+mörkgrön = dark green
+hälften > hälft = half
+mörkt > mörk = dark
 sömmerska = seamstress
 tyger > tyg = fabric, cloth
 storlek = size

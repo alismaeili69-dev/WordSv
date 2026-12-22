@@ -5,7 +5,7 @@ context: Seventeen-year-old Klara finds her late father's record collection in t
 ---
 Klaras pappa hade dött när hon var tolv. Det var fem år sedan. Hon tänkte på honom varje dag, men det blev lättare med tiden.
 
-En lördag skulle hon och mamma städa i källaren. De hade tänkt göra det i flera år. Längst in, bakom gamla skidor och en **cykel**, stod tre stora kartonger. Det stod *Janne – skivor* på dem.
+En lördag skulle hon och mamma städa i **källaren**. De hade tänkt göra det i flera år. Längst in, bakom gamla skidor och en cykel, stod tre stora kartonger. Det stod *Janne – skivor* på dem.
 
 Klara öppnade den första. Den var full av **vinylskivor**. Gamla, stora, svarta skivor i pappfodral. Det var kanske hundra stycken.
 
@@ -41,7 +41,7 @@ Mamma kommer ibland in och lyssnar med henne. Hon berättar historier som Klara 
 
 De skrattar. Klara har förstått att pappa fortfarande finns. I musiken.
 ---
-cykel = bicycle, cycle
+källaren > källare = basement, cellar
 vinylskivor > vinylskiva = vinyl record
 tyst = quiet
 meddelanden > meddelande = message
@@ -109,7 +109,7 @@ Linnea hade jobbat i **kassan** på ICA i Västerås i fyra år. Hon kände igen
 
 Och hon visste vem Gösta var.
 
-Gösta kom varje dag klockan tio. Han var kanske åttio år. Han hade alltid samma gråa rock och samma keps. Han köpte alltid samma saker. En liter mjölk. Ett paket smör. Ett **bröd**. Och en liten bukett **blommor**.
+Gösta kom varje dag klockan tio. Han var kanske åttio år. Han hade alltid samma gråa rock och samma keps. Han köpte alltid samma saker. En liter mjölk. Ett paket smör. Ett bröd. Och en liten bukett **blommor**.
 
 Varje dag. I fyra år.
 
@@ -145,7 +145,7 @@ Kvinnan var tyst en sekund.
 
 Linnea kunde inte säga något. Hon tänkte på alla dagar. Alla blommor. Fyra år.
 
-Hon tog en extra bukett från **hinken** bredvid kassan. Den bästa. Röda tulpaner.
+Hon tog en extra bukett från **hinken** bredvid kassan. Den bästa. Röda **tulpaner**.
 
 – Den här är till Gösta, sa hon. Från mig. Hälsa och säg krya på dig.
 
@@ -159,10 +159,10 @@ Hon har aldrig berättat det för sin chef.
 ---
 kassan > kassa = checkout, till
 ekologiskt > ekologisk = organic
-bröd = bread
 blommor > blomma = flower
 orolig = worried
 hinken > hink = bucket
+tulpaner > tulpan = tulip
 käpp = walking stick
 
 # 94
@@ -170,9 +170,9 @@ title: Katten i trapphuset
 topic: Djur
 context: A thin grey cat starts sleeping in the stairwell of a block of flats in Borås. Nobody knows who it belongs to.
 ---
-En kall morgon i november låg en katt i **trapphuset**. Den var grå och mager. Den låg på mattan utanför **lägenhet** 2B och sov.
+En kall morgon i november låg en katt i **trapphuset**. Den var grå och mager. Den låg på **mattan** utanför lägenhet 2B och sov.
 
-Sara i 2B hittade den när hon skulle gå till jobbet. Katten tittade på henne. Den var **rädd**. Den sprang ner för trappan.
+Sara i 2B hittade den när hon skulle gå till jobbet. Katten tittade på henne. Den var rädd. Den sprang ner för trappan.
 
 På kvällen var den där igen. Sara gav den lite mjölk i ett fat. Katten drack allt.
 
@@ -192,7 +192,7 @@ Herr Persson ringde till ett **kattcenter**. De kom och läste av ett chip i kat
 
 – Eller, sa Sara, så tar vi hand om den. Allihop.
 
-De hade ett möte i trapphuset. Det var första gången alla grannar i huset var på samma ställe. De bestämde att katten skulle bo hos Sara, eftersom hon hade hittat den först. Men alla skulle hjälpa till. Mat, veterinär, kattsand. De delade på kostnaderna.
+De hade ett möte i trapphuset. Det var första gången alla grannar i huset var på samma ställe. De bestämde att katten skulle bo hos Sara, eftersom hon hade hittat den först. Men alla skulle hjälpa till. Mat, veterinär, **kattsand**. De delade på kostnaderna.
 
 Katten fick ett namn. Det var Erik som föreslog det. Den heter Trappan.
 
@@ -205,12 +205,12 @@ Den används mest för katten. Men ibland frågar folk om annat. Om att låna en
 Huset har blivit ett annat hus. Allt på grund av en grå katt.
 ---
 trapphuset > trapphus = stairwell
-lägenhet = flat, apartment
-rädd = afraid, scared
+mattan > matta = carpet
 anslagstavlan > anslagstavla = notice board
 kattcenter = cat rescue centre
 ägare = owner
 Grannarna > granne = neighbour
+kattsand = cat litter
 
 # 95
 title: Danskursen

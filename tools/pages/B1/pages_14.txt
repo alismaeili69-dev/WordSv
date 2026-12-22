@@ -33,7 +33,7 @@ Hon pekade på dörren. Ali gick. Men han hade lämnat dörren öppen.
 
 Fatima vände sig mot skärmen igen.
 
-– **Förlåt**, sa hon. Min lillebror.
+– Förlåt, sa hon. Min lillebror.
 
 – Ingen fara, sa Karin och log.
 
@@ -45,7 +45,7 @@ Fatima lyfte bort katten. Hon slog på mikrofonen igen.
 
 Men Peter skrattade. Inte åt henne. Det var ett varmt **skratt**.
 
-– Vet du vad, sa han. Igår hade jag en intervju där min hund skällde i tio minuter. Och förra veckan kom min dotter in **naken** efter badet. Det här är livet.
+– Vet du vad, sa han. Igår hade jag en intervju där min hund skällde i tio minuter. Och förra veckan kom min dotter in **naken** efter **badet**. Det här är livet.
 
 Karin nickade.
 
@@ -64,9 +64,9 @@ Men Simba hittar alltid ett sätt att komma in. Hennes kollegor säger att han �
 ekonomiassistent = accounting assistant
 halvtimme = half-hour, half an hour
 skärmen > skärm = screen
-Förlåt > förlåta = forgive
 skratt = laugh, laughter
 naken = naked
+badet > bad = bath, swim
 maskot = mascot
 
 # 72
@@ -74,9 +74,9 @@ title: Mormor fyller nittio
 topic: Familj
 context: The whole family gathers for Grandma Ingrid's ninetieth birthday. She has a surprise announcement.
 ---
-**Mormor** Ingrid fyllde nittio år i maj. Hela familjen samlades i hennes lilla hus i Kalmar. Det var tre barn, åtta **barnbarn** och fyra **barnbarnsbarn**. Huset var fullt.
+Mormor Ingrid fyllde nittio år i maj. Hela familjen samlades i hennes lilla hus i Kalmar. Det var tre barn, åtta **barnbarn** och fyra **barnbarnsbarn**. Huset var fullt.
 
-Det fanns tårta, blommor och **presenter**. Barnbarnsbarnen sprang runt i trädgården. De vuxna satt på verandan och drack kaffe.
+Det fanns tårta, blommor och **presenter**. Barnbarnsbarnen sprang **runt** i trädgården. De vuxna satt på verandan och drack kaffe.
 
 Mormor satt i sin stol i mitten. Hon var liten och **vithårig** men pigg. Hon hade fortfarande ett gott minne och en vass tunga.
 
@@ -106,7 +106,7 @@ Mormor förklarade. Hennes väninna Gun hade flyttat till en liten stad vid have
 
 – Jag har **frusit** i nittio vintrar, sa mormor. Jag vill inte frysa mer.
 
-Hennes barn var chockade. De pratade alla på en gång. Det var för långt bort. Det var farligt. Hon kunde inte spanska. Vad skulle hända om hon blev sjuk?
+Hennes barn var **chockade**. De pratade alla på en gång. Det var för långt bort. Det var farligt. Hon kunde inte spanska. Vad skulle hända om hon blev sjuk?
 
 Mormor lyssnade lugnt. Sedan sa hon:
 
@@ -134,17 +134,17 @@ Varje söndag ringer hon familjen på video. Hon sitter alltid på sin balkong. 
 
 – Hur är vädret? frågar hon alltid.
 
-– **Regnigt**, säger familjen.
+– Regnigt, säger familjen.
 
 Mormor ler och vänder kameran mot solen.
 ---
-mormor = grandmother (mother's mother)
 barnbarn = grandchild
 barnbarnsbarn = great-grandchild
 presenter > present = present
+runt > rund = round, plump
 vithårig = white-haired
 frusit > frysa = freeze
-regnigt > regnig = rainy
+chockade > chockad = shocked
 
 # 73
 title: Husbytet
@@ -155,7 +155,7 @@ Familjen Lind bodde i ett rött hus utanför Umeå. Familjen García bodde i en 
 
 Idén var enkel. Under tre veckor i juli skulle familjerna byta hem. Lind skulle bo i Barcelona. García skulle bo i Umeå. Ingen behövde betala för hotell.
 
-De mejlade i flera månader innan. De skickade bilder och listor. Hur fungerar duschen? Var finns nycklarna? Vem vattnar blommorna?
+De mejlade i flera månader innan. De skickade bilder och listor. Hur fungerar duschen? Var finns nycklarna? Vem **vattnar** blommorna?
 
 Familjen Lind kom till Barcelona en varm kväll i juli. Det var trettiofem grader. Lägenheten låg på fjärde **våningen** i ett gammalt hus. Det fanns ingen hiss. Det fanns ingen luftkonditionering. Det fanns en liten balkong mot en smal gata där det var ljud hela natten. Motorcyklar, musik, människor som pratade högt klockan två.
 
@@ -179,7 +179,7 @@ Grannen, en äldre man som hette Bertil, kom förbi med **nyrökt** fisk. Han pr
 
 Efter tre veckor åkte båda familjerna hem.
 
-Familjen Lind kom hem till sitt röda hus. Det var tyst. Det var svalt. Det **luktade** skog.
+Familjen Lind kom hem till sitt röda hus. Det var tyst. Det var svalt. Det luktade skog.
 
 – Jag saknar ljudet, sa dottern Wilma.
 
@@ -194,11 +194,11 @@ Och Bertil har fått ett vykort från Barcelona varje jul. Det står alltid samm
 *Gracias por el pescado.* Tack för fisken.
 ---
 husbyte = home exchange
+vattnar > vattna = water
 våningen > våning = floor (of a building)
 siesta = siesta, afternoon nap
 badade > bada = swim, bathe
 nyrökt = freshly smoked
-luktade > lukta = smell
 högljutt > högljudd = loud
 
 # 74

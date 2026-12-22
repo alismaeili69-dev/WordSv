@@ -25,7 +25,7 @@ Hans chef, Annika, var förstående. Hon ringde **löneavdelningen**, som ringde
 
 Under tiden lärde han sig **improvisera**. Han betalade med kontanter, vilket fick folk att titta på honom som om han hade tagit fram en sköldpadda ur fickan. Han använde ett utländskt simkort och betalade en **förmögenhet** för data. Han lånade Fredriks BankID-app för att boka tvättstugan – fast det visade sig vara olagligt, så de slutade med det ganska snabbt.
 
-En kväll satt han på **balkongen** och ringde sin syster i Buenos Aires.
+En kväll satt han på balkongen och ringde sin syster i Buenos Aires.
 
 – Hur är Sverige? frågade hon.
 
@@ -59,7 +59,6 @@ lösenord = password
 löneavdelningen > löneavdelning = payroll department
 improvisera = improvise
 förmögenhet = fortune, wealth
-balkongen > balkong = balcony
 glasögon = glasses
 
 # 12
@@ -193,7 +192,7 @@ title: Grannens hund
 topic: Djur
 context: Ali works from home and barely knows his neighbours. Then the old woman next door breaks her hip and asks if he can walk her dog.
 ---
-Ali hade bott i trappuppgången i två år och kunde räkna sina samtal med grannarna på ena handens fingrar. Man sa hej i **hissen**. Man **nickade** vid soprummet. Det var det.
+Ali hade bott i trappuppgången i två år och kunde räkna sina samtal med grannarna på ena handens fingrar. Man sa hej i hissen. Man **nickade** vid soprummet. Det var det.
 
 Därför blev han förvånad när det ringde på dörren en tisdag och det stod en **ambulansman** utanför.
 
@@ -211,7 +210,7 @@ De första dagarna var en kamp. Sixten ville inte äta, ville inte gå ut och vi
 
 Men på fjärde dagen hände något. Ali satt vid datorn och jobbade när han kände något varmt mot benet. Sixten hade lagt sig på hans fot och somnat. Ali vågade inte röra sig på en timme.
 
-Promenaderna förändrade allt. Plötsligt pratade folk med honom. Damen med labradoren i parken berättade om sin **skilsmässa**. Pensionären på **bänken** vid lekplatsen gav Sixten hundgodis och berättade om sin tid som sjöman. Två barn frågade om de fick klappa honom, och deras pappa visade sig vara en ny granne på tredje våningen.
+Promenaderna förändrade allt. Plötsligt pratade folk med honom. Damen med labradoren i parken berättade om sin **skilsmässa**. Pensionären på **bänken** vid lekplatsen gav Sixten hundgodis och berättade om sin tid som **sjöman**. Två barn frågade om de fick klappa honom, och deras pappa visade sig vara en ny granne på tredje våningen.
 
 – Är det din hund? frågade folk.
 
@@ -239,7 +238,6 @@ Nu går han med Sixten varje kväll klockan sju. Ibland följer Ingrid med en bi
 
 Det är det bästa arrangemanget han har varit med om.
 ---
-hissen > hiss = lift, elevator
 nickade > nicka = nod
 ambulansman = paramedic
 bår = stretcher
@@ -247,6 +245,7 @@ blek = pale
 envisa > envis = stubborn
 skilsmässa = divorce
 bänken > bänk = bench
+sjöman = sailor, seaman
 
 # 15
 title: Studentflaket
@@ -273,7 +272,7 @@ Han **förhandlade** i tio minuter och fick henne att välja en annan bild, där
 
 På skolgården var det kaos. Hundratals föräldrar, syskon, mor- och farföräldrar stod och trängdes med skyltar, ballonger och blommor. Musik **dunkade** från högtalare. Någonstans skrek någon ”Vi är bäst!” och ett tiotal röster svarade.
 
-Inne i aulan satt Leos klass i sina vita studentmössor och väntade. Alla var **nervösa**, även fast det inte fanns någon anledning. Det var bara att springa ut. Ändå kändes det som att något stort höll på att hända.
+Inne i aulan satt Leos klass i sina vita studentmössor och väntade. Alla var nervösa, även fast det inte fanns någon anledning. Det var bara att springa ut. Ändå kändes det som att något stort höll på att hända.
 
 – Tänk att vi aldrig ska tillbaka hit, sa hans kompis Ebba.
 
@@ -283,13 +282,13 @@ Inne i aulan satt Leos klass i sina vita studentmössor och väntade. Alla var *
 
 Han tänkte efter. Hon hade rätt. Han skulle sakna allt annat.
 
-Sen öppnades dörrarna och de sprang ut. Musiken var så hög att den kändes i magen. Leo letade bland skyltarna efter sin familj och hittade dem till slut: mamma, pappa, lillasyster Alva, mormor och **morfar**, och… **farbror** Ingvar, som han inte hade sett på fem år. Mamma grät. Pappa grät. Till och med morfar, som aldrig grät, hade fuktiga ögon.
+Sen öppnades dörrarna och de sprang ut. Musiken var så hög att den kändes i magen. Leo letade bland skyltarna efter sin familj och hittade dem till slut: mamma, pappa, lillasyster Alva, mormor och morfar, och… farbror Ingvar, som han inte hade sett på fem år. Mamma grät. Pappa grät. Till och med morfar, som aldrig grät, hade fuktiga ögon.
 
 Alla hängde blommor och nallar och gosedjur runt hans hals tills han knappt kunde se. Sen var det dags för **flaket**.
 
-Klassen hade hyrt ett lastbilsflak som var dekorerat med björkris och en banderoll med ett skämt som var för grovt för att skriva här. De klättrade upp, lastbilen började åka, och i två timmar körde de långsamt genom stan och sjöng, skrek och vinkade åt alla de såg. Folk tutade. En gammal dam vinkade från ett fönster. En polisbil körde förbi och slog på sirenen för en sekund, som en hälsning.
+Klassen hade hyrt ett **lastbilsflak** som var dekorerat med **björkris** och en banderoll med ett skämt som var för grovt för att skriva här. De klättrade upp, lastbilen började åka, och i två timmar körde de långsamt genom stan och sjöng, skrek och vinkade åt alla de såg. Folk tutade. En gammal dam vinkade från ett fönster. En polisbil körde förbi och slog på sirenen för en sekund, som en hälsning.
 
-På kvällen var det mottagning hemma. Mamma hade bakat i tre dagar. Det fanns smörgåstårta, jordgubbar, tre sorters kakor och en tårta med hans namn på. Gäster kom och gick och alla frågade samma sak:
+På kvällen var det mottagning hemma. Mamma hade **bakat** i tre dagar. Det fanns smörgåstårta, jordgubbar, tre sorters kakor och en tårta med hans namn på. Gäster kom och gick och alla frågade samma sak:
 
 – Vad ska du göra nu?
 
@@ -311,7 +310,7 @@ telefonsamtal = phone call
 förhandlade > förhandla = negotiate
 smycke = piece of jewellery
 dunkade > dunka = thump, pound
-nervösa > nervös = nervous
-morfar = grandfather
-farbror = uncle
 flaket > flak = flatbed (of a truck); floe
+lastbilsflak = truck bed
+björkris = birch twigs
+bakat > baka = bake

@@ -224,7 +224,7 @@ Han gick till grannen. Hon hette Marianne och var en **änka** i sjuttioårsåld
 
 – Hej, sa Lennart. Jag undrar om du skulle kunna tänka dig att fälla eken. Den **skymmer** hela min utsikt.
 
-Marianne tittade på honom som om han hade föreslagit att hon skulle sälja sin **mormor**.
+Marianne tittade på honom som om han hade föreslagit att hon skulle sälja sin mormor.
 
 – Aldrig, sa hon. Och stängde dörren.
 
@@ -234,9 +234,9 @@ Han skrev ett brev till Marianne. Han erbjöd sig att betala för fällningen. H
 
 Ett år gick. Lennart tittade på eken varje dag och blev sur. Han slutade hälsa på Marianne. Hon slutade hälsa på honom.
 
-En dag i augusti hörde han skrik från Mariannes trädgård. Han sprang dit. Marianne låg på marken under eken. Hon hade klättrat upp på en stege för att hämta något och ramlat.
+En dag i augusti hörde han skrik från Mariannes trädgård. Han sprang dit. Marianne låg på marken under eken. Hon hade **klättrat** upp på en stege för att hämta något och **ramlat**.
 
-Lennart ringde ambulansen och satt med henne tills den kom. Hon hade brutit **handleden**. Hon hade ont men var lugn.
+Lennart ringde ambulansen och satt med henne tills den kom. Hon hade brutit handleden. Hon hade ont men var lugn.
 
 – Vad gjorde du på stegen? frågade Lennart.
 
@@ -262,9 +262,9 @@ Han har fortfarande ingen havsutsikt på sommaren. Men han har slutat bry sig.
 ---
 änka = widow
 skymmer > skymma = block (a view)
-mormor = grandmother (mother's mother)
 annanstans = elsewhere
-handleden > handled = wrist
+klättrat > klättra = climb
+ramlat > ramla = fall (over)
 fågelholk = nesting box, birdhouse
 ekutsikt = oak view (joke)
 

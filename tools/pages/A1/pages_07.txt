@@ -109,7 +109,7 @@ context: Mia from a small town visits Stockholm for the first time. She takes th
 ---
 Mia kommer från en liten stad i Dalarna. Där finns inga tåg under jorden. Nu är hon i Stockholm för första gången. Hon ska **åka** tunnelbana.
 
-Hon går ner för en lång rulltrappa. Den är så lång att hon blir lite yr. Längst ner är **perrongen**.
+Hon går ner för en lång rulltrappa. Den är så lång att hon blir lite yr. Längst ner är perrongen.
 
 Hon tittar sig omkring. Hon blir förvånad.
 
@@ -123,7 +123,7 @@ En gammal man står bredvid henne.
 
 – Ja. Det är så vackert!
 
-– Tunnelbanan är världens längsta **konstutställning**, säger mannen. Det finns konst på nästan alla stationer.
+– Tunnelbanan är världens längsta **konstutställning**, säger mannen. Det finns konst på nästan alla **stationer**.
 
 Tåget kommer. Mia kliver på. Hon åker till nästa station. Den ser helt annorlunda ut. Där finns stjärnor och planeter på väggarna.
 
@@ -144,10 +144,10 @@ På kvällen ringer hon sin mamma.
 Mamma förstår inte. Men Mia vet att hon ska åka tillbaka till Stockholm. Det finns hundra stationer. Hon har bara sett **tjugo**.
 ---
 åka = go, ride
-perrongen > perrong = platform
 Röda > röd = red
 gröna > grön = green
 konstutställning = art exhibition
+stationer > station = station
 tjugo = twenty
 
 # 64
@@ -203,9 +203,9 @@ title: Matlådan
 topic: Jobb
 context: Every day, Henrik brings the same lunch box to work. His colleagues are curious. One day he forgets it.
 ---
-Henrik jobbar på ett kontor i Karlstad. Varje dag tar han med sig en **matlåda**. Varje dag äter han samma sak.
+Henrik jobbar på ett kontor i Karlstad. Varje dag tar han med sig en matlåda. Varje dag äter han samma sak.
 
-**Ris** och kyckling.
+**Ris** och **kyckling**.
 
 Måndag: ris och kyckling. Tisdag: ris och kyckling. Onsdag, torsdag, fredag: ris och kyckling.
 
@@ -239,8 +239,8 @@ Nu byter de mat på fredagar. Henrik har lärt sig att laga sex nya rätter.
 
 Ris och kyckling äter han fortfarande. Men bara på **måndagar**.
 ---
-matlåda = lunch box, packed lunch
 ris = rice
+kyckling = chicken
 trött = tired (trött på = tired of)
 mat = food
 kryddor > krydda = spice

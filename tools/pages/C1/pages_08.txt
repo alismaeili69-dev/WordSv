@@ -3,9 +3,9 @@ title: Nämndemannen
 topic: Samhälle
 context: Retired postman Rolf serves as a lay judge at the district court. In a case about an elderly woman who was cheated out of her savings, he must weigh his feelings against the evidence.
 ---
-Rolf hade varit brevbärare i Örebro i fyrtio år. När han gick i pension tyckte hans fru att han behövde något att göra, något som inte bestod i att sitta i **garaget** och lyssna på radio. Det var hon som föreslog att han skulle bli **nämndeman**.
+Rolf hade varit brevbärare i Örebro i fyrtio år. När han gick i pension tyckte hans fru att han behövde något att göra, något som inte bestod i att sitta i garaget och lyssna på radio. Det var hon som föreslog att han skulle bli **nämndeman**.
 
-I Sverige dömer inte domare ensamma i tingsrätten. Vid de flesta brottmål sitter en **lagfaren** domare tillsammans med tre nämndemän, vanliga medborgare som har valts av kommunfullmäktige. Tanken är att **rättskipningen** ska förankras i allmänhetens rättsuppfattning. Nämndemännen har lika mycket att säga till om som domaren. Var och en har en röst.
+I Sverige dömer inte domare ensamma i tingsrätten. Vid de flesta **brottmål** sitter en **lagfaren** domare tillsammans med tre nämndemän, vanliga medborgare som har valts av kommunfullmäktige. Tanken är att **rättskipningen** ska förankras i allmänhetens rättsuppfattning. Nämndemännen har lika mycket att säga till om som domaren. Var och en har en röst.
 
 Rolf blev vald för en period på fyra år. Han gick en kort utbildning. Han lärde sig om **bevisbörda**, om att det är åklagaren som ska bevisa att den åtalade är skyldig, och att kravet är att det ska vara ”ställt utom rimligt tvivel”. Han tyckte att det lät enkelt.
 
@@ -51,8 +51,8 @@ Han har suttit som nämndeman i många mål sedan dess. Han har lärt sig att sk
 
 – Det är lätt att vara rättvis när man inte bryr sig, säger han. Det svåra är att vara rättvis när man bryr sig väldigt mycket.
 ---
-garaget > garage = garage
 nämndeman = lay judge
+brottmål = criminal case
 lagfaren = legally trained
 rättskipningen > rättskipning = administration of justice
 bevisbörda = burden of proof

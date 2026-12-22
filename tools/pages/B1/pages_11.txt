@@ -3,7 +3,7 @@ title: Kusinens bröllop
 topic: Familj
 context: At her cousin's wedding in Skåne, Elin is seated next to her ex-boyfriend. Her family has no idea they used to be together.
 ---
-Elins **kusin** Sofia skulle gifta sig i juli. **Bröllopet** var på ett gammalt slott i Skåne. Det var hundra gäster, en **stråkorkester** och en tårta i fem våningar.
+Elins kusin Sofia skulle gifta sig i juli. **Bröllopet** var på ett gammalt slott i Skåne. Det var hundra gäster, en **stråkorkester** och en tårta i fem **våningar**.
 
 Elin var glad för Sofias skull. Men hon var också lite nervös. Hon hade gjort slut med sin pojkvän i våras. Hon var ensam för första gången på fem år.
 
@@ -59,9 +59,9 @@ De blev inte ihop igen. Det var aldrig meningen. Men de skickar ett sms ibland. 
 
 – Ibland behöver man bara ett **avslut**, säger Elin. Det fick jag på ett bröllop. Det var inte ens mitt eget.
 ---
-kusin = cousin
 Bröllopet > bröllop = wedding
 stråkorkester = string orchestra
+våningar > våning = floor (of a building)
 brudgummens > brudgum = bridegroom
 pinsamt > pinsam = embarrassing
 feg = cowardly
@@ -135,7 +135,7 @@ Maria kom till Umeå i juni. Hon hade fått jobb som forskare på universitetet.
 
 Sedan kom hösten.
 
-I oktober började det bli mörkt tidigt. I november gick solen upp klockan halv nio och ner klockan halv tre. Det var **grått**, blött och kallt. Det **regnade** nästan varje dag.
+I oktober började det bli mörkt tidigt. I november gick solen upp klockan halv nio och ner klockan halv tre. Det var grått, blött och kallt. Det **regnade** nästan varje dag.
 
 Maria blev **nedstämd**. Hon var trött hela tiden. Hon ville inte gå ut. Hon åt choklad och sov mycket. Hon saknade solen i São Paulo. Hon saknade sin familj.
 
@@ -147,7 +147,7 @@ Karin log.
 
 – Vi har knep, sa hon. Jag ska visa dig.
 
-Första knepet var ljus. Karin tog med Maria till en affär och de köpte **ljusslingor**, levande ljus och en adventsstjärna. De hängde upp dem i Marias lägenhet. Fönstren lyste varmt i mörkret.
+Första knepet var ljus. Karin tog med Maria till en affär och de köpte **ljusslingor**, levande ljus och en **adventsstjärna**. De hängde upp dem i Marias lägenhet. Fönstren lyste varmt i mörkret.
 
 – Alla svenskar gör så här, sa Karin. Titta ut på gatan. Alla fönster lyser.
 
@@ -157,7 +157,7 @@ Andra knepet var att gå ut. Varje dag, mitt på dagen, när det var som ljusast
 
 – Dagsljuset är viktigt, sa Karin. Även när det är grått. Gå en promenad på lunchen.
 
-Maria började gå runt universitetet varje lunch. Tjugo minuter. Hon märkte att hon mådde lite bättre efteråt.
+Maria började gå **runt** universitetet varje lunch. Tjugo minuter. Hon märkte att hon mådde lite bättre efteråt.
 
 Tredje knepet var D-vitamin. Karin gav henne en burk.
 
@@ -165,7 +165,7 @@ Tredje knepet var D-vitamin. Karin gav henne en burk.
 
 Fjärde knepet var det viktigaste. Det var gemenskap.
 
-– Vi träffas, sa Karin. Vi bjuder hem varandra. Vi fikar. Vi tänder ljus och äter glögg och pepparkakor. Vi gör mörkret **mysigt**.
+– Vi träffas, sa Karin. Vi bjuder hem varandra. Vi fikar. Vi tänder ljus och äter glögg och pepparkakor. Vi gör mörkret mysigt.
 
 Hon bjöd Maria på middag med sina vänner. Det var tio personer runt ett bord med ljus. De åt älgkött och potatis och pratade länge. Maria kände sig inte ensam för första gången på flera veckor.
 
@@ -186,12 +186,12 @@ Och varje år, när den första snön faller, skickar hon en bild till sin mamma
 *Det är mysigt här nu*, skriver hon.
 ---
 badade > bada = swim, bathe
-grått > grå = grey
 regnade > regna = rain
 nedstämd = low, down (in mood)
 höstmörkret > höstmörker = autumn darkness
 ljusslingor > ljusslinga = string of lights
-mysigt > mysig = cosy
+adventsstjärna = Advent star (paper star lamp in the window)
+runt > rund = round, plump
 
 # 60
 title: Svartsjuka
@@ -216,7 +216,7 @@ Han försökte låta bli att tänka på det. Men det gick inte. Varje gång Ebba
 
 Ebba märkte att något var fel. Men hon förstod inte vad.
 
-En kväll när Ebba duschade låg hennes telefon på **soffan**. Den **vibrerade**. Det var ett meddelande. Från Jonathan.
+En kväll när Ebba duschade låg hennes telefon på soffan. Den **vibrerade**. Det var ett meddelande. Från Jonathan.
 
 Marcus visste att han inte borde. Men han tog telefonen. Han kände till **koden**. Han läste.
 
@@ -224,7 +224,7 @@ Marcus visste att han inte borde. Men han tog telefonen. Han kände till **koden
 
 Glad för er skull? Vad betydde det?
 
-Han scrollade uppåt. Han läste fler meddelanden. Han läste en hel konversation.
+Han scrollade **uppåt**. Han läste fler meddelanden. Han läste en hel konversation.
 
 Det handlade om honom. Ebba hade frågat Jonathan om råd. Jonathan var gift sedan tio år. Ebba hade berättat att hon funderade på att fria till Marcus. Hon hade frågat Jonathan hur han hade friat till sin fru.
 
@@ -240,7 +240,7 @@ Hon tittade på honom.
 
 Marcus kunde inte ljuga.
 
-– Ja, sa han. **Förlåt**. Jag var svartsjuk. På Jonathan.
+– Ja, sa han. Förlåt. Jag var svartsjuk. På Jonathan.
 
 Ebba var tyst länge. Hon var arg. Det syntes.
 
@@ -270,8 +270,8 @@ Han har aldrig läst hennes telefon igen. Och han har blivit god vän med Jonath
 ---
 obehagligt > obehaglig = unpleasant
 svartsjuka = jealousy
-soffan > soffa = sofa
+Svartsjuka > svartsjuk = jealous
 vibrerade > vibrera = vibrate
 koden > kod = code
+uppåt = upwards
 upplåst = unlocked
-Förlåt > förlåta = forgive

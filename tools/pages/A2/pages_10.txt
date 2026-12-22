@@ -3,9 +3,9 @@ title: Matlådor för veckan
 topic: Mat
 context: Busy nurse Sofia decides to cook all her lunches for the week on Sunday. Her first attempt is not a success.
 ---
-Sofia jobbade som sjuksköterska. Hon jobbade långa pass och hade aldrig tid att **laga** mat. Hon köpte **lunch** varje dag. Det kostade mycket pengar och var inte särskilt nyttigt.
+Sofia jobbade som sjuksköterska. Hon jobbade långa pass och hade aldrig tid att **laga** mat. Hon köpte lunch varje dag. Det kostade mycket pengar och var inte särskilt nyttigt.
 
-– Du borde **förbereda** matlådor, sa hennes **kollega** Anna. På söndagen. För hela veckan.
+– Du borde **förbereda** **matlådor**, sa hennes **kollega** Anna. På söndagen. För hela veckan.
 
 Anna visade bilder på sin **telefon**. Fem fina matlådor i rad. Kyckling, ris, **broccoli**. Allt var perfekt.
 
@@ -44,8 +44,8 @@ Nu har avdelningen en ny tradition. På fredagar tar alla med en matlåda och by
 Kyckling med ris har hon inte gjort sedan dess.
 ---
 laga = cook; repair
-lunch = lunch
 förbereda = prepare
+matlådor > matlåda = lunch box, packed lunch
 kollega = colleague
 telefon = phone
 broccoli = broccoli
@@ -180,17 +180,17 @@ Birgitta var sjuttioåtta år. Hennes dotter hade gett henne en **surfplatta** i
 
 – Nu kan du se bilder på barnbarnen, sa dottern. Och skriva till dem.
 
-Birgitta var försiktig först. Hon tittade bara. Hon tittade på bilder på sina fem barnbarn. Sedan på deras vänner. Sedan på deras vänners vänner.
+Birgitta var **försiktig** först. Hon tittade bara. Hon tittade på bilder på sina fem barnbarn. Sedan på deras vänner. Sedan på deras vänners vänner.
 
 Sedan började hon kommentera.
 
 Det var som om en dörr hade öppnats.
 
-Hon kommenterade allt. En bild på Jonas **lunch** från 2015: *Ser gott ut! Äter du **ordentligt**? Kram mormor.* En bild på Sara på en **fest**: *Vilken fin klänning! Men är det inte kallt? Kram mormor.* En bild på Emil med en ny frisyr: *Du var finare med långt **hår**. Kram mormor.*
+Hon kommenterade allt. En bild på Jonas lunch från 2015: *Ser gott ut! Äter du **ordentligt**? Kram mormor.* En bild på Sara på en **fest**: *Vilken fin klänning! Men är det inte kallt? Kram mormor.* En bild på Emil med en ny frisyr: *Du var finare med långt hår. Kram mormor.*
 
 På en vecka skrev hon tvåhundra kommentarer.
 
-Barnbarnen började få notiser hela tiden. Deras kompisar skrattade.
+Barnbarnen började få notiser hela tiden. Deras kompisar **skrattade**.
 
 – Din mormor gillade min bild från 2014, sa Emils kompis.
 
@@ -220,10 +220,10 @@ Birgitta läste dem många gånger. Det var hennes favoritdel av dagen.
 ---
 surfplatta = tablet
 konto = account
-lunch = lunch
+försiktig = careful
 ordentligt = properly
 fest = party
-hår = hair
+skrattade > skratta = laugh
 skyldig = guilty
 
 # 67
@@ -231,11 +231,11 @@ title: Kaffemaskinen
 topic: Jobb
 context: The coffee machine at a busy office in Sundsvall breaks down on a Monday morning. Work almost stops.
 ---
-Det var måndag morgon på **kontoret**. Trettio personer kom till jobbet. Alla gick samma väg: först till **köket**, sedan till kaffemaskinen.
+Det var måndag morgon på **kontoret**. Trettio personer kom till jobbet. Alla gick samma väg: först till köket, sedan till **kaffemaskinen**.
 
-Den första som kom var Ulf. Han tryckte på knappen för **kaffe**. Ingenting hände. Han tryckte igen. **Maskinen** gav ett ledset ljud och en röd lampa började blinka.
+Den första som kom var Ulf. Han tryckte på knappen för kaffe. Ingenting hände. Han tryckte igen. **Maskinen** gav ett ledset ljud och en röd lampa började blinka.
 
-Han läste på **displayen**: *FEL 47. KONTAKTA SERVICE.*
+Han läste på **displayen**: *FEL 47. KONTAKTA **SERVICE**.*
 
 Ulf stod helt stilla. Sedan gick han ut i korridoren.
 
@@ -272,10 +272,10 @@ Anette säger att det är bra för stämningen. Amir säger att det är bra för
 Alla andra säger att det är bra för pratet.
 ---
 kontoret > kontor = office
-köket > kök = kitchen
-kaffe = coffee
+kaffemaskinen > kaffemaskin = coffee machine
 Maskinen > maskin = machine
 displayen > display = display, screen
+service = service, overhaul
 bruksanvisningen > bruksanvisning = instruction manual
 kaffebryggare = coffee maker
 

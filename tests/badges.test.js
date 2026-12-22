@@ -2,9 +2,8 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { BADGES, newlyEarned, wordOfDay } from '../src/badges.js';
 import { mergeStates } from '../src/merge.js';
-import { weekKey, pairId, cleanUsername, USERNAME_RE } from '../src/social.js';
 
-const zero = { words: 0, mastered: 0, bestStreak: 0, reviews: 0, bestDay: 0, clearedToday: false, levelsTouched: 0, custom: 0, hasUsername: false, friends: 0, momentsPosted: 0, wotdAdded: 0 };
+const zero = { words: 0, mastered: 0, bestStreak: 0, reviews: 0, bestDay: 0, clearedToday: false, levelsTouched: 0, custom: 0, wotdAdded: 0 };
 
 test('nothing is earned at the start', () => {
   assert.deepEqual(newlyEarned(zero), []);
@@ -35,21 +34,7 @@ test('badges merge between devices keeping the earliest date', () => {
   assert.deepEqual(m.badges, { a: '2026-11-05', b: '2026-11-07', c: '2026-11-01' });
 });
 
-test('usernames', () => {
-  assert.equal(cleanUsername('  @Ali_Sv '), 'ali_sv');
-  assert.ok(USERNAME_RE.test('ali.sv_99'));
-  assert.ok(!USERNAME_RE.test('al'));
-  assert.ok(!USERNAME_RE.test('åsa'));
-  assert.ok(!USERNAME_RE.test('a b c'));
-});
-
-test('friendship ids are the same from both sides', () => {
-  assert.equal(pairId('zed', 'amy'), pairId('amy', 'zed'));
-  assert.equal(pairId('zed', 'amy'), 'amy_zed');
-});
-
-test('ISO week keys', () => {
-  assert.equal(weekKey(new Date(2026, 10, 8)), '2026-W45'); // Sunday
-  assert.equal(weekKey(new Date(2026, 10, 9)), '2026-W46'); // Monday
-  assert.equal(weekKey(new Date(2027, 0, 1)), '2026-W53');
+test('no badges are left over from Moments', () => {
+  const gone = ['username', 'friend-1', 'friends-5', 'moment-1', 'moments-10'];
+  assert.ok(BADGES.every((b) => !gone.includes(b.id)));
 });

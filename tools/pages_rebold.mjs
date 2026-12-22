@@ -9,7 +9,7 @@ import { buildIndex, find, withExtra, WORD_RE } from '../src/lexicon.js';
 
 const ROOT = new URL('..', import.meta.url).pathname;
 const load = (f) => JSON.parse(readFileSync(ROOT + `data/${f}.json`, 'utf8'));
-const bank = ['kelly', 'words', 'phrasal', 'slang'].flatMap(load);
+const bank = ['kelly', 'words', 'everyday', 'phrasal', 'slang'].flatMap(load);
 const extra = load('dict_extra');
 const idx = buildIndex(withExtra(bank, extra));
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'];

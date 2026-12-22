@@ -7,7 +7,7 @@ Klaras pappa var **jägare**. Han jagade älg varje höst. Hennes mamma hade en 
 
 I september, när Klara var sexton, bestämde hon sig. Hon skulle bli **vegetarian**.
 
-Hon hade sett en dokumentär om **djurhållning** och klimat. Hon kunde inte sluta tänka på den. Hon ville inte äta kött längre.
+Hon hade sett en **dokumentär** om **djurhållning** och klimat. Hon kunde inte sluta tänka på den. Hon ville inte äta kött längre.
 
 Hon berättade det vid middagen. Det var älgstek. Pappas egen älg.
 
@@ -17,7 +17,7 @@ Det blev tyst runt bordet. Pappa lade ner gaffeln. Mamma tittade på henne som o
 
 – Ja, sa Klara.
 
-– Vad ska du äta då? sa mamma. Bara **potatis**?
+– Vad ska du äta då? sa mamma. Bara potatis?
 
 Det blev ett stort bråk. Pappa tyckte att hon var naiv. Mamma var sårad, som om Klara kritiserade hennes jobb. Klara gick till sitt rum och smällde igen dörren.
 
@@ -60,8 +60,8 @@ Och i mammas butik finns det numera en hylla med vegetariska produkter. Klara ha
 jägare = hunter
 köttbutik = butcher's
 vegetarian = vegetarian
+dokumentär = documentary
 djurhållning = animal farming
-potatis = potato
 linsgryta = lentil stew
 revbensspjäll = spare ribs
 
@@ -94,15 +94,15 @@ Sista kvällen sov Ines hos Tilde. De låg vakna hela natten och pratade. Om all
 
 – Jag lovar, sa Tilde.
 
-På morgonen stod Tilde på gatan och vinkade när Ines familj åkte iväg i en **taxi**. Hon vinkade tills bilen var borta. Sedan gick hon in och grät i tre timmar.
+På morgonen stod Tilde på gatan och vinkade när Ines familj åkte iväg i en taxi. Hon vinkade tills bilen var borta. Sedan gick hon in och grät i tre timmar.
 
 De första månaderna pratade de varje dag. På video. Det var svårt, för det var nio timmars **tidsskillnad**. När Tilde vaknade skulle Ines lägga sig. De fick prata på eftermiddagen i Sverige, som var morgon i Kanada.
 
-Ines berättade om sin nya skola. Om nya kompisar. Om berg och hav och **björnar**. Tilde berättade om sin klass. Om en ny tjej som hade börjat. Om vad som hände i Lund.
+Ines berättade om sin nya skola. Om nya kompisar. Om berg och hav och björnar. Tilde berättade om sin klass. Om en ny tjej som hade börjat. Om vad som hände i Lund.
 
 Efter ett **halvår** pratade de inte varje dag. Kanske två gånger i veckan. Efter ett år en gång i veckan.
 
-Tilde blev rädd. Höll de på att glida isär?
+Tilde blev rädd. Höll de på att **glida** isär?
 
 Hon pratade med sin mamma.
 
@@ -114,7 +114,7 @@ Mamma tänkte efter.
 
 – **Vänskap** handlar inte om hur ofta man pratar, sa hon. Det handlar om att man alltid kan börja prata igen. Precis där man slutade.
 
-När Tilde var femton fick hon en present av sina föräldrar. En flygbiljett. Till Vancouver.
+När Tilde var femton fick hon en **present** av sina föräldrar. En flygbiljett. Till Vancouver.
 
 Hon var där i tre veckor i sommarlovet. När hon kom ut från flygplatsen stod Ines där med en skylt. Det stod något på deras hemliga språk.
 
@@ -126,11 +126,11 @@ Och deras hemliga språk kan de fortfarande. Ingen annan i världen förstår de
 ---
 bada = swim, bathe
 tält = tent
-taxi = taxi
 tidsskillnad = time difference
-björnar > björn = bear
 halvår = half a year, six months
+glida = slide, slip
 vänskap = friendship
+present = present
 
 # 98
 title: Medborgarskapet
@@ -208,7 +208,7 @@ När han berättade blev det tyst. Sedan sa de att de skulle höra av sig. Det g
 
 Han bodde i en liten lägenhet i Malmö. Han hade nästan inga pengar. Han hade inga vänner som inte var dåliga för honom. Han kände sig mer och mer hopplös.
 
-En dag gick han förbi ett litet bageri på Möllan. Det **luktade** nybakat bröd. I fönstret satt en **lapp**. Bageriet sökte en **bagarlärling**.
+En dag gick han förbi ett litet bageri på Möllan. Det luktade nybakat bröd. I fönstret satt en **lapp**. Bageriet sökte en **bagarlärling**.
 
 Han hade bakat bröd i fängelset. Det var det enda han hade tyckt om där. Det fanns ett bageri i fängelset, och han hade jobbat där i två år.
 
@@ -226,7 +226,7 @@ Agneta lyssnade utan att säga något. Sedan sa hon:
 
 Han var där tio minuter innan fyra. Det var mörkt och kallt. Agneta öppnade dörren och gav honom ett förkläde.
 
-Han jobbade hårt. Han lärde sig hennes recept. **Surdegsbröd**, kanelbullar, kardemummaskorpor. Han var noggrann och snabb. Han kom aldrig för sent.
+Han jobbade hårt. Han lärde sig hennes recept. **Surdegsbröd**, kanelbullar, **kardemummaskorpor**. Han var noggrann och snabb. Han kom aldrig för sent.
 
 Efter en vecka sa Agneta:
 
@@ -256,10 +256,10 @@ Nu är det hans. Han har satt en ny lapp i fönstret.
 ---
 stöld = theft
 lager = stock, storeroom
-luktade > lukta = smell
 lapp = note, label
 bagarlärling = baker's apprentice
 surdegsbröd = sourdough bread
+kardemummaskorpor > kardemummaskorpa = cardamom rusk
 gesällbrev = journeyman's certificate
 
 # 100
@@ -273,7 +273,7 @@ Leyla läste uppgiften på **tavlan**. Hon studerade svenska på högskolan nu. 
 
 *Hej Leyla,*
 
-*Du sitter på ett flygplan. Du är nitton år gammal. Du har en resväska, ett telefonnummer till en **kusin** och en ordbok. Du är mycket rädd. Du tittar ut genom fönstret och ser bara **moln**.*
+*Du sitter på ett flygplan. Du är nitton år gammal. Du har en resväska, ett telefonnummer till en kusin och en ordbok. Du är mycket rädd. Du tittar ut genom fönstret och ser bara moln.*
 
 *Jag vill berätta några saker för dig.*
 
@@ -291,13 +291,13 @@ Leyla läste uppgiften på **tavlan**. Hon studerade svenska på högskolan nu. 
 
 *För det femte: du kommer att vara stark. Mycket starkare än du tror. Du kommer att lära dig ett nytt språk, gå i skolan igen, få jobb och börja på högskolan. Du kommer att klara allt som du är rädd för nu.*
 
-*Och en sista sak: var snäll mot dig själv. Du kommer att vara arg på dig själv många gånger. För att du inte förstår. För att det går långsamt. För att du gör fel. Sluta med det. Du gör ditt bästa. Det räcker.*
+*Och en sista sak: var snäll mot dig själv. Du kommer att vara arg på dig själv många gånger. För att du inte förstår. För att det går **långsamt**. För att du gör fel. Sluta med det. Du gör ditt bästa. Det räcker.*
 
 *Jag är stolt över dig.*
 
 *Kram, Leyla (fem år senare)*
 
-Hon läste brevet igen. Hon hade tårar i ögonen.
+Hon läste brevet igen. Hon hade **tårar** i ögonen.
 
 Läraren samlade in breven. En vecka senare fick Leyla tillbaka sitt. Det fanns en kommentar längst ner med röd penna.
 
@@ -310,9 +310,9 @@ Och när hon får nya elever som är rädda och ensamma och nya i Sverige, ger h
 De flesta gråter när de skriver. Alla blir lite starkare.
 ---
 tavlan > tavla = painting, picture
-kusin = cousin
-moln = cloud
 frysa = freeze
 tunna > tunn = thin
 lager-på-lager = layering (clothes)
 rikedom = richness, wealth
+långsamt = slowly
+tårar > tår = tear

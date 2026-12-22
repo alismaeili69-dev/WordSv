@@ -13,17 +13,11 @@ This data is stored in Google Firebase (Authentication and Cloud Firestore, EU l
 
 Only you can read or change your data. The database rules (`firestore.rules`) allow each signed-in user access to their own record only.
 
-## Moments and friends (optional)
+## Moments and friends (removed)
 
-If you pick a username in the Moments tab:
+WordSv used to have Moments: word stories shared with friends under a public username. That feature was removed in December 2026 and the app no longer shows or adds any of that data. If you used it, your username, profile and friendships stay in the database, not shown anywhere in the app, until you delete your account (below). Moments themselves expired after 24 hours.
 
-- your **username, avatar emoji** and simple stats (streak, number of words, reviews this week) are visible to other signed-in WordSv users who look you up or are your friends;
-- friend requests and friendships store both usernames;
-- a **moment** you share (word, translation, sentences, note, style, and an optional photo) is visible only to the people who were your friends when you posted it, together with their reactions and who has seen it. Moments disappear after 24 hours and are deleted from the database the next time you open the app.
-
-Photos are resized and re-saved on your phone before upload; this removes hidden metadata such as GPS location. A photo is stored inside its moment and deleted together with it.
-
-Your email address is never shown to other users.
+Your email address was never shown to other users.
 
 ## Deleting your data
 

@@ -1,0 +1,244 @@
+# Levels for everyday words. The Kelly list ranks words by how often they appear in web text, so
+# words of daily life (fridge, banana, sock, towel …) ended up at B2–C1. These are the levels a
+# learner meets them at in practice (checked against the most frequent words in Swedish subtitles).
+#   id | level | A1   (the comment after # is ignored)
+kelly-3614 | level | A1  # mormor was B1: grandmother (on mother's side)
+kelly-5127 | level | A1  # morfar was B2: grandfather (on mother's side)
+kelly-4063 | level | A1  # farmor was B1: grandmother (on father's side)
+kelly-4733 | level | A1  # farfar was B2: grandfather (on father's side)
+kelly-6784 | level | A1  # faster was C1: aunt (father's sister)
+kelly-5237 | level | A1  # farbror was B2: uncle
+kelly-3701 | level | A1  # kusin was B1: cousin
+kelly-1642 | level | A1  # syster was A2: sister
+kelly-1456 | level | A1  # bror was A2: brother
+kelly-5628 | level | A1  # bebis was C1: baby
+kelly-2516 | level | A1  # frukost was A2: breakfast
+kelly-2145 | level | A1  # lunch was A2: lunch
+kelly-1613 | level | A1  # middag was A2: dinner; noon
+kelly-1944 | level | A1  # kaffe was A2: coffee
+kelly-3450 | level | A1  # mjölk was B1: milk
+kelly-1734 | level | A1  # bröd was A2: bread
+kelly-4949 | level | A1  # smör was B2: butter
+kelly-6662 | level | A1  # skinka was C1: ham; (informal) buttock
+kelly-5271 | level | A1  # korv was B2: sausage
+kelly-1922 | level | A1  # kött was A2: meat, flesh
+kelly-5389 | level | A1  # kyckling was B2: chicken; chick
+kelly-1701 | level | A1  # fisk was A2: fish
+kelly-5229 | level | A1  # lax was B2: salmon
+kelly-4106 | level | A1  # potatis was B1: potato
+kelly-3615 | level | A1  # pasta was B1: pasta; paste
+kelly-5656 | level | A1  # soppa was C1: broth, soup
+kelly-6343 | level | A1  # sallad was C1: salad; lettuce
+kelly-6065 | level | A1  # tomat was C1: tomato
+kelly-6187 | level | A1  # lök was C1: onion; bulb
+kelly-5816 | level | A1  # morot was C1: carrot
+kelly-4475 | level | A1  # äpple was B2: apple
+kelly-6536 | level | A1  # banan was C1: banana
+kelly-6887 | level | A1  # päron was C1: pear
+kelly-4206 | level | A1  # socker was B1: sugar
+kelly-4060 | level | A1  # salt was B1: salt
+kelly-6627 | level | A1  # peppar was C1: pepper
+kelly-4208 | level | A1  # kaka was B1: cake; biscuit, cookie
+kelly-6263 | level | A1  # tårta was C1: cake, gateau
+kelly-6693 | level | A1  # bulle was C1: bun
+kelly-3914 | level | A1  # godis was B1: sweets, candy
+kelly-4902 | level | A1  # glass was B2: ice cream
+kelly-4717 | level | A1  # choklad was B2: chocolate
+kelly-5385 | level | A1  # pizza was B2: pizza
+kelly-2315 | level | A1  # kök was A2: kitchen; cuisine
+kelly-5054 | level | A1  # badrum was B2: bathroom
+kelly-5056 | level | A1  # sovrum was B2: bedroom
+kelly-4676 | level | A1  # vardagsrum was B2: living room
+kelly-4124 | level | A1  # hall was B1: hall
+kelly-4901 | level | A1  # balkong was B2: balcony
+kelly-1493 | level | A1  # lägenhet was A2: flat, apartment
+kelly-1885 | level | A1  # fönster was A2: window
+kelly-2256 | level | A1  # golv was A2: floor
+kelly-1677 | level | A1  # vägg was A2: wall
+kelly-1799 | level | A1  # tak was A2: roof, ceiling
+kelly-3175 | level | A1  # trappa was B1: stairs, staircase
+kelly-5482 | level | A1  # hiss was B2: lift, elevator
+kelly-3698 | level | A1  # lampa was B1: lamp
+kelly-2820 | level | A1  # soffa was B1: sofa
+kelly-1482 | level | A1  # bord was A2: table
+kelly-1713 | level | A1  # säng was A2: bed
+kelly-6499 | level | A1  # kudde was C1: pillow, cushion
+kelly-6524 | level | A1  # täcke was C1: duvet, quilt; covering, blanket
+kelly-6336 | level | A1  # kylskåp was C1: refrigerator, fridge
+kelly-6319 | level | A1  # spis was C1: fireplace, stove, cooker
+kelly-5779 | level | A1  # ugn was C1: oven
+kelly-4829 | level | A1  # dusch was B2: shower, showerhead
+kelly-3705 | level | A1  # toalett was B1: toilet
+kelly-6612 | level | A1  # handduk was C1: towel
+kelly-4844 | level | A1  # spegel was B2: mirror
+kelly-2745 | level | A1  # nyckel was A2: key
+kelly-3669 | level | A1  # tröja was B1: sweater, jumper, top
+kelly-4469 | level | A1  # byxa was B2: (pair of) trousers, pants (byxor)
+kelly-5422 | level | A1  # jacka was B2: jacket
+kelly-5360 | level | A1  # mössa was B2: (knitted) hat, beanie
+kelly-2233 | level | A1  # sko was A2: shoe
+kelly-6320 | level | A1  # strumpa was C1: sock, stocking
+kelly-6183 | level | A1  # kjol was C1: skirt
+kelly-4007 | level | A1  # klänning was B1: dress
+kelly-4706 | level | A1  # skjorta was B2: shirt
+kelly-4823 | level | A1  # jeans was B2: jeans
+kelly-3322 | level | A1  # väska was B1: bag
+kelly-1793 | level | A1  # hår was A2: hair
+kelly-2137 | level | A1  # öra was A2: ear
+kelly-3107 | level | A1  # näsa was B1: nose
+kelly-2751 | level | A1  # tand was A2: tooth
+kelly-1718 | level | A1  # arm was A2: arm
+kelly-1575 | level | A1  # ben was A2: leg, bone
+kelly-2141 | level | A1  # mage was A2: stomach, belly, abdomen
+kelly-1807 | level | A1  # rygg was A2: back
+kelly-2485 | level | A1  # gul was A2: yellow
+kelly-1963 | level | A1  # blå was A2: blue
+kelly-2877 | level | A1  # grå was B1: grey, dreary, gloomy
+kelly-4114 | level | A1  # brun was B1: brown
+kelly-3741 | level | A1  # rosa was B1: rose, pink
+kelly-6571 | level | A1  # lila was C1: purple, lilac
+kelly-2856 | level | A1  # ledsen was B1: sad; sorry (jag är ledsen = I'm sorry)
+kelly-2143 | level | A1  # arg was A2: angry
+kelly-1495 | level | A1  # rädd was A2: afraid, scared, frightened
+kelly-3935 | level | A1  # hungrig was B1: hungry
+kelly-3867 | level | A1  # mätt was B1: full (after eating)
+kelly-1756 | level | A1  # frisk was A2: healthy, well; fresh
+kelly-2525 | level | A1  # regn was A2: rain
+kelly-1919 | level | A1  # snö was A2: snow
+kelly-1863 | level | A1  # vind was A2: wind, attic
+kelly-3399 | level | A1  # moln was B1: cloud
+kelly-1632 | level | A1  # buss was A2: bus
+kelly-1449 | level | A1  # tåg was A2: train
+kelly-2474 | level | A1  # cykel was A2: bike, bicycle
+kelly-2892 | level | A1  # biljett was B1: ticket
+kelly-2929 | level | A1  # station was B1: station
+kelly-1411 | level | A1  # affär was A2: shop, store; deal, business; affair
+kelly-1737 | level | A1  # butik was A2: shop, store
+kelly-5100 | level | A1  # apotek was B2: pharmacy, chemist's
+kelly-1663 | level | A1  # sjukhus was A2: hospital
+kelly-5585 | level | A1  # tandläkare was B2: dentist
+kelly-4394 | level | A1  # bio was B2: cinema, the movies
+kelly-6924 | level | A1  # kafé was C1: café
+kelly-1983 | level | A1  # restaurang was A2: restaurant
+kelly-3153 | level | A1  # tvätta was B1: wash
+kelly-3320 | level | A1  # städa was B1: clean, tidy up
+kelly-5811 | level | A1  # duscha was C1: (take a) shower
+kelly-2964 | level | A1  # cykla was B1: cycle
+kelly-3882 | level | A1  # simma was B1: swim
+kelly-1474 | level | A1  # vakna was A2: wake up
+kelly-6506 | level | A1  # hejdå was C1: bye
+kelly-3484 | level | A1  # ursäkta was B1: excuse
+kelly-2857 | level | A1  # grattis was B1: congratulations
+kelly-3068 | level | A1  # okej was B1: okay
+kelly-5424 | level | A2  # spårvagn was B2: tram
+kelly-3688 | level | A2  # tunnelbana was B1: underground, metro
+kelly-3949 | level | A2  # taxi was B1: taxi
+kelly-3780 | level | A2  # lastbil was B1: lorry, truck
+kelly-6036 | level | A2  # parkering was C1: parking
+kelly-4588 | level | A2  # bensin was B2: petrol, gasoline
+kelly-4452 | level | A2  # promenera was B2: walk, stroll
+kelly-3198 | level | A2  # rita was B1: draw, design
+kelly-5195 | level | A2  # feber was B2: fever, temperature
+kelly-6957 | level | A2  # hosta was C1: cough
+kelly-5368 | level | A2  # huvudvärk was B2: headache
+kelly-6158 | level | A2  # förkylning was C1: cold (illness)
+kelly-6341 | level | A2  # tablett was C1: tablet, pill
+kelly-3023 | level | A2  # recept was B1: prescription; recipe
+kelly-6099 | level | A2  # ambulans was C1: ambulance
+kelly-3134 | level | A2  # akut was B1: immediate, acute
+kelly-5036 | level | A2  # påsk was B2: Easter
+kelly-5343 | level | A2  # midsommar was B2: Midsummer
+kelly-4486 | level | A2  # nyår was B2: new year
+kelly-6651 | level | A2  # uttråkad was C1: bored
+kelly-4574 | level | A2  # pigg was B2: alert, spirited
+kelly-3419 | level | A2  # sur was B1: sour, acid, wet, sulky
+kelly-2854 | level | A2  # besviken was B1: disappointed
+kelly-4306 | level | A2  # nervös was B2: nervous
+kelly-6954 | level | A2  # gardin was C1: drapery, curtain
+kelly-4190 | level | A2  # matta was B1: carpet
+kelly-4712 | level | A2  # garderob was B2: wardrobe
+kelly-3874 | level | A2  # byrå was B1: chest of drawers, office
+kelly-5156 | level | A2  # skrivbord was B2: desk
+kelly-6245 | level | A2  # tallrik was C1: plate
+kelly-3264 | level | A2  # kopp was B1: cup
+kelly-3694 | level | A2  # kniv was B1: knife
+kelly-5472 | level | A2  # skål was B2: bowl; (skål!) cheers!
+kelly-6522 | level | A2  # stövel was C1: boot
+kelly-5326 | level | A2  # svamp was B2: mushroom; fungus; sponge
+kelly-3915 | level | A2  # ko was B1: cow
+kelly-3820 | level | A2  # gris was B1: pig
+kelly-4582 | level | A2  # får was B2: sheep
+kelly-6765 | level | A2  # höna was C1: hen
+kelly-5674 | level | A2  # mus was C1: mouse
+kelly-6614 | level | A2  # kanin was C1: rabbit
+kelly-4142 | level | A2  # björn was B1: bear
+kelly-4990 | level | A2  # älg was B2: moose, elk
+kelly-6455 | level | A2  # räv was C1: fox
+kelly-3000 | level | A2  # måne was B1: moon
+kelly-3880 | level | A2  # gräs was B1: grass
+kelly-3104 | level | A2  # förlåta
+kelly-6358 | level | A1  # hallå
+kelly-5285 | level | B1  # herregud
+kelly-4117 | level | A2  # härifrån
+kelly-6191 | level | A2  # älskling
+kelly-6151 | level | A2  # vadå
+kelly-6818 | level | A2  # jaså
+kelly-3703 | level | A2  # skynda
+kelly-3561 | level | A2  # allihop
+kelly-2946 | level | A1  # oj
+kelly-3145 | level | A2  # försiktig
+kelly-5563 | level | A2  # javisst
+kelly-6123 | level | A2  # skoja
+kelly-3972 | level | A1  # jättebra
+kelly-4283 | level | A2  # flickvän
+kelly-2851 | level | A2  # söt
+kelly-3188 | level | A2  # skämt
+kelly-3365 | level | A2  # upptagen
+kelly-4457 | level | A2  # pojkvän
+kelly-4729 | level | A2  # ingenstans
+kelly-3476 | level | A2  # lukta
+kelly-2887 | level | A2  # stackars
+kelly-5604 | level | B1  # skämta
+kelly-6707 | level | B1  # farväl
+kelly-5808 | level | A2  # bråttom
+kelly-4418 | level | B1  # tokig
+kelly-5442 | level | B1  # alltihop
+kelly-5820 | level | A2  # vilse
+kelly-5517 | level | B1  # inuti
+kelly-4590 | level | B1  # bråka
+kelly-6322 | level | A2  # kyssa
+kelly-5121 | level | B1  # gratulera
+kelly-4650 | level | B1  # modig
+kelly-5529 | level | B1  # mardröm
+kelly-5905 | level | B1  # lukt
+kelly-6635 | level | B1  # blöda
+kelly-5987 | level | A2  # midnatt
+kelly-6208 | level | B1  # förälskad
+kelly-6763 | level | A2  # kontanter
+kelly-6162 | level | B1  # snubbe
+kelly-6937 | level | A2  # garage
+kelly-6337 | level | A2  # skoj
+kelly-6545 | level | B1  # dussin
+kelly-6497 | level | A1  # lillebror
+kelly-6141 | level | A2  # pool
+kelly-6648 | level | B1  # gryning
+kelly-6640 | level | A2  # bär
+kelly-4513 | level | A2  # källare
+kelly-4374 | level | A1  # fika
+kelly-6085 | level | A2  # grilla
+kelly-3631 | level | A2  # sambo
+kelly-3425 | level | A2  # dagis
+kelly-3126 | level | A2  # mysig
+kelly-5102 | level | B1  # käka
+kelly-7016 | level | B1  # hyresvärd
+kelly-6307 | level | B1  # pendla
+kelly-5477 | level | A2  # halka
+
+# Everyday senses that the dictionary entry missed
+kelly-6307 | en | commute; swing back and forth
+kelly-6307 | ex+ | Jag pendlar till Göteborg varje dag. = I commute to Gothenburg every day.
+kelly-5477 | en | slip, skid; (en halka) icy roads
+kelly-5477 | ex+ | Det är mycket halka ute idag. = It's very icy out today.
+kelly-3972 | note | “Jätte-” makes almost anything stronger in speech: jättebra, jättekul, jättegod, jättestor.
+kelly-135 | note | In speech and texts often shortened: nån (någon), nåt (något), nåra (några); nånting, nånsin, nånstans.
+kelly-214 | note | In speech: sån, sånt, såna (sådan, sådant, sådana). “Sån här” = like this.
