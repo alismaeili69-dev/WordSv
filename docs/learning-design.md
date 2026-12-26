@@ -23,6 +23,7 @@ What WordSv does to help words stick, and why. Written November 2026.
 | Self-generated elaboration | Write your own sentence (shown first on the card, synced); suggested for tricky words |
 | Interleaving | Shuffled daily review order; pack words mixed into Learn |
 | Habit | Streak and this week's days on Me, daily goal, badges with the next two in reach |
+| More everyday Swedish | Optional Swedish interface (Settings → Language): menus, buttons, messages and dates in Swedish; word meanings and story introductions stay English |
 
 ## Content
 
