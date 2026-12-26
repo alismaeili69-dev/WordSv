@@ -866,6 +866,12 @@ body[data-tab="pages"] { background-color: var(--paper); } /* paper runs on roun
 .wp-form + .wp-senses { margin-top: 8px; }
 @media (prefers-color-scheme: dark) { .word-pop .btn.primary { color: #1B1712; } }
 .tabbar button span { white-space: nowrap; }
+/* tab names are in index.html in both languages, so the right one shows before the app script runs */
+html[lang="sv"] .tl-en, html:not([lang="sv"]) .tl-sv { display: none; }
+.lang-switch button { min-width: 0; }
+.lang-panel p { margin-bottom: 0; }
+.picker-lang { display: flex; justify-content: center; margin: 0 0 18px; }
+.picker-lang .lang-switch { width: min(100%, 260px); }
 @media (max-width: 380px) { .tabbar button { font-size: 10px; } .tabbar svg { width: 22px; height: 22px; } }
 
 /* ======================= marks and pictures ======================= */

@@ -10,6 +10,7 @@ import { levelPill, stageMeter, scene } from './art.js';
 import { exerciseFor, gapFor, checkAnswer } from './practice.js';
 import { initPages, renderPages, leavePages } from './pages.js';
 import { moveAliased } from './aliases.js';
+import { t, tp, setLang, getLang, locale } from './i18n.js';
 
 const view = document.getElementById('view');
 const statsEl = document.getElementById('stats');
@@ -59,8 +60,8 @@ function badgeContext() {
     words: cards.length,
     mastered: cards.filter((x) => x.mastered).length,
     bestStreak: Math.max(streakDays(state.log), bestStreak(state.log)),
-    reviews: logs.reduce((t, e) => t + (e.reviews || 0), 0),
-    bestDay: logs.reduce((t, e) => Math.max(t, e.reviews || 0), 0),
+    reviews: logs.reduce((n, e) => n + (e.reviews || 0), 0),
+    bestDay: logs.reduce((n, e) => Math.max(n, e.reviews || 0), 0),
     clearedToday: !!c.cleanSweep,
     levelsTouched: LEVELS.filter((l) => levels.has(l)).length,
     custom: ownWords().length,
@@ -81,20 +82,20 @@ function checkBadges() {
   store.save(state);
   sync.schedulePush();
   if (first && fresh.length > 2) {
-    celebrate(`🏅 You've earned ${fresh.length} badges already! See them under Me.`);
+    celebrate(t("🏅 You've earned {n} badges already! See them under Me.", { n: fresh.length }));
   } else {
-    fresh.forEach((id, i) => setTimeout(() => { const b = badgeById(id); celebrate(`${b.icon} Badge unlocked: ${b.name}`); }, i * 2200));
+    fresh.forEach((id, i) => setTimeout(() => { const b = badgeById(id); celebrate(t('{icon} Badge unlocked: {name}', { icon: b.icon, name: b.name })); }, i * 2200));
   }
   if (tab === 'me') renderMe();
 }
 
 function celebrate(msg) {
   confetti();
-  const t = document.createElement('div');
-  t.className = 'toast badge-toast';
-  t.textContent = msg;
-  document.body.appendChild(t);
-  setTimeout(() => fadeAway(t), 2600);
+  const el = document.createElement('div');
+  el.className = 'toast badge-toast';
+  el.textContent = msg;
+  document.body.appendChild(el);
+  setTimeout(() => fadeAway(el), 2600);
 }
 
 function confetti() {
@@ -152,6 +153,7 @@ function applySynced(remoteMerged) {
   lastSettings = settingsKey();
   store.save(state);
   reindex();
+  if (state.settings.lang !== getLang()) { setLang(state.settings.lang); }
   updateChrome();
   const changed = before !== JSON.stringify([state.progress, state.custom, state.settings]);
   if (changed && !document.querySelector('.sheet-backdrop:not(.closing)') && !(tab === 'review' && view.querySelector('.card.revealed'))) go(tab);
@@ -202,23 +204,23 @@ function mySentence(wordId) {
   return state.custom.find((n) => n.note && n.wordId === wordId && !n.deleted && n.sv);
 }
 
-const li = (items) => items.map(([sv, en]) => `<li><span class="sv">${esc(sv)}</span>${en ? ` <span class="muted">${esc(en)}</span>` : ''}</li>`).join('');
+const li = (items) => items.map(([sv, en]) => `<li><span class="sv" lang="sv">${esc(sv)}</span>${en ? ` <span class="muted">${esc(en)}</span>` : ''}</li>`).join('');
 function contextHTML(w, { open = false } = {}) {
   const c = (CTX && CTX[w.id]) || {};
   const more = (w.examples || []).slice(shownExamples(w));
   const parts = [];
-  if (c.s && c.s.length) parts.push(`<div class="ctx-block"><h5>Similar words</h5><p class="ctx-syn">${c.s.map(esc).join(', ')}</p></div>`);
-  if (c.pv && c.pv.length) parts.push(`<div class="ctx-block"><h5>With particles</h5><ul class="ctx-list">${li(c.pv)}</ul></div>`);
-  if (c.i && c.i.length) parts.push(`<div class="ctx-block"><h5>Idioms and set phrases</h5><ul class="ctx-list">${li(c.i)}</ul></div>`);
-  if (c.c && c.c.length) parts.push(`<div class="ctx-block"><h5>Compounds</h5><ul class="ctx-list">${li(c.c)}</ul></div>`);
-  if (more.length) parts.push(`<div class="ctx-block"><h5>More examples</h5><ul class="ctx-list">${li(more.map((e) => [e.sv, e.en]))}</ul></div>`);
+  if (c.s && c.s.length) parts.push(`<div class="ctx-block"><h5>${t('Similar words')}</h5><p class="ctx-syn">${c.s.map(esc).join(', ')}</p></div>`);
+  if (c.pv && c.pv.length) parts.push(`<div class="ctx-block"><h5>${t('With particles')}</h5><ul class="ctx-list">${li(c.pv)}</ul></div>`);
+  if (c.i && c.i.length) parts.push(`<div class="ctx-block"><h5>${t('Idioms and set phrases')}</h5><ul class="ctx-list">${li(c.i)}</ul></div>`);
+  if (c.c && c.c.length) parts.push(`<div class="ctx-block"><h5>${t('Compounds')}</h5><ul class="ctx-list">${li(c.c)}</ul></div>`);
+  if (more.length) parts.push(`<div class="ctx-block"><h5>${t('More examples')}</h5><ul class="ctx-list">${li(more.map((e) => [e.sv, e.en]))}</ul></div>`);
   const head = [
     w.note ? `<p class="ctx-note">${esc(w.note)}</p>` : '',
     c.d ? `<p class="ctx-def"><span class="ctx-label">På svenska:</span> ${esc(c.d)}${c.de ? `<span class="ctx-def-en">${esc(c.de)}</span>` : ''}</p>` : '',
     c.n && !w.note ? `<p class="ctx-use">${esc(c.n)}</p>` : '',
   ].join('');
   if (!head && !parts.length) return '';
-  return `${head}${parts.length ? `<details class="ctx-more" ${open ? 'open' : ''}><summary>Synonyms, idioms and related words</summary>${parts.join('')}</details>` : ''}`;
+  return `${head}${parts.length ? `<details class="ctx-more" ${open ? 'open' : ''}><summary>${t('Synonyms, idioms and related words')}</summary>${parts.join('')}</details>` : ''}`;
 }
 
 // the card shows the informal + formal pair when there is one; the rest go under "More examples"
@@ -229,8 +231,8 @@ function exampleItems(w) {
   if (mine) list.unshift({ sv: mine.sv, en: mine.en, mine: true });
   return list.map((ex) => `
       <li>
-        ${ex.mine ? '<span class="reg reg-mine">Your sentence</span>' : ex.r && REG[ex.r] ? `<span class="reg reg-${ex.r}">${REG[ex.r]}</span>` : ''}
-        <div class="ex-sv">${esc(ex.sv)} <button class="speak mini" data-say="${esc(ex.sv)}" aria-label="Listen">${SPEAKER_SVG}</button></div>
+        ${ex.mine ? `<span class="reg reg-mine">${t('Your sentence')}</span>` : ex.r && REG[ex.r] ? `<span class="reg reg-${ex.r}">${t(REG[ex.r])}</span>` : ''}
+        <div class="ex-sv" lang="sv">${esc(ex.sv)} <button class="speak mini" data-say="${esc(ex.sv)}" aria-label="${t('Listen')}">${SPEAKER_SVG}</button></div>
         ${ex.en ? `<div class="ex-en">${esc(ex.en)}</div>` : ''}
       </li>`).join('');
 }
@@ -241,15 +243,15 @@ function openSentenceEditor(w, after) {
   const dlg = document.createElement('div');
   dlg.className = 'sheet-backdrop';
   dlg.innerHTML = `
-    <form class="sheet editor" novalidate aria-label="Your sentence">
-      <h2>Your sentence with “${esc(w.sv)}”</h2>
-      <p class="small muted">Make it about your own life. Sentences you write yourself are among the best ways to remember a word.</p>
-      <label class="field"><span>Swedish</span><textarea name="sv" rows="2" autocapitalize="sentences" placeholder="Write a sentence that uses “${esc(w.sv)}”">${esc(cur?.sv || '')}</textarea></label>
-      <label class="field"><span>English <em>optional</em></span><input name="en" value="${esc(cur?.en || '')}" autocomplete="off"></label>
+    <form class="sheet editor" novalidate aria-label="${t('Your sentence')}">
+      <h2>${t('Your sentence with “{w}”', { w: esc(w.sv) })}</h2>
+      <p class="small muted">${t('Make it about your own life. Sentences you write yourself are among the best ways to remember a word.')}</p>
+      <label class="field"><span>${t('Swedish')}</span><textarea name="sv" rows="2" autocapitalize="sentences" placeholder="${t('Write a sentence that uses “{w}”', { w: esc(w.sv) })}">${esc(cur?.sv || '')}</textarea></label>
+      <label class="field"><span>${t('English')} <em>${t('optional')}</em></span><input name="en" value="${esc(cur?.en || '')}" autocomplete="off"></label>
       <p class="small hint-word" hidden></p>
       <div class="actions">
-        ${cur ? '<button type="button" class="btn ghost" data-x="delete">Delete</button>' : '<button type="button" class="btn ghost" data-x="cancel">Cancel</button>'}
-        <button type="submit" class="btn primary">Save sentence</button>
+        ${cur ? `<button type="button" class="btn ghost" data-x="delete">${t('Delete')}</button>` : `<button type="button" class="btn ghost" data-x="cancel">${t('Cancel')}</button>`}
+        <button type="submit" class="btn primary">${t('Save sentence')}</button>
       </div>
     </form>`;
   document.body.appendChild(dlg);
@@ -267,19 +269,19 @@ function openSentenceEditor(w, after) {
     close();
     if (after) after();
   };
-  dlg.querySelector('[data-x="delete"]')?.addEventListener('click', () => { save({ sv: '', en: '', deleted: true }); toast('Sentence deleted'); });
+  dlg.querySelector('[data-x="delete"]')?.addEventListener('click', () => { save({ sv: '', en: '', deleted: true }); toast(t('Sentence deleted')); });
   form.sv.oninput = () => {
     const hint = dlg.querySelector('.hint-word');
     const has = gapFor({ ...w, examples: [{ sv: form.sv.value + ' x x' }] }, '');
     hint.hidden = !form.sv.value.trim() || !!has;
-    hint.textContent = `Tip: use “${w.sv}” (in any form) in your sentence.`;
+    hint.textContent = t('Tip: use “{w}” (in any form) in your sentence.', { w: w.sv });
   };
   form.onsubmit = (e) => {
     e.preventDefault();
     const sv = form.sv.value.trim();
     if (!sv) { form.sv.focus(); return; }
     save({ sv, en: form.en.value.trim(), deleted: false });
-    toast('Sentence saved ✍️');
+    toast(t('Sentence saved ✍️'));
   };
 }
 function wordById(id) { return index.get(id) || index.get(ALIASES[id]); }
@@ -370,9 +372,9 @@ function updateChrome() {
   const cloud = syncStatus.signedIn ? (syncStatus.syncing ? '⟳' : syncStatus.error ? '⚠︎' : '☁︎') : '';
   // header pills: kept in place, so only the one that changed moves
   const pills = [
-    cloud && { k: 'cloud', cls: 'stat cloud', label: syncStatus.error ? 'Sync problem' : 'Synced', text: cloud, go: 'settings' },
-    streak && { k: 'streak', cls: 'stat streak', label: `${streak} day streak`, text: `🔥 ${streak}`, go: 'me' },
-    { k: 'count', cls: 'stat', label: `${total} words, open My words`, text: `${total} words`, go: 'words' },
+    cloud && { k: 'cloud', cls: 'stat cloud', label: syncStatus.error ? t('Sync problem') : t('Synced'), text: cloud, go: 'settings' },
+    streak && { k: 'streak', cls: 'stat streak', label: tp(streak, '{n} day in a row', '{n} days in a row'), text: `🔥 ${streak}`, go: 'me' },
+    { k: 'count', cls: 'stat', label: t('{n} words, open My words', { n: total }), text: t('{n} words', { n: total }), go: 'words' },
   ].filter(Boolean);
   const keep = new Set(pills.map((p) => p.k));
   statsEl.querySelectorAll('[data-k]').forEach((el) => { if (!keep.has(el.dataset.k)) el.remove(); });
@@ -441,7 +443,7 @@ function offerUndo(snap, label) {
   hideUndo(true);
   const bar = document.createElement('div');
   bar.className = 'undo-bar';
-  bar.innerHTML = `<span>${esc(label)}</span><button type="button">↶ Undo</button>`;
+  bar.innerHTML = `<span>${esc(label)}</span><button type="button">↶ ${t('Undo')}</button>`;
   bar.querySelector('button').onclick = () => undo(snap);
   document.body.appendChild(bar);
   document.body.classList.add('has-undo');
@@ -474,9 +476,9 @@ function undo(snap = session.undo) {
 // ---------- card markup ----------
 const EX_LABEL = { gap: 'Fill the gap', recall: 'EN → SV', listen: 'Listening' };
 function cardHTML(w, { revealed, mode, card, reverse = false, exercise = null, gap = null }) {
-  const leftLabel = mode === 'learn' ? 'Skip' : 'Again';
-  const rightLabel = mode === 'learn' ? 'Add' : 'Knew it';
-  const stageInfo = !card ? '' : isLearned(card) ? '<span class="pill learned">✓ Learned</span>'
+  const leftLabel = mode === 'learn' ? t('Skip') : t('Again');
+  const rightLabel = mode === 'learn' ? t('Add') : t('Knew it');
+  const stageInfo = !card ? '' : isLearned(card) ? `<span class="pill learned">✓ ${t('Learned')}</span>`
     : stageMeter(card.stage, INTERVALS.length);
   const tricky = card && !isLearned(card) && card.lapses >= 3;
   const examples = exampleItems(w);
@@ -484,40 +486,40 @@ function cardHTML(w, { revealed, mode, card, reverse = false, exercise = null, g
   const typeBox = (ph) => `
       <form class="type-answer" autocomplete="off">
         <input name="a" placeholder="${ph}" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" aria-label="${ph}">
-        <button class="btn sm primary" type="submit">Check</button>
+        <button class="btn sm primary" type="submit">${t('Check')}</button>
       </form>
       <p class="type-result" hidden></p>`;
   const front = ex === 'gap' && gap ? `
       <div class="gap-prompt">
         <p class="gap-sv">${esc(gap.before)}<span class="gap-blank">___</span>${esc(gap.after)}</p>
         ${gap.en ? `<p class="gap-en">${esc(gap.en)}</p>` : ''}
-        ${gap.phrasal ? `<p class="gap-hint">Phrasal verb: <b>${esc(w.sv.split(' ')[0])} + ?</b></p>` : ''}
-        ${typeBox(gap.phrasal ? 'Type the missing particle' : 'Type the missing word')}
+        ${gap.phrasal ? `<p class="gap-hint">${t('Phrasal verb:')} <b>${esc(w.sv.split(' ')[0])} + ?</b></p>` : ''}
+        ${typeBox(gap.phrasal ? t('Type the missing particle') : t('Type the missing word'))}
       </div>`
     : ex === 'listen' ? `
       <div class="listen-prompt">
-        <button class="speak big" data-say="${esc(w.sv)}" aria-label="Play the word">${SPEAKER_SVG}</button>
-        <p class="muted">Listen, then think of what it means.</p>
+        <button class="speak big" data-say="${esc(w.sv)}" aria-label="${t('Play the word')}">${SPEAKER_SVG}</button>
+        <p class="muted">${t('Listen, then think of what it means.')}</p>
       </div>`
-    : ex === 'recall' ? `${typeBox('Type the Swedish word')}` : '';
+    : ex === 'recall' ? `${typeBox(t('Type the Swedish word'))}` : '';
   return `
     <div class="card ex-${ex} ${mode === 'learn' ? 'learn' : ''} ${revealed ? 'revealed' : ''} ${ex === 'recall' ? 'reverse' : ''}" data-id="${esc(w.id)}">
       <div class="hint hint-left">${leftLabel}</div>
       <div class="hint hint-right">${rightLabel}</div>
       <div class="card-top">
-        ${isOwn(w) ? '<span class="pill own">✍️ Your word</span>' : ''}
+        ${isOwn(w) ? `<span class="pill own">✍️ ${t('Your word')}</span>` : ''}
         ${levelPill(w.level)}
-        ${w.tag ? `<span class="pill tag tag-${esc(w.tag)}">${TAGS[w.tag] || esc(w.tag)}</span>` : w.pos ? `<span class="pill">${esc(w.pos)}</span>` : ''}
+        ${w.tag ? `<span class="pill tag tag-${esc(w.tag)}">${t(TAGS[w.tag]) || esc(w.tag)}</span>` : w.pos ? `<span class="pill">${esc(t(w.pos))}</span>` : ''}
         ${stageInfo}
-        ${tricky ? '<span class="pill tricky" title="You have forgotten this word a few times">Tricky word</span>' : ''}
-        ${EX_LABEL[ex] ? `<span class="pill dir">${EX_LABEL[ex]}</span>` : ''}
+        ${tricky ? `<span class="pill tricky" title="${t('You have forgotten this word a few times')}">${t('Tricky word')}</span>` : ''}
+        ${EX_LABEL[ex] ? `<span class="pill dir">${t(EX_LABEL[ex])}</span>` : ''}
       </div>
       ${ex === 'recall' ? `<h1 class="word prompt-en">${esc(w.en)}</h1>` : ''}
       ${front}
       <div class="sv-part">
         <div class="word-row">
-          <h1 class="word">${esc(w.sv)}</h1>
-          <button class="speak" data-say="${esc(w.sv)}" aria-label="Listen">${SPEAKER_SVG}</button>
+          <h1 class="word" lang="sv">${esc(w.sv)}</h1>
+          <button class="speak" data-say="${esc(w.sv)}" aria-label="${t('Listen')}">${SPEAKER_SVG}</button>
         </div>
         ${w.forms ? `<div class="forms">${esc(w.forms)}</div>` : ''}
       </div>
@@ -525,10 +527,10 @@ function cardHTML(w, { revealed, mode, card, reverse = false, exercise = null, g
         ${ex === 'recall' ? '' : `<div class="en">${esc(w.en)}</div>`}
         ${examples ? `<ul class="examples">${examples}</ul>` : ''}
         <div class="ctx-slot" data-id="${esc(w.id)}" data-open="${tricky ? 1 : 0}">${CTX ? contextHTML(w, { open: tricky }) : ''}</div>
-        <button type="button" class="link-btn write-own">✍️ ${mySentence(w.id) ? 'Edit your sentence' : 'Write your own sentence'}</button>
-        ${tricky && !mySentence(w.id) ? '<p class="small muted tricky-tip">Tricky word: writing your own sentence with it helps it stick.</p>' : ''}
+        <button type="button" class="link-btn write-own">✍️ ${mySentence(w.id) ? t('Edit your sentence') : t('Write your own sentence')}</button>
+        ${tricky && !mySentence(w.id) ? `<p class="small muted tricky-tip">${t('Tricky word: writing your own sentence with it helps it stick.')}</p>` : ''}
       </div>
-      <div class="tap-hint">${{ gap: 'Type the answer, or tap to see it', recall: 'Type or say the Swedish word, then tap to check', listen: 'Tap to see the word' }[ex] || 'Tap to show the translation'}</div>
+      <div class="tap-hint">${t({ gap: 'Type the answer, or tap to see it', recall: 'Type or say the Swedish word, then tap to check', listen: 'Tap to see the word' }[ex] || 'Tap to show the translation')}</div>
     </div>`;
 }
 
@@ -562,9 +564,9 @@ function wireCard(container, { onLeft, onRight, revealOnTap, onReveal, answers =
       const shown = answers[0] || '';
       out.hidden = false;
       out.className = 'type-result ' + res;
-      out.innerHTML = res === 'right' ? '✓ Correct!'
-        : res === 'close' ? `Almost: <b>${esc(shown)}</b>. Check the spelling.`
-          : form.a.value.trim() ? `Not quite. It's <b>${esc(shown)}</b>.` : `It's <b>${esc(shown)}</b>.`;
+      out.innerHTML = res === 'right' ? t('✓ Correct!')
+        : res === 'close' ? t('Almost: <b>{w}</b>. Check the spelling.', { w: esc(shown) })
+          : form.a.value.trim() ? t("Not quite. It's <b>{w}</b>.", { w: esc(shown) }) : t("It's <b>{w}</b>.", { w: esc(shown) });
       form.a.blur();
       form.querySelector('button').disabled = true;
       form.a.disabled = true;
@@ -610,18 +612,15 @@ function renderReview() {
     view.innerHTML = `
       <section class="empty">
         ${scene(total === 0 ? 'welcome' : 'done')}
-        <h2>${total === 0 ? 'Välkommen!' : remainingToday === 0 && due.length ? 'Daily limit reached' : 'Allt klart för idag!'}</h2>
+        <h2>${total === 0 ? 'Välkommen!' : remainingToday === 0 && due.length ? t('Daily limit reached') : 'Allt klart för idag!'}</h2>
         <p>${total === 0
-          ? 'Start in the <b>Learn</b> tab: swipe right to add words to your vocabulary. They come back here tomorrow.'
+          ? t('Start in the <b>Learn</b> tab: swipe right to add words to your vocabulary. They come back here tomorrow.')
           : remainingToday === 0 && due.length
-            ? `${due.length} more due, but you've hit your daily limit of ${limit}. Change it in Settings if you want more.`
-            : `${today.reviews ? `You reviewed <b>${today.reviews}</b> word${today.reviews === 1 ? '' : 's'} today. ` : ''}${nextDue ? `Next review: <b>${formatDue(nextDue)}</b>.` : ''}`}</p>
-        <button class="btn primary" data-goto="learn">Learn new words</button>
-        ${total && syncStatus.signedIn && todaysWords().length ? '<button class="btn ghost" data-share-today>✨ Share a word from today</button>' : ''}
+            ? t("{n} more due, but you've hit your daily limit of {limit}. Change it in Settings if you want more.", { n: due.length, limit })
+            : `${today.reviews ? tp(today.reviews, 'You reviewed <b>{n}</b> word today. ', 'You reviewed <b>{n}</b> words today. ') : ''}${nextDue ? t('Next review: <b>{when}</b>.', { when: formatDue(nextDue) }) : ''}`}</p>
+        <button class="btn primary" data-goto="learn">${t('Learn new words')}</button>
       </section>`;
     view.querySelector('[data-goto]').onclick = () => go('learn');
-    const sh = view.querySelector('[data-share-today]');
-    if (sh) sh.onclick = () => openComposer({ wordObj: todaysWords()[0] });
     return;
   }
 
@@ -644,14 +643,14 @@ function renderReview() {
   const fromPct = session.meterPct ?? pct;
   session.meterPct = pct;
   view.innerHTML = `
-    <div class="progress-line"><span>${left} left today</span>${doneToday ? `<span>${doneToday} done</span>` : ''}</div>
-    <div class="review-meter" role="progressbar" aria-label="Today's reviews" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100"><i style="--from:${fromPct}%;width:${pct}%"></i></div>
+    <div class="progress-line"><span>${t('{n} left today', { n: left })}</span>${doneToday ? `<span>${t('{n} done', { n: doneToday })}</span>` : ''}</div>
+    <div class="review-meter" role="progressbar" aria-label="${t("Today's reviews")}" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100"><i style="--from:${fromPct}%;width:${pct}%"></i></div>
     <div class="stack">${cardHTML(w, { revealed: revealNow, mode: 'review', card, exercise, gap })}</div>
     <div class="actions">
-      <button class="btn bad" data-act="left">✗ Again</button>
-      <button class="btn good" data-act="right">✓ Knew it</button>
+      <button class="btn bad" data-act="left">✗ ${t('Again')}</button>
+      <button class="btn good" data-act="right">✓ ${t('Knew it')}</button>
     </div>
-    <p class="legend">Swipe right if you knew it, left to see it sooner.<span class="kbd-hint"> Keys: ← → space, U to undo.</span></p>`;
+    <p class="legend">${t('Swipe right if you knew it, left to see it sooner.')}<span class="kbd-hint"> ${t('Keys: ← → space, U to undo.')}</span></p>`;
   if (state.settings.autoSpeak && exercise === 'recognise') speak(w.sv);
   const done = (knew) => {
     const snap = snapshot(id);
@@ -663,8 +662,8 @@ function renderReview() {
     persist();
     const c = state.progress[id];
     offerUndo(snap, knew
-      ? (c.mastered ? `★ “${w.sv}” mastered` : `“${w.sv}” → ${formatDue(c.due)}`)
-      : `“${w.sv}” again tomorrow`);
+      ? (c.mastered ? t('★ “{w}” mastered', { w: w.sv }) : t('“{w}” → {when}', { w: w.sv, when: formatDue(c.due) }))
+      : t('“{w}” again tomorrow', { w: w.sv }));
     if (c.mastered && knew) confetti();
     if (dueList().length === 0) {
       confetti();
@@ -685,7 +684,7 @@ function levelToggles(selected) {
   allWords().forEach((w) => { counts[w.level] = (counts[w.level] || 0) + 1; });
   return `<div class="level-grid">${LEVELS.map((l) => `
       <button type="button" class="level-toggle ${selected.includes(l) ? 'on' : ''}" data-toggle-level="${l}" aria-pressed="${selected.includes(l)}">
-        <b>${l}</b><span>${LEVEL_INFO[l]}</span><small>${counts[l] || 0} words</small>
+        <b>${l}</b><span>${t(LEVEL_INFO[l])}</span><small>${t('{n} words', { n: counts[l] || 0 })}</small>
       </button>`).join('')}</div>`;
 }
 
@@ -704,16 +703,18 @@ function renderLevelPicker() {
   const draw = () => {
     view.innerHTML = `
       <section class="panel picker">
+        <div class="picker-lang">${langSwitch('pickerLang')}</div>
         <h2>Välkommen till WordSv! 🇸🇪</h2>
-        <p class="muted">Which levels do you want to learn? Tap to choose one or more. You can change this any time in Settings.</p>
+        <p class="muted">${t('Which levels do you want to learn? Tap to choose one or more. You can change this any time in Settings.')}</p>
         ${levelToggles(selected)}
-        <button class="btn primary wide" id="startLearning" ${selected.length ? '' : 'disabled'}>Start learning</button>
-        <div class="or"><span>or</span></div>
-        <p class="small muted center">Already use WordSv on another device?</p>
+        <button class="btn primary wide" id="startLearning" ${selected.length ? '' : 'disabled'}>${t('Start learning')}</button>
+        <div class="or"><span>${t('or')}</span></div>
+        <p class="small muted center">${t('Already use WordSv on another device?')}</p>
         ${signInButtons('pickerSignIn')}
         ${syncStatus.error ? `<p class="small error center">${esc(syncStatus.error)}</p>` : ''}
       </section>`;
     wireLevelToggles(view, selected, draw);
+    wireLangSwitch(view, draw);
     wireSignIn(view, (ok) => { if (!ok) draw(); });
     view.querySelector('#startLearning').onclick = () => {
       state.settings.levels = selected;
@@ -748,17 +749,17 @@ function renderLearn() {
   const chosen = state.settings.level || 'all';
   const lvl = enabled.includes(chosen) || chosen.startsWith('pack:') ? chosen : 'all';
   const levelChips = (enabled.length > 1 ? ['all', ...enabled] : enabled).map((l) =>
-    `<button class="chip ${lvl === l || (enabled.length === 1 && lvl === 'all') ? 'on' : ''}" data-level="${l}">${l === 'all' ? 'All' : l}</button>`).join('')
+    `<button class="chip ${lvl === l || (enabled.length === 1 && lvl === 'all') ? 'on' : ''}" data-level="${l}">${l === 'all' ? t('All') : l}</button>`).join('')
     + Object.entries(PACKS).filter(([p]) => packsOn()[p]).map(([p, label]) =>
-      `<button class="chip pack-chip ${lvl === 'pack:' + p ? 'on' : ''}" data-level="pack:${p}">${label}</button>`).join('');
+      `<button class="chip pack-chip ${lvl === 'pack:' + p ? 'on' : ''}" data-level="pack:${p}">${t(label)}</button>`).join('');
   const addedToday = lastDays(state.log, 1)[0].added;
 
   if (list.length === 0) {
     view.innerHTML = `
       <div class="chips">${levelChips}</div>
-      <section class="empty">${scene('books')}<h2>No new words here</h2>
-      <p>You've added every word${lvl === 'all' ? ' in your levels' : lvl.startsWith('pack:') ? ' in this pack at your levels' : ' at ' + lvl}. Turn on more levels in Settings, or add words from your own life.</p>
-      <button class="btn primary" id="addOwnEmpty">✍️ Add your own word</button></section>`;
+      <section class="empty">${scene('books')}<h2>${t('No new words here')}</h2>
+      <p>${t("You've added every word{where}. Turn on more levels in Settings, or add words from your own life.", { where: lvl === 'all' ? t(' in your levels') : lvl.startsWith('pack:') ? t(' in this pack at your levels') : t(' at {lvl}', { lvl }) })}</p>
+      <button class="btn primary" id="addOwnEmpty">✍️ ${t('Add your own word')}</button></section>`;
     wireLevelChips();
     view.querySelector('#addOwnEmpty').onclick = () => openWordEditor();
     return;
@@ -772,14 +773,14 @@ function renderLearn() {
     ${ownWordButton()}
     ${wotdBanner}
     <div class="chips scroll-chips">${levelChips}</div>
-    <p class="learn-count muted small">${list.length} new words, ${addedToday} added today</p>
+    <p class="learn-count muted small">${t('{n} new words, {added} added today', { n: list.length, added: addedToday })}</p>
     <div class="stack">${cardHTML(w, { revealed: true, mode: 'learn' })}</div>
     <div class="actions three">
-      <button class="btn ghost" data-act="left">Skip</button>
-      <button class="btn ghost" data-act="known" title="Already know it: save it to Learned words, no reviews">✓ I know it</button>
-      <button class="btn primary" data-act="right">+ Add</button>
+      <button class="btn ghost" data-act="left">${t('Skip')}</button>
+      <button class="btn ghost" data-act="known" title="${t('Already know it: save it to Learned words, no reviews')}">✓ ${t('I know it')}</button>
+      <button class="btn primary" data-act="right">+ ${t('Add')}</button>
     </div>
-    <p class="legend">Swipe right to add, left to skip for now; skipped words come back a little later. “I know it” saves the word to Learned words, with no reviews.</p>`;
+    <p class="legend">${t('Swipe right to add, left to skip for now; skipped words come back a little later. “I know it” saves the word to Learned words, with no reviews.')}</p>`;
   if (state.settings.autoSpeak) speak(w.sv);
   wireLevelChips();
   view.querySelector('#addOwn').onclick = () => openWordEditor();
@@ -801,7 +802,7 @@ function renderLearn() {
       const snap = snapshot(w.id);
       addWord(w);
       persist();
-      offerUndo(snap, `“${w.sv}” added — first review tomorrow`);
+      offerUndo(snap, t('“{w}” added — first review tomorrow', { w: w.sv }));
       flyToTab(w.sv, flyFrom(), 'words');
       renderLearn();
     },
@@ -809,7 +810,7 @@ function renderLearn() {
       const snap = snapshot(w.id);
       skipWord(w.id);
       persist();
-      offerUndo(snap, `Skipped “${w.sv}” for now`);
+      offerUndo(snap, t('Skipped “{w}” for now', { w: w.sv }));
       renderLearn();
     },
   });
@@ -819,7 +820,7 @@ function renderLearn() {
     persist();
     flyToTab(w.sv, flyFrom(), 'words');
     el.style.transition = 'opacity .2s'; el.style.opacity = '0';
-    offerUndo(snap, `“${w.sv}” saved to Learned words`);
+    offerUndo(snap, t('“{w}” saved to Learned words', { w: w.sv }));
     setTimeout(renderLearn, 180);
   };
 }
@@ -839,7 +840,7 @@ function ownWordButton() {
   return `
     <button class="own-cta" id="addOwn">
       <span class="own-icon" aria-hidden="true">✍️</span>
-      <span class="own-text"><b>Add your own word</b><small>${n ? `You've added ${n} of your own. Keep going!` : 'Words from your own life stick best.'}</small></span>
+      <span class="own-text"><b>${t('Add your own word')}</b><small>${n ? tp(n, "You've added {n} word of your own. Keep going!", "You've added {n} words of your own. Keep going!") : t('Words from your own life stick best.')}</small></span>
       <span class="own-plus" aria-hidden="true">+</span>
     </button>`;
 }
@@ -861,34 +862,34 @@ function openWordEditor({ edit = null, prefill = '' } = {}) {
   const dlg = document.createElement('div');
   dlg.className = 'sheet-backdrop';
   dlg.innerHTML = `
-    <form class="sheet editor" novalidate aria-label="${edit ? 'Edit your word' : 'Add your own word'}">
-      <h2>${edit ? 'Edit your word' : 'Add your own word'}</h2>
-      ${edit ? '' : '<p class="small muted">It goes straight into your words and comes up in Review tomorrow.</p>'}
-      <label class="field"><span>Swedish</span>
+    <form class="sheet editor" novalidate aria-label="${edit ? t('Edit your word') : t('Add your own word')}">
+      <h2>${edit ? t('Edit your word') : t('Add your own word')}</h2>
+      ${edit ? '' : `<p class="small muted">${t('It goes straight into your words and comes up in Review tomorrow.')}</p>`}
+      <label class="field"><span>${t('Swedish')}</span>
         <input name="sv" value="${esc(w.sv || prefill)}" placeholder="en kanelbulle" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="next"></label>
       <div class="bank-hint" hidden></div>
-      <label class="field"><span>English</span>
+      <label class="field"><span>${t('English')}</span>
         <input name="en" value="${esc(w.en || '')}" placeholder="a cinnamon bun" autocomplete="off" enterkeyhint="next"></label>
-      <label class="field"><span>Example sentence <em>optional</em></span>
+      <label class="field"><span>${t('Example sentence')} <em>${t('optional')}</em></span>
         <input name="ex1" value="${esc(ex[0]?.sv || '')}" placeholder="Vi åt en kanelbulle till kaffet." autocomplete="off" autocapitalize="sentences">
-        <input name="ex1en" value="${esc(ex[0]?.en || '')}" placeholder="Its English translation" autocomplete="off"></label>
-      <label class="field ex2" ${ex[1] ? '' : 'hidden'}><span>Another example</span>
+        <input name="ex1en" value="${esc(ex[0]?.en || '')}" placeholder="${t('Its English translation')}" autocomplete="off"></label>
+      <label class="field ex2" ${ex[1] ? '' : 'hidden'}><span>${t('Another example')}</span>
         <input name="ex2" value="${esc(ex[1]?.sv || '')}" placeholder="En mening till på svenska" autocomplete="off" autocapitalize="sentences">
-        <input name="ex2en" value="${esc(ex[1]?.en || '')}" placeholder="Its English translation" autocomplete="off"></label>
-      ${ex[1] ? '' : '<button type="button" class="link-btn" id="moreEx">+ Another example</button>'}
-      <details class="more" ${w.forms || w.pos ? 'open' : ''}><summary>Word type, forms and level</summary>
+        <input name="ex2en" value="${esc(ex[1]?.en || '')}" placeholder="${t('Its English translation')}" autocomplete="off"></label>
+      ${ex[1] ? '' : `<button type="button" class="link-btn" id="moreEx">+ ${t('Another example')}</button>`}
+      <details class="more" ${w.forms || w.pos ? 'open' : ''}><summary>${t('Word type, forms and level')}</summary>
         <div class="more-grid">
-          <label class="field"><span>Word type</span><select name="pos">
-            ${['', 'noun', 'verb', 'adjective', 'adverb', 'expression'].map((p) => `<option value="${p}" ${w.pos === p ? 'selected' : ''}>${p || 'Not set'}</option>`).join('')}
+          <label class="field"><span>${t('Word type')}</span><select name="pos">
+            ${['', 'noun', 'verb', 'adjective', 'adverb', 'expression'].map((p) => `<option value="${p}" ${w.pos === p ? 'selected' : ''}>${p ? t(p) : t('Not set')}</option>`).join('')}
           </select></label>
-          <label class="field"><span>Level</span><select name="level">${LEVELS.map((l) => `<option ${l === level ? 'selected' : ''}>${l}</option>`).join('')}</select></label>
+          <label class="field"><span>${t('Level')}</span><select name="level">${LEVELS.map((l) => `<option ${l === level ? 'selected' : ''}>${l}</option>`).join('')}</select></label>
         </div>
-        <label class="field"><span>Forms</span><input name="forms" value="${esc(w.forms || '')}" placeholder="kanelbullen, kanelbullar" autocomplete="off" autocapitalize="off"></label>
+        <label class="field"><span>${t('Forms')}</span><input name="forms" value="${esc(w.forms || '')}" placeholder="kanelbullen, kanelbullar" autocomplete="off" autocapitalize="off"></label>
       </details>
       <p class="small error form-error" hidden></p>
       <div class="actions">
-        <button type="button" class="btn ghost" data-x="cancel">Cancel</button>
-        <button type="submit" class="btn primary">${edit ? 'Save changes' : 'Add to my words'}</button>
+        <button type="button" class="btn ghost" data-x="cancel">${t('Cancel')}</button>
+        <button type="submit" class="btn primary">${edit ? t('Save changes') : t('Add to my words')}</button>
       </div>
     </form>`;
   document.body.appendChild(dlg);
@@ -910,15 +911,15 @@ function openWordEditor({ edit = null, prefill = '' } = {}) {
     if (!m) return;
     const has = !!state.progress[m.id];
     hint.innerHTML = has
-      ? `<span><b>${esc(m.sv)}</b> is already in your words (${esc(m.en.split(',')[0])}).</span>`
-      : `<span><b>${esc(m.sv)}</b> is in the word bank: ${esc(m.en.split(',')[0])}, with example sentences.</span><button type="button" class="btn sm primary" id="useBank">Add that one</button>`;
+      ? `<span>${t('<b>{w}</b> is already in your words ({en}).', { w: esc(m.sv), en: esc(m.en.split(',')[0]) })}</span>`
+      : `<span>${t('<b>{w}</b> is in the word bank: {en}, with example sentences.', { w: esc(m.sv), en: esc(m.en.split(',')[0]) })}</span><button type="button" class="btn sm primary" id="useBank">${t('Add that one')}</button>`;
     const use = hint.querySelector('#useBank');
     if (use) use.onclick = () => {
       const snap = snapshot(m.id);
       addWord(m);
       persist();
       close();
-      offerUndo(snap, `“${m.sv}” added — first review tomorrow`);
+      offerUndo(snap, t('“{w}” added — first review tomorrow', { w: m.sv }));
       go(tab);
     };
   };
@@ -932,7 +933,7 @@ function openWordEditor({ edit = null, prefill = '' } = {}) {
     const sv = (f.sv || '').trim(), en = (f.en || '').trim();
     const err = dlg.querySelector('.form-error');
     if (!sv || !en) {
-      err.textContent = !sv ? 'Write the Swedish word.' : 'Write what it means in English.';
+      err.textContent = !sv ? t('Write the Swedish word.') : t('Write what it means in English.');
       err.hidden = false;
       (sv ? form.en : form.sv).focus();
       return;
@@ -944,7 +945,7 @@ function openWordEditor({ edit = null, prefill = '' } = {}) {
       reindex();
       persist();
       close();
-      toast(`“${sv}” saved`);
+      toast(t('“{w}” saved', { w: sv }));
     } else {
       const id = 'custom-' + sv.toLowerCase().replace(/\s+/g, '-').slice(0, 40) + '-' + Date.now().toString(36);
       const nw = { id, ...fields };
@@ -953,7 +954,7 @@ function openWordEditor({ edit = null, prefill = '' } = {}) {
       addWord(nw);
       persist();
       close();
-      toast(`“${sv}” added to your words ✍️`);
+      toast(t('“{w}” added to your words ✍️', { w: sv }));
     }
     go(tab);
   };
@@ -963,14 +964,14 @@ function openWordEditor({ edit = null, prefill = '' } = {}) {
 function fmtDate(d) {
   if (!d) return '';
   const [y, m, day] = d.split('-').map(Number);
-  return new Date(y, m - 1, day).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: y === new Date().getFullYear() ? undefined : 'numeric' });
+  return new Date(y, m - 1, day).toLocaleDateString(locale(), { day: 'numeric', month: 'short', year: y === new Date().getFullYear() ? undefined : 'numeric' });
 }
 
 function formatDue(due) {
   const d = daysBetween(todayStr(), due);
-  if (d <= 0) return 'today';
-  if (d === 1) return 'tomorrow';
-  return `in ${d} days`;
+  if (d <= 0) return t('today');
+  if (d === 1) return t('tomorrow');
+  return t('in {n} days', { n: d });
 }
 
 const norm = (s) => s.toLowerCase().normalize('NFC');
@@ -1000,33 +1001,33 @@ function renderWords() {
       .filter((r) => r.w && isLearned(r.c) === (mode === 'learned'))
       .filter((r) => !q || norm(r.w.sv + ' ' + r.w.en).includes(norm(q)))
       .sort((a, b) => a.w.sv.localeCompare(b.w.sv, 'sv'));
-    if (!list.length) empty = q ? 'No matches here. Try “All words”.'
-      : mode === 'learned' ? 'Words you mark “I know it” in Learn are saved here. They are not reviewed.'
-        : 'No words yet. Add some in Learn, or write your own.';
+    if (!list.length) empty = q ? t('No matches here. Try “All words”.')
+      : mode === 'learned' ? t('Words you mark “I know it” in Learn are saved here. They are not reviewed.')
+        : t('No words yet. Add some in Learn, or write your own.');
     rows = list.map(({ w, c }) => mode === 'learned' ? `
         <li data-id="${esc(w.id)}">
-          <div class="wl-main"><b>${esc(w.sv)}${isOwn(w) ? ' <span class="own-mark" title="Your word">✍️</span>' : ''}</b><span class="muted">${esc(w.en)}</span></div>
-          <div class="wl-meta"><span class="small learned-mark">✓ Learned</span><span class="small muted">${esc(fmtDate(c.added))}</span></div>
+          <div class="wl-main"><b lang="sv">${esc(w.sv)}${isOwn(w) ? ` <span class="own-mark" title="${t('Your word')}">✍️</span>` : ''}</b><span class="muted">${esc(w.en)}</span></div>
+          <div class="wl-meta"><span class="small learned-mark">✓ ${t('Learned')}</span><span class="small muted">${esc(fmtDate(c.added))}</span></div>
         </li>` : `
         <li data-id="${esc(w.id)}">
-          <div class="wl-main"><b>${esc(w.sv)}${isOwn(w) ? ' <span class="own-mark" title="Your word">✍️</span>' : ''}</b><span class="muted">${esc(w.en)}</span></div>
+          <div class="wl-main"><b lang="sv">${esc(w.sv)}${isOwn(w) ? ` <span class="own-mark" title="${t('Your word')}">✍️</span>` : ''}</b><span class="muted">${esc(w.en)}</span></div>
           <div class="wl-meta">
-            <div class="steps" aria-label="Step ${c.stage + 1} of ${INTERVALS.length}">${INTERVALS.map((_, i) => `<i class="${i <= c.stage ? 'on' : ''}"></i>`).join('')}</div>
-            <span class="small ${isDue(c) ? 'due' : 'muted'}">${c.mastered ? '★ mastered · ' : ''}${formatDue(c.due)}</span>
+            <div class="steps" aria-label="${t('Step {n} of {total}', { n: c.stage + 1, total: INTERVALS.length })}">${INTERVALS.map((_, i) => `<i class="${i <= c.stage ? 'on' : ''}"></i>`).join('')}</div>
+            <span class="small ${isDue(c) ? 'due' : 'muted'}">${c.mastered ? `★ ${t('mastered')} · ` : ''}${formatDue(c.due)}</span>
           </div>
         </li>`).join('');
   } else {
     const list = searchBank(q);
-    if (!q || q.trim().length < 2) empty = `Search all ${index.size.toLocaleString('sv-SE')} words in Swedish or English.`;
-    else if (!list.length) empty = 'No words found.';
+    if (!q || q.trim().length < 2) empty = t('Search all {n} words in Swedish or English.', { n: index.size.toLocaleString('sv-SE') });
+    else if (!list.length) empty = t('No words found.');
     rows = list.map((w) => {
       const has = !!state.progress[w.id];
       return `
         <li data-id="${esc(w.id)}">
-          <div class="wl-main"><b>${esc(w.sv)}</b><span class="muted">${esc(w.en)}</span></div>
+          <div class="wl-main"><b lang="sv">${esc(w.sv)}</b><span class="muted">${esc(w.en)}</span></div>
           <div class="wl-meta">
             ${levelPill(w.level, 'small-pill')}
-            ${has ? `<span class="small muted">${isLearned(state.progress[w.id]) ? '✓ learned' : '✓ in my words'}</span>` : `<button class="mini-add" data-add="${esc(w.id)}">+ Add</button>`}
+            ${has ? `<span class="small muted">${isLearned(state.progress[w.id]) ? '✓ ' + t('learned') : '✓ ' + t('in my words')}</span>` : `<button class="mini-add" data-add="${esc(w.id)}">+ ${t('Add')}</button>`}
           </div>
         </li>`;
     }).join('');
@@ -1037,11 +1038,11 @@ function renderWords() {
   const seg = (m, label) => `<button role="tab" data-mode="${m}" aria-selected="${mode === m}" class="${mode === m ? 'on' : ''}">${label}</button>`;
   view.innerHTML = `
     <div class="segmented" role="tablist">
-      ${seg('mine', `Learning (${cards.length - nLearned})`)}
-      ${seg('learned', `Learned (${nLearned})`)}
-      ${seg('all', 'All words')}
+      ${seg('mine', t('Learning ({n})', { n: cards.length - nLearned }))}
+      ${seg('learned', t('Learned ({n})', { n: nLearned }))}
+      ${seg('all', t('All words'))}
     </div>
-    <input class="search" type="search" placeholder="${mode === 'all' ? 'Search Swedish or English…' : 'Search your words…'}" value="${esc(q)}" autocomplete="off" autocapitalize="off">
+    <input class="search" type="search" placeholder="${mode === 'all' ? t('Search Swedish or English…') : t('Search your words…')}" value="${esc(q)}" autocomplete="off" autocapitalize="off">
     ${empty ? `<p class="muted center">${empty}</p>` : ''}
     <ul class="wordlist">${rows}</ul>`;
 
@@ -1060,7 +1061,7 @@ function renderWords() {
     const snap = snapshot(w.id);
     addWord(w);
     persist();
-    offerUndo(snap, `“${w.sv}” added — first review tomorrow`);
+    offerUndo(snap, t('“{w}” added — first review tomorrow', { w: w.sv }));
     renderWords();
   });
   view.querySelectorAll('.wordlist li').forEach((li) => li.onclick = () => openWord(li.dataset.id));
@@ -1075,15 +1076,15 @@ function openWord(id, { wotd = false } = {}) {
     <div class="sheet" role="dialog" aria-label="${esc(w.sv)}">
       ${cardHTML(w, { revealed: true, mode: 'review', card: c }).replace('class="card revealed', 'class="card static revealed')}
       ${c ? (isLearned(c)
-        ? `<p class="small muted center">In your learned words since ${esc(fmtDate(c.added))}. It is not reviewed.</p>`
-        : `<p class="small muted center">Added ${esc(fmtDate(c.added))}, reviewed ${c.reviews}×, forgotten ${c.lapses}×. Next review ${formatDue(c.due)}.</p>`) : ''}
-      ${isOwn(w) ? '<div class="actions own-actions"><button class="btn ghost" data-x="edit">✏️ Edit</button><button class="btn ghost" data-x="delete">Delete</button></div>' : ''}
-      ${c && isLearned(c) ? '<div class="actions own-actions"><button class="btn ghost wide" data-x="relearn">↺ Practise it again</button></div>' : ''}
+        ? `<p class="small muted center">${t('In your learned words since {date}. It is not reviewed.', { date: esc(fmtDate(c.added)) })}</p>`
+        : `<p class="small muted center">${t('Added {date}, reviewed {r}×, forgotten {l}×. Next review {when}.', { date: esc(fmtDate(c.added)), r: c.reviews, l: c.lapses, when: formatDue(c.due) })}</p>`) : ''}
+      ${isOwn(w) ? `<div class="actions own-actions"><button class="btn ghost" data-x="edit">✏️ ${t('Edit')}</button><button class="btn ghost" data-x="delete">${t('Delete')}</button></div>` : ''}
+      ${c && isLearned(c) ? `<div class="actions own-actions"><button class="btn ghost wide" data-x="relearn">↺ ${t('Practise it again')}</button></div>` : ''}
       <div class="actions">
-        ${c && !isOwn(w) ? '<button class="btn ghost" data-x="remove">Remove word</button>'
+        ${c && !isOwn(w) ? `<button class="btn ghost" data-x="remove">${t('Remove word')}</button>`
           : c ? ''
-            : '<button class="btn ghost" data-x="known">✓ I know it</button><button class="btn primary" data-x="add">+ Add to my words</button>'}
-        <button class="btn ${c ? 'primary' : 'ghost'}" data-x="close">Close</button>
+            : `<button class="btn ghost" data-x="known">✓ ${t('I know it')}</button><button class="btn primary" data-x="add">+ ${t('Add to my words')}</button>`}
+        <button class="btn ${c ? 'primary' : 'ghost'}" data-x="close">${t('Close')}</button>
       </div>
     </div>`;
   document.body.appendChild(dlg);
@@ -1098,13 +1099,13 @@ function openWord(id, { wotd = false } = {}) {
   const doAdd = (known) => {
     addWord(w, known);
     if (wotd || (todaysWordOfDay() || {}).id === w.id) bump('wotdAdded');
-    persist(); close(); toast(known ? `“${w.sv}” saved to Learned words` : `“${w.sv}” added`); go(tab);
+    persist(); close(); toast(known ? t('“{w}” saved to Learned words', { w: w.sv }) : t('“{w}” added', { w: w.sv })); go(tab);
   };
   const relearn = dlg.querySelector('[data-x="relearn"]');
   if (relearn) relearn.onclick = () => {
     state.progress[id] = newCard();
     touch(id);
-    persist(); close(); toast(`“${w.sv}” is back in your reviews, starting tomorrow`); go(tab);
+    persist(); close(); toast(t('“{w}” is back in your reviews, starting tomorrow', { w: w.sv })); go(tab);
   };
   if (addBtn) addBtn.onclick = () => doAdd(false);
   if (knownBtn) knownBtn.onclick = () => doAdd(true);
@@ -1112,15 +1113,15 @@ function openWord(id, { wotd = false } = {}) {
   if (ed) ed.onclick = () => { close(); openWordEditor({ edit: w }); };
   const del = dlg.querySelector('[data-x="delete"]');
   if (del) del.onclick = () => {
-    if (!confirm(`Delete your word “${w.sv}”? It disappears from your words on all your devices.`)) return;
+    if (!confirm(t('Delete your word “{w}”? It disappears from your words on all your devices.', { w: w.sv }))) return;
     Object.assign(w, { deleted: true, t: Date.now() });
     if (state.progress[id]) { delete state.progress[id]; touch(id); }
     reindex();
-    persist(); close(); toast(`“${w.sv}” deleted`); go(tab);
+    persist(); close(); toast(t('“{w}” deleted', { w: w.sv })); go(tab);
   };
   const rm = dlg.querySelector('[data-x="remove"]');
   if (rm) rm.onclick = () => {
-    if (!confirm(`Remove “${w.sv}”? Its progress will be lost.`)) return;
+    if (!confirm(t('Remove “{w}”? Its progress will be lost.', { w: w.sv }))) return;
     delete state.progress[id];
     touch(id);
     persist(); close(); go(tab);
@@ -1130,7 +1131,7 @@ function openWord(id, { wotd = false } = {}) {
 // ---------- Stats tab ----------
 function shortDay(date) {
   const [y, m, d] = date.split('-').map(Number);
-  return new Date(y, m - 1, d).toLocaleDateString('en-GB', { weekday: 'short' });
+  return new Date(y, m - 1, d).toLocaleDateString(locale(), { weekday: 'short' });
 }
 
 function barChart(items, { value, label, tip, title, caption }) {
@@ -1176,7 +1177,7 @@ function renderMe() {
   const streak = streakDays(state.log);
   const best = Math.max(streak, bestStreak(state.log));
   const acc = accuracy(lastDays(state.log, 14));
-  const totalReviews = Object.values(state.log).reduce((t, e) => t + (e.reviews || 0), 0);
+  const totalReviews = Object.values(state.log).reduce((n, e) => n + (e.reviews || 0), 0);
   const fc = forecast(cards.map((x) => x.c), 7);
   const todayLog = state.log[today] || {};
   const due = dueList().length;
@@ -1201,7 +1202,7 @@ function renderMe() {
     return `
       <li class="step${l === here ? ' here' : ''}" style="--h:${0.36 + i * 0.16};--fill:${fill.toFixed(3)};--known:${known.toFixed(3)};--i:${i}">
         ${l === here ? `<span class="step-flag">${STEP_SVG}</span>` : ''}
-        <div class="step-block" role="img" aria-label="${l}: ${p.have} of ${p.total} words, ${p.strong} known well">
+        <div class="step-block" role="img" aria-label="${t('{l}: {have} of {total} words, {strong} known well', { l, have: p.have, total: p.total, strong: p.strong })}">
           <i class="step-have"></i><i class="step-known"></i>
         </div>
         <b>${l}</b><small><span data-count="${p.have}">${p.have}</span> / ${p.total.toLocaleString('sv-SE')}</small>
@@ -1217,16 +1218,16 @@ function renderMe() {
     const d = todayStr(new Date(monday.getFullYear(), monday.getMonth(), monday.getDate() + i));
     const e = state.log[d] || {};
     const on = (e.reviews || 0) + (e.added || 0) > 0;
-    return `<li class="${on ? 'on' : ''}${d === today ? ' today' : ''}${d > today ? ' later' : ''}" title="${d}"><span>${'MTWTFSS'[i]}</span><i></i></li>`;
+    return `<li class="${on ? 'on' : ''}${d === today ? ' today' : ''}${d > today ? ' later' : ''}" title="${d}"><span>${t('MTWTFSS')[i]}</span><i></i></li>`;
   }).join('');
 
   // --- memory: one bar, split by how strong the words are
   const studying = cards.filter((x) => !isLearned(x.c));
   const groups = [
-    { k: 'new', name: 'New', hint: 'steps 1–4', n: studying.filter((x) => x.c.stage <= 3).length },
-    { k: 'grow', name: 'Growing', hint: 'steps 5–8', n: studying.filter((x) => x.c.stage >= 4 && x.c.stage <= 7).length },
-    { k: 'strong', name: 'Strong', hint: 'steps 9–12', n: studying.filter((x) => x.c.stage >= 8).length },
-    { k: 'learned', name: 'Learned', hint: 'not reviewed', n: cards.filter((x) => isLearned(x.c)).length },
+    { k: 'new', name: t('New|memory'), hint: t('steps {a}–{b}', { a: 1, b: 4 }), n: studying.filter((x) => x.c.stage <= 3).length },
+    { k: 'grow', name: t('Growing|memory'), hint: t('steps {a}–{b}', { a: 5, b: 8 }), n: studying.filter((x) => x.c.stage >= 4 && x.c.stage <= 7).length },
+    { k: 'strong', name: t('Strong|memory'), hint: t('steps {a}–{b}', { a: 9, b: 12 }), n: studying.filter((x) => x.c.stage >= 8).length },
+    { k: 'learned', name: t('Learned|memory'), hint: t('not reviewed'), n: cards.filter((x) => isLearned(x.c)).length },
   ];
   const all = Math.max(1, cards.length);
 
@@ -1241,51 +1242,51 @@ function renderMe() {
 
   view.innerHTML = `
     <div class="me-head">
-      <div><b>${syncStatus.signedIn ? esc(syncStatus.user?.name || 'Me') : 'Me'}</b>
-        <span class="small muted">${cards.length.toLocaleString('sv-SE')} words · ${got.length} badges</span></div>
-      <button class="btn ghost sm" id="openSettings">⚙︎ Settings</button>
+      <div><b>${syncStatus.signedIn ? esc(syncStatus.user?.name || t('Me')) : t('Me')}</b>
+        <span class="small muted">${t('{n} words · {m} badges', { n: cards.length.toLocaleString('sv-SE'), m: got.length })}</span></div>
+      <button class="btn ghost sm" id="openSettings">⚙︎ ${t('Settings')}</button>
     </div>
 
     <section class="panel me-climb">
       <div class="climb-text">
-        <h3>${cards.length ? `Working on ${here}` : 'Your way to C1'}</h3>
+        <h3>${cards.length ? t('Working on {l}', { l: here }) : t('Your way to C1')}</h3>
         <p class="small muted">${cards.length
-          ? `${LEVEL_INFO[here]} · ${left.toLocaleString('sv-SE')} ${here} words still to meet`
-          : 'Add words in Learn and watch each level fill up.'}</p>
+          ? t('{info} · {n} {l} words still to meet', { info: t(LEVEL_INFO[here]), n: left.toLocaleString('sv-SE'), l: here })
+          : t('Add words in Learn and watch each level fill up.')}</p>
       </div>
       <ol class="climb">${steps}</ol>
-      <p class="climb-key small muted" aria-hidden="true"><i class="k-have"></i> in your words <i class="k-known"></i> known well</p>
+      <p class="climb-key small muted" aria-hidden="true"><i class="k-have"></i> ${t('in your words')} <i class="k-known"></i> ${t('known well')}</p>
     </section>
 
     <section class="panel me-week">
       <div class="week-top">
-        <div class="streak-big"><b data-count="${streak}">${streak}</b><span>${streak === 1 ? 'day' : 'days'} in a row${best > streak ? `<br><small class="muted">best ${best}</small>` : ''}</span></div>
-        <ol class="week-dots" aria-label="This week">${week}</ol>
+        <div class="streak-big"><b data-count="${streak}">${streak}</b><span>${tp(streak, 'day in a row', 'days in a row')}${best > streak ? `<br><small class="muted">${t('best {n}', { n: best })}</small>` : ''}</span></div>
+        <ol class="week-dots" aria-label="${t('This week')}">${week}</ol>
       </div>
       <dl class="today-row">
-        <div><dt>Reviewed today</dt><dd data-count="${todayLog.reviews || 0}">${todayLog.reviews || 0}</dd></div>
-        <div><dt>Still due</dt><dd data-count="${due}">${due}</dd></div>
-        <div><dt>New today</dt><dd data-count="${todayLog.added || 0}">${todayLog.added || 0}</dd></div>
+        <div><dt>${t('Reviewed today')}</dt><dd data-count="${todayLog.reviews || 0}">${todayLog.reviews || 0}</dd></div>
+        <div><dt>${t('Still due')}</dt><dd data-count="${due}">${due}</dd></div>
+        <div><dt>${t('New today')}</dt><dd data-count="${todayLog.added || 0}">${todayLog.added || 0}</dd></div>
       </dl>
     </section>
 
     <section class="panel me-memory">
-      <h3>How well you know them</h3>
+      <h3>${t('How well you know them')}</h3>
       <div class="mem-bar" role="img" aria-label="${groups.map((g) => `${g.name}: ${g.n}`).join(', ')}">
         ${groups.filter((g) => g.n).map((g) => `<i class="m-${g.k}" style="flex:${g.n}" title="${g.name}: ${g.n}"></i>`).join('') || '<i class="m-empty" style="flex:1"></i>'}
       </div>
       <ul class="mem-key">
         ${groups.map((g) => `<li><i class="m-${g.k}"></i><span>${g.name} <small class="muted">${g.hint}</small></span><b>${g.n}</b><small class="muted">${Math.round((100 * g.n) / all)}%</small></li>`).join('')}
       </ul>
-      <p class="small muted mem-foot">${acc === null ? 'Review a few words to see how much you remember.' : `You remembered <b>${acc}%</b> of your reviews in the last 14 days`} · ${totalReviews.toLocaleString('sv-SE')} reviews in all</p>
+      <p class="small muted mem-foot">${acc === null ? t('Review a few words to see how much you remember.') : t('You remembered <b>{acc}%</b> of your reviews in the last 14 days', { acc })} · ${t('{n} reviews in all', { n: totalReviews.toLocaleString('sv-SE') })}</p>
     </section>
 
     <section class="panel me-coming">
       ${barChart(fc, {
-        title: 'Coming up', caption: 'reviews due',
+        title: t('Coming up'), caption: t('reviews due'),
         value: (d) => d.count,
-        label: (d) => (d.date === today ? 'Today' : shortDay(d.date)),
-        tip: (d) => `${d.date === today ? 'Today' : d.date}: ${d.count} due`,
+        label: (d) => (d.date === today ? t('Today') : shortDay(d.date)),
+        tip: (d) => t('{d}: {n} due', { d: d.date === today ? t('Today') : d.date, n: d.count }),
       })}
     </section>
 
@@ -1293,31 +1294,31 @@ function renderMe() {
 
     ${slipping.length ? `
     <section class="panel me-slipping">
-      <h3>Words that keep slipping</h3>
-      <p class="small muted">Forgotten most often. Tap one to look at it again.</p>
+      <h3>${t('Words that keep slipping')}</h3>
+      <p class="small muted">${t('Forgotten most often. Tap one to look at it again.')}</p>
       <ul class="slip-list">
         ${slipping.map(({ id, c, w }) => `
           <li><button type="button" data-word="${esc(id)}">
-            <span class="slip-sv">${esc(w.sv)}</span><span class="slip-en muted">${esc(String(w.en).split(';')[0])}</span>
-            <span class="slip-n" title="Forgotten ${c.lapses} times">${c.lapses}×</span>
+            <span class="slip-sv" lang="sv">${esc(w.sv)}</span><span class="slip-en muted">${esc(String(w.en).split(';')[0])}</span>
+            <span class="slip-n" title="${t('Forgotten {n} times', { n: c.lapses })}">${c.lapses}×</span>
           </button></li>`).join('')}
       </ul>
     </section>` : ''}
 
     <section class="panel me-badges">
-      <h3>Badges <small class="muted">${got.length} of ${BADGES.length}</small></h3>
-      ${got.length ? `<ul class="badge-row">${got.map((b) => `<li title="${esc(b.desc)} · ${state.badges[b.id]}"><span>${b.icon}</span><b>${esc(b.name)}</b></li>`).join('')}</ul>` : ''}
+      <h3>${t('Badges')} <small class="muted">${t('{n} of {total}', { n: got.length, total: BADGES.length })}</small></h3>
+      ${got.length ? `<ul class="badge-row">${got.map((b) => `<li title="${esc(t(b.desc))} · ${state.badges[b.id]}"><span>${b.icon}</span><b>${esc(b.name)}</b></li>`).join('')}</ul>` : ''}
       ${next.length ? `<div class="next-badges">${next.map(({ b, v, goal }) => `
         <div class="next-badge"><span class="nb-icon">${b.icon}</span>
-          <div><b>${esc(b.name)}</b><small class="muted">${esc(b.desc)}</small>
+          <div><b>${esc(b.name)}</b><small class="muted">${esc(t(b.desc))}</small>
             <div class="meter"><i style="width:${(100 * v) / goal}%"></i></div></div>
           <small class="nb-count">${v} / ${goal}</small></div>`).join('')}</div>` : ''}
-      <details class="all-badges"><summary>All badges</summary>
+      <details class="all-badges"><summary>${t('All badges')}</summary>
         <div class="badge-grid">
           ${BADGES.map((b) => {
             const on = !!state.badges[b.id];
-            return `<div class="badge-item ${on ? 'on' : ''}" title="${esc(b.desc)}${on ? ' · ' + state.badges[b.id] : ''}">
-              <span class="badge-icon">${b.icon}${on ? '' : '<i class="badge-lock" aria-label="Locked"></i>'}</span><b>${esc(b.name)}</b><small>${esc(b.desc)}</small></div>`;
+            return `<div class="badge-item ${on ? 'on' : ''}" title="${esc(t(b.desc))}${on ? ' · ' + state.badges[b.id] : ''}">
+              <span class="badge-icon">${b.icon}${on ? '' : `<i class="badge-lock" aria-label="${t('Locked')}"></i>`}</span><b>${esc(b.name)}</b><small>${esc(t(b.desc))}</small></div>`;
           }).join('')}
         </div>
       </details>
@@ -1353,16 +1354,16 @@ function activityMap(log, weeks = 18) {
   const months = [];
   for (let w = 0; w < weeks; w++) {
     const d = new Date(start.getFullYear(), start.getMonth(), start.getDate() + w * 7);
-    if (w === 0 || d.getDate() <= 7) months.push(`<span style="grid-column:${w + 1}">${MONTHS[d.getMonth()]}</span>`);
+    if (w === 0 || d.getDate() <= 7) months.push(`<span style="grid-column:${w + 1}">${t(MONTHS[d.getMonth()])}</span>`);
   }
   return `
     <figure class="chart activity">
-      <figcaption><b>Activity</b><span class="muted small">${active} active day${active === 1 ? '' : 's'} in ${weeks} weeks</span></figcaption>
+      <figcaption><b>${t('Activity')}</b><span class="muted small">${tp(active, '{n} active day in {w} weeks', '{n} active days in {w} weeks', { w: weeks })}</span></figcaption>
       <div class="act-months" style="--w:${weeks}" aria-hidden="true">${months.join('')}</div>
-      <div class="act-grid" style="--w:${weeks}" role="img" aria-label="${active} active days in the last ${weeks} weeks">
+      <div class="act-grid" style="--w:${weeks}" role="img" aria-label="${t('{n} active days in the last {w} weeks', { n: active, w: weeks })}">
         ${days.map((x, i) => `<i class="l${x.future ? 'f' : lvl(x.n)}${x.d === today ? ' today' : ''}" style="--k:${Math.floor(i / 7)}" title="${x.future ? '' : `${x.d}: ${x.n}`}"></i>`).join('')}
       </div>
-      <div class="act-key muted small" aria-hidden="true">Less <i class="l0"></i><i class="l1"></i><i class="l2"></i><i class="l3"></i><i class="l4"></i> More</div>
+      <div class="act-key muted small" aria-hidden="true">${t('Less')} <i class="l0"></i><i class="l1"></i><i class="l2"></i><i class="l3"></i><i class="l4"></i> ${t('More')}</div>
     </figure>`;
 }
 
@@ -1372,10 +1373,10 @@ function appleIcon() {
 }
 
 // "Sign in with Apple" and "Sign in with Google", side by side in weight (Apple asks for that).
-function signInButtons(googleId, lead = 'Sign in') {
+function signInButtons(googleId) {
   return `<div class="auth-buttons">
-      <button class="btn wide apple-btn" data-provider="apple">${appleIcon()} ${lead} with Apple</button>
-      <button class="btn ghost wide google-btn" data-provider="google" id="${googleId}">${googleIcon()} ${lead} with Google</button>
+      <button class="btn wide apple-btn" data-provider="apple">${appleIcon()} ${t('Sign in with Apple')}</button>
+      <button class="btn ghost wide google-btn" data-provider="google" id="${googleId}">${googleIcon()} ${t('Sign in with Google')}</button>
     </div>`;
 }
 function wireSignIn(root, after) {
@@ -1392,11 +1393,11 @@ function googleIcon() {
 }
 
 function agoText(ts) {
-  if (!ts) return 'not yet';
+  if (!ts) return t('not yet');
   const s = Math.round((Date.now() - ts) / 1000);
-  if (s < 45) return 'just now';
+  if (s < 45) return t('just now');
   const m = Math.round(s / 60);
-  if (m < 60) return `${m} min ago`;
+  if (m < 60) return t('{n} min ago', { n: m });
   return new Date(ts).toLocaleString('sv-SE', { dateStyle: 'short', timeStyle: 'short' });
 }
 
@@ -1404,41 +1405,41 @@ function renderAccount(box) {
   const st = syncStatus;
   if (!st.signedIn) {
     box.innerHTML = `
-      <h3>Account &amp; sync</h3>
-      <p class="small muted">Sign in to back up your progress and use it on all your devices. WordSv still works without an account.</p>
+      <h3>${t('Account &amp; sync')}</h3>
+      <p class="small muted">${t('Sign in to back up your progress and use it on all your devices. WordSv still works without an account.')}</p>
       ${signInButtons('signIn')}
       ${st.error ? `<p class="small error">${esc(st.error)}</p>` : ''}
-      <details class="privacy"><summary>What is stored?</summary>
-        <p class="small muted">If you sign in, WordSv stores the name and email address you share through Apple or Google and your learning progress (your words, review schedule, settings and daily activity) in Google Firebase in the EU. Nothing is shared or sold. You can delete everything at any time under “Delete my account and data”.</p>
+      <details class="privacy"><summary>${t('What is stored?')}</summary>
+        <p class="small muted">${t('If you sign in, WordSv stores the name and email address you share through Apple or Google and your learning progress (your words, review schedule, settings and daily activity) in Google Firebase in the EU. Nothing is shared or sold. You can delete everything at any time under “Delete my account and data”.')}</p>
       </details>`;
     wireSignIn(box);
     return;
   }
   const u = st.user || {};
   box.innerHTML = `
-    <h3>Account &amp; sync</h3>
+    <h3>${t('Account &amp; sync')}</h3>
     <div class="who">
       ${u.photo ? `<img src="${esc(u.photo)}" alt="" referrerpolicy="no-referrer">` : `<div class="avatar">${esc((u.name || u.email || '?')[0].toUpperCase())}</div>`}
-      <div><b>${esc(u.name || 'Signed in')}</b><span class="small muted">${esc(u.email)}</span><span class="small muted">Signed in with ${u.provider === 'apple' ? 'Apple' : 'Google'}</span></div>
+      <div><b>${esc(u.name || t('Signed in'))}</b><span class="small muted">${esc(u.email)}</span><span class="small muted">${t('Signed in with {p}', { p: u.provider === 'apple' ? 'Apple' : 'Google' })}</span></div>
     </div>
-    <p class="small ${st.error ? 'error' : 'muted'}">${st.syncing ? '⟳ Syncing…' : st.error ? esc(st.error) : `☁︎ Progress synced ${agoText(st.lastSync)}`}</p>
+    <p class="small ${st.error ? 'error' : 'muted'}">${st.syncing ? t('⟳ Syncing…') : st.error ? esc(st.error) : t('☁︎ Progress synced {ago}', { ago: agoText(st.lastSync) })}</p>
     <div class="actions">
-      <button class="btn ghost" id="syncNow" ${st.syncing ? 'disabled' : ''}>Sync now</button>
-      <button class="btn ghost" id="signOut">Sign out</button>
+      <button class="btn ghost" id="syncNow" ${st.syncing ? 'disabled' : ''}>${t('Sync now')}</button>
+      <button class="btn ghost" id="signOut">${t('Sign out')}</button>
     </div>
-    <details class="privacy"><summary>Delete my account and data</summary>
-      <p class="small muted">Removes your progress from the cloud and deletes your WordSv account. Progress on this device stays until you reset it below.</p>
-      <button class="btn danger" id="deleteAccount">Delete my account and data</button>
+    <details class="privacy"><summary>${t('Delete my account and data')}</summary>
+      <p class="small muted">${t('Removes your progress from the cloud and deletes your WordSv account. Progress on this device stays until you reset it below.')}</p>
+      <button class="btn danger" id="deleteAccount">${t('Delete my account and data')}</button>
     </details>`;
   box.querySelector('#syncNow').onclick = () => sync.syncNow();
   box.querySelector('#signOut').onclick = async () => {
-    if (!confirm('Sign out? Your progress stays on this device and in the cloud.')) return;
+    if (!confirm(t('Sign out? Your progress stays on this device and in the cloud.'))) return;
     await sync.signOut();
-    toast('Signed out');
+    toast(t('Signed out'));
   };
   box.querySelector('#deleteAccount').onclick = async () => {
-    if (!confirm('Permanently delete your WordSv account and the progress stored in the cloud?')) return;
-    if (await sync.deleteAccount()) toast('Account and cloud data deleted');
+    if (!confirm(t('Permanently delete your WordSv account and the progress stored in the cloud?'))) return;
+    if (await sync.deleteAccount()) toast(t('Account and cloud data deleted'));
   };
 }
 
@@ -1450,71 +1451,77 @@ function renderSettings() {
   const packs = packsOn();
   const packCount = (p) => allWords().filter((w) => w.pack === p && (p !== 'slang' || packs.swear || w.tag !== 'swear')).length;
   view.innerHTML = `
-    <button class="link-btn back-btn" id="backToMe">‹ Me</button>
+    <button class="link-btn back-btn" id="backToMe">‹ ${t('Me')}</button>
+    <section class="panel lang-panel">
+      <h3>${t('Language')}</h3>
+      ${langSwitch('settingsLang')}
+      <p class="small muted">${t('Buttons, menus and messages. Word meanings stay in English.')}</p>
+    </section>
     <section class="panel" id="account"></section>
 
     <section class="panel">
-      <h3>Practice</h3>
-      <label class="row">Daily review limit
+      <h3>${t('Practice')}</h3>
+      <label class="row">${t('Daily review limit')}
         <input type="number" id="limit" min="5" max="500" value="${s.dailyLimit}"></label>
-      <label class="row">Read words aloud automatically
+      <label class="row">${t('Read words aloud automatically')}
         <input type="checkbox" id="autospeak" ${s.autoSpeak ? 'checked' : ''}></label>
       <div class="row-block">
-        <span>Review style</span>
+        <span>${t('Review style')}</span>
         <div class="segmented small-seg" id="practice">
-          <button data-practice="smart" class="${practice === 'smart' ? 'on' : ''}">Mixed practice</button>
-          <button data-practice="classic" class="${practice === 'classic' ? 'on' : ''}">Flashcards only</button>
+          <button data-practice="smart" class="${practice === 'smart' ? 'on' : ''}">${t('Mixed practice')}</button>
+          <button data-practice="classic" class="${practice === 'classic' ? 'on' : ''}">${t('Flashcards only')}</button>
         </div>
-        <p class="small muted">Mixed practice changes the exercise as a word gets stronger: first you recognise it, then fill it into a sentence, type it from the English and recognise it by ear. Typed answers are checked straight away.</p>
+        <p class="small muted">${t('Mixed practice changes the exercise as a word gets stronger: first you recognise it, then fill it into a sentence, type it from the English and recognise it by ear. Typed answers are checked straight away.')}</p>
       </div>
       <div class="row-block" id="directionBlock" ${practice === 'smart' ? 'hidden' : ''}>
-        <span>Flashcard direction</span>
+        <span>${t('Flashcard direction')}</span>
         <div class="segmented small-seg" id="direction">
           <button data-dir="sv-en" class="${dir === 'sv-en' ? 'on' : ''}">SV → EN</button>
           <button data-dir="en-sv" class="${dir === 'en-sv' ? 'on' : ''}">EN → SV</button>
-          <button data-dir="mixed" class="${dir === 'mixed' ? 'on' : ''}">Mixed</button>
+          <button data-dir="mixed" class="${dir === 'mixed' ? 'on' : ''}">${t('Mixed')}</button>
         </div>
-        <p class="small muted">EN → SV shows the English meaning first: say the Swedish word, then tap to check.</p>
+        <p class="small muted">${t('EN → SV shows the English meaning first: say the Swedish word, then tap to check.')}</p>
       </div>
-      <p class="small muted">Sequence (days): ${INTERVALS.join(', ')}. Swipe left sends a word 2 steps back. “I know it” moves a word straight to Learned words.</p>
+      <p class="small muted">${t('Sequence (days): {seq}. Swipe left sends a word 2 steps back. “I know it” moves a word straight to Learned words.', { seq: INTERVALS.join(', ') })}</p>
     </section>
 
     <section class="panel">
-      <h3>Word packs</h3>
-      <p class="small muted">Packs are mixed into Learn (one in every five new words) and have their own chips there.</p>
-      <label class="row">Phrasal verbs <span class="muted small">(ge upp, hålla med …) ${packCount('phrasal')} words</span>
+      <h3>${t('Word packs')}</h3>
+      <p class="small muted">${t('Packs are mixed into Learn (one in every five new words) and have their own chips there.')}</p>
+      <label class="row">${t('Phrasal verbs')} <span class="muted small">(ge upp, hålla med …) ${t('{n} words', { n: packCount('phrasal') })}</span>
         <input type="checkbox" data-pack="phrasal" ${packs.phrasal ? 'checked' : ''}></label>
-      <label class="row">Slang and everyday speech <span class="muted small">${packCount('slang')} words</span>
+      <label class="row">${t('Slang and everyday speech')} <span class="muted small">${t('{n} words', { n: packCount('slang') })}</span>
         <input type="checkbox" data-pack="slang" ${packs.slang ? 'checked' : ''}></label>
-      <label class="row">Include swear words <span class="muted small">fan, skit, jävligt …</span>
+      <label class="row">${t('Include swear words')} <span class="muted small">fan, skit, jävligt …</span>
         <input type="checkbox" data-pack="swear" ${packs.swear ? 'checked' : ''}></label>
     </section>
 
     <section class="panel">
-      <h3>Levels in Learn</h3>
-      <p class="small muted">New words come from the levels you turn on, easiest first. Words you've already added keep coming up in Review.</p>
+      <h3>${t('Levels in Learn')}</h3>
+      <p class="small muted">${t("New words come from the levels you turn on, easiest first. Words you've already added keep coming up in Review.")}</p>
       <div id="levelSettings">${levelToggles(enabledLevels())}</div>
     </section>
 
     <section class="panel">
-      <h3>Backup</h3>
-      <p class="small muted">Your progress is saved on this device only. Export a backup now and then: on iPhone, choose “Save to Files”. Import it on another device to continue there.</p>
+      <h3>${t('Backup')}</h3>
+      <p class="small muted">${t('Your progress is saved on this device only. Export a backup now and then: on iPhone, choose “Save to Files”. Import it on another device to continue there.')}</p>
       <div class="actions">
-        <button class="btn ghost" id="export">Export backup</button>
-        <label class="btn ghost">Import backup<input type="file" id="import" accept="application/json,.json" hidden></label>
+        <button class="btn ghost" id="export">${t('Export backup')}</button>
+        <label class="btn ghost">${t('Import backup')}<input type="file" id="import" accept="application/json,.json" hidden></label>
       </div>
-      <button class="btn danger" id="reset">Reset everything</button>
+      <button class="btn danger" id="reset">${t('Reset everything')}</button>
     </section>
-    <p class="small muted center">WordSv · ${index.size.toLocaleString('sv-SE')} words in the bank<br>
-      Word list: <a href="https://spraakbanken.gu.se/en/resources/kelly" target="_blank" rel="noopener">Swedish Kelly list</a> (Språkbanken Text, CC BY 4.0).
-      Translations &amp; examples: <a href="https://folkets-lexikon.csc.kth.se/folkets/" target="_blank" rel="noopener">Folkets lexikon</a> (CC BY-SA 2.5).</p>`;
+    <p class="small muted center">${t('WordSv · {n} words in the bank', { n: index.size.toLocaleString('sv-SE') })}<br>
+      ${t('Word list:')} <a href="https://spraakbanken.gu.se/en/resources/kelly" target="_blank" rel="noopener">${t('Swedish Kelly list')}</a> (Språkbanken Text, CC BY 4.0).
+      ${t('Translations &amp; examples:')} <a href="https://folkets-lexikon.csc.kth.se/folkets/" target="_blank" rel="noopener">Folkets lexikon</a> (CC BY-SA 2.5).</p>`;
 
   renderAccount(view.querySelector('#account'));
+  wireLangSwitch(view, () => renderSettings());
   view.querySelector('#backToMe').onclick = () => go('me');
   const levelBox = view.querySelector('#levelSettings');
   const chosen = [...enabledLevels()];
   const redrawLevels = (sel) => {
-    if (!sel.length) { sel.push(...enabledLevels()); toast('Keep at least one level on'); }
+    if (!sel.length) { sel.push(...enabledLevels()); toast(t('Keep at least one level on')); }
     state.settings.levels = [...sel];
     session.learnIndex = 0;
     persist();
@@ -1543,44 +1550,44 @@ function renderSettings() {
   view.querySelector('#autospeak').onchange = (e) => { s.autoSpeak = e.target.checked; persist(); };
   view.querySelector('#export').onclick = async () => {
     const r = await store.exportFile(state);
-    if (r === 'downloaded') toast('Backup downloaded');
+    if (r === 'downloaded') toast(t('Backup downloaded'));
   };
   view.querySelector('#import').onchange = async (e) => {
     const f = e.target.files[0]; if (!f) return;
-    try { state = await store.importFile(f); reindex(); persist(); toast('Backup restored'); renderSettings(); }
-    catch (err) { alert('Import failed: ' + err.message); }
+    try { state = await store.importFile(f); setLang(state.settings.lang); reindex(); persist(); toast(t('Backup restored')); renderSettings(); }
+    catch (err) { alert(t('Import failed: {err}', { err: err.message })); }
   };
   view.querySelector('#reset').onclick = async () => {
     const msg = syncStatus.signedIn
-      ? 'Delete all progress on this device? You will be signed out; your copy in the cloud stays (use “Delete my account and data” to remove it).'
-      : 'Delete all progress and custom words on this device?';
+      ? t('Delete all progress on this device? You will be signed out; your copy in the cloud stays (use “Delete my account and data” to remove it).')
+      : t('Delete all progress and custom words on this device?');
     if (!confirm(msg)) return;
     if (syncStatus.signedIn) await sync.signOut();
-    store.reset(); state = store.load(); reindex(); lastSettings = settingsKey(); store.save(state); updateChrome(); toast('Reset done'); renderSettings();
+    const keepLang = getLang(); store.reset(); state = store.load(); state.settings.lang = keepLang; reindex(); lastSettings = settingsKey(); store.save(state); updateChrome(); toast(t('Reset done')); renderSettings();
   };
 }
 
 // ---------- shell ----------
 function toast(msg) {
-  const t = document.createElement('div');
-  t.className = 'toast';
-  t.textContent = msg;
-  document.body.appendChild(t);
-  setTimeout(() => fadeAway(t), 1900);
+  const el = document.createElement('div');
+  el.className = 'toast';
+  el.textContent = msg;
+  document.body.appendChild(el);
+  setTimeout(() => fadeAway(el), 1900);
 }
 
 const TAB_ORDER = ['learn', 'review', 'pages', 'words', 'me', 'settings'];
-function go(t) {
-  if (t === 'stats' || t === 'moments') t = 'me';
-  const from = TAB_ORDER.indexOf(tab), to = TAB_ORDER.indexOf(t);
+function go(next) {
+  let t_ = next === 'stats' || next === 'moments' ? 'me' : next;
+  const from = TAB_ORDER.indexOf(tab), to = TAB_ORDER.indexOf(t_);
   const switching = from !== to && view.childElementCount > 0;
   const render = () => {
-    if (tab === 'pages' && t !== 'pages') leavePages();
-    tab = t;
-    document.body.dataset.tab = t === 'settings' ? 'me' : t;
+    if (tab === 'pages' && t_ !== 'pages') leavePages();
+    tab = t_;
+    document.body.dataset.tab = t_ === 'settings' ? 'me' : t_;
     updateChrome();
     view.scrollTop = 0;
-    ({ learn: renderLearn, review: renderReview, pages: () => renderPages(view), words: renderWords, me: renderMe, settings: renderSettings })[t]();
+    ({ learn: renderLearn, review: renderReview, pages: () => renderPages(view), words: renderWords, me: renderMe, settings: renderSettings })[t_]();
     // the page itself slides in, so the card shouldn't also rise from the deck
     if (switching) view.querySelectorAll('.stack').forEach((s) => s.classList.add('settled'));
   };
@@ -1607,7 +1614,29 @@ document.addEventListener('keydown', (e) => {
   }
 });
 
+// ---------- interface language ----------
+// The switch shows each language in its own name, so it reads the same in both.
+function langSwitch(id) {
+  const l = getLang();
+  return `<div class="segmented small-seg lang-switch" id="${id}" role="group" aria-label="Language / Språk">
+      <button type="button" data-lang="en" lang="en" class="${l === 'en' ? 'on' : ''}" aria-pressed="${l === 'en'}">English</button>
+      <button type="button" data-lang="sv" lang="sv" class="${l === 'sv' ? 'on' : ''}" aria-pressed="${l === 'sv'}">Svenska</button>
+    </div>`;
+}
+function wireLangSwitch(root, redraw) {
+  root.querySelectorAll('[data-lang]').forEach((b) => b.onclick = () => {
+    if (b.dataset.lang === getLang()) return;
+    state.settings.lang = b.dataset.lang;
+    setLang(b.dataset.lang);
+    persist();
+    hideUndo(true);
+    document.body.classList.remove('has-undo');
+    if (redraw) redraw(); else go(tab);
+  });
+}
+
 async function init() {
+  setLang(state.settings.lang);
   try {
     const files = ['data/words.json', 'data/kelly.json', 'data/everyday.json', 'data/phrasal.json', 'data/slang.json'];
     const lists = await Promise.all(files.map((f) => fetch(f).then((r) => r.json()).catch(() => [])));
@@ -1642,7 +1671,7 @@ async function init() {
       } else {
         const nid = 'custom-' + lemma.toLowerCase().replace(/\s+/g, '-').slice(0, 40) + '-' + Date.now().toString(36);
         const w = { id: nid, sv: lemma, en, pos: '', forms: '', level: level || 'B2', source: 'pages',
-          examples: sentence ? [{ sv: sentence, en: `From the story “${story}”` }] : [], t: Date.now() };
+          examples: sentence ? [{ sv: sentence, en: t('From the story “{s}”', { s: story }) }] : [], t: Date.now() };
         state.custom.push(w);
         reindex();
         addWord(w);

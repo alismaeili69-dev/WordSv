@@ -1,7 +1,9 @@
 <!DOCTYPE html>
-<html lang="sv">
+<html lang="en">
 <head>
   <meta charset="utf-8">
+  <script>/* interface language, set before the first paint (see src/i18n.js) */
+    try { if (localStorage.getItem('wordsv-lang') === 'sv') document.documentElement.lang = 'sv'; } catch (e) {}</script>
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
   <title>WordSv</title>
   <meta name="description" content="Learn Swedish B2/C1 vocabulary with spaced repetition">
@@ -30,23 +32,23 @@
     <span class="tab-glow" aria-hidden="true"></span>
     <button data-tab="learn">
       <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
-      <span>Learn</span>
+      <span class="tl-en">Learn</span><span class="tl-sv" lang="sv">Lär dig</span>
     </button>
     <button data-tab="review">
       <svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.3-5.6M4 4v4h4"/></svg>
-      <span>Review</span><b class="badge" id="dueBadge" hidden></b>
+      <span class="tl-en">Review</span><span class="tl-sv" lang="sv">Repetera</span><b class="badge" id="dueBadge" hidden></b>
     </button>
     <button data-tab="pages">
       <svg viewBox="0 0 24 24"><path d="M12 6.5C10.3 5.2 7.6 4.6 4 4.8v13c3.6-.2 6.3.4 8 1.7 1.7-1.3 4.4-1.9 8-1.7v-13c-3.6-.2-6.3.4-8 1.7zM12 6.5v13"/></svg>
-      <span>Pages</span>
+      <span class="tl-en">Pages</span><span class="tl-sv" lang="sv">Sidor</span>
     </button>
     <button data-tab="words">
       <svg viewBox="0 0 24 24"><path d="M5 6h14M5 12h14M5 18h9"/></svg>
-      <span>My words</span>
+      <span class="tl-en">My words</span><span class="tl-sv" lang="sv">Mina ord</span>
     </button>
     <button data-tab="me">
       <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c1.2-3.6 4-5.5 7-5.5s5.8 1.9 7 5.5"/></svg>
-      <span>Me</span>
+      <span class="tl-en">Me</span><span class="tl-sv" lang="sv">Jag</span>
     </button>
   </nav>
 

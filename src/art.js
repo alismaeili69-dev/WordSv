@@ -1,4 +1,5 @@
 // Small pictures and marks drawn in the app's own colours (inline SVG and markup, no image files).
+import { t } from './i18n.js';
 
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'];
 
@@ -12,13 +13,13 @@ export function levelBars(level) {
 export function levelPill(level, extra = '') {
   if (!level) return '';
   const safe = LEVELS.includes(level) ? level : String(level).replace(/[<>&"]/g, '');
-  return `<span class="pill level ${extra}" title="Level ${safe}">${levelBars(level)}${safe}</span>`;
+  return `<span class="pill level ${extra}" title="${t('Level {l}', { l: safe })}">${levelBars(level)}${safe}</span>`;
 }
 
 // Where a word is in the review schedule: one dot per step, the current one bigger.
 export function stageMeter(stage, total) {
   const dots = Array.from({ length: total }, (_, i) => `<i${i < stage ? ' class="done"' : i === stage ? ' class="now"' : ''}></i>`).join('');
-  return `<span class="pill stage" role="img" aria-label="Step ${stage + 1} of ${total}"><i class="stage-dots" aria-hidden="true">${dots}</i>${stage + 1}/${total}</span>`;
+  return `<span class="pill stage" role="img" aria-label="${t('Step {n} of {total}', { n: stage + 1, total })}"><i class="stage-dots" aria-hidden="true">${dots}</i>${stage + 1}/${total}</span>`;
 }
 
 // Scenes for empty and finished screens: the west-coast archipelago, and a shelf of books.

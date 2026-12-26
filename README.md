@@ -20,7 +20,8 @@ A WordUp-style app for learning Swedish vocabulary at every level (A1–C1) with
 - **Undo**: every swipe can be taken back for a few seconds (handy after a mis-swipe). While the undo bar is up, the answer buttons glide up above it, so it never covers them.
 - **My words** has three lists: Learning, Learned and All words.
 - **Keyboard** (web on a computer): ← / → to swipe, space to reveal, K = I know it, U = undo.
-- **Settings**: review style, word packs, levels for Learn, daily review limit, auto-read aloud, export/import a backup.
+- **Settings**: interface language, review style, word packs, levels for Learn, daily review limit, auto-read aloud, export/import a backup.
+- **Language**: the app is in English by default. Settings → Language (or the switch on the welcome screen) turns buttons, menus, messages and dates into Swedish. Word meanings, English example translations and story introductions stay in English, because the word bank only has English translations. The choice syncs with your other devices.
 
 ### Why it works this way
 
@@ -101,6 +102,8 @@ Edit `data/words.json`. Each entry looks like this:
 npm test   # Node 18+; tests the review schedule and stats logic
 ```
 
+To add a text to the interface, wrap it in `t('…')` (or `tp(n, 'one', 'many')` for counts) and add its Swedish to `SV` in `src/i18n.js`; the tests fail if a text has no Swedish or its `{placeholders}` don't match.
+
 The GitHub Pages workflow runs the tests before every deploy.
 
 ## Run locally
@@ -129,6 +132,7 @@ src/merge.js          merging progress between devices (pure functions)
 src/sync.js           Apple/Google sign-in and Firestore sync
 src/social.js         deletes data of the old Moments feature with the account
 src/aliases.js        moves progress from merged duplicate cards (pure function)
+src/i18n.js           interface language: t() and the Swedish texts (tests/i18n.test.js checks none is missing)
 src/badges.js         badges and word of the day (pure functions)
 src/firebase-config.js Firebase project config (public)
 firestore.rules       database security rules

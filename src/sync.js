@@ -5,6 +5,7 @@
 // (see merge.js encode/decode). Security rules allow each user only their own document.
 import { firebaseConfig, SDK_VERSIONS } from './firebase-config.js';
 import { mergeStates, encode, decode } from './merge.js';
+import { t } from './i18n.js';
 
 const FLAG = 'wordsv-signed-in';       // remembers that we should load Firebase on start
 let fb = null;                         // loaded SDK modules + instances
@@ -74,7 +75,7 @@ async function loadSdk() {
   }
   status.available = false;
   status.restoring = false;
-  status.error = 'Could not reach the sign-in service. Check your internet connection.';
+  status.error = t('Could not reach the sign-in service. Check your internet connection.');
   emit();
   throw lastErr;
 }
@@ -112,17 +113,17 @@ export async function initSync(h) {
 function friendlyAuthError(e, provider = 'google') {
   const code = (e && e.code) || '';
   if (code.includes('popup-closed') || code.includes('cancelled-popup')) return null; // user closed it
-  if (code.includes('popup-blocked')) return 'The sign-in window was blocked. Allow pop-ups for this site and try again.';
-  if (code.includes('unauthorized-domain')) return 'This web address is not allowed to sign in yet (Firebase → Authentication → Authorized domains).';
+  if (code.includes('popup-blocked')) return t('The sign-in window was blocked. Allow pop-ups for this site and try again.');
+  if (code.includes('unauthorized-domain')) return t('This web address is not allowed to sign in yet (Firebase → Authentication → Authorized domains).');
   if (code.includes('operation-not-supported') || code.includes('web-storage-unsupported'))
-    return 'Sign-in is not supported here. Open WordSv in Safari and sign in there, then reopen the app.';
-  if (code.includes('network')) return 'No internet connection.';
+    return t('Sign-in is not supported here. Open WordSv in Safari and sign in there, then reopen the app.');
+  if (code.includes('network')) return t('No internet connection.');
   const notSetUp = code.includes('operation-not-allowed') || code.includes('invalid-oauth') || (provider === 'apple' && code.includes('invalid-credential'));
   if (notSetUp)
-    return provider === 'apple' ? 'Sign in with Apple is not switched on for WordSv yet. Use Google for now.' : 'This sign-in method is not switched on yet.';
+    return provider === 'apple' ? t('Sign in with Apple is not switched on for WordSv yet. Use Google for now.') : t('This sign-in method is not switched on yet.');
   if (code.includes('account-exists-with-different-credential'))
-    return `This email address already has a WordSv account through ${provider === 'apple' ? 'Google' : 'Apple'}. Sign in with that instead.`;
-  return 'Sign-in failed' + (code ? ` (${code})` : '') + '.';
+    return t('This email address already has a WordSv account through {p}. Sign in with that instead.', { p: provider === 'apple' ? 'Google' : 'Apple' });
+  return t('Sign-in failed{code}.', { code: code ? ` (${code})` : '' });
 }
 
 function providerOf(user) {
@@ -192,7 +193,7 @@ export function syncNow() {
     status.error = null;
     return true;
   }).catch((e) => {
-    status.error = navigator.onLine === false ? 'Offline — will sync when you are back online.' : `Sync failed${e && e.code ? ` (${e.code})` : ''}. Will retry.`;
+    status.error = navigator.onLine === false ? t('Offline — will sync when you are back online.') : t('Sync failed{code}. Will retry.', { code: e && e.code ? ` (${e.code})` : '' });
     return false;
   }).finally(() => {
     status.syncing = false;
@@ -230,7 +231,7 @@ export async function deleteAccount() {
     emit();
     return true;
   } catch (e) {
-    status.error = friendlyAuthError(e) || 'Could not delete the account.';
+    status.error = friendlyAuthError(e) || t('Could not delete the account.');
     emit();
     return false;
   }

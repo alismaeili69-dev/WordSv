@@ -5,6 +5,7 @@
 import { buildIndex, find, splitCompound, numberWord, withExtra, WORD_RE } from './lexicon.js';
 import { levelPill } from './art.js';
 import { flyToTab } from './motion.js';
+import { t, tp, getLang } from './i18n.js';
 
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'];
 const ABOUT = {
@@ -92,10 +93,10 @@ export async function renderPages(view) {
   document.body.dataset.tab = 'pages';
   const level = shelf();
   if (!SHELVES[level]) {
-    view.innerHTML = '<div class="paper-wrap"><p class="paper-loading">Opening the book…</p></div>';
+    view.innerHTML = `<div class="paper-wrap"><p class="paper-loading">${t('Opening the book…')}</p></div>`;
     try { await loadShelf(level); } catch {
-      view.innerHTML = `<div class="paper-wrap"><section class="empty"><h2>Couldn't load the stories</h2>
-        <p>Check your connection and try again.</p><button class="btn primary" id="pagesRetry">Try again</button></section></div>`;
+      view.innerHTML = `<div class="paper-wrap"><section class="empty"><h2>${t("Couldn't load the stories")}</h2>
+        <p>${t('Check your connection and try again.')}</p><button class="btn primary" id="pagesRetry">${t('Try again')}</button></section></div>`;
       view.querySelector('#pagesRetry').onclick = () => renderPages(view);
       return;
     }
@@ -133,7 +134,7 @@ async function switchShelf(view, level) {
   ctx.persist();
   if (!SHELVES[level]) {
     view.querySelector('.lib-body')?.classList.add('dim');
-    try { await loadShelf(level); } catch { ctx.toast('Couldn\'t load that shelf. Check your connection.'); return; }
+    try { await loadShelf(level); } catch { ctx.toast(t("Couldn't load that shelf. Check your connection.")); return; }
     if (ctx.currentTab() !== 'pages' || shelf() !== level) return;
   }
   renderLibrary(view);
@@ -142,13 +143,13 @@ async function switchShelf(view, level) {
 // ---------- library ----------
 function shelfHTML(p, level) {
   // five spines on a shelf, each a little taller than the last
-  return `<div class="shelf" role="tablist" aria-label="Level">
+  return `<div class="shelf" role="tablist" aria-label="${t('Level')}">
     ${LEVELS.map((l) => {
       const total = COUNTS?.[l] || 0;
       const done = readIn(p, l);
       return `<button class="spine ${l === level ? 'on' : ''}" role="tab" aria-selected="${l === level}" data-level="${l}" ${total ? '' : 'disabled'}
-        aria-label="${l}, ${done} of ${total} read">
-        <b>${l}</b><span>${total ? `${done}/${total}` : 'soon'}</span>
+        aria-label="${t('{l}, {done} of {total} read', { l, done, total })}">
+        <b>${l}</b><span>${total ? `${done}/${total}` : t('soon')}</span>
       </button>`;
     }).join('')}
   </div>`;
@@ -170,29 +171,29 @@ function renderLibrary(view) {
   view.innerHTML = `
     <div class="paper-wrap library">
       <header class="lib-head">
-        <h1>Pages</h1>
+        <h1>${t('Pages')}</h1>
         ${shelfHTML(p, level)}
-        <p class="lib-about">${esc(ABOUT[level])} Press and hold any word to look it up. The <b class="pw demo">bold words</b> are the story's key words.</p>
-        <div class="lib-meter" aria-label="${readCount} of ${STORIES.length} read"><i style="width:${(readCount / STORIES.length) * 100}%"></i></div>
-        <p class="lib-count">${readCount} of ${STORIES.length} ${level} stories read</p>
+        <p class="lib-about">${t("{about} Press and hold any word to look it up. The <b class=\"pw demo\">bold words</b> are the story's key words.", { about: esc(t(ABOUT[level])) })}</p>
+        <div class="lib-meter" aria-label="${t('{n} of {total} read', { n: readCount, total: STORIES.length })}"><i style="width:${(readCount / STORIES.length) * 100}%"></i></div>
+        <p class="lib-count">${t('{n} of {total} {l} stories read', { n: readCount, total: STORIES.length, l: level })}</p>
       </header>
       <div class="lib-body">
       ${next ? `
       <button class="continue" data-open="${next.n}">
-        <span class="continue-label">${last ? 'Continue reading' : readCount ? 'Next story' : 'Start here'}</span>
+        <span class="continue-label">${last ? t('Continue reading') : readCount ? t('Next story') : t('Start here')}</span>
         <span class="continue-title">${esc(next.title)}</span>
-        <span class="continue-ctx">${esc(next.context)}</span>
+        <span class="continue-ctx" lang="en">${esc(next.context)}</span>
       </button>` : ''}
       <div class="chips scroll-chips lib-chips">
-        ${['all', 'unread', ...topics].map((t) => `<button class="chip ${topic === t ? 'on' : ''}" data-topic="${esc(t)}">${t === 'all' ? 'All' : t === 'unread' ? 'Unread' : esc(t)}</button>`).join('')}
+        ${['all', 'unread', ...topics].map((tc) => `<button class="chip ${topic === tc ? 'on' : ''}" data-topic="${esc(tc)}">${tc === 'all' ? t('All') : tc === 'unread' ? t('Unread') : esc(tc)}</button>`).join('')}
       </div>
       <ol class="toc">
         ${list.map((s) => `
           <li><button class="toc-item ${isRead(s) ? 'read' : ''}" data-open="${s.n}">
             <span class="toc-n">${s.n}</span>
-            <span class="toc-main"><b>${esc(s.title)}</b><span class="toc-ctx">${esc(s.context)}</span></span>
-            <span class="toc-meta">${isRead(s) ? '<span class="toc-check" aria-label="Read">✓</span>' : `${s.minutes} min`}</span>
-          </button></li>`).join('') || '<li class="toc-empty">Nothing here yet. You have read them all!</li>'}
+            <span class="toc-main"><b>${esc(s.title)}</b><span class="toc-ctx" lang="en">${esc(s.context)}</span></span>
+            <span class="toc-meta">${isRead(s) ? `<span class="toc-check" aria-label="${t('Read|story')}">✓</span>` : `${s.minutes} min`}</span>
+          </button></li>`).join('') || `<li class="toc-empty">${t('Nothing here yet. You have read them all!')}</li>`}
       </ol>
       </div>
     </div>`;
@@ -257,27 +258,27 @@ function renderStory(view, n) {
   view.innerHTML = `
     <div class="paper-wrap reader" lang="sv" style="--read-size:${SIZES[size]}px">
       <div class="reader-bar">
-        <button class="link-btn back-pages" aria-label="Back to all pages">‹ Pages</button>
+        <button class="link-btn back-pages" aria-label="${t('Back to all pages')}" lang="${getLang()}">‹ ${t('Pages')}</button>
         <div class="reader-tools">
-          <button class="icon-btn paper-btn" data-size="-1" aria-label="Smaller text">A−</button>
-          <button class="icon-btn paper-btn" data-size="1" aria-label="Larger text">A+</button>
-          <button class="icon-btn paper-btn listen-story" aria-label="Read the story aloud">${ctx.SPEAKER_SVG}</button>
+          <button class="icon-btn paper-btn" data-size="-1" aria-label="${t('Smaller text')}">A−</button>
+          <button class="icon-btn paper-btn" data-size="1" aria-label="${t('Larger text')}">A+</button>
+          <button class="icon-btn paper-btn listen-story" aria-label="${t('Read the story aloud')}">${ctx.SPEAKER_SVG}</button>
         </div>
       </div>
-      <article class="page">
-        <p class="page-meta">${level} story ${s.n}, ${esc(s.topic)}, about ${s.minutes} min</p>
+      <article class="page" lang="sv">
+        <p class="page-meta" lang="${getLang()}">${t('{l} story {n}, {topic}, about {m} min', { l: level, n: s.n, topic: esc(s.topic), m: s.minutes })}</p>
         <h1 class="page-title">${esc(s.title)}</h1>
         <p class="page-context" lang="en">${esc(s.context)}</p>
         <div class="page-text">${storyHTML(s)}</div>
         <p class="page-end" aria-hidden="true">❦</p>
-        <section class="page-words" lang="en">
-          <h2>Words in this story</h2>
+        <section class="page-words" lang="${getLang()}">
+          <h2>${t('Words in this story')}</h2>
           <ul class="word-list">${Object.values(s.gloss).map((g) => wordRow(g)).join('')}</ul>
-          <button class="btn ghost wide add-all">Add all new words</button>
+          <button class="btn ghost wide add-all">${t('Add all new words')}</button>
         </section>
-        <div class="page-actions" lang="en">
-          ${nextStory ? `<button class="btn primary wide next-story">Next story: ${esc(nextStory.title)}</button>` : nextShelf && COUNTS?.[nextShelf] ? `<button class="btn primary wide next-shelf">On to the ${nextShelf} shelf</button>` : ''}
-          <button class="btn ghost wide back-pages">All pages</button>
+        <div class="page-actions" lang="${getLang()}">
+          ${nextStory ? `<button class="btn primary wide next-story">${t('Next story: {title}', { title: esc(nextStory.title) })}</button>` : nextShelf && COUNTS?.[nextShelf] ? `<button class="btn primary wide next-shelf">${t('On to the {l} shelf', { l: nextShelf })}</button>` : ''}
+          <button class="btn ghost wide back-pages">${t('All pages')}</button>
         </div>
       </article>
     </div>`;
@@ -312,7 +313,7 @@ function renderStory(view, n) {
   if (up) up.onclick = async () => { stopReading(); current = null; place.story = null; await switchShelf(view, nextShelf); view.scrollTop = 0; };
   view.querySelector('.add-all').onclick = () => {
     const added = Object.values(s.gloss).filter((g) => !ctx.hasWord(g)).map((g) => addGlossWord(s, g, true)).filter(Boolean).length;
-    ctx.toast(added ? `Added ${added} words to your words` : 'You already have all these words');
+    ctx.toast(added ? tp(added, 'Added {n} word to your words', 'Added {n} words to your words') : t('You already have all these words'));
     refreshRows(view, s);
   };
   view.querySelectorAll('.word-list [data-add]').forEach((b) => b.onclick = () => {
@@ -344,10 +345,10 @@ function wordRow(g) {
   const { esc } = ctx;
   const has = ctx.hasWord(g);
   return `<li>
-    <button class="speak mini" data-say="${esc(g.l)}" aria-label="Listen">${ctx.SPEAKER_SVG}</button>
+    <button class="speak mini" data-say="${esc(g.l)}" aria-label="${t('Listen')}">${ctx.SPEAKER_SVG}</button>
     <span class="wl-sv">${esc(g.l)}</span>
     <span class="wl-en">${esc(g.en)}</span>
-    ${has ? '<span class="wl-has" aria-label="In your words">✓</span>' : `<button class="mini-add" data-add="${esc(g.f.toLowerCase())}">+ Add</button>`}
+    ${has ? `<span class="wl-has" aria-label="${t('In your words')}">✓</span>` : `<button class="mini-add" data-add="${esc(g.f.toLowerCase())}">+ ${t('Add')}</button>`}
   </li>`;
 }
 
@@ -372,7 +373,7 @@ function sentenceWith(s, form) {
 function addGlossWord(s, g, quiet = false) {
   if (!g || ctx.hasWord(g)) return false;
   const ok = ctx.addFromStory({ lemma: g.l, en: g.en, id: g.id, level: g.lv, sentence: sentenceWith(s, g.f), story: s.title });
-  if (ok && !quiet) ctx.toast(`“${g.l}” added to your words`);
+  if (ok && !quiet) ctx.toast(t('“{w}” added to your words', { w: g.l }));
   return ok;
 }
 
@@ -437,19 +438,19 @@ function openPop(el, s) {
     <div class="wp-head">
       <b class="wp-lemma" lang="sv">${esc(g.l)}</b>
       ${levelPill(g.lv)}
-      <button class="speak mini" aria-label="Listen">${ctx.SPEAKER_SVG}</button>
+      <button class="speak mini" aria-label="${t('Listen')}">${ctx.SPEAKER_SVG}</button>
     </div>
-    ${g.f.toLowerCase() !== g.l.toLowerCase() ? `<p class="wp-form">In the text: <i lang="sv">${esc(el.textContent)}</i></p>` : ''}
+    ${g.f.toLowerCase() !== g.l.toLowerCase() ? `<p class="wp-form">${t('In the text:')} <i lang="sv">${esc(el.textContent)}</i></p>` : ''}
     <p class="wp-en">${esc(g.en)}</p>
-    ${has ? '<p class="wp-has">✓ In your words</p>' : '<button class="btn primary wide wp-add">+ Add to my words</button>'}`);
+    ${has ? `<p class="wp-has">✓ ${t('In your words')}</p>` : `<button class="btn primary wide wp-add">+ ${t('Add to my words')}</button>`}`);
   box.querySelector('.speak').onclick = (e) => ctx.speak(g.l, e.currentTarget);
   const add = box.querySelector('.wp-add');
   if (add) add.onclick = () => {
     if (addGlossWord(s, g)) {
       flyToTab(g.l, centre(add), 'words');
-      add.outerHTML = '<p class="wp-has">✓ Added to your words</p>';
+      add.outerHTML = `<p class="wp-has">✓ ${t('Added to your words')}</p>`;
       const row = document.querySelector(`.word-list [data-add="${CSS.escape(g.f.toLowerCase())}"]`);
-      if (row) row.outerHTML = '<span class="wl-has" aria-label="In your words">✓</span>';
+      if (row) row.outerHTML = `<span class="wl-has" aria-label="${t('In your words')}">✓</span>`;
     }
   };
 }
@@ -535,19 +536,19 @@ function senseHTML(r, i, big) {
   const { esc } = ctx;
   const has = ctx.hasWord({ id: r.id, l: r.lemma });
   const info = r.pos === 'name' || String(r.id).startsWith('x-num-'); // names and numbers: just what it means
-  const pos = r.pos ? `<span class="wp-pos">${esc(POS[r.pos] || r.pos)}</span>` : '';
+  const pos = r.pos ? `<span class="wp-pos">${esc(t(POS[r.pos] || r.pos))}</span>` : '';
   const head = `<div class="wp-head">
       <b class="wp-lemma" lang="sv">${esc(r.lemma)}</b>${pos}
       ${levelPill(r.level)}
-      <button class="speak mini" data-say="${esc(r.lemma)}" aria-label="Listen to ${esc(r.lemma)}">${ctx.SPEAKER_SVG}</button>
+      <button class="speak mini" data-say="${esc(r.lemma)}" aria-label="${t('Listen to {w}', { w: esc(r.lemma) })}">${ctx.SPEAKER_SVG}</button>
     </div>`;
   if (big) {
     return `<div class="wp-sense">${head}<p class="wp-en">${esc(r.en)}</p>
-      ${info ? '' : has ? '<p class="wp-has">✓ In your words</p>' : `<button class="btn primary wide wp-add" data-i="${i}">+ Add to my words</button>`}</div>`;
+      ${info ? '' : has ? `<p class="wp-has">✓ ${t('In your words')}</p>` : `<button class="btn primary wide wp-add" data-i="${i}">+ ${t('Add to my words')}</button>`}</div>`;
   }
   // several meanings: each one compact, with its own small add button
   return `<div class="wp-sense">${head}<div class="wp-line"><p class="wp-en">${esc(r.en)}</p>
-    ${info ? '' : has ? '<span class="wp-has">✓ In your words</span>' : `<button class="wp-add-mini" data-i="${i}" aria-label="Add ${esc(r.lemma)} to my words">+ Add</button>`}</div></div>`;
+    ${info ? '' : has ? `<span class="wp-has">✓ ${t('In your words')}</span>` : `<button class="wp-add-mini" data-i="${i}" aria-label="${t('Add {w} to my words', { w: esc(r.lemma) })}">+ ${t('Add')}</button>`}</div></div>`;
 }
 
 async function openLookup(el, s, view) {
@@ -562,16 +563,16 @@ async function openLookup(el, s, view) {
     if (c) {
       const pick = (ws) => ws.slice(0, 1).map((w) => ({ lemma: w.sv, en: w.en, id: w.id, level: w.level, pos: w.pos || '' }));
       results = [...pick(c.headWords), ...pick(c.tailWords)];
-      note = `<p class="wp-form">Not in the dictionary as one word. It's made of <i lang="sv">${esc(c.split[0])}</i> + <i lang="sv">${esc(c.split[1])}</i>:</p>`;
+      note = `<p class="wp-form">${t("Not in the dictionary as one word. It's made of {a} + {b}:", { a: `<i lang="sv">${esc(c.split[0])}</i>`, b: `<i lang="sv">${esc(c.split[1])}</i>` })}</p>`;
     }
   }
   if (!results.length) {
-    showPop(el, `<p class="wp-none"><b lang="sv">${esc(word)}</b> isn't in the app's dictionary${/^[A-ZÅÄÖ]/.test(word) ? ' (it may be a name)' : ''}.</p>`, 'small');
+    showPop(el, `<p class="wp-none">${t("{w} isn't in the app's dictionary{name}.", { w: `<b lang="sv">${esc(word)}</b>`, name: /^[A-ZÅÄÖ]/.test(word) ? t(' (it may be a name)') : '' })}</p>`, 'small');
     popTimer = setTimeout(closePop, 2600);
     return;
   }
   const differs = !note && results.every((r) => r.lemma.toLowerCase() !== word.toLowerCase());
-  const head = note || (differs ? `<p class="wp-form">In the text: <i lang="sv">${esc(word)}</i></p>` : '');
+  const head = note || (differs ? `<p class="wp-form">${t('In the text:')} <i lang="sv">${esc(word)}</i></p>` : '');
   const big = results.length === 1;
   const box = showPop(el, `${head}<div class="wp-senses">${results.map((r, i) => senseHTML(r, i, big)).join('')}</div>`, big ? '' : 'many');
   box.querySelectorAll('[data-say]').forEach((b) => b.onclick = () => ctx.speak(b.dataset.say, b));
@@ -581,8 +582,8 @@ async function openLookup(el, s, view) {
     const ok = ctx.addFromStory({ lemma: r.lemma, en: r.en, id: r.id, level: r.level, sentence: sentenceAround(el), story: s.title });
     if (!ok) return;
     flyToTab(r.lemma, centre(b), 'words');
-    ctx.toast(`“${r.lemma}” added to your words`);
-    b.outerHTML = b.classList.contains('wp-add-mini') ? '<span class="wp-has">✓ Added</span>' : '<p class="wp-has">✓ Added to your words</p>';
+    ctx.toast(t('“{w}” added to your words', { w: r.lemma }));
+    b.outerHTML = b.classList.contains('wp-add-mini') ? `<span class="wp-has">✓ ${t('Added')}</span>` : `<p class="wp-has">✓ ${t('Added to your words')}</p>`;
     if (view.querySelector('.word-list')) refreshRows(view, s);
   });
 }
@@ -634,7 +635,7 @@ function stopReading() {
 }
 
 function toggleReading(s, btn) {
-  if (!('speechSynthesis' in window)) { ctx.toast('Reading aloud is not available in this browser'); return; }
+  if (!('speechSynthesis' in window)) { ctx.toast(t('Reading aloud is not available in this browser')); return; }
   if (speaking) { stopReading(); return; }
   speaking = true;
   btn.classList.add('talking');

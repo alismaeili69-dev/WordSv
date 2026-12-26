@@ -1,13 +1,16 @@
 // All progress lives in the browser's localStorage on your phone.
 // Use Export in Settings to keep a backup file.
 
+import { t } from './i18n.js';
+
 const KEY = 'wordsv-v1';
 
 const DEFAULT = {
   progress: {},          // wordId -> card (see srs.js)
   custom: [],            // words you added yourself
   // levels: which CEFR levels appear in Learn (null = not chosen yet -> show the level picker)
-  settings: { dailyLimit: 50, level: 'all', autoSpeak: false, levels: null, direction: 'sv-en' },
+  // lang: the interface language, 'en' or 'sv' (word meanings are always English)
+  settings: { dailyLimit: 50, level: 'all', autoSpeak: false, levels: null, direction: 'sv-en', lang: 'en' },
   skipped: [],           // wordIds skipped in Learn (shown again later)
   skipPos: {},           // wordId -> how many new words later it comes back
   log: {},               // 'YYYY-MM-DD' -> { reviews, correct, added } for stats and streaks
@@ -46,7 +49,7 @@ export async function exportFile(state) {
   try {
     const file = new File([json], name, { type: 'application/json' });
     if (navigator.canShare && navigator.canShare({ files: [file] })) {
-      await navigator.share({ files: [file], title: 'WordSv backup' });
+      await navigator.share({ files: [file], title: t('WordSv backup') });
       return 'shared';
     }
   } catch (e) {
@@ -65,7 +68,7 @@ export async function exportFile(state) {
 
 export async function importFile(file) {
   const data = JSON.parse(await file.text());
-  if (!data || typeof data.progress !== 'object') throw new Error('Not a WordSv backup file');
+  if (!data || typeof data.progress !== 'object') throw new Error(t('Not a WordSv backup file'));
   return {
     ...structuredClone(DEFAULT),
     progress: data.progress,

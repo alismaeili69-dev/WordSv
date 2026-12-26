@@ -4,7 +4,7 @@
 // tombstone in `deleted[id] = t`, so the removal also reaches the other devices.
 // When two devices disagree, the newest change for each word wins.
 
-const SETTINGS_KEYS = ['dailyLimit', 'level', 'autoSpeak', 'levels', 'direction'];
+const SETTINGS_KEYS = ['dailyLimit', 'level', 'autoSpeak', 'levels', 'direction', 'lang'];
 
 function newer(a, b) { return (a && a.t ? a.t : 0) >= (b && b.t ? b.t : 0) ? a : b; }
 
